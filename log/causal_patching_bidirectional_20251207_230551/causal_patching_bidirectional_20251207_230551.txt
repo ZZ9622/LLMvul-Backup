@@ -1,0 +1,11 @@
+================================================================================
+Bidirectional Causal Patching Experiment
+================================================================================
+Timestamp: 20251207_230551
+Device: cuda:0
+Output: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251207_230551
+================================================================================
+
+[1/8] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:11,  2.24it/s]Fetching 26 files:  35%|███▍      | 9/26 [00:00<00:00, 19.74it/s]Fetching 26 files:  65%|██████▌   | 17/26 [00:00<00:00, 32.27it/s]Fetching 26 files:  96%|█████████▌| 25/26 [00:00<00:00, 42.32it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 31.41it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:08<00:16,  8.36s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:22<00:11, 11.48s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:23<00:00,  6.71s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:23<00:00,  7.69s/it]

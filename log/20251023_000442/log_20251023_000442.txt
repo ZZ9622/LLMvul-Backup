@@ -1,0 +1,2351 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:04,  5.27it/s]Fetching 26 files:  15%|#5        | 4/26 [00:00<00:02, 10.86it/s]Fetching 26 files:  69%|######9   | 18/26 [00:00<00:00, 47.74it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 30.92it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 30.04it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:15,  7.89s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:20<00:10, 10.88s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:22<00:00,  6.43s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:22<00:00,  7.34s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=512]
+[VUL] Sample 10/400 [len=142]
+→ Sample 1/400 | True: vul | Pred: unknown | Output: device;
+    }
+  }
+→ Sample 2/400 | True: vul | Pred: unknown | Output: 32(array_ptr + i +
+→ Sample 3/400 | True: vul | Pred: unknown | Output: t += cnd_sub_n
+→ Sample 4/400 | True: vul | Pred: unknown | Output: }
+
+    /* Compute the signature */
+→ Sample 5/400 | True: vul | Pred: unknown | Output: 0; i < argc; i++)
+→ Sample 6/400 | True: vul | Pred: unknown | Output: is_object(value)) {
+        object
+[VUL] Sample 20/400 [len=475]
+→ Sample 7/400 | True: vul | Pred: vul | Output: out)
+        qeh_begin_out(qeh);
+    return 0;
+}
+
+Answer (vulnerable or not-vuln...
+→ Sample 8/400 | True: vul | Pred: unknown | Output: case U:
+			if (deco
+→ Sample 9/400 | True: vul | Pred: unknown | Output: ent = 0;
+    maxmaxcode
+→ Sample 10/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void gitn_box_del(GF...
+→ Sample 11/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void sungem_s...
+→ Sample 12/400 | True: vul | Pred: vul | Output: = TRUE;
+    new_field->vcol_info= 0;
+    new_field->cond_selectivity= 1.0;
+    n...
+→ Sample 13/400 | True: vul | Pred: vul | Output: '\0';
+
+	/* zero-out the static buffer */
+	memset(tmp_pass, 0, strlen(tmp_pass));...
+→ Sample 14/400 | True: vul | Pred: unknown | Output: flatpak_dir_import_gpg_
+→ Sample 15/400 | True: vul | Pred: unknown | Output: (bytes + sizeof(squashfs_dir
+→ Sample 16/400 | True: vul | Pred: unknown | Output: contain security vulnerabilities?
+
+stl_update_connects_remove_1(stl_file *stl, i...
+[VUL] Sample 30/400 [len=512]
+→ Sample 17/400 | True: vul | Pred: unknown | Output: (0, TensorShape({height, width,
+→ Sample 18/400 | True: vul | Pred: unknown | Output: id");
+	else
+		si->idr
+→ Sample 19/400 | True: vul | Pred: unknown | Output: if (dev->ready_for_capture)
+→ Sample 20/400 | True: vul | Pred: vul | Output: p);
+        }
+
+        *local++ = p++;
+    }
+
+    return NJS_OK;
+}
+
+Answer (vuln...
+→ Sample 21/400 | True: vul | Pred: unknown | Output: : Yes, this code contains security vulnerabilities.
+→ Sample 22/400 | True: vul | Pred: unknown | Output: ONCE:
+    case OP_ONCE_NOT
+→ Sample 23/400 | True: vul | Pred: vul | Output: ;
+    }
+
+    h_virt = __get_clean_virt(info, addr);
+    h_virt += slot->address_...
+→ Sample 24/400 | True: vul | Pred: unknown | Output: node_map_->GetOutputs(node.name())) {
+    if (node.input_size() > 1 && (IsRetval...
+→ Sample 25/400 | True: vul | Pred: unknown | Output: _inflight_fd num_queues: %
+→ Sample 26/400 | True: vul | Pred: unknown | Output: left->shape(), left->dtype()));
+[VUL] Sample 40/400 [len=512]
+→ Sample 27/400 | True: vul | Pred: unknown | Output: (sd, "%-10s %s\n", qh->name, qh->description ? qh->description : "(No descriptio...
+→ Sample 28/400 | True: vul | Pred: unknown | Output: int ret, vector;
+
+	if (sint >= ARRAY_SIZE(synic->sint))
+		return -EINVAL;
+
+	vect...
+→ Sample 29/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+find_next_quote(
+   ...
+→ Sample 30/400 | True: vul | Pred: unknown | Output: :
+        if (arg <= 0 ||
+→ Sample 31/400 | True: vul | Pred: unknown | Output: cancel(struct io_uring_task *tctx,
+			    struct io_cancel_data *cd, int fd)
+{
+	...
+→ Sample 32/400 | True: vul | Pred: vul | Output: }
+  std::swap(*out_tensor, t);
+
+  return Status::OK();
+}
+
+Answer (vulnerable or ...
+→ Sample 33/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+gpg_ctx_add_recipien...
+→ Sample 34/400 | True: vul | Pred: unknown | Output: bytes + sizeof(squashfs_dir_
+→ Sample 35/400 | True: vul | Pred: unknown | Output: _ERR_I2C_BUS_ERROR
+→ Sample 36/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+u32 GetHintFormat(GF...
+[VUL] Sample 50/400 [len=512]
+→ Sample 37/400 | True: vul | Pred: unknown | Output: ::numeric_limits<float>::max()) {
+→ Sample 38/400 | True: vul | Pred: vul | Output: nSubrects * (4 + (BPP / 8))))
+	return FALSE;
+
+    ptr = (uint8_t *)client->buffe...
+→ Sample 39/400 | True: vul | Pred: nonvul | Output: is no way to know if the ticket is valid
+→ Sample 40/400 | True: vul | Pred: unknown | Output: __func__);
+	return 0;
+→ Sample 41/400 | True: vul | Pred: unknown | Output: err = -ENOMEM;
+		goto err
+→ Sample 42/400 | True: vul | Pred: unknown | Output: std::function<void(const Tensor
+→ Sample 43/400 | True: vul | Pred: nonvul | Output: errors::InvalidArgument("max has incorrect size, expected
+→ Sample 44/400 | True: vul | Pred: unknown | Output: count; ++i) {
+	*p
+→ Sample 45/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int setup_tests(void...
+→ Sample 46/400 | True: vul | Pred: unknown | Output: ->sparse_map_start = start;
+[VUL] Sample 60/400 [len=283]
+→ Sample 47/400 | True: vul | Pred: unknown | Output: gs--;
+			trailer = skb;
+→ Sample 48/400 | True: vul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+int TfLiteIntArrayGe...
+→ Sample 49/400 | True: vul | Pred: vul | Output: windows_size, sizeof(double))) {
+			overflow_error = 1;
+		} else {
+			res->Contr...
+→ Sample 50/400 | True: vul | Pred: unknown | Output: datalen,
+						 cipher_suites, &
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: unknown | Output: , fmt);
+    va_start(ap, fmt);
+    len = vsnprintf(print_buffer, sizeof(print_bu...
+→ Sample 52/400 | True: vul | Pred: unknown | Output: &yes, sizeof(yes));
+      if
+→ Sample 53/400 | True: vul | Pred: unknown | Output: the CA cert
+    if (SSL_CTX
+→ Sample 54/400 | True: vul | Pred: unknown | Output: ->sym_name = sym_name;
+→ Sample 55/400 | True: vul | Pred: unknown | Output: connection(server, conn);
+            return;
+→ Sample 56/400 | True: vul | Pred: unknown | Output: _batch_index;
+    }
+[VUL] Sample 70/400 [len=512]
+→ Sample 57/400 | True: vul | Pred: unknown | Output: spin_unlock_bh(&x->lock);
+→ Sample 58/400 | True: vul | Pred: unknown | Output: _dim_t->shape().dim_size
+→ Sample 59/400 | True: vul | Pred: vul | Output: len;
+	acts->orig_len = (*sfa)->orig_len;
+	kfree(*sfa);
+	*sfa = acts;
+
+out:
+	(*sf...
+→ Sample 60/400 | True: vul | Pred: unknown | Output: ;
+
+	skb = dev_alloc_skb(MAX_MGMT_PKT_SIZE);
+	if (!skb)
+		return -ENOMEM;
+
+	memse...
+→ Sample 61/400 | True: vul | Pred: unknown | Output: eap->cmd))
+			    eap->line
+→ Sample 62/400 | True: vul | Pred: unknown | Output: _slide_infos[i]; j++) {
+→ Sample 63/400 | True: vul | Pred: unknown | Output: \n",
+					    t->parms.
+→ Sample 64/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+vhost_backend_cleanu...
+→ Sample 65/400 | True: vul | Pred: unknown | Output: pb, 1, 1);
+→ Sample 66/400 | True: vul | Pred: nonvul | Output: &key_tensor));
+    OP_REQUIRES_OK(ctx, ctx->input("indices", &indices_tensor));
+...
+[VUL] Sample 80/400 [len=512]
+→ Sample 67/400 | True: vul | Pred: unknown | Output: (arg_attrs != nullptr) {
+→ Sample 68/400 | True: vul | Pred: unknown | Output: // We know the rank of the input
+→ Sample 69/400 | True: vul | Pred: unknown | Output: }
+
+	/* Stage 5 - add new
+→ Sample 70/400 | True: vul | Pred: unknown | Output: zend_class_entry *ce;
+→ Sample 71/400 | True: vul | Pred: unknown | Output: WSP =  SP / HT
+→ Sample 72/400 | True: vul | Pred: unknown | Output: ->allocate_output(0, output_size
+→ Sample 73/400 | True: vul | Pred: vul | Output: 13.0*L*(4.0*D65X/(D65X+15.0*D65Y+3.0*D65Z))))-1.0)/
+    3.0)-(-1.0/3.0));
+  *Z=(...
+→ Sample 74/400 | True: vul | Pred: unknown | Output: 0)
+			cputime = 0
+→ Sample 75/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int dynamicGe...
+→ Sample 76/400 | True: vul | Pred: vul | Output: 0;
+
+fail:
+    g_free(s->catalog_bitmap);
+    return ret;
+}
+
+Answer (vulnerable o...
+[VUL] Sample 90/400 [len=512]
+→ Sample 77/400 | True: vul | Pred: unknown | Output: (0);
+    int64 id = ctx->session_state()->GetNewId();
+    TensorStore::TensorAnd...
+→ Sample 78/400 | True: vul | Pred: unknown | Output: )
+
+Explanation:
+
+The sctp_make
+→ Sample 79/400 | True: vul | Pred: unknown | Output: + 1);
+	    }
+→ Sample 80/400 | True: vul | Pred: unknown | Output: type ",
+                              DataTypeString(type)));
+→ Sample 81/400 | True: vul | Pred: unknown | Output: s' given to PORT command", addr);
+		send_msg(ctrl->sd, "500 Illegal PORT command...
+→ Sample 82/400 | True: vul | Pred: unknown | Output: gen_setxv(s, OP_SET
+→ Sample 83/400 | True: vul | Pred: vul | Output: inode_list));
+
+	spin_lock_irq(&ji->ag_lock);
+	if (ji->active_ag != -1) {
+		struc...
+→ Sample 84/400 | True: vul | Pred: unknown | Output: i = 0; i < depth; ++
+→ Sample 85/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void jsP_dumpsyntax(...
+→ Sample 86/400 | True: vul | Pred: unknown | Output: (thd,
+                                         left_item_
+[VUL] Sample 100/400 [len=512]
+→ Sample 87/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static char *getsist...
+→ Sample 88/400 | True: vul | Pred: unknown | Output: vd);
+		size += rcvd;
+→ Sample 89/400 | True: vul | Pred: unknown | Output: fileTime);
+
+    return Result::
+→ Sample 90/400 | True: vul | Pred: unknown | Output: }
+  } else {
+    // TODO
+→ Sample 91/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void qemu_ram_free(s...
+→ Sample 92/400 | True: vul | Pred: unknown | Output: for (incr = 0; incr
+→ Sample 93/400 | True: vul | Pred: unknown | Output: save_char(dp, (int) c
+→ Sample 94/400 | True: vul | Pred: unknown | Output: id", resource_arg_unique_id,
+→ Sample 95/400 | True: vul | Pred: unknown | Output: IndicesT>(params, indices, output);
+    case kTfLiteInt16:
+      return GatherNd...
+→ Sample 96/400 | True: vul | Pred: unknown | Output: ftp_message_free(msg);
+[VUL] Sample 110/400 [len=440]
+→ Sample 97/400 | True: vul | Pred: unknown | Output: hdev, HID_CONNECT_DEFAULT);
+	if (ret) {
+		hid_err(hdev, "hw start failed\n");
+		...
+→ Sample 98/400 | True: vul | Pred: unknown | Output: NULL, delim)) {
+    char **tmp = realloc (result, sizeof *result * (i + 1));
+   ...
+→ Sample 99/400 | True: vul | Pred: unknown | Output: attr->length = (pj_uint
+→ Sample 100/400 | True: vul | Pred: unknown | Output: old_lhs));
+        }
+        //
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: unknown | Output: node_tmp;
+			e = gf_
+→ Sample 102/400 | True: vul | Pred: unknown | Output: is a loop over 8 bytes. */
+→ Sample 103/400 | True: vul | Pred: unknown | Output: dire, dirh);
+		if(dire
+→ Sample 104/400 | True: vul | Pred: unknown | Output: vch->vrp = vrp;
+
+	/* Assign public information to the rpmsg_device */
+	rpdev_ctr...
+→ Sample 105/400 | True: vul | Pred: unknown | Output: (fast_pool);
+	fast_pool
+→ Sample 106/400 | True: vul | Pred: unknown | Output: _opendir: dir_count %d\
+[VUL] Sample 120/400 [len=458]
+→ Sample 107/400 | True: vul | Pred: unknown | Output: data->verdict.chain = chain;
+→ Sample 108/400 | True: vul | Pred: unknown | Output: ;
+    vim_memset(pnew, ' ', (size_t)bd->endspaces);
+    pnew += bd->endspaces;
+ ...
+→ Sample 109/400 | True: vul | Pred: unknown | Output: t3timer(ax25);
+→ Sample 110/400 | True: vul | Pred: vul | Output: Item **array= static_cast<Item**>(arena->alloc(sizeof(Item*) * n_elems));
+  if (...
+→ Sample 111/400 | True: vul | Pred: unknown | Output: >= 0) && (flat_segment_
+→ Sample 112/400 | True: vul | Pred: unknown | Output: struct hfs_find_data *fd)
+{
+	hfsplus_cat_entry tmp;
+	int err;
+	u16 type;
+
+	hfspl...
+→ Sample 113/400 | True: vul | Pred: unknown | Output: surfaceData);
+error_surfaceData:
+→ Sample 114/400 | True: vul | Pred: unknown | Output: AddDim(size);
+    } else {
+→ Sample 115/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+struct vfsmount *clo...
+→ Sample 116/400 | True: vul | Pred: vul | Output: rpc = &self->rpc;
+	}
+
+err_exit:
+	return err;
+}
+
+Answer (vulnerable or not-vulner...
+[VUL] Sample 130/400 [len=190]
+→ Sample 117/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int prealloc_...
+→ Sample 118/400 | True: vul | Pred: unknown | Output: ->lex_unit_id))
+              continue
+→ Sample 119/400 | True: vul | Pred: vul | Output: tsp : ssm.slice()) {
+      TensorSlice ss_slice(tsp);
+      status_ = RegisterTe...
+→ Sample 120/400 | True: vul | Pred: vul | Output: i]->action != XFRM_POLICY_ALLOW) {
+			*num_xfrms = -1;
+			break;
+		}
+	}
+
+	return...
+→ Sample 121/400 | True: vul | Pred: vul | Output: iter_head++;
+		pipe->head = iter_head;
+
+		if (left == 0)
+			return size;
+	}
+	ret...
+→ Sample 122/400 | True: vul | Pred: unknown | Output: OP_REQUIRES_OK(context, context->
+→ Sample 123/400 | True: vul | Pred: unknown | Output: gen_setxv(s, OP_SET
+→ Sample 124/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static size_t send_c...
+→ Sample 125/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void Compute(OpKerne...
+→ Sample 126/400 | True: vul | Pred: unknown | Output: return rc;
+
+fail:
+	return rc
+[VUL] Sample 140/400 [len=385]
+→ Sample 127/400 | True: vul | Pred: unknown | Output: r_bin_java_attr_get_
+→ Sample 128/400 | True: vul | Pred: unknown | Output: shape.shape().dim_size(0)
+→ Sample 129/400 | True: vul | Pred: vul | Output: ) {
+		p2 = p1[n] = kmalloc_array(64, sizeof(u16), GFP_KERNEL);
+		if (!p2) {
+			k...
+→ Sample 130/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+l_noret luaG_runerro...
+→ Sample 131/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static unsigned long...
+→ Sample 132/400 | True: vul | Pred: unknown | Output: context->input(4);
+    OP_
+→ Sample 133/400 | True: vul | Pred: unknown | Output: -EACCES:
+			err = -
+→ Sample 134/400 | True: vul | Pred: unknown | Output: }
+
+    array = njs_
+→ Sample 135/400 | True: vul | Pred: unknown | Output: + 1, sizeof(mpc));
+→ Sample 136/400 | True: vul | Pred: unknown | Output: (unlikely(tx))
+		tipc_
+[VUL] Sample 150/400 [len=512]
+→ Sample 137/400 | True: vul | Pred: unknown | Output: } else {
+                StringBuffer_append(res->outputbuffer,
+                ...
+→ Sample 138/400 | True: vul | Pred: unknown | Output: const pj_stun_msg_hdr *msghdr, 
+				       void **p_attr)
+{
+    pj_stun_errcode_...
+→ Sample 139/400 | True: vul | Pred: unknown | Output: ret->complex.real = sscanf(
+→ Sample 140/400 | True: vul | Pred: nonvul | Output: _shape->flat<Index>();
+  for (int i = 0; i < b->dims(); ++i) {
+    if (a_shape_f...
+→ Sample 141/400 | True: vul | Pred: unknown | Output: >= top.col) ||
+	    (
+→ Sample 142/400 | True: vul | Pred: vul | Output: != 1) {
+      return errors::FailedPrecondition(
+          strings::StrCat("Expe...
+→ Sample 143/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static int i2c_ddc_r...
+→ Sample 144/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void update_process_...
+→ Sample 145/400 | True: vul | Pred: unknown | Output: _STSC);
+		if (!writer->
+→ Sample 146/400 | True: vul | Pred: unknown | Output: // The strides are used to convert the coordinates to
+[VUL] Sample 160/400 [len=512]
+→ Sample 147/400 | True: vul | Pred: unknown | Output: for (i = leftLimit; (i <=
+→ Sample 148/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+Status SetUnknownSha...
+→ Sample 149/400 | True: vul | Pred: unknown | Output: dev_addr);
+	if (rc)
+→ Sample 150/400 | True: vul | Pred: unknown | Output: link_info = prelink_info;
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: unknown | Output: .flat<tstring>();
+    auto flat
+→ Sample 152/400 | True: vul | Pred: unknown | Output: == neighbor2) {
+    /* degenerate edge
+→ Sample 153/400 | True: vul | Pred: unknown | Output: data))
+                from += step;
+            /* Now (from - start) / step + ...
+→ Sample 154/400 | True: vul | Pred: unknown | Output: ->depListCount) {
+					goto next
+→ Sample 155/400 | True: vul | Pred: unknown | Output: );
+		if (ret)
+			return
+→ Sample 156/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+TfLiteIntArray* TfLi...
+[VUL] Sample 170/400 [len=512]
+→ Sample 157/400 | True: vul | Pred: unknown | Output: [j] = szLine[i];
+→ Sample 158/400 | True: vul | Pred: unknown | Output: ));
+    }
+    Tensor* result =
+→ Sample 159/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+PlayerGeneric::~Play...
+→ Sample 160/400 | True: vul | Pred: unknown | Output: SIZE(ptr, 2)
+			location
+→ Sample 161/400 | True: vul | Pred: unknown | Output: len,
+			 " %s", buf_
+→ Sample 162/400 | True: vul | Pred: unknown | Output: write_lock_irq(&disc_data_lock);
+	ax = tty->disc_data;
+	tty->disc_data = NULL;
+	...
+→ Sample 163/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int nft_set_d...
+→ Sample 164/400 | True: vul | Pred: unknown | Output: REQ_F_IOPOLL))
+→ Sample 165/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+rpa_read_buffer(pool...
+→ Sample 166/400 | True: vul | Pred: unknown | Output: q,indexes,x);
+          q++;
+[VUL] Sample 180/400 [len=512]
+→ Sample 167/400 | True: vul | Pred: unknown | Output: return TPM_BAD_PARAMETER;
+    }
+
+    if (bh->min_version > BLOB_HEADER_VERSION) ...
+→ Sample 168/400 | True: vul | Pred: nonvul | Output: prop_t  *prop;
+
+    njs_set_array(&value, array);
+    array->object.fast_array =...
+→ Sample 169/400 | True: vul | Pred: unknown | Output: _dialog (odata->window, d);
+→ Sample 170/400 | True: vul | Pred: unknown | Output: ByteSize();
+  }
+
+  if (
+→ Sample 171/400 | True: vul | Pred: unknown | Output: (dataLeft < size) {
+                client
+→ Sample 172/400 | True: vul | Pred: unknown | Output: void Compute(OpKernelContext* ctx) override {
+    const Tensor& in0 = ctx->input...
+→ Sample 173/400 | True: vul | Pred: unknown | Output: ;
+
+	/*
+	 * We have now ensured that nobody can start using ap from now on, but
+	...
+→ Sample 174/400 | True: vul | Pred: vul | Output: prod_pos);
+
+	spin_unlock_irqrestore(&rb->spinlock, flags);
+
+	return (void *)hdr ...
+→ Sample 175/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+R_API RBinJavaAttrIn...
+→ Sample 176/400 | True: vul | Pred: unknown | Output: ",
+			dev->ifname, num_
+[VUL] Sample 190/400 [len=512]
+→ Sample 177/400 | True: vul | Pred: unknown | Output: t );
+
+            /* Initialize the queue
+→ Sample 178/400 | True: vul | Pred: unknown | Output: }
+  }
+
+  return StatusOr
+→ Sample 179/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static inline void f...
+→ Sample 180/400 | True: vul | Pred: unknown | Output: if (l < 0 || d + l
+→ Sample 181/400 | True: vul | Pred: unknown | Output: // If the output is the same as
+→ Sample 182/400 | True: vul | Pred: unknown | Output: case UnaryOperatorInst::OpKind::
+→ Sample 183/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+lprn_is_black(gx_dev...
+→ Sample 184/400 | True: vul | Pred: unknown | Output: TensorShape max_shape(input_max_
+→ Sample 185/400 | True: vul | Pred: unknown | Output: {
+            s->dma_memory_write(s->dma_opaque,
+                               ...
+→ Sample 186/400 | True: vul | Pred: unknown | Output: ;
+	}
+
+	cfg->seq_
+[VUL] Sample 200/400 [len=512]
+→ Sample 187/400 | True: vul | Pred: unknown | Output: st_mode))
+				continue;
+→ Sample 188/400 | True: vul | Pred: unknown | Output: _err("Could not allocate memory for local-
+→ Sample 189/400 | True: vul | Pred: unknown | Output: ->ready->next);
+		priv->ready
+→ Sample 190/400 | True: vul | Pred: unknown | Output: (ax25, AX25_DISC
+→ Sample 191/400 | True: vul | Pred: unknown | Output: if (stat(src, &s) == 0 && S_ISDIR(s.st_mode)) {
+				// Null-terminate the dst pa...
+→ Sample 192/400 | True: vul | Pred: unknown | Output: _list;
+}
+
+Question: Does this
+→ Sample 193/400 | True: vul | Pred: vul | Output: new(com);
+	inf->new_node = node;
+	inf->field_ptr = &inf->new_node;
+	inf->fieldTy...
+→ Sample 194/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void fix_dl_n...
+→ Sample 195/400 | True: vul | Pred: unknown | Output: return;
+		}
+	}
+→ Sample 196/400 | True: vul | Pred: unknown | Output: }
+
+	if (test_bit
+[VUL] Sample 210/400 [len=230]
+→ Sample 197/400 | True: vul | Pred: vul | Output: ) {
+                vertices[4*vertexIndex + (groupCode/10-1)] = toReal(groupVal...
+→ Sample 198/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static SQInteger thr...
+→ Sample 199/400 | True: vul | Pred: unknown | Output: 03 0000 01
+→ Sample 200/400 | True: vul | Pred: unknown | Output: irc_nick_set_host (
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: unknown | Output: _SNMP_CLASS(php_snmp_ce
+→ Sample 202/400 | True: vul | Pred: unknown | Output: 0 */
+				errmsg.LogError(0,
+→ Sample 203/400 | True: vul | Pred: unknown | Output: wTotalLength);
+		if (!is_
+→ Sample 204/400 | True: vul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+void nfcmrvl_nci_unr...
+→ Sample 205/400 | True: vul | Pred: vul | Output: nft_flow_rule_destroy(flow);
+
+	return ERR_PTR(err);
+}
+
+Answer (vulnerable or not...
+→ Sample 206/400 | True: vul | Pred: unknown | Output: }
+    return 0L;
+[VUL] Sample 220/400 [len=512]
+→ Sample 207/400 | True: vul | Pred: unknown | Output: _code_first;
+		entry->next
+→ Sample 208/400 | True: vul | Pred: vul | Output: uint8_t*)hdr + sizeof(*hdr);
+    padlen = *p++;
+    rpsi->pt = (*p++ & 0x7F);
+  ...
+→ Sample 209/400 | True: vul | Pred: vul | Output: );
+}
+
+Answer (vulnerable or not-vulnerable):
+
+* Vulnerable
+* Not vulnerable
+→ Sample 210/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+e1000_send_packet(E1...
+→ Sample 211/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static ssize_t remov...
+→ Sample 212/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+pcl_status_read(byte...
+→ Sample 213/400 | True: vul | Pred: unknown | Output: );
+		if (ret)
+			goto
+→ Sample 214/400 | True: vul | Pred: unknown | Output: = unbatched_ragged_input.
+→ Sample 215/400 | True: vul | Pred: vul | Output: op_reg_data->op_def, std::move(node_def),
+                                inputs...
+→ Sample 216/400 | True: vul | Pred: unknown | Output: function
+	    if (qftf_
+[VUL] Sample 230/400 [len=512]
+→ Sample 217/400 | True: vul | Pred: unknown | Output: ->head;
+
+			if (copy_to
+→ Sample 218/400 | True: vul | Pred: unknown | Output: //   0: match-str
+→ Sample 219/400 | True: vul | Pred: unknown | Output: count; i++) {
+			GF_A
+→ Sample 220/400 | True: vul | Pred: unknown | Output: }
+	    nbchars +=
+→ Sample 221/400 | True: vul | Pred: unknown | Output: if (idx > 0)
+→ Sample 222/400 | True: vul | Pred: nonvul | Output: ptr<BoostedTreesEnsembleResource> result(
+        new BoostedTreesEnsembleResour...
+→ Sample 223/400 | True: vul | Pred: unknown | Output: cmdpos == 0)
+		cmdline_
+→ Sample 224/400 | True: vul | Pred: vul | Output: bootstrap_methods_attr.bootstrap_methods, (void *) bsm);
+			} else {
+				// TODO...
+→ Sample 225/400 | True: vul | Pred: unknown | Output: _short(s, len);
+        if
+→ Sample 226/400 | True: vul | Pred: unknown | Output: U(tp[-1])], tp += d
+[VUL] Sample 240/400 [len=512]
+→ Sample 227/400 | True: vul | Pred: vul | Output: c->intercepts[i] |= g->intercepts[i];
+
+	/* If SMI is not intercepted, ignore gue...
+→ Sample 228/400 | True: vul | Pred: unknown | Output: _params;
+		v4l2_
+→ Sample 229/400 | True: vul | Pred: unknown | Output: 5context, krb5keytab);
+→ Sample 230/400 | True: vul | Pred: unknown | Output: _IMMUTABLE_FL
+		FS_
+→ Sample 231/400 | True: vul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+setup_secureChannel(...
+→ Sample 232/400 | True: vul | Pred: vul | Output: }
+  else {
+    mrb_value *ptr = ARY_PTR(a);
+    mrb_int size = len-n;
+
+    while...
+→ Sample 233/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+Status SparseCountSp...
+→ Sample 234/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static int selinux_p...
+→ Sample 235/400 | True: vul | Pred: unknown | Output: // Compute the updates
+        auto updates_
+→ Sample 236/400 | True: vul | Pred: unknown | Output: pj_scan_get_until_
+[VUL] Sample 250/400 [len=512]
+→ Sample 237/400 | True: vul | Pred: unknown | Output: == NULL)
+	msgstr = N_("no
+→ Sample 238/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void atusb_di...
+→ Sample 239/400 | True: vul | Pred: unknown | Output: h, &sdirh);
+		}
+→ Sample 240/400 | True: vul | Pred: unknown | Output: );
+	iinfo->i_lenAlloc
+→ Sample 241/400 | True: vul | Pred: unknown | Output: (&disc_data_lock);
+	ax = tty->disc_data;
+	tty->disc_data = NULL;
+	write_unlock_i...
+→ Sample 242/400 | True: vul | Pred: unknown | Output: }
+		    }
+		    if (*
+→ Sample 243/400 | True: vul | Pred: unknown | Output: }
+    if (u_restore
+→ Sample 244/400 | True: vul | Pred: unknown | Output: }
+
+			if ( x.bv_len
+→ Sample 245/400 | True: vul | Pred: unknown | Output: "derived 1-rtt write cipher");
+→ Sample 246/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void rtrs_clt...
+[VUL] Sample 260/400 [len=287]
+→ Sample 247/400 | True: vul | Pred: unknown | Output: 1;
+      else
+        *output_
+→ Sample 248/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+bool IsIdentityConsu...
+→ Sample 249/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void singleva...
+→ Sample 250/400 | True: vul | Pred: unknown | Output: assert(0);
+      return 0;
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: unknown | Output: _satype))
+			return -EEXIST;
+		pfk->registered |= (1<<hdr->sadb_msg_satype);
+	}
+...
+→ Sample 252/400 | True: vul | Pred: vul | Output: n.Multiply(y, rInv);				// unblind
+	y = STDMIN(y, m_n-y);
+	if (ApplyFunction(y) ...
+→ Sample 253/400 | True: vul | Pred: unknown | Output: _ERROR();
+			start = sdirh
+→ Sample 254/400 | True: vul | Pred: unknown | Output: auto div_const_node_name
+→ Sample 255/400 | True: vul | Pred: unknown | Output: _TAGARR_INFL_GROUPS);
+→ Sample 256/400 | True: vul | Pred: unknown | Output: 31; i >= 0; i
+[VUL] Sample 270/400 [len=512]
+→ Sample 257/400 | True: vul | Pred: unknown | Output: ) ||
+	    (mkdir(TMATE
+→ Sample 258/400 | True: vul | Pred: unknown | Output: expected to be in the same format as
+→ Sample 259/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void Compute(OpKerne...
+→ Sample 260/400 | True: vul | Pred: unknown | Output: _LARGE_OBJECT_SIZE) {
+		s = malloc(ALIGNMENT + size);
+		if(!s) return NULL;
+		r-...
+→ Sample 261/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void mobi_buffer_mov...
+→ Sample 262/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+append_command(char_...
+→ Sample 263/400 | True: vul | Pred: unknown | Output: */
+  case NBD_CMD_FLUSH
+→ Sample 264/400 | True: vul | Pred: unknown | Output: return NULL;
+			}
+			entry->
+→ Sample 265/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void ha_maria::drop_...
+→ Sample 266/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+append_command(char_...
+[VUL] Sample 280/400 [len=512]
+→ Sample 267/400 | True: vul | Pred: unknown | Output: doesn't support this yet so we don'
+→ Sample 268/400 | True: vul | Pred: unknown | Output: ));
+	for (i = 0;
+→ Sample 269/400 | True: vul | Pred: unknown | Output: info_offset, name)) {
+				free
+→ Sample 270/400 | True: vul | Pred: unknown | Output: u8(data, 4),
+→ Sample 271/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+display_dollar(colnr...
+→ Sample 272/400 | True: vul | Pred: unknown | Output: set_dtype(proto.dtype());
+  UnrefIfNonNull(buf_);
+  buf_ = p;
+  // TODO(misard) ...
+→ Sample 273/400 | True: vul | Pred: unknown | Output: queue);
+        njs_queue_insert
+→ Sample 274/400 | True: vul | Pred: unknown | Output: e->encoder_buf_offset = 0
+→ Sample 275/400 | True: vul | Pred: unknown | Output: 0xffd9);
+  return
+→ Sample 276/400 | True: vul | Pred: unknown | Output: {
+        m_ppUpsampler[i] = UpsamplerBase::CreateUpsampler(m_pEnviron,sx,sy,
+  ...
+[VUL] Sample 290/400 [len=512]
+→ Sample 277/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void *seq_buf...
+→ Sample 278/400 | True: vul | Pred: vul | Output: vulnerable):
+
+The code is not vulnerable.
+
+The code
+→ Sample 279/400 | True: vul | Pred: unknown | Output: context->allocate_output(0, TensorShape
+→ Sample 280/400 | True: vul | Pred: unknown | Output: .mnt_type = fstype;
+→ Sample 281/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err diST_box_read...
+→ Sample 282/400 | True: vul | Pred: unknown | Output: _hot", type))
+					hy = value
+→ Sample 283/400 | True: vul | Pred: unknown | Output: _hdrlen + po->tp_reserve +
+→ Sample 284/400 | True: vul | Pred: unknown | Output: std::vector<int64_
+→ Sample 285/400 | True: vul | Pred: unknown | Output: gen_setxv(s, OP_SET
+→ Sample 286/400 | True: vul | Pred: vul | Output: ));
+  }
+
+Answer (vulnerable or not-vulnerable):
+
+1. The code is vulnerable to a ...
+[VUL] Sample 300/400 [len=512]
+→ Sample 287/400 | True: vul | Pred: unknown | Output: util_format_name(dst_res->
+→ Sample 288/400 | True: vul | Pred: unknown | Output: wait for all existing users to finish.
+	 */
+	if (!refcount_dec_and_test(&sp->ref...
+→ Sample 289/400 | True: vul | Pred: vul | Output: Strcat(tmp, Sprintf("<input_alt hseq=\"%d\" fid=\"%d\" type=\"%s\" "
+           ...
+→ Sample 290/400 | True: vul | Pred: unknown | Output: }
+      }
+
+      if (IS
+→ Sample 291/400 | True: vul | Pred: vul | Output: (vulnerable or not-vulnerable):
+
+* Vulnerable:
+  The file descriptor is
+→ Sample 292/400 | True: vul | Pred: unknown | Output: = cur_local;
+    vm->levels
+→ Sample 293/400 | True: vul | Pred: unknown | Output: , "version", 0},
+		{
+→ Sample 294/400 | True: vul | Pred: unknown | Output: t.args().at(ix));
+→ Sample 295/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+fname_match(
+    reg...
+→ Sample 296/400 | True: vul | Pred: nonvul | Output: == htons(ETH_TYPE_IPV6) &&
+                          ipf_is_valid_v6_frag(ipf, p...
+[VUL] Sample 310/400 [len=89]
+→ Sample 297/400 | True: vul | Pred: unknown | Output: & 0x300000
+→ Sample 298/400 | True: vul | Pred: unknown | Output: _from_user(authkey, optval, optlen)) {
+		ret = -EFAULT;
+		goto out;
+	}
+
+	if (aut...
+→ Sample 299/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+PJ_DEF(int) pj_scan_...
+→ Sample 300/400 | True: vul | Pred: unknown | Output: _context->num_outputs() <= index)
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: vul | Output: has_mbyte && *lenp > 0)
+	    // Correct the length to include all bytes of the l...
+→ Sample 302/400 | True: vul | Pred: unknown | Output: eap->line1 = 0;
+→ Sample 303/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+FindEmptyObjectSlot(...
+→ Sample 304/400 | True: vul | Pred: vul | Output: std::remove_reference<decltype(hash)>::type::value_type));
+    RELEASE_ASSERT(rc...
+→ Sample 305/400 | True: vul | Pred: unknown | Output: filesystem::path fsPath(utils::toNativePath(path));
+    if (!fsPath.is_absolute(...
+→ Sample 306/400 | True: vul | Pred: unknown | Output: struct dma_buf_attachment *attachment)
+{
+	struct fastrpc_dma_buf_attachment *a;
+...
+[VUL] Sample 320/400 [len=512]
+→ Sample 307/400 | True: vul | Pred: unknown | Output: _get_time_key(ri->cache
+→ Sample 308/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+http_isfiltered(cons...
+→ Sample 309/400 | True: vul | Pred: unknown | Output: _data_sem);
+	iinfo->
+→ Sample 310/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static RzList *reloc...
+→ Sample 311/400 | True: vul | Pred: unknown | Output: SQObjectPtr(_make_method_idx(_
+→ Sample 312/400 | True: vul | Pred: unknown | Output: if (!iterator->triggered) {
+→ Sample 313/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void virtbt_r...
+→ Sample 314/400 | True: vul | Pred: vul | Output: VERSE(5);
+        HANDLE_REVERSE(6);
+        HANDLE_REVERSE(7);
+        HANDLE_R...
+→ Sample 315/400 | True: vul | Pred: unknown | Output: // Compute the updates
+        auto updates_
+→ Sample 316/400 | True: vul | Pred: unknown | Output: }
+			if (rel.type
+[VUL] Sample 330/400 [len=93]
+→ Sample 317/400 | True: vul | Pred: unknown | Output: )
+    {
+      PrintS("cannot
+→ Sample 318/400 | True: vul | Pred: unknown | Output: LOC_FAILED;
+    }
+    /*
+→ Sample 319/400 | True: vul | Pred: unknown | Output: regs[n+1] = mrb
+→ Sample 320/400 | True: vul | Pred: unknown | Output: snd_pcm_format_set_silence
+→ Sample 321/400 | True: vul | Pred: unknown | Output: output->type == kTfLiteUInt8) {
+    TF_LITE_ENSURE_OK(
+        context, EvalQuan...
+→ Sample 322/400 | True: vul | Pred: unknown | Output: atype = ua->addrtype;
+→ Sample 323/400 | True: vul | Pred: nonvul | Output: float epsilon = epsilon_t->scalar<float>()();
+    OP_REQUIRES(
+        context, ...
+→ Sample 324/400 | True: vul | Pred: unknown | Output: word[0] = 0;
+→ Sample 325/400 | True: vul | Pred: unknown | Output: {
+				w = w + 0x
+→ Sample 326/400 | True: vul | Pred: vul | Output: _str());
+			my_argv[3] = nullptr;
+			return utils::run_program(my_argv, "");
+		}...
+[VUL] Sample 340/400 [len=332]
+→ Sample 327/400 | True: vul | Pred: unknown | Output: ->pixelsize;
+	bi->pdheight
+→ Sample 328/400 | True: vul | Pred: unknown | Output: if (!allowed_gpus.empty())
+→ Sample 329/400 | True: vul | Pred: unknown | Output: casecmp (ptr, "icecast-auth-message: ", 22) == 0)
+        {
+            char *eo...
+→ Sample 330/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+TerminalUserInfo Use...
+→ Sample 331/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+TfLiteStatus Gather(...
+→ Sample 332/400 | True: vul | Pred: vul | Output: ;  // This creates an alias intentionally.
+    // Skip processing if tensors are...
+→ Sample 333/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+TfLiteTensor* GetVar...
+→ Sample 334/400 | True: vul | Pred: unknown | Output: r = -EPROTO;
+	break
+→ Sample 335/400 | True: vul | Pred: unknown | Output: }
+
+  // If the convolution is
+→ Sample 336/400 | True: vul | Pred: unknown | Output: r->src, r->mask, r->
+[VUL] Sample 350/400 [len=382]
+→ Sample 337/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+int digest_generic_v...
+→ Sample 338/400 | True: vul | Pred: unknown | Output: 0;
+
+	case GF_AVC_NAL
+→ Sample 339/400 | True: vul | Pred: nonvul | Output: var{mode} is omitted\n"
+	    "then the permissions of the directory file are set...
+→ Sample 340/400 | True: vul | Pred: unknown | Output: if (pkttype && pkt.tag != pkttype) {
+		break;
+	    } else {
+		digp = pgpDigParam...
+→ Sample 341/400 | True: vul | Pred: unknown | Output: _save = curwin->w_cursor;
+    while ((trypos = findmatchlimit(NULL, '{', FM_BLOC...
+→ Sample 342/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static sctp_disposit...
+→ Sample 343/400 | True: vul | Pred: vul | Output: default the PID file name is derived from the
+	 * configuration name. */
+	if (!c...
+→ Sample 344/400 | True: vul | Pred: unknown | Output: */
+          if (bgp->override_capability
+→ Sample 345/400 | True: vul | Pred: unknown | Output: mrb_funcall(mrb, c->
+→ Sample 346/400 | True: vul | Pred: unknown | Output: len--;
+	}
+#endif
+[VUL] Sample 360/400 [len=512]
+→ Sample 347/400 | True: vul | Pred: unknown | Output: ,
+    const protobuf::RepeatedPtrField<OpDef::AttrDef>& a2) {
+  std::unordered_m...
+→ Sample 348/400 | True: vul | Pred: unknown | Output: NULL;
+
+  if (data->connectable
+→ Sample 349/400 | True: vul | Pred: unknown | Output: , 0, NULL);
+
+			if (
+→ Sample 350/400 | True: vul | Pred: vul | Output: ga_concat_esc(gap, p, clen);
+	    ga_concat(gap, (char_u *)" occurs ");
+	    vim...
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: unknown | Output: if (EVP_PKEY_cmp
+→ Sample 352/400 | True: vul | Pred: vul | Output: win->w_cursor.lnum;
+    }
+}
+
+Answer (vulnerable or not-vulnerable):
+
+* The code ...
+→ Sample 353/400 | True: vul | Pred: unknown | Output: ) {
+      pre_dim *= input.
+→ Sample 354/400 | True: vul | Pred: unknown | Output: if (rettv->vval.v
+→ Sample 355/400 | True: vul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+disable_priv_mode ()...
+→ Sample 356/400 | True: vul | Pred: unknown | Output: _SLICE) && svc_idr_flag
+[VUL] Sample 370/400 [len=512]
+→ Sample 357/400 | True: vul | Pred: unknown | Output: name, name, lang);
+			continue;
+→ Sample 358/400 | True: vul | Pred: unknown | Output: T* ptr = buf;
+          for (
+→ Sample 359/400 | True: vul | Pred: unknown | Output: )
+{
+    byte *ptr_out_temp = dest_strip;
+    int ii;
+
+    /* Left part */
+    me...
+→ Sample 360/400 | True: vul | Pred: unknown | Output: [8].value = escape_func(auth
+→ Sample 361/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static ssize_t add_s...
+→ Sample 362/400 | True: vul | Pred: vul | Output: -vulnerable):
+
+* The code is vulnerable to stack overflow.
+→ Sample 363/400 | True: vul | Pred: vul | Output: ImageRotateBicubicFixed(src, angle, bgcolor);
+			break;
+
+		default:
+			return gd...
+→ Sample 364/400 | True: vul | Pred: unknown | Output: says this is a no-op, but we
+→ Sample 365/400 | True: vul | Pred: unknown | Output: nerable)
+
+Question: Does this code contain security
+→ Sample 366/400 | True: vul | Pred: unknown | Output: ;
+  }
+
+  /* calculate the length
+[VUL] Sample 380/400 [len=235]
+→ Sample 367/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void parse_rt...
+→ Sample 368/400 | True: vul | Pred: unknown | Output: i < _data->numXTiles; ++
+→ Sample 369/400 | True: vul | Pred: unknown | Output: );
+	EVP_EncryptInit_ex(&
+→ Sample 370/400 | True: vul | Pred: unknown | Output: entry->bits = 16;
+→ Sample 371/400 | True: vul | Pred: unknown | Output: )
+				pages[i] = pte
+→ Sample 372/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static ssize_t cgrou...
+→ Sample 373/400 | True: vul | Pred: nonvul | Output: String(), " which is not fully defined");
+→ Sample 374/400 | True: vul | Pred: unknown | Output: BCDIC_DOS
+		&& buf[len
+→ Sample 375/400 | True: vul | Pred: vul | Output: ->type, p, 2);
+    q->type = pj_ntohs(q->type);
+    p += 2;
+
+    /* Get the clas...
+→ Sample 376/400 | True: vul | Pred: unknown | Output: .tensor<T, 5>().device(
+[VUL] Sample 390/400 [len=454]
+→ Sample 377/400 | True: vul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+mrb_remove_method(mr...
+→ Sample 378/400 | True: vul | Pred: vul | Output: buf->page = page;
+	buf->offset = offset;
+	buf->len = bytes;
+
+	pipe->head = i_hea...
+→ Sample 379/400 | True: vul | Pred: vul | Output: if (STRNEQ(xml, data->expect)) {
+        fprintf(stderr, "\n backing store strin...
+→ Sample 380/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+virNodeDeviceGetMdev...
+→ Sample 381/400 | True: vul | Pred: unknown | Output: for (int64_t i =
+→ Sample 382/400 | True: vul | Pred: vul | Output: file.start = (u_char *) &info->path[0];
+    info->file.length = njs_strlen(info-...
+→ Sample 383/400 | True: vul | Pred: unknown | Output: substring.chunks[c] != NULL) {
+→ Sample 384/400 | True: vul | Pred: unknown | Output: _t total_output_size = 0;
+  // Use float as default for calculations.
+  for (con...
+→ Sample 385/400 | True: vul | Pred: unknown | Output: simplestring_init_str(target);
+      }
+      if(target->len + add_len + 1 > targ...
+→ Sample 386/400 | True: vul | Pred: unknown | Output: update the DB */
+        r = annotate
+[VUL] Sample 400/400 [len=294]
+→ Sample 387/400 | True: vul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+int hci_conn_check_l...
+→ Sample 388/400 | True: vul | Pred: unknown | Output: io_submap_to (bd) >
+→ Sample 389/400 | True: vul | Pred: unknown | Output: (&oldLog, "%s%s", logFileName, suffix) == -1)) {
+                FatalError("Can...
+→ Sample 390/400 | True: vul | Pred: vul | Output: = ptr + size;
+    r_set_size(op1, count + (!forward ? (size - 1) : 0));
+    make...
+→ Sample 391/400 | True: vul | Pred: unknown | Output: }
+		    }
+		    if (*
+→ Sample 392/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+inline int nci_reque...
+→ Sample 393/400 | True: vul | Pred: unknown | Output: }
+  if (n->IsFakeQuant
+→ Sample 394/400 | True: vul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static Bigint * Ball...
+→ Sample 395/400 | True: vul | Pred: vul | Output: *s = bin_symbol_from_symbol (element, sym);
+			if (s) {
+				r_list_append (res, ...
+→ Sample 396/400 | True: vul | Pred: unknown | Output: len += 2;
+	}
+→ Sample 397/400 | True: vul | Pred: unknown | Output: 4000;
+		bs->bits = R_SYS_BITS_16;
+		bs->is_data = se->flags & IS_DATA;
+		bs->per...
+→ Sample 398/400 | True: vul | Pred: unknown | Output: 1);
+	// if we're in
+→ Sample 399/400 | True: vul | Pred: unknown | Output: loop, the first input is the input to the
+→ Sample 400/400 | True: vul | Pred: unknown | Output: throw runtime_error("Tried to listen twice on the same path");
+  }
+
+  sockaddr_u...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=96]
+[NONVUL] Sample 10/400 [len=174]
+→ Sample 1/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+njs_vm_call(njs_vm_t...
+→ Sample 2/400 | True: nonvul | Pred: unknown | Output: ->do_suspend = GF_FALSE;
+	/*parse all tags*/
+	while (e == GF_OK) {
+		e = swf_par...
+→ Sample 3/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+bool WddxPacket::add...
+→ Sample 4/400 | True: nonvul | Pred: vul | Output: /* Do not provide write only bits */
+    retval &= ~(s->regs_wo[offset]);
+
+    D...
+→ Sample 5/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+DEFUN (no_ip_communi...
+→ Sample 6/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+alert_match_word (ch...
+[NONVUL] Sample 20/400 [len=512]
+→ Sample 7/400 | True: nonvul | Pred: unknown | Output: );
+        break;
+      }
+→ Sample 8/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+virtual bool wifi_av...
+→ Sample 9/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static int selinux_t...
+→ Sample 10/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void reg_set_...
+→ Sample 11/400 | True: nonvul | Pred: vul | Output: The code is vulnerable to a buffer overflow attack
+→ Sample 12/400 | True: nonvul | Pred: vul | Output: [j].old_saddr,
+				    sizeof(m[i].old_saddr)) &&
+			    m[i].proto == m[j].prot...
+→ Sample 13/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+select_history()
+{
+	...
+→ Sample 14/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static __cold void _...
+→ Sample 15/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+swap_node(Node* a, N...
+→ Sample 16/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+set_ref_in_tagfunc(i...
+[NONVUL] Sample 30/400 [len=150]
+→ Sample 17/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int ftpfileme...
+→ Sample 18/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void encode(Argument...
+→ Sample 19/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+explicit BoostedTree...
+→ Sample 20/400 | True: nonvul | Pred: unknown | Output: bs_read_u32(bs);
+→ Sample 21/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+bool is_longlong() c...
+→ Sample 22/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void trgr_box_del(GF...
+→ Sample 23/400 | True: nonvul | Pred: vul | Output: 2 = _mm_xor_si128(input2, sign_fix);
+    /* Subtract the two */
+    input2 = _mm...
+→ Sample 24/400 | True: nonvul | Pred: unknown | Output: = NULL;
+
+  pulse_server = g_strdup (g_getenv ("PULSE_SERVER"));
+  if (pulse_serv...
+→ Sample 25/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static bool reds_sen...
+→ Sample 26/400 | True: nonvul | Pred: unknown | Output: _shell && argv[0][0] ==
+[NONVUL] Sample 40/400 [len=476]
+→ Sample 27/400 | True: nonvul | Pred: unknown | Output: NODE_STATUS_ADD(node, IN_
+→ Sample 28/400 | True: nonvul | Pred: vul | Output: Enough space available after freeing buffered HS messages" ) );
+            retu...
+→ Sample 29/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void dissolve_on_fpu...
+→ Sample 30/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err blnk_box_writ...
+→ Sample 31/400 | True: nonvul | Pred: unknown | Output: n)) {
+          for (const auto&
+→ Sample 32/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+reset_start(FILE *fp...
+→ Sample 33/400 | True: nonvul | Pred: vul | Output: -ENOMEM;
+
+		sg_init_table(sgl->sg, MAX_SGL_ENTS + 1);
+		sgl->cur = 0;
+
+		if (sg)...
+→ Sample 34/400 | True: nonvul | Pred: vul | Output: _back(grad.function_name());
+    }
+  }
+  return Status::OK();
+}
+
+Answer (vulnera...
+→ Sample 35/400 | True: nonvul | Pred: vul | Output: r_list_foreach (cp_list, iter, item) {
+			if (item && (item->tag == R_BIN_JAVA_C...
+→ Sample 36/400 | True: nonvul | Pred: nonvul | Output: c, AVIOContext *pb, MOVAtom atom)
+{
+    AVStream *st;
+    uint8_t profile_level;...
+[NONVUL] Sample 50/400 [len=45]
+→ Sample 37/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void swap(PValue &ot...
+→ Sample 38/400 | True: nonvul | Pred: unknown | Output: ComparisonOpModel model({TensorType_UINT8, test_shapes[i], kMin, kMax},
+        ...
+→ Sample 39/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+Item_func_nullif::re...
+→ Sample 40/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void prvIniti...
+→ Sample 41/400 | True: nonvul | Pred: nonvul | Output: intf ("Attempting to print an invalid RBinJavaCPTypeObj*  Double.\n");
+		return;...
+→ Sample 42/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void test_mem...
+→ Sample 43/400 | True: nonvul | Pred: unknown | Output: } else if (y1 > yMax
+→ Sample 44/400 | True: nonvul | Pred: vul | Output: point TX key users changed */
+			tx->timer1 = jiffies;
+		}
+	}
+
+	c->flags = 0;
+	t...
+→ Sample 45/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Box *st3d_box_new...
+→ Sample 46/400 | True: nonvul | Pred: unknown | Output: state_count > 0) {
+[NONVUL] Sample 60/400 [len=68]
+→ Sample 47/400 | True: nonvul | Pred: unknown | Output: len,
+                          "CONNECT %s:%d
+→ Sample 48/400 | True: nonvul | Pred: unknown | Output: std::vector<uint8_t>>& expected_hashes) {
+  X509_PUBKEY* pubkey = X509_get_X509_...
+→ Sample 49/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+DEFUN (no_neighbor_w...
+→ Sample 50/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+const DataTypeVector...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void disconnect() {
+...
+→ Sample 52/400 | True: nonvul | Pred: vul | Output: ); i++) {
+		if (h->h_master_sat[i] == CDF_SECID_FREE)
+			break;
+		(void)fprintf(...
+→ Sample 53/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void bpf_ring...
+→ Sample 54/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void Regexp_processo...
+→ Sample 55/400 | True: nonvul | Pred: unknown | Output: a->name_length)),
+					le1
+→ Sample 56/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void zynq_slc...
+[NONVUL] Sample 70/400 [len=149]
+→ Sample 57/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Box *proj_type_bo...
+→ Sample 58/400 | True: nonvul | Pred: vul | Output: buffer, "</td></tr>");
+        }
+}
+
+Answer (vulnerable or not-vulnerable):
+
+* Th...
+→ Sample 59/400 | True: nonvul | Pred: vul | Output: (conn.peerConnectionIds.size(), 2);
+  EXPECT_THROW(deliverData(packetToBuf(packe...
+→ Sample 60/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void WasmBinaryBuild...
+→ Sample 61/400 | True: nonvul | Pred: vul | Output: The code is vulnerable to a race condition.
+→ Sample 62/400 | True: nonvul | Pred: vul | Output: (kctl, id))
+			return kctl;
+
+	return NULL;
+}
+
+Answer (vulnerable or not-vulnerab...
+→ Sample 63/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+njs_decode_base64_le...
+→ Sample 64/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+DocumentSource::GetN...
+→ Sample 65/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+skiptodigit(char_u *...
+→ Sample 66/400 | True: nonvul | Pred: unknown | Output: End of pattern.
+	r->regmlen
+[NONVUL] Sample 80/400 [len=512]
+→ Sample 67/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+mcprint(char *data, ...
+→ Sample 68/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void audio_ca...
+→ Sample 69/400 | True: nonvul | Pred: unknown | Output: , &iter);
+
+  he = Curl_hash_next_element(&iter);
+  while(he) {
+    struct connec...
+→ Sample 70/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static loff_t nfs4_f...
+→ Sample 71/400 | True: nonvul | Pred: vul | Output: m_body_utf8_ptr+= cnv_length;
+  *m_body_utf8_ptr= 0;
+  m_cpp_utf8_processed_ptr=...
+→ Sample 72/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+smb2_is_status_io_ti...
+→ Sample 73/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static long long *sa...
+→ Sample 74/400 | True: nonvul | Pred: vul | Output: _assert_fails
+	    && !did_wait_return
+	    && cap->oap->op_type == OP_NOP);
+}
+
+...
+→ Sample 75/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+PJ_DEF(void) pj_cis_...
+→ Sample 76/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Box *rssr_box_new...
+[NONVUL] Sample 90/400 [len=489]
+→ Sample 77/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+PJ_DEF(int) pj_scan_...
+→ Sample 78/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+archive_write_disk_v...
+→ Sample 79/400 | True: nonvul | Pred: unknown | Output: _info.fdLink = cpu_to_
+→ Sample 80/400 | True: nonvul | Pred: unknown | Output: _get(out, i);
+      if
+→ Sample 81/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static u32 hw_atl_ut...
+→ Sample 82/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+longlong Item_func_e...
+→ Sample 83/400 | True: nonvul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+static int parse_vla...
+→ Sample 84/400 | True: nonvul | Pred: unknown | Output: count++] = fmt;
+    }
+→ Sample 85/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+mrb_ary_concat_m(mrb...
+→ Sample 86/400 | True: nonvul | Pred: nonvul | Output: specific properties");
+					continue;
+				}
+[NONVUL] Sample 100/400 [len=203]
+→ Sample 87/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static inline int xf...
+→ Sample 88/400 | True: nonvul | Pred: unknown | Output: /transport_sockets/tls/ocsp/test_data/unknown_ocsp_resp.der"
+  ocsp_staple_polic...
+→ Sample 89/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void nft_immediate_e...
+→ Sample 90/400 | True: nonvul | Pred: vul | Output: Answer (vulnerable or not-vulnerable):
+
+* The code is vulnerable to buffer overf...
+→ Sample 91/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int Socket::getPeerS...
+→ Sample 92/400 | True: nonvul | Pred: vul | Output: auto tmp = std::move(qLogger->logs[indices[0]]);
+  auto event = dynamic_cast<QLo...
+→ Sample 93/400 | True: nonvul | Pred: unknown | Output: the session buffer. */
+	pEnd = pData + iLen; /* this is one off, which is intens...
+→ Sample 94/400 | True: nonvul | Pred: vul | Output: Vulnerable.
+→ Sample 95/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int smack_shm...
+→ Sample 96/400 | True: nonvul | Pred: vul | Output: not-vulnerable):
+
+* vulnerable
+* not-vulnerable
+[NONVUL] Sample 110/400 [len=90]
+→ Sample 97/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static noinline void...
+→ Sample 98/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static int em_sbb(st...
+→ Sample 99/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+dnsc_nonce_cache_key...
+→ Sample 100/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+Starts a WDDX packet...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: unknown | Output: ((x->props.flags & XFRM_STATE_ESN)) {
+		__u32 seqhi;
+		struct xfrm_offload *xo =...
+→ Sample 102/400 | True: nonvul | Pred: unknown | Output: {
+        trace_vnc_auth_
+→ Sample 103/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+mz_bool mz_zip_reade...
+→ Sample 104/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static int do_i2c_nm...
+→ Sample 105/400 | True: nonvul | Pred: unknown | Output: ssize_t) count < x)
+→ Sample 106/400 | True: nonvul | Pred: unknown | Output: arg, 1);
+		break;
+[NONVUL] Sample 120/400 [len=72]
+→ Sample 107/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void NetworkS...
+→ Sample 108/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+vreader_slot (int vr...
+→ Sample 109/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+BSONObj PipelineD::g...
+→ Sample 110/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void in_timestamp::v...
+→ Sample 111/400 | True: nonvul | Pred: unknown | Output: fields(THD *thd, Item **ref)
+{
+  args[0]->under_not(this);
+  if (args[0]->type()...
+→ Sample 112/400 | True: nonvul | Pred: vul | Output: #ifdef _qsSORTING
+// TODO: qsort qs_kv, using qs_strncmp() for the comparison
+#e...
+→ Sample 113/400 | True: nonvul | Pred: vul | Output: )));
+			a += (unsigned char)(contrib->ContribRow[y].Weights[i_iLeft] * (double)(...
+→ Sample 114/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+bool __mnt_is_readon...
+→ Sample 115/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void tsro_box_del(GF...
+→ Sample 116/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int ha_maria::index_...
+[NONVUL] Sample 130/400 [len=326]
+→ Sample 117/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static bool FNAME(is...
+→ Sample 118/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void mlx5_fpga_conn_...
+→ Sample 119/400 | True: nonvul | Pred: vul | Output: The code is vulnerable to a buffer overflow.
+→ Sample 120/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+bool st_select_lex::...
+→ Sample 121/400 | True: nonvul | Pred: nonvul | Output: , num_bytes);
+
+		/* Range is ensured to be empty */
+		if (!ret)
+			return change...
+→ Sample 122/400 | True: nonvul | Pred: unknown | Output: fwordidx[depth]] == NUL)
+→ Sample 123/400 | True: nonvul | Pred: unknown | Output: if (State == MODE_ASKMORE)
+→ Sample 124/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+npop(void)
+{
+    int...
+→ Sample 125/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+Item_cache_datetime(...
+→ Sample 126/400 | True: nonvul | Pred: unknown | Output: to->vval.v_dict = NULL
+[NONVUL] Sample 140/400 [len=317]
+→ Sample 127/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+find_ident_under_cur...
+→ Sample 128/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int slap_has64( int ...
+→ Sample 129/400 | True: nonvul | Pred: unknown | Output: record.record=table->record[0];
+  if (!table->file->inited)
+    error= table->fi...
+→ Sample 130/400 | True: nonvul | Pred: nonvul | Output: node(tsk), peer_port,
+			      tsk->portid, TIPC_OK);
+	if (!skb)
+		return NULL;
+...
+→ Sample 131/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static inline void c...
+→ Sample 132/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err styl_box_writ...
+→ Sample 133/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+smb2_read_data_offse...
+→ Sample 134/400 | True: nonvul | Pred: vul | Output: This code is vulnerable to a buffer overflow
+→ Sample 135/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+int ha_maria::index_...
+→ Sample 136/400 | True: nonvul | Pred: unknown | Output: start = expressionStack.size();
+  processExpressions();
+  size_t end = expressio...
+[NONVUL] Sample 150/400 [len=95]
+→ Sample 137/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int Arg_comparator::...
+→ Sample 138/400 | True: nonvul | Pred: vul | Output: (test_options);
+}
+
+Answer (vulnerable or not-vulnerable):
+
+* vulnerable
+* not-vu...
+→ Sample 139/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+CLOSE_BRACKET_WITHOU...
+→ Sample 140/400 | True: nonvul | Pred: unknown | Output: "atusb_in: can't allocate skb\n");
+			return -ENOMEM;
+		}
+		skb_put(skb, MAX_RX_...
+→ Sample 141/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+ciKlass* ciEnv::get_...
+→ Sample 142/400 | True: nonvul | Pred: unknown | Output: 1;
+  maskSplash->fill(mask
+→ Sample 143/400 | True: nonvul | Pred: unknown | Output: int __io_async_wake(struct io_kiocb *req, struct io_poll_iocb *poll,
+			   __pol...
+→ Sample 144/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void ClearNetworks()...
+→ Sample 145/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+drv_hwlabelOnOff(TER...
+→ Sample 146/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+ns_to_day(VALUE n)
+{...
+[NONVUL] Sample 160/400 [len=80]
+→ Sample 147/400 | True: nonvul | Pred: vul | Output: a1a0a) {
+            id = AV_CODEC_ID_PNG;
+        } else {
+            id = AV_...
+→ Sample 148/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+struct vfsmount *mnt...
+→ Sample 149/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int nft_offlo...
+→ Sample 150/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+g_socket_client_set_...
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: unknown | Output: ret = NULL;
+    }
+→ Sample 152/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+qf_getprop_items(qf_...
+→ Sample 153/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+SYSCALL_DEFINE3(open...
+→ Sample 154/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static inline void i...
+→ Sample 155/400 | True: nonvul | Pred: vul | Output: Vulnerable.
+
+Explanation:
+
+The code
+→ Sample 156/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+Item *in_subq_field_...
+[NONVUL] Sample 170/400 [len=243]
+→ Sample 157/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+CURLU *curl_url(void...
+→ Sample 158/400 | True: nonvul | Pred: vul | Output: addr;
+		a->addrlen = raddr->node.addrlen;
+		a->net = raddr->node.net;
+		actinfo-...
+→ Sample 159/400 | True: nonvul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+static void print_vt...
+→ Sample 160/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void gf_filter_set_s...
+→ Sample 161/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static int rr_unpack...
+→ Sample 162/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err name_box_writ...
+→ Sample 163/400 | True: nonvul | Pred: unknown | Output: vulnerabilities?
+
+datetime_s_iso8601(int argc, VALUE *argv, VALUE klass)
+{
+    V...
+→ Sample 164/400 | True: nonvul | Pred: unknown | Output: = r_anal_function_get_refs (fcn);
+		r_cons_printf ("agn %s\n", me);
+		r_list_for...
+→ Sample 165/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+int ha_maria::reset(...
+→ Sample 166/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static inline unsign...
+[NONVUL] Sample 180/400 [len=384]
+→ Sample 167/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int usb_string_ids_n...
+→ Sample 168/400 | True: nonvul | Pred: unknown | Output: sec->sid, SECCLASS_DIR,
+→ Sample 169/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void virtser_...
+→ Sample 170/400 | True: nonvul | Pred: vul | Output: , the ht is iterable too
+		c->index = r_list_length (bf->o->classes);
+		r_list_a...
+→ Sample 171/400 | True: nonvul | Pred: vul | Output: , query_type);
+    str->append(',');
+    args[i+count]->print(str, query_type);
+...
+→ Sample 172/400 | True: nonvul | Pred: vul | Output: if capability is given, test all combinations of values",
+	" -r NUM   repeat tes...
+→ Sample 173/400 | True: nonvul | Pred: vul | Output: * Vulnerable
+* Not Vulnerable
+→ Sample 174/400 | True: nonvul | Pred: vul | Output: id is a multi-field document containing the elements of val
+    const vector<Val...
+→ Sample 175/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int ssl_check...
+→ Sample 176/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void Node::Clear() {...
+[NONVUL] Sample 190/400 [len=384]
+→ Sample 177/400 | True: nonvul | Pred: unknown | Output: , 0, SLJIT_IMM, char
+→ Sample 178/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+callbacks_select_lay...
+→ Sample 179/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+bool InstanceKlass::...
+→ Sample 180/400 | True: nonvul | Pred: unknown | Output: 1; break;
+      case 2:  op = OP_EXACTMB2N2; break;
+      case 3:  op = OP_EXACT...
+→ Sample 181/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err tpyl_box_read...
+→ Sample 182/400 | True: nonvul | Pred: unknown | Output: )));
+					} else {
+						gdImage
+→ Sample 183/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+DEFUN (ip_community_...
+→ Sample 184/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+uint8_t mobi_buffer_...
+→ Sample 185/400 | True: nonvul | Pred: vul | Output: vnc_height(vd));
+        vnc_update_throttle_offset(vs);
+    }
+}
+
+Answer (vulner...
+→ Sample 186/400 | True: nonvul | Pred: unknown | Output: _hdr)) {
+		cifs_server_dbg(VFS, "Transform message is broken\n");
+		cifs_reconne...
+[NONVUL] Sample 200/400 [len=512]
+→ Sample 187/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void JOIN::clear()
+{...
+→ Sample 188/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static char * nrv_al...
+→ Sample 189/400 | True: nonvul | Pred: unknown | Output: request = (nbytes > 256);
+
+	while (nbytes) {
+		if (large_request && need_resched...
+→ Sample 190/400 | True: nonvul | Pred: vul | Output: prpc->msg_enable_wakeup.pattern_mask = 0x00000002;
+
+		err = hw_atl_utils_fw_rpc_...
+→ Sample 191/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void handle_M...
+→ Sample 192/400 | True: nonvul | Pred: unknown | Output: default:
+            return( MBED
+→ Sample 193/400 | True: nonvul | Pred: vul | Output: table_list->db, table_list->table_name,
+                   FALSE);
+end_free:
+  m...
+→ Sample 194/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+const Type_handler *...
+→ Sample 195/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void QuotaManager::N...
+→ Sample 196/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+TEST_F(QuicServerTra...
+[NONVUL] Sample 210/400 [len=57]
+→ Sample 197/400 | True: nonvul | Pred: unknown | Output: vulnerabilities?
+
+static bool io_cancel_cb(struct io_wq_work *work, void *data)
+...
+→ Sample 198/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+BufferPartial(const ...
+→ Sample 199/400 | True: nonvul | Pred: unknown | Output: _options(failing_client_ctx_yaml, server_ctx_yaml, false, GetParam());
+  testUti...
+→ Sample 200/400 | True: nonvul | Pred: vul | Output: parts)))
+    DBUG_RETURN(FALSE
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: unknown | Output: );
+    }
+  }
+
+  //
+→ Sample 202/400 | True: nonvul | Pred: unknown | Output: LOOKUP_CREATE;
+		lookup_flags
+→ Sample 203/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+R_API RIOBank *r_io_...
+→ Sample 204/400 | True: nonvul | Pred: unknown | Output: \n");
+			goto corrupted;
+→ Sample 205/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+TEST(ComparisonsTest...
+→ Sample 206/400 | True: nonvul | Pred: unknown | Output: _tree, next_start, (u6
+[NONVUL] Sample 220/400 [len=94]
+→ Sample 207/400 | True: nonvul | Pred: vul | Output: counted_string_write(spaces_buffer, count,
+                                     ...
+→ Sample 208/400 | True: nonvul | Pred: unknown | Output: *       here.
+			 */
+→ Sample 209/400 | True: nonvul | Pred: vul | Output: The code is vulnerable to a race condition.
+→ Sample 210/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int Arg_comparator::...
+→ Sample 211/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int luaY_nvarstack (...
+→ Sample 212/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+SProcXkbGetNamedIndi...
+→ Sample 213/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+status_put_floating(...
+→ Sample 214/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+dirserv_add_own_fing...
+→ Sample 215/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static inline bool i...
+→ Sample 216/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+get_ctype_code_range...
+[NONVUL] Sample 230/400 [len=94]
+→ Sample 217/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+shell_resized(void)
+...
+→ Sample 218/400 | True: nonvul | Pred: vul | Output: _VENDOR(chip->usb_id),
+			USB_ID_PRODUCT(chip->usb_id));
+	}
+
+	strim(card->shortn...
+→ Sample 219/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static inline bool i...
+→ Sample 220/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void sdb_show_bp()
+{...
+→ Sample 221/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Box *vwid_box_new...
+→ Sample 222/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static bool method_m...
+→ Sample 223/400 | True: nonvul | Pred: vul | Output: Answer:
+
+* <strong>Vulnerable</strong>
+→ Sample 224/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+check_restricted(voi...
+→ Sample 225/400 | True: nonvul | Pred: vul | Output: _color_clicked  (GtkButton *button, gpointer   user_data) {
+	gint index=callback...
+→ Sample 226/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int in_gate_area_no_...
+[NONVUL] Sample 240/400 [len=88]
+→ Sample 227/400 | True: nonvul | Pred: vul | Output: contain security vulnerabilities?
+
+inbound_uaway (server *serv, const message_ta...
+→ Sample 228/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+bool PlayerGeneric::...
+→ Sample 229/400 | True: nonvul | Pred: vul | Output: This code is vulnerable to a buffer overflow attack
+→ Sample 230/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static inline void x...
+→ Sample 231/400 | True: nonvul | Pred: vul | Output: (rv == NULL)
+		cnreterr(-1, cms, "could not encode context specific data");
+	ret...
+→ Sample 232/400 | True: nonvul | Pred: vul | Output: .
+  return ik->lookup_method_in_all_interfaces(cp_info.name(), cp_info.signature...
+→ Sample 233/400 | True: nonvul | Pred: unknown | Output: -= nr;
+		}
+	}
+→ Sample 234/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err void_box_writ...
+→ Sample 235/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+div_df(VALUE d, VALU...
+→ Sample 236/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+R_IPI RBinClass *r_b...
+[NONVUL] Sample 250/400 [len=512]
+→ Sample 237/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void destroy_...
+→ Sample 238/400 | True: nonvul | Pred: vul | Output: rcu_read_unlock();
+
+	if (!sid)
+		return 0;
+
+	error = security_sid_to_context(&se...
+→ Sample 239/400 | True: nonvul | Pred: nonvul | Output: _cleanup(&cs);
+#endif
+
+	wipe_buffer(buf, TRUE);
+
+#if defined(FEAT_EVAL)
+	// Rest...
+→ Sample 240/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void *cpu_physical_m...
+→ Sample 241/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err url_box_size(...
+→ Sample 242/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+save_search_patterns...
+→ Sample 243/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err pasp_box_writ...
+→ Sample 244/400 | True: nonvul | Pred: nonvul | Output: if (line <= 1) break;
+		if (fulltext[start] == '\n') line--;
+	}
+
+	// not a valid...
+→ Sample 245/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void WasmBinaryBuild...
+→ Sample 246/400 | True: nonvul | Pred: unknown | Output: plugin) + 1;
+  length= namelen + pluginlen + 2;
+  varname= (char*) my_alloca(len...
+[NONVUL] Sample 260/400 [len=473]
+→ Sample 247/400 | True: nonvul | Pred: unknown | Output: _u32(bs);
+			sub
+→ Sample 248/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static const char *f...
+→ Sample 249/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void TfLiteFloatArra...
+→ Sample 250/400 | True: nonvul | Pred: unknown | Output: ", zlog_priority[priority]);
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+bool SplashFunctionP...
+→ Sample 252/400 | True: nonvul | Pred: nonvul | Output: pj_status_t status = validate_sdp
+→ Sample 253/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void flatview...
+→ Sample 254/400 | True: nonvul | Pred: unknown | Output: * check access.
+			 */
+→ Sample 255/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+DEFUN (bgp_bestpath_...
+→ Sample 256/400 | True: nonvul | Pred: unknown | Output: dev->pix_format.pixelformat;
+	} else {
+		/* fill in a dummy format */
+		/* cover...
+[NONVUL] Sample 270/400 [len=243]
+→ Sample 257/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static Status CopyFr...
+→ Sample 258/400 | True: nonvul | Pred: unknown | Output: }
+
+  if (name)
+    {
+      bgp = bgp_lookup_by_name (name);
+      
+      if (! b...
+→ Sample 259/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static int doport3(c...
+→ Sample 260/400 | True: nonvul | Pred: vul | Output: The code is vulnerable to a buffer overflow attack
+→ Sample 261/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+sys_var_pluginvar *c...
+→ Sample 262/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+bool PackedValuesNot...
+→ Sample 263/400 | True: nonvul | Pred: vul | Output: bytes;
+
+    bytes = tight_compress_data(vs, stream, bytes,
+                     ...
+→ Sample 264/400 | True: nonvul | Pred: unknown | Output: Dynlibs.size());
+    for (auto& neededDynlib : wasm->dylinkSection->neededDynlib...
+→ Sample 265/400 | True: nonvul | Pred: unknown | Output: encoding, int options)
+{
+    xmlParserCtxtPtr ctxt;
+    xmlParserInputBufferPtr ...
+→ Sample 266/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+UpdateAccessTimeTask...
+[NONVUL] Sample 280/400 [len=112]
+→ Sample 267/400 | True: nonvul | Pred: unknown | Output: utimes(name, times));
+#endif
+→ Sample 268/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int vfswrap_g...
+→ Sample 269/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+int luaV_tointegerns...
+→ Sample 270/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+DEFUN (clear_ip_bgp_...
+→ Sample 271/400 | True: nonvul | Pred: vul | Output: .fieldNameStringData();
+        }
+    }
+    MONGO_UNREACHABLE;
+}
+
+Answer (vulner...
+→ Sample 272/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void io_free_...
+→ Sample 273/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+EXPORTED int annotat...
+→ Sample 274/400 | True: nonvul | Pred: unknown | Output: ret = njs_regexp_match(
+→ Sample 275/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+RZ_API ut64 rz_bin_d...
+→ Sample 276/400 | True: nonvul | Pred: unknown | Output: + C1_HANDSHARK_SIZE) {
+        //need more data!
+        return nullptr;
+    }
+ ...
+[NONVUL] Sample 290/400 [len=144]
+→ Sample 277/400 | True: nonvul | Pred: unknown | Output: max_pages_per_mr   = ib_dev->attrs.max_mr_size;
+	do_div(max_pages_per_mr, (1ull ...
+→ Sample 278/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void io_queue...
+→ Sample 279/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static SQInteger arr...
+→ Sample 280/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+inline int Subscript...
+→ Sample 281/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static struct passwd...
+→ Sample 282/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int selinux_m...
+→ Sample 283/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+bool Item_in_optimiz...
+→ Sample 284/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+bool in_vector::find...
+→ Sample 285/400 | True: nonvul | Pred: vul | Output: or not-vulnerable):
+
+* Vulnerable
+* Not vulnerable
+
+Explanation:
+→ Sample 286/400 | True: nonvul | Pred: unknown | Output: _id (bin->g_sections, R_BIN_WASM_SECTION_CUSTOM))) {
+		return r_list_new ();
+	}
+...
+[NONVUL] Sample 300/400 [len=434]
+→ Sample 287/400 | True: nonvul | Pred: unknown | Output: 3+1] = 0.0;
+→ Sample 288/400 | True: nonvul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err tsel_box_read...
+→ Sample 289/400 | True: nonvul | Pred: unknown | Output: &kvm->arch.rtas_tokens, list) {
+		if (d->token == token)
+			return -EEXIST;
+	}
+
+...
+→ Sample 290/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void seq_bprintf(str...
+→ Sample 291/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+mrb_ary_resize(mrb_s...
+→ Sample 292/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+format_absolute_time...
+→ Sample 293/400 | True: nonvul | Pred: unknown | Output: endif
+}
+
+Answer: Yes.
+
+The
+→ Sample 294/400 | True: nonvul | Pred: unknown | Output: gtk_tree_sortable_get_sort_column_id (GTK_TREE_SORTABLE (model), NULL, &sort_ord...
+→ Sample 295/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void SELECT_LEX::inc...
+→ Sample 296/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+mrb_ary_eq(mrb_state...
+[NONVUL] Sample 310/400 [len=84]
+→ Sample 297/400 | True: nonvul | Pred: unknown | Output: 1)
+
+Question: Does this code contain security
+→ Sample 298/400 | True: nonvul | Pred: nonvul | Output: column--;
+		cell = vte_terminal_find_charcell(terminal, column, screen->cursor_c...
+→ Sample 299/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+_asn1_set_right (asn...
+→ Sample 300/400 | True: nonvul | Pred: vul | Output: dst_reg->u32_max_value = U32_MAX;
+	} else {
+		dst_reg->u32_min_value += umin_val...
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+vim_isalpha(int c)
+{...
+→ Sample 302/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+DLLIMPORT int cfg_pa...
+→ Sample 303/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+R_API bool r_io_bank...
+→ Sample 304/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+int __xfrm_sk_clone_...
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: * Vulnerable
+* Not vulnerable
+→ Sample 306/400 | True: nonvul | Pred: vul | Output: OP_NOP)
+	    foldOpenCursor();
+#endif
+	// clear any search statistics
+	if (messa...
+[NONVUL] Sample 320/400 [len=122]
+→ Sample 307/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int mov_read_...
+→ Sample 308/400 | True: nonvul | Pred: vul | Output: ], r, g, b);
+      if (first || (dist < mindist))
+	{
+	  mindist = dist;
+	  ct = ...
+→ Sample 309/400 | True: nonvul | Pred: vul | Output: UL)
+	AppendCharToRedobuff(cmd5);
+}
+
+Answer (vulnerable or not-vulnerable):
+
+* Th...
+→ Sample 310/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static struct smack_...
+→ Sample 311/400 | True: nonvul | Pred: vul | Output: chr;
+
+    if (s >= scanner->end || !*s) {
+	pj_scan_syntax_err(scanner);
+	return ...
+→ Sample 312/400 | True: nonvul | Pred: vul | Output: FI_IP, SAFI_UNICAST, clear_peer,
+			BGP_CLEAR_SOFT_OUT, argv[0]);
+}
+
+Answer (vul...
+→ Sample 313/400 | True: nonvul | Pred: unknown | Output: TO_BYTES(curve->num_n_bits), _private);
+            uECC_vli_nativeToBytes(publi...
+→ Sample 314/400 | True: nonvul | Pred: vul | Output: ->SampleCount);
+	if (!ptr->padbits) return GF_OUT_OF_MEM;
+
+	for (i=0; i<ptr->Sam...
+→ Sample 315/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static size_t comput...
+→ Sample 316/400 | True: nonvul | Pred: unknown | Output: ({new_num_dimensions}));
+    int
+[NONVUL] Sample 330/400 [len=512]
+→ Sample 317/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+section_from_flat_ra...
+→ Sample 318/400 | True: nonvul | Pred: unknown | Output: break;
+    case Padding::SAME:
+→ Sample 319/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+reg_save(regsave_T *...
+→ Sample 320/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+explicit BoostedTree...
+→ Sample 321/400 | True: nonvul | Pred: unknown | Output: _bits(pkey);
+    if (pkey
+→ Sample 322/400 | True: nonvul | Pred: unknown | Output: _write_u8(bs, ptr->session_groups[i].nb_groups);
+		for (k=0; k<ptr->session_grou...
+→ Sample 323/400 | True: nonvul | Pred: unknown | Output: #ifdef O_DSYNC
+→ Sample 324/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+Status FunctionCallF...
+→ Sample 325/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+const GF_FilterRegis...
+→ Sample 326/400 | True: nonvul | Pred: unknown | Output: MAX_DISTLEN);
+			break;
+[NONVUL] Sample 340/400 [len=85]
+→ Sample 327/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+StringMap<boost::int...
+→ Sample 328/400 | True: nonvul | Pred: vul | Output: count = 0;
+	i = 0;
+	while ((payt = (GF_PAYTBox*)gf_list_enum(hinf->child_boxes, ...
+→ Sample 329/400 | True: nonvul | Pred: unknown | Output: .cp_method_type.descriptor_index);
+		if (consumed >= size - 1) {
+			free (value)...
+→ Sample 330/400 | True: nonvul | Pred: unknown | Output: data2[prop_size] =
+→ Sample 331/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int login_glo...
+→ Sample 332/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Box *ftab_box_new...
+→ Sample 333/400 | True: nonvul | Pred: unknown | Output: .
+  // This is necessary to avoid a
+→ Sample 334/400 | True: nonvul | Pred: unknown | Output: [0]->get_used_tables(thd
+→ Sample 335/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+i64 fmtutil_hlp_get_...
+→ Sample 336/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+mtab_unusable(void)
+...
+[NONVUL] Sample 350/400 [len=512]
+→ Sample 337/400 | True: nonvul | Pred: unknown | Output: this code contain security vulnerabilities?
+
+static inline int decode_coded_sub_...
+→ Sample 338/400 | True: nonvul | Pred: vul | Output: (old_dir,old_dentry,new_dir,new_dentry);
+	if (!error)
+		fsnotify_move(old_dir, n...
+→ Sample 339/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void multi_update::p...
+→ Sample 340/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+FragmentedSampleRead...
+→ Sample 341/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static void reds_mig...
+→ Sample 342/400 | True: nonvul | Pred: unknown | Output: ;
+	}
+	if (brand_
+→ Sample 343/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int em_cmpxch...
+→ Sample 344/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+g_socket_client_get_...
+→ Sample 345/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+double dbuf_fmtutil_...
+→ Sample 346/400 | True: nonvul | Pred: unknown | Output: ;
+
+beach:
+	R_FREE (
+[NONVUL] Sample 360/400 [len=54]
+→ Sample 347/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+NCURSES_PUBLIC_VAR(_...
+→ Sample 348/400 | True: nonvul | Pred: unknown | Output: StylesheetPtr sheetp;
+	int ret, uri_len;
+	char *uri;
+	xsl_object *intern;
+
+	id =...
+→ Sample 349/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+const std::string& N...
+→ Sample 350/400 | True: nonvul | Pred: unknown | Output: 32) strtol(cp, &cp
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: unknown | Output: {
+        int j;
+
+        /* kernel send buffers are full -> refresh later */
+  ...
+→ Sample 352/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+Item_splocal_row_fie...
+→ Sample 353/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+struct sctp_chunk *s...
+→ Sample 354/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+estack_top_is_ufunc(...
+→ Sample 355/400 | True: nonvul | Pred: unknown | Output: 8 = njs_buffer_data(buffer
+→ Sample 356/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err metx_on_child...
+[NONVUL] Sample 370/400 [len=361]
+→ Sample 357/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void tcf_chai...
+→ Sample 358/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void cmp_item_timest...
+→ Sample 359/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+gst_flxdec_dispose (...
+→ Sample 360/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static void handle_N...
+→ Sample 361/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+mrb_obj_instance_eva...
+→ Sample 362/400 | True: nonvul | Pred: unknown | Output: }
+        }
+      }
+→ Sample 363/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+char *ciEnv::name_bu...
+→ Sample 364/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+cmp_item* cmp_item_r...
+→ Sample 365/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+HIDDEN void annotate...
+→ Sample 366/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static u64 calc_data...
+[NONVUL] Sample 380/400 [len=103]
+→ Sample 367/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+fr_window_get_file_l...
+→ Sample 368/400 | True: nonvul | Pred: unknown | Output: len*2);
+      genop_2
+→ Sample 369/400 | True: nonvul | Pred: unknown | Output: 3;
+	      break;
+→ Sample 370/400 | True: nonvul | Pred: nonvul | Output: "%s: permission denied: no match for "
+			"%s found in %s\n", progname, mountpoi...
+→ Sample 371/400 | True: nonvul | Pred: unknown | Output: flagString), "%d", flags);
+→ Sample 372/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+List<Item>* st_selec...
+→ Sample 373/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+SpiceWatch *reds_cor...
+→ Sample 374/400 | True: nonvul | Pred: nonvul | Output: iso file] Invalid number of entries %d in stco\n", ptr->nb_entries));
+		return G...
+→ Sample 375/400 | True: nonvul | Pred: unknown | Output: ' - 1) +
+				(rval
+→ Sample 376/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+kssl_ctx_new(void)
+ ...
+[NONVUL] Sample 390/400 [len=88]
+→ Sample 377/400 | True: nonvul | Pred: unknown | Output: vulnerabilities?
+
+static int selinux_task_prlimit(const struct cred *cred, const...
+→ Sample 378/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+void OverlayWindowVi...
+→ Sample 379/400 | True: nonvul | Pred: vul | Output: int type;
+
+  type = bgp_str2route_type (AFI_IP, argv[0]);
+  if (! type)
+    {
+  ...
+→ Sample 380/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+static __wsum csum_a...
+→ Sample 381/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+TEST_F(QuicServerTra...
+→ Sample 382/400 | True: nonvul | Pred: vul | Output: The code is vulnerable to a race condition.
+→ Sample 383/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+log_subsexpr(regsubs...
+→ Sample 384/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+int raw_notifier_cal...
+→ Sample 385/400 | True: nonvul | Pred: unknown | Output: _dbcs == 0 && MB_BYTE
+→ Sample 386/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+GF_Err trgt_box_read...
+[NONVUL] Sample 400/400 [len=80]
+→ Sample 387/400 | True: nonvul | Pred: unknown | Output: _list *bl;
+	struct io_buffer *buf;
+
+	if (likely(!(req->flags & REQ_F_BUFFER_SELE...
+→ Sample 388/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+bool expectNoCertCha...
+→ Sample 389/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+bool PlayerGeneric::...
+→ Sample 390/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+void SSL_CTX_set_cli...
+→ Sample 391/400 | True: nonvul | Pred: unknown | Output: Question: Does this code contain security vulnerabilities?
+
+static int snd_pcm_h...
+→ Sample 392/400 | True: nonvul | Pred: unknown | Output: [i*2+1] = (struct st_table_entry*)value;
+            return 0;
+        }
+       ...
+→ Sample 393/400 | True: nonvul | Pred: unknown | Output: ter>&& executor,
+                                      Pipeline*
+→ Sample 394/400 | True: nonvul | Pred: unknown | Output: ,res);
+        iterStart = 1;
+    }
+    if (size > iterStart) {
+        SQObject...
+→ Sample 395/400 | True: nonvul | Pred: nonvul | Output: Question: Does this code contain security vulnerabilities?
+
+int open_check_o_dir...
+→ Sample 396/400 | True: nonvul | Pred: vul | Output: rings->sq_flags,
+			   ctx->rings->sq_flags & ~IORING_SQ_CQ_OVERFLOW);
+	}
+
+	if (...
+→ Sample 397/400 | True: nonvul | Pred: unknown | Output: * necessary to fix this mismatch.
+	 */
+	if (__BITS_PER_LONG != 64) {
+		unsigned ...
+→ Sample 398/400 | True: nonvul | Pred: vul | Output: g_ivec, g_ivec_length, hashbuf);
+        SHA256(data, sizeof(data), hashbuf);
+  ...
+→ Sample 399/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+qf_id2nr(qf_info_T *...
+→ Sample 400/400 | True: nonvul | Pred: vul | Output: Question: Does this code contain security vulnerabilities?
+
+callbacks_scrollbar_...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 291
+Unknown predictions: 509 (63.6%)
+  - Unknown among VUL: 322
+  - Unknown among NONVUL: 187
+
+Confusion Matrix:
+True Positive (TP): 63
+False Positive (FP): 198
+True Negative (TN): 15
+False Negative (FN): 15
+
+Metrics (on non-unknown):
+Accuracy: 0.2680
+Precision: 0.2414
+Recall: 0.8077
+F1 score: 0.3717
+Overall accuracy (incl. unknown): 0.0975
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251023_000442/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251023_000442/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251023_000442/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251023_000442/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251023_000442/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

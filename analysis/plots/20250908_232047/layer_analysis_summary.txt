@@ -1,0 +1,28 @@
+=== Layer-wise L0 Analysis Summary ===
+
+Vulnerable samples analyzed: 549
+Non-vulnerable samples analyzed: 500
+
+=== Vulnerable Code Patterns ===
+Layer  0: avg_L0=72.422±6.429
+Layer  1: avg_L0=63.466±7.340
+Layer  2: avg_L0=57.022±6.683
+Layer  3: avg_L0=48.589±6.982
+Layer  4: avg_L0=79.572±10.340
+Layer  5: avg_L0=78.349±6.312
+Layer  6: avg_L0=94.658±5.994
+Layer  7: avg_L0=68.753±3.024
+Layer  8: avg_L0=46.725±1.912
+Layer  9: avg_L0=68.344±2.732
+
+=== Non-vulnerable Code Patterns ===
+Layer  0: avg_L0=74.846±8.283
+Layer  1: avg_L0=67.962±9.643
+Layer  2: avg_L0=57.719±8.310
+Layer  3: avg_L0=49.306±8.435
+Layer  4: avg_L0=82.321±13.048
+Layer  5: avg_L0=79.779±8.149
+Layer  6: avg_L0=93.750±7.232
+Layer  7: avg_L0=71.462±4.829
+Layer  8: avg_L0=47.166±2.899
+Layer  9: avg_L0=66.605±4.398

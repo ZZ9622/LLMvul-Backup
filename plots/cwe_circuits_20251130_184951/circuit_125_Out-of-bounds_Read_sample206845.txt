@@ -1,0 +1,67 @@
+================================================================================
+电路分析报告 (Circuit Analysis Report)
+================================================================================
+
+输入文本 (Input): <bos>Code: static unsigned long get_ctl_id_hash(const struct snd_ctl_elem_id *id)
+{
+	int i;
+	unsigned long h;
+
+	h = id->iface;
+	h = MULTIPLIER * h + id->device;
+	h = MULTIPLIER * h + id->subdevice;
+	f...
+
+节点统计 (Node Statistics):
+  总节点数 (Total nodes): 9539
+  活跃节点数 (Active nodes after pruning): 1533 (16.1%)
+    - 特征节点 (Feature nodes): 1075
+    - 错误节点 (Error nodes): 287
+      [注: Error 节点代表 transcoder 未解释的残差流，属正常现象]
+    - 嵌入节点 (Embedding nodes): 168
+    - 输出节点 (Logit nodes): 3
+
+边统计 (Edge Statistics):
+  活跃边数 (Active edges): 31090
+
+层分布 (Layer Distribution of Active Features):
+  Layer 0: 409 nodes
+  Layer 1: 110 nodes
+  Layer 2: 85 nodes
+  Layer 3: 70 nodes
+  Layer 4: 83 nodes
+  Layer 5: 30 nodes
+  Layer 6: 41 nodes
+  Layer 7: 15 nodes
+  Layer 8: 26 nodes
+  Layer 9: 21 nodes
+  Layer 10: 13 nodes
+  Layer 11: 5 nodes
+  Layer 12: 8 nodes
+  Layer 13: 7 nodes
+  Layer 14: 13 nodes
+  Layer 15: 10 nodes
+  Layer 16: 11 nodes
+  Layer 17: 12 nodes
+  Layer 18: 15 nodes
+  Layer 19: 10 nodes
+  Layer 20: 9 nodes
+  Layer 21: 7 nodes
+  Layer 22: 8 nodes
+  Layer 23: 19 nodes
+  Layer 24: 21 nodes
+  Layer 25: 17 nodes
+
+最有影响力的特征节点 (Top Influential Feature Nodes):
+[注: 以下只显示特征节点，不包括 Error 节点]
+
+  1. Feature L0 P156 F8991 (score: 0.7001)
+  2. Feature L0 P160 F95 (score: 0.7000)
+  3. Feature L0 P158 F313 (score: 0.6999)
+  4. Feature L0 P160 F5918 (score: 0.6997)
+  5. Feature L0 P26 F14055 (score: 0.6996)
+  6. Feature L14 P160 F5884 (score: 0.6995)
+  7. Feature L0 P166 F689 (score: 0.6994)
+  8. Feature L1 P156 F3153 (score: 0.6993)
+  9. Feature L6 P159 F13186 (score: 0.6992)
+  10. Feature L7 P160 F9940 (score: 0.6989)

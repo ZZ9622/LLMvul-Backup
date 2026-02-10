@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "prompt": "<bos>France's capital city is called",
+    "timestamp": "2025-08-26T02:07:37.517977"
+  },
+  "reasoning_process": {
+    "layers_activated": [
+      "unknown"
+    ],
+    "semantic_features": 0,
+    "factual_features": 0,
+    "processing_type": "semantic_understanding"
+  },
+  "prediction_confidence": {
+    "top_prediction": {
+      "token": " Paris",
+      "probability": 0.7509765625
+    },
+    "alternatives": [
+      {
+        "token": " \"",
+        "probability": 0.03857421875
+      },
+      {
+        "token": " ",
+        "probability": 0.037994384765625
+      }
+    ],
+    "certainty": "medium",
+    "entropy": NaN,
+    "uncertainty": "low"
+  },
+  "feature_activations": [],
+  "thinking_summary": {
+    "what_ai_thinks": "AI processes 'France's capital city is called' with 0.751 confidence predicting ' Paris'",
+    "confidence_level": "Medium confidence - AI has some certainty",
+    "key_insights": [
+      "Average 0.0 features per token position",
+      "Primarily relies on semantic understanding"
+    ]
+  }
+}

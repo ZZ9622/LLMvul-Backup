@@ -1,0 +1,5602 @@
+[
+  {
+    "idx": 90117,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90163,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Code: static void NetworkStatusChangedHandler(void* object,\n                                            co\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90225,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Code: virtual bool wifi_available() const { return false; }\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90798,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90810,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "StorageType type,\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 96955,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "->encodeDouble(CFDateGetAbsoluteT\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 139242,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "const std::vector<blink::PictureInPi\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219034,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Code: bool ConstantFolding::SimplifyReduction(GraphDef* optimized_graph,\n                                 \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219039,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "a != b;\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219920,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThe code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220111,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220188,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220200,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "() const {\n  return props_->output_types;\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220229,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "std::string& Node::type_string() const { return props_->node_def.op(); }\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220411,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220416,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Safe\nExplanation:\nThe code is safe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220432,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Safe\n  Vulnerable\n  Safe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220816,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "] * desc\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220929,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ")\n{\n\treturn NULL;\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 221507,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "server;\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 221691,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "adr.sin_port);\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222499,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "input, const int arg_index, const FunctionD\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222538,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "const FunctionLibraryDefinition& other) {\n  // Clo\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222550,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Frame::ConsumeRetvals(std::vector<Tensor>* rets,\n                                \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222595,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222835,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "refiner, TopoQueue* new_sha\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222915,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Code: Status UpdateOutputShapesUsingAnnotatedInformation(const NodeDef& node,\n                            \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 223090,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "char *pixels,unsigned c\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 223432,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "jit_u8 *bits, BOOL nclass, BOOL in\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224246,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "It is safe.\nExplanation:\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224248,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224454,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224531,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Context* c,\n    shape_inferenc\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225445,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225544,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "* a) { free(a); }\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225723,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225735,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225752,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225770,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225866,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code: GF_Err tpyl_box_read(GF_Box *s, GF_BitStream *bs)\n{\n\tGF_NTYLBox *ptr = (GF_NTYLBox *)s;\n\tif (ptr == \n\nIs this code safe or vulnerable?\nAnswer:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225945,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225975,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226027,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226130,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226174,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226241,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226270,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "e = GF_Err_OK;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 228436,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "getOrCrea\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 229159,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 230984,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Safe\n  Vulnerable\n  Both",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231018,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "iseNewQueue( const UBaseType_t uxQueueLength,\r\n                               \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231670,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "idleTimeout().timeoutExpired();\n\n  E\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231705,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231755,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "{\n  auto& conn = serve\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe exception is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231765,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "shared<F\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a man-in",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 232831,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "StreamResourceGetBucketBoundariesOp(\n      OpKernelConstruction* const \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233847,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233853,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233881,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233891,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "_FUNCTION(wddx_packet_sta\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234737,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234747,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234858,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "hole\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236130,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "AB);\n\treturn (GF_B\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236167,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236174,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236180,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238413,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_reg,\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238502,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238580,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238776,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242956,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242965,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "ans\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242984,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "context *ssl,\n                                  size_t\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 243989,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244049,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244102,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Box *)s;\n\twhile (ptr-\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244116,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244123,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244179,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244336,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244337,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 245188,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "if (!selec\n\nIs this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 245707,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "#ifndef UPSTREAM_SUPPORT\n \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246449,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "RBuffer *b \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246491,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246738,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247127,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247569,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "envoy::con\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a man-in",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247633,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a man-in",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247641,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Chain() const { return expect_no_cert_chain_; }\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247672,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "* cert, const std::vector<std::vector<\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247723,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "std::string s\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a man-in",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247750,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "_, onEvent(Network::ConnectionEvent::LocalClose)\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 248293,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 252442,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "zip_archive *pZip,\n                                      \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253546,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253590,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253633,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ", char **bu\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254062,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254736,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254879,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "t get wrapped in a document\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe reason is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254887,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "::getIdFields() const {\n    if (_idFi\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254894,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Standard() {\n    // Not spilled, and not s\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 256950,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Shape& shape,\n                         Tenso\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259183,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259188,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259251,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_read_extr\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259536,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259545,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "/* Fi\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261429,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "_block_flag(thread_context* tctx,\n                                \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261730,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261752,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261904,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261966,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261998,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "(struct Curl_easy *data,\n                            struct conncache *co\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 262080,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "KernelConstruction* const context)\n      : OpKernel(contex\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 262723,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 264237,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Code: static void audio_capture_destroy(void *opaque)\n{\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 265420,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "(line < 1) return \"\";\n\nIs this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 267961,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 267974,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 270361,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "bool ok_inflater_distance_with_tree(ok_inflater *inflater,\n                                  \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 270768,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "login_fail_command = xstrdup(\"boot\");\n\n\tglobalvar_add_simple_i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 272334,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 273874,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "1);\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 273911,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "2);\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274642,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "GtkTreeIter iter;\n\tGtkLi\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274665,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "*event){\n\t//screen.last_x = ((\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274724,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274725,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Number = GPOINTER_TO_INT\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274756,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "?\nAnswer:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274861,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274873,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "kM\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 275499,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 275931,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "key,\n                  uEC\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a man-in",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 276904,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 276987,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "m_FragmentRea\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 279926,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281058,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "p;\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281093,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "= net->\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281117,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "(num_\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 282878,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 283744,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "= DEVICE_CLAS\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 286742,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_RESULT SWTPM_RollAndSetGlobalIvec(tlv_data *td,\n                                         \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 289286,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 291764,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 291804,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292140,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292209,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\n\tThis code is vulnerable to a buffer overflow",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292229,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293522,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "in\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293534,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293551,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294453,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294517,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294557,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to integer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 300828,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 301421,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 301502,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 307846,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "int \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 307867,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309814,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309859,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309965,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310000,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310038,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer: safe\n\nIs this code correct?\nAnswer:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310059,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "SCREEN ? CURRENT_SCREEN->_outchars : _n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310089,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310146,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310154,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\n\t * bugs:\n\t * 1",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310321,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "It is safe.\nExplanation:\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312439,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "command opened a window on \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312522,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312524,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313737,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313759,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313775,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313808,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\n    // In Visual mode and with \"^O",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314472,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314496,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314505,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_context *ctx)\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314744,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "It is safe.\n\tThe function",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 316957,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security_struct *tunsec = secu\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317011,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",\n\t\t\t     struc\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317033,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{\n\tconst s\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317042,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "unsigned long prot, u\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317087,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "secmark ==\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317211,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "red,\n\t\t\t\tunsigned int \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to privilege escalation.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317357,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\n\tThis code is vulnerable to a buffer overflow",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 318777,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326102,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326112,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code: reg_save(regsave_T *save, garray_T *gap)\n{\n    if (REG_MULTI)\n    {\n\tsave->rs_u.pos.col = (colnr_T)(\n\nIs this code safe or vulnerable?\nAnswer:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326616,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326637,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 328853,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 328997,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 333038,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    This",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 333523,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "pRes, unsigned \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 335089,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336527,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "{\n    auto &c\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336538,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "SpiceLink\n\nIs this code safe or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336584,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",\n                                int fd, int event_m\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 337803,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "32 result\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338107,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Signature() || type.isStruct() ||\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338108,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "startControlFlow(c\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338151,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338223,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "true;\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338240,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Index \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 339732,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "It is vulnerable to buffer overflow.\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343148,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343290,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "struct passwd pwd;\n\n    (vo\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343311,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 344228,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 344819,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 346453,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "The code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349263,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ";\n\tstatic i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349867,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349868,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 352976,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353120,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "ColorPtr dest,\n\t\t\t\t    SplashColorPtr \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353185,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*str\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353195,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "double llx, double lly\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353240,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 355642,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    This",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359216,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ",\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359260,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "N\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359331,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "_cmd,\n       \"ip community-list \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359345,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359375,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359482,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359516,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "kern\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359519,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359529,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "code, int acti\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359566,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359635,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 360828,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 362313,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "chip,\n\t\t\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 364760,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "tfu\n\nIs this code safe or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 364784,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 365613,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366188,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366191,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366245,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366327,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "= real_mount\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369119,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369150,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369152,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "bool all_flushed, pos\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369161,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369168,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n\tThe code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369179,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369293,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369356,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369358,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369368,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369382,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 372349,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "\", i+1);\n  if (sdb",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 379650,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 383347,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 383373,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384127,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384798,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ":\n    if (global)\n\tfor (",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384818,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384864,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_isupper(c);\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385860,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "fla\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385868,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385881,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "after f_op->\n\nIs this code safe or vulnerable?\nAnswer:\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385893,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nVulnerable\nExplanation:\nThe code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385896,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "new_dir, stru\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385940,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "fil\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 386526,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "*/) {\n    // Allocate Spline \n\nIs this code safe or vulnerable?\nAnswer:\nIt is safe.\nExplanation:\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387587,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "sizeof(struct user_e\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387600,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387764,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387776,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Code: void InstanceKlass::release_C_heap_structures() {\n  // Can't release the constant pool here because \n\nIs this code safe or vulnerable?\nAnswer:\nVulnerable.\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387813,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "matches(const Method* m,\n                           const Symbol* signature,\n    \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387828,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "int offset, bool is_static, fieldDescriptor* fd) const {\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 389550,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "c\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393463,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "= _a\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393499,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "It is safe.\nExplanation:\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393533,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 398530,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 400721,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 401561,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409425,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "shellsize(0, 0, FALSE);\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409465,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    This",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409505,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "* Avo\n\nIs this code safe or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 411920,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ", smartlist_t *ou\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 412121,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 412129,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_NONCEBYTES],\n                         \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a timing attack.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 413653,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 413848,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "_method(const LinkInfo& link_info,\n                                    \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe method is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 415215,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 417082,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 417097,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 427229,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to stack overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 427742,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "char **options)\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 430342,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 430412,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432150,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Code: PipelineD::buildInnerQueryExecutorGeoNear(const CollectionPtr& collection,\n                         \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432153,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "FromIndexes(OperationContext* opCtx,\n                                 \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432161,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "(auto docSourceCursor \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432194,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{\n        .m\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432218,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "AddressSpace *as, hwaddr addr,\n                              hwaddr *p\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432300,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 434905,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436046,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436103,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "FLAG\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436105,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437333,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "It is safe.\nExplanation:\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437363,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\n  This code is safe.\n  This",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437701,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "2 edge_types)\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 439494,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 441806,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 442570,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "(&mem_\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 442792,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "cwd\", \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 444909,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "MOUNTED, &mstat))\n\t\treturn errno;\n\telse i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 445872,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 445923,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 446107,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450377,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "_switch(DisplayChangeListener *dcl,\n                           DisplaySurface *su\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450378,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450381,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "sty = y \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450407,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "res\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 452250,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "S\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to XML External Entity (",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 453014,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "unsigned long event, void *\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 453034,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_p\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 455299,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 455358,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459212,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "*tp,\n\t\t\t\t const st\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459218,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459513,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "STACKTRACE\n\tstru\n\nIs this code safe or vulnerable?\nAnswer:\nIt is safe.\nExplanation:\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 462314,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "format--easi\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 462425,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 463116,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 463212,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "t olduid,\n                      st\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 466163,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "EAX \n\nIs this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 466174,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 468328,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 468347,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "return client->priv->family;\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 473895,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "ignore_case)\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 473945,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 474046,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n  The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 474065,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 476133,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ";\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477290,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477356,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ") {\n\tut32 size = 255, con\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477816,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "_token_definition\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 481275,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 482645,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 482687,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 484715,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "debug_p\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 486784,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 486830,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "u\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 487644,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "return no\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 488343,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "offset) {\n\t\tunsigned long\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 488361,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 489210,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 492681,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ";\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 500092,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 502699,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to a man-in",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 502710,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "X\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a man-in",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 503865,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 507764,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "const EC_GROUP *group,\n                                 \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508331,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508772,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508810,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_append_escape(THD *thd,\n                                           \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508861,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_list()      { return 0; }\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508910,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "unit= master_unit();\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508922,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509482,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509495,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509520,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "part_map keypa\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512243,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "datetime2) { }\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512245,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to a buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512267,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512310,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512331,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "(\"Item_in_optimizer::fix_left\");\n  /*\n    H\n\nIs this code safe or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512348,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512372,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "It is vulnerable to buffer overflow.\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512448,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512543,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512600,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512601,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*thd,\n                         const Sp_rcontext_handler *rh,\n           \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512664,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512676,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512765,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512840,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "item_row();\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512930,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512957,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\n  This code is safe.\n  The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513059,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "thd, &\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513073,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513174,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "*find_bookmark(const char *plugin, const char *name,\n                            \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513226,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*cast_pluginvar() { return this; }\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513241,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513257,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513292,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nIt is safe.\nExplanation:\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513293,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\n  This code is safe.\n  This",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 514308,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": ". it cannot be done in ::\n\nIs this code safe or vulnerable?\nAnswer:\n  This code is safe.\n  The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 517452,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "m\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 194989,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",const ssize_t ro\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194996,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "MetaGraphDef& meta_graph_def,\n                 stri\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194998,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "const NodeDef& node, const GraphProperties& prope\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195017,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195019,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Foldable(const NodeDef& node,\n                                   \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195026,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195028,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_type_ =\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195029,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_->node_def.D\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195038,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195039,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "ctx, const Tensor& input,\n                  const Tensor& filter, i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195040,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "CompilationCache(DeviceBase* device, FunctionLibraryRuntime* flr,\n                   \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195055,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "const Tensor& indices = context->input(0);\n   \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195056,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "float clamp_min, float clamp_max, int bias_size,\n                         c\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195059,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "if (!IsIdentity(node) \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195067,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(const AttrSlice& attrs,\n                                     co\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195069,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*/\n\tif (bs->bit_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195073,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "data_type_ =\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195074,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195082,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "i\n\nIs this code safe or vulnerable?\nAnswer:\nVulnerable\nExplanation:\nThe code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195083,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Buffer*\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195091,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "<Value> simplifyBroadcast(ShapeComponentAnalysis& analysis,\n                          \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195092,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "builder,\n    \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a type confusion attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195095,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is not safe.\nThe code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195216,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "attr_values,\n                     \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195218,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195220,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\n\t1. The code is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195231,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195233,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195234,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "OpDef::ArgDef& arg_def, AttrSlice attr_values,\n                     \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195246,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195261,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "* op_reg_data;\n  \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195274,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195289,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(0);\n   \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195291,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "input(1);\n\n    //\n\nIs this code safe or vulnerable?\nAnswer:\nSafe\nExplanation:\nThe code is safe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195293,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195294,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "OP_REQUIRE\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195295,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195296,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "std::stri\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195302,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195328,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195331,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_value_index,\n                         int en\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195334,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "The code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195338,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195341,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "OutputSize(const OpInfo& op_info,\n                           \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195385,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "pakDir         *self,\n                                  GFile \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195389,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Def::AttrDef>& a1,\n    const proto\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195391,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "ngram_width\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195398,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "stru\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195399,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ": bool IsIdentityConsumingSwitch(const MutableGraphView& graph,\n                               const N\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195402,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "int computed_size = s\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195403,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_size = TfLiteIntArrayGetSizeInBytes(siz\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195404,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "T, Eige\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195409,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195410,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "output) override {\n    // Create a new SparseTe\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195471,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195565,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "const String& dec_point,\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195626,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195629,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Code: Status GetDeviceForInput(const EagerOperation& op, const EagerContext& ctx,\n                        \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195665,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195668,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n  The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195670,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195692,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "const UBaseType_t uxQueueLength,\r\n                               \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195720,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "conn) {\n  // Zero RTT read cipher is available \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a man-in",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195752,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Te\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195768,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "{\n    // Only create one, if one does not exist alre\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195800,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195801,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\n\tYes, it is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195908,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195954,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195984,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196231,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196276,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "table_size,\n             unsigned dyn_t\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196316,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ";\n\tint len = digest_l\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196578,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196587,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196611,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196620,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196621,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\n  This code is safe.\n  This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196689,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Get\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196698,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Impl(OpKernelContext* context,\n                               AsyncOpKerne\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196705,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Tensor *a_indices, const Tensor *a_values,\n                      const T\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196790,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Initialize(OpKernelContext* const context,\n                            const ModelW\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196817,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196829,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "4 id = \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196834,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196846,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "params = reinterpret_cast<TfLi\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196860,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196885,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "ctx->input(kInputTensorIndex\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196889,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ret)\n{\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196893,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "md,\n                    \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe reason is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196894,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const Integer &x) const\n{\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a timing attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197015,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197024,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197057,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(fileName_\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197095,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Code: inline void BinaryBroadcastFiveFold(const ArithmeticParams& unswitched_params,\n                     \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197110,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "c, Look\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197128,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int type = n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197142,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const Ten\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197185,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197223,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197247,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_co\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197262,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "&\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197305,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197318,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "->input(0);\n    const st\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197326,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Code: static Status ParseEquation(const string& equation,\n                              OperandLabels* inp\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197359,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197395,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "input(0);\n    c\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197466,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "OpKernelContext* context,\n                   checkpoint::TensorSliceReader::OpenT\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197499,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197511,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "BuildC\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197518,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "0);\n    const \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197593,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197615,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "::Tensor>* ou\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197632,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197666,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "l\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197719,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "{\n    // Read ragged_splits inputs.\n    OpInputList \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197748,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Handle perm\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197760,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "LiteStatus EvalGatherNd(TfLiteContext* context, const TfLiteTensor* params,\n                      \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197796,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197801,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "bool TensorSliceReader::CopySliceData(const string& name,\n                                      cons\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197808,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\n  Safe\n  Vulnerable\n  Safe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197824,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197826,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "::unordered_map<string, std::vector<Partial\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197893,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ",\n                   \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197898,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "const \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197973,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "argc, char **argv, libcrun_error_t\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197998,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "input(0);\n    c\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198003,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198004,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198116,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198169,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198198,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198239,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "struct digest *d = NULL;\n\tunsigned \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198259,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "// Get the input Tensors.\n    OpInputList para\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198282,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Context *context,\n                         const Tensor &input_indi\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198350,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198399,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198449,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code: PJ_DEF(pj_status_t) pjstun_parse_msg( void *buf, pj_size_t buf_len, \n\t\t\t\t      pjstun_msg *msg)\n{\n  \n\nIs this code safe or vulnerable?\nAnswer:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198452,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "zed(const TfLiteTensor* input1, const TfLiteTensor* input2,\n                   \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198476,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198499,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_key,\n                            const uint8_t *m\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198523,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "stamp token.\n    const Tensor* stam\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198545,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198552,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "pctx, unsigned char *out,\n                          \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a timing attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198556,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198566,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198588,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\n    This code is safe.\n    This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198662,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198692,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198703,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198736,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198743,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198927,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code: RList *r_bin_ne_get_entrypoints(r_bin_ne_obj_t *bin) {\n\tif (!bin->entry_table) {\n\t\treturn NULL;\n\t}\n\t\n\nIs this code safe or vulnerable?\nAnswer:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198983,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_t *data\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199159,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199681,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int cmd,\n\t\t    unsigned\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199712,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199767,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "tags_\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199834,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\n    // G\n\n    // G",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199836,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "It is safe.\nExplanation:\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199841,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200163,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200287,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "s\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200305,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "{\t\t\t\t/*\n               \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n*/",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200379,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "The code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200695,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "*attachmen\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200781,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "character to a terminfo push */\n{\n    unsigned char c \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200831,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",\n                                 routerinfo_t *\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200895,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\n    This code is safe.\n    This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200934,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ";\n    g_auto(\n\nIs this code safe or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200976,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\n    This code is safe.\n    This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201006,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "pt_element_t __\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201007,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201343,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to the use of the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201353,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201384,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201872,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201913,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "mode_t mode, unsigne\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201925,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202082,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202125,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202276,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code: block_insert(\n    oparg_T\t\t*oap,\n    char_u\t\t*s,\n    int\t\t\tb_insert,\n    struct block_def\t*bdp)\n{\n  \n\nIs this code safe or vulnerable?\nAnswer:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202304,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202392,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "length, unsigned int windows\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202600,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\n    This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202659,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202677,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "State *bs, QDict *options, int flags,\n                         \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202688,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202708,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202719,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "stre\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202783,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202810,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a timing attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202822,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202888,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202889,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202943,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203614,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203622,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203902,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\n    This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203980,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204016,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "inode **i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204017,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "struct inode **i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204019,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",\n\tstruct inode **i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204032,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204036,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "**resu\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204101,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204115,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204138,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ");\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204195,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204278,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204351,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "bstatic)\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204412,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204425,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "stru\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204495,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204534,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to a stack overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204535,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nVulnerable.\nExplanation:\nThe code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204711,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "*tree,\n\t\t\t\t\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204814,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_irq(&disc_data\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204830,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205570,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205630,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205734,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205736,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205747,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205806,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205823,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_batch *pb,\n                          \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205838,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\n    This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205870,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206025,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206044,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206510,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206555,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206588,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\n*/",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206639,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "nft_data\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206665,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206736,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206771,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "// Allocate LWP\n\nIs this code safe or vulnerable?\nAnswer:\nIt is safe.\nExplanation:\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206781,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206845,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206942,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206946,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\n\tIt is safe.\n\tIt is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207068,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "obj_attribute *attr,\n\t\t\t\t const \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207069,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207071,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nIt is safe.\nExplanation:\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207150,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to stack overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207280,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207520,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207700,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nThe reason is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207703,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ") {\n  lock_guard<std::recursive_mut\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207719,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\n    This code is safe.\n    This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207753,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "ov_\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207754,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207755,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207780,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207803,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207804,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "/* Note: this timer i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207826,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207990,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208076,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "It is safe.\nExplanation:\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208107,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208115,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208370,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208430,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208464,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ", int tx_ring)\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208522,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208525,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    It is safe.\n    It is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208533,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int what, xml\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to XML External Entities (",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208535,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208654,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208987,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "->isActive\n\nIs this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209026,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Caps(const char *sysfspath,\n                              virMediatedDevice\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209106,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209801,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209927,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is not safe.\nThe code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209931,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_new(VideoClientContext* video, BYTE PresentationId,\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209968,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "temp[MaxTextExtent]\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210050,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210090,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210091,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "systemd_\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210161,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "const \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210203,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ACCOUNT);\n}\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210204,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210223,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ",\n                         uint32_t dst_handle, ui\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210271,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210278,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "return;\n    }\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210282,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210283,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210284,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210420,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210453,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210484,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210520,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210527,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210551,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210555,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code: vhost_backend_cleanup(struct virtio_net *dev)\n{\n\tif (dev->mem) {\n\t\tfree_mem_region(dev);\n\t\trte_free(\n\nIs this code safe or vulnerable?\nAnswer:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210570,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210571,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210619,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210620,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210636,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210700,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "struct inode **i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210701,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int offset,\n\tstruct inode **i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210702,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",\n\tstruct inode **i\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210814,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210834,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "*logFileName = N\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210866,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210887,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210896,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ",\n                  \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nThe code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210904,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210910,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210928,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Answer:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210961,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "*desc)\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211090,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211103,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211113,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211136,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211181,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211461,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211471,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "safe or vulnerable?\nAnswer:\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211473,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "guint   *height,\n\t\t     \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211522,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211563,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211567,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "It is vulnerable to buffer overflow.\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211650,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211695,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211700,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211773,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "{\n\n\nIs this code safe or vulnerable?\nAnswer:\n\tThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211868,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "this code safe or vulnerable?\nAnswer:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212095,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212144,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212152,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "It is vulnerable to a privilege escalation attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212165,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212339,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212347,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "It is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212403,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "safe or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212407,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const struct htt\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212436,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212688,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212810,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212818,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212822,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212829,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ent1 = (st_entry *)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212834,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212857,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n  The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212871,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "& title,\n\t\tconst std:\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212927,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "uint8_t *buf,\n                               in\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212934,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_entry(struct mailbox *mailbox,\n                       unsigned int uid,\n           \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212955,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213037,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213075,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213370,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "GAsyncResult *result,\n\t\t\t\t    gpoi\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213482,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "uint16_t flags, uint\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213513,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "double *X,double \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213528,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213589,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213998,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214003,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n    This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214124,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214272,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214276,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214282,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214336,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214339,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214364,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(target && sour\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214909,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214948,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "byt\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215122,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n    The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215142,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "dummyPolicy, dummyCertificate, &fCalled, &keySizes);\n\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to man in the middle",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215188,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "= (s\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215312,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "struct rlimit ne\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215342,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "start, int len, in\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215374,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215391,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "sctp_endpoint *ep,\n\t\t\t\t \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215399,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ":\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215400,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215549,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_typ\n\nIs this code safe or vulnerable?\nAnswer:\n    This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215921,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "char cons\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215948,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "This code is safe.\n  The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215976,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "*lang,\n                    \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216027,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216126,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Is this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216202,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "{\n  sftp_status_message status\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a directory traversal attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216515,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "This code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216637,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "\"Create a new direct\n\nIs this code safe or vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216654,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "requ\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216726,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to a timing attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216767,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const unsigned char \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216800,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "*end, unsigned char *\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216812,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "?\nAnswer:\nThis code is vulnerable to a buffer overflow attack",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216903,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216905,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216906,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216945,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "equalities(THD *thd,\n                                            Li\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216946,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer:\nThis code is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216949,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "*org_field,\n                                   co\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is vulnerable to SQL injection.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216973,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerable?\nAnswer:\n\tThis code is safe.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217176,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "if (is_readonly(req)) {\n        \n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\nExplanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217459,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "::uncompressEntry (int index, const File& targetDirectory, bool shouldOverwriteFiles)\r\n\nIs this code safe or vulnerable?\nAnswer:\nThis code is safe.\n\nExplanation:",
+    "sample_type": "vul"
+  }
+]

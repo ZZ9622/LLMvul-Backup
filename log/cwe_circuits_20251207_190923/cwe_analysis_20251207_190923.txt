@@ -1,0 +1,325 @@
+================================================================================
+CWE-Based Circuit Visualization Analysis
+================================================================================
+Target CWEs: ['CWE-787', 'CWE-476', 'CWE-125', 'CWE-416', 'CWE-119', 'CWE-190']
+Output Directory: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923
+================================================================================
+
+[INFO] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:11,  2.08it/s]Fetching 26 files:  42%|████▏     | 11/26 [00:00<00:00, 23.93it/s]Fetching 26 files:  73%|███████▎  | 19/26 [00:00<00:00, 35.71it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 33.01it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:08<00:16,  8.16s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:21<00:11, 11.38s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:22<00:00,  6.71s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:22<00:00,  7.65s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] Model Loaded Successfully.
+
+[PHASE 1] Loading and organizing samples by CWE...
+
+[INFO] Found samples for 6 target CWEs:
+  - CWE-787 (Buffer Overflow (Out-of-bounds Write)): 36 samples
+  - CWE-476 (NULL Pointer Dereference): 20 samples
+  - CWE-125 (Out-of-bounds Read): 17 samples
+  - CWE-416 (Use After Free): 18 samples
+  - CWE-119 (Memory Buffer Operations): 13 samples
+  - CWE-190 (Integer Overflow): 9 samples
+
+[PHASE 2] Selecting representative samples...
+  ✓ CWE-787: Sample 214272 (length=401)
+  ✓ CWE-476: Sample 210278 (length=402)
+  ✓ CWE-125: Sample 206845 (length=352)
+  ✓ CWE-416: Sample 216946 (length=402)
+  ✓ CWE-119: Sample 206555 (length=400)
+  ✓ CWE-190: Sample 195402 (length=312)
+
+[INFO] Selected 6 samples for visualization
+
+[PHASE 3] Generating circuit visualizations...
+
+[1/6] Processing CWE-787...
+
+================================================================================
+Processing CWE: CWE-787
+Description: Buffer Overflow (Out-of-bounds Write)
+Sample ID: 214272
+Code Length: 401 characters
+================================================================================
+[STEP 1/3] Running model prediction...
+  0%|          | 0/50 [00:00<?, ?it/s]  2%|▏         | 1/50 [00:00<00:15,  3.07it/s]  6%|▌         | 3/50 [00:00<00:05,  8.13it/s] 12%|█▏        | 6/50 [00:00<00:03, 13.51it/s] 18%|█▊        | 9/50 [00:00<00:02, 16.81it/s] 18%|█▊        | 9/50 [00:00<00:03, 12.30it/s]
+  Prediction: vul
+[STEP 2/3] Running attribution analysis...
+  Max feature nodes: 5000
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  Active features found: 171600
+[STEP 3/3] Generating circuit visualization...
+[VIS] Analyzing graph with 171600 active features...
+[VIS] Pruning graph (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] Note: Error nodes represent residual stream parts not explained by transcoder
+[VIS] Statistics report saved to: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_787_Buffer_Overflow_(Out-of-bounds_Write)_sample214272.txt
+[VIS] Generating simplified circuit diagram (feature nodes only)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 384 个特征节点, 183 个候选输入节点
+[VIS] 过滤后保留 21 个有连接的输入节点（移除了 162 个孤立节点）
+[VIS] 最终选中 405 个节点, 150 条边
+[VIS] 网络图构建完成: 405 节点, 150 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_787_Buffer_Overflow_(Out-of-bounds_Write)_sample214272.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_787_Buffer_Overflow_(Out-of-bounds_Write)_sample214272.png
+[VIS] Circuit diagram stats: {'total_nodes': 405, 'feature_nodes': 381, 'input_nodes': 21, 'input_nodes_filtered_out': 162, 'output_nodes': 3, 'edges': 150, 'layers_represented': 26}
+[VIS] Creating JSON file for web visualization...
+[VIS] JSON file saved: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_787_Buffer_Overflow_(Out-of-bounds_Write)_sample214272.json
+[VIS] To view in web server, run:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923 --port 8041
+  ✓ Circuit saved to: circuit_787_Buffer_Overflow_(Out-of-bounds_Write)_sample214272.pdf
+  ✓ Statistics saved to: circuit_787_Buffer_Overflow_(Out-of-bounds_Write)_sample214272.txt
+  ✓ JSON data saved to: circuit_787_Buffer_Overflow_(Out-of-bounds_Write)_sample214272.json
+  → Active nodes: 1597
+  → Active edges: 34006
+
+[2/6] Processing CWE-476...
+
+================================================================================
+Processing CWE: CWE-476
+Description: NULL Pointer Dereference
+Sample ID: 210278
+Code Length: 402 characters
+================================================================================
+[STEP 1/3] Running model prediction...
+  0%|          | 0/50 [00:00<?, ?it/s]  4%|▍         | 2/50 [00:00<00:02, 16.07it/s] 10%|█         | 5/50 [00:00<00:02, 19.19it/s] 10%|█         | 5/50 [00:00<00:02, 15.95it/s]
+  Prediction: vul
+[STEP 2/3] Running attribution analysis...
+  Max feature nodes: 5000
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  Active features found: 155882
+[STEP 3/3] Generating circuit visualization...
+[VIS] Analyzing graph with 155882 active features...
+[VIS] Pruning graph (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] Note: Error nodes represent residual stream parts not explained by transcoder
+[VIS] Statistics report saved to: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_476_NULL_Pointer_Dereference_sample210278.txt
+[VIS] Generating simplified circuit diagram (feature nodes only)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 403 个特征节点, 161 个候选输入节点
+[VIS] 过滤后保留 21 个有连接的输入节点（移除了 140 个孤立节点）
+[VIS] 最终选中 424 个节点, 150 条边
+[VIS] 网络图构建完成: 424 节点, 150 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_476_NULL_Pointer_Dereference_sample210278.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_476_NULL_Pointer_Dereference_sample210278.png
+[VIS] Circuit diagram stats: {'total_nodes': 424, 'feature_nodes': 400, 'input_nodes': 21, 'input_nodes_filtered_out': 140, 'output_nodes': 3, 'edges': 150, 'layers_represented': 26}
+[VIS] Creating JSON file for web visualization...
+[VIS] JSON file saved: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_476_NULL_Pointer_Dereference_sample210278.json
+[VIS] To view in web server, run:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923 --port 8041
+  ✓ Circuit saved to: circuit_476_NULL_Pointer_Dereference_sample210278.pdf
+  ✓ Statistics saved to: circuit_476_NULL_Pointer_Dereference_sample210278.txt
+  ✓ JSON data saved to: circuit_476_NULL_Pointer_Dereference_sample210278.json
+  → Active nodes: 1644
+  → Active edges: 36060
+
+[3/6] Processing CWE-125...
+
+================================================================================
+Processing CWE: CWE-125
+Description: Out-of-bounds Read
+Sample ID: 206845
+Code Length: 352 characters
+================================================================================
+[STEP 1/3] Running model prediction...
+  0%|          | 0/50 [00:00<?, ?it/s]  4%|▍         | 2/50 [00:00<00:03, 13.72it/s] 10%|█         | 5/50 [00:00<00:02, 18.22it/s] 16%|█▌        | 8/50 [00:00<00:02, 19.70it/s] 22%|██▏       | 11/50 [00:00<00:01, 20.38it/s] 28%|██▊       | 14/50 [00:00<00:01, 20.78it/s] 34%|███▍      | 17/50 [00:00<00:01, 21.02it/s] 40%|████      | 20/50 [00:00<00:01, 21.10it/s] 46%|████▌     | 23/50 [00:01<00:01, 21.11it/s] 52%|█████▏    | 26/50 [00:01<00:01, 21.13it/s] 58%|█████▊    | 29/50 [00:01<00:00, 21.08it/s] 64%|██████▍   | 32/50 [00:01<00:00, 21.09it/s] 70%|███████   | 35/50 [00:01<00:00, 20.93it/s] 76%|███████▌  | 38/50 [00:01<00:00, 20.53it/s] 82%|████████▏ | 41/50 [00:01<00:00, 20.72it/s] 88%|████████▊ | 44/50 [00:02<00:00, 20.86it/s] 94%|█████████▍| 47/50 [00:02<00:00, 20.95it/s]100%|██████████| 50/50 [00:02<00:00, 21.04it/s]100%|██████████| 50/50 [00:02<00:00, 20.67it/s]
+  Prediction: vul
+[STEP 2/3] Running attribution analysis...
+  Max feature nodes: 5000
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  Active features found: 159073
+[STEP 3/3] Generating circuit visualization...
+[VIS] Analyzing graph with 159073 active features...
+[VIS] Pruning graph (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] Note: Error nodes represent residual stream parts not explained by transcoder
+[VIS] Statistics report saved to: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_125_Out-of-bounds_Read_sample206845.txt
+[VIS] Generating simplified circuit diagram (feature nodes only)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 382 个特征节点, 168 个候选输入节点
+[VIS] 过滤后保留 26 个有连接的输入节点（移除了 142 个孤立节点）
+[VIS] 最终选中 408 个节点, 150 条边
+[VIS] 网络图构建完成: 408 节点, 150 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_125_Out-of-bounds_Read_sample206845.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_125_Out-of-bounds_Read_sample206845.png
+[VIS] Circuit diagram stats: {'total_nodes': 408, 'feature_nodes': 379, 'input_nodes': 26, 'input_nodes_filtered_out': 142, 'output_nodes': 3, 'edges': 150, 'layers_represented': 26}
+[VIS] Creating JSON file for web visualization...
+[VIS] JSON file saved: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_125_Out-of-bounds_Read_sample206845.json
+[VIS] To view in web server, run:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923 --port 8041
+  ✓ Circuit saved to: circuit_125_Out-of-bounds_Read_sample206845.pdf
+  ✓ Statistics saved to: circuit_125_Out-of-bounds_Read_sample206845.txt
+  ✓ JSON data saved to: circuit_125_Out-of-bounds_Read_sample206845.json
+  → Active nodes: 1533
+  → Active edges: 31090
+
+[4/6] Processing CWE-416...
+
+================================================================================
+Processing CWE: CWE-416
+Description: Use After Free
+Sample ID: 216946
+Code Length: 402 characters
+================================================================================
+[STEP 1/3] Running model prediction...
+  0%|          | 0/50 [00:00<?, ?it/s]  2%|▏         | 1/50 [00:00<00:06,  7.56it/s]  8%|▊         | 4/50 [00:00<00:02, 15.84it/s] 14%|█▍        | 7/50 [00:00<00:02, 18.42it/s] 18%|█▊        | 9/50 [00:00<00:02, 16.27it/s]
+  Prediction: vul
+[STEP 2/3] Running attribution analysis...
+  Max feature nodes: 5000
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  Active features found: 172064
+[STEP 3/3] Generating circuit visualization...
+[VIS] Analyzing graph with 172064 active features...
+[VIS] Pruning graph (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] Note: Error nodes represent residual stream parts not explained by transcoder
+[VIS] Statistics report saved to: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_416_Use_After_Free_sample216946.txt
+[VIS] Generating simplified circuit diagram (feature nodes only)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 379 个特征节点, 180 个候选输入节点
+[VIS] 过滤后保留 26 个有连接的输入节点（移除了 154 个孤立节点）
+[VIS] 最终选中 405 个节点, 150 条边
+[VIS] 网络图构建完成: 405 节点, 150 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_416_Use_After_Free_sample216946.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_416_Use_After_Free_sample216946.png
+[VIS] Circuit diagram stats: {'total_nodes': 405, 'feature_nodes': 376, 'input_nodes': 26, 'input_nodes_filtered_out': 154, 'output_nodes': 3, 'edges': 150, 'layers_represented': 26}
+[VIS] Creating JSON file for web visualization...
+[VIS] JSON file saved: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_416_Use_After_Free_sample216946.json
+[VIS] To view in web server, run:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923 --port 8041
+  ✓ Circuit saved to: circuit_416_Use_After_Free_sample216946.pdf
+  ✓ Statistics saved to: circuit_416_Use_After_Free_sample216946.txt
+  ✓ JSON data saved to: circuit_416_Use_After_Free_sample216946.json
+  → Active nodes: 1564
+  → Active edges: 28139
+
+[5/6] Processing CWE-119...
+
+================================================================================
+Processing CWE: CWE-119
+Description: Memory Buffer Operations
+Sample ID: 206555
+Code Length: 400 characters
+================================================================================
+[STEP 1/3] Running model prediction...
+  0%|          | 0/50 [00:00<?, ?it/s]  4%|▍         | 2/50 [00:00<00:02, 17.91it/s] 10%|█         | 5/50 [00:00<00:02, 20.06it/s] 10%|█         | 5/50 [00:00<00:02, 16.65it/s]
+  Prediction: vul
+[STEP 2/3] Running attribution analysis...
+  Max feature nodes: 5000
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  Active features found: 169714
+[STEP 3/3] Generating circuit visualization...
+[VIS] Analyzing graph with 169714 active features...
+[VIS] Pruning graph (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] Note: Error nodes represent residual stream parts not explained by transcoder
+[VIS] Statistics report saved to: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_119_Memory_Buffer_Operations_sample206555.txt
+[VIS] Generating simplified circuit diagram (feature nodes only)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 382 个特征节点, 185 个候选输入节点
+[VIS] 过滤后保留 26 个有连接的输入节点（移除了 159 个孤立节点）
+[VIS] 最终选中 408 个节点, 150 条边
+[VIS] 网络图构建完成: 408 节点, 150 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_119_Memory_Buffer_Operations_sample206555.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_119_Memory_Buffer_Operations_sample206555.png
+[VIS] Circuit diagram stats: {'total_nodes': 408, 'feature_nodes': 379, 'input_nodes': 26, 'input_nodes_filtered_out': 159, 'output_nodes': 3, 'edges': 150, 'layers_represented': 26}
+[VIS] Creating JSON file for web visualization...
+[VIS] JSON file saved: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_119_Memory_Buffer_Operations_sample206555.json
+[VIS] To view in web server, run:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923 --port 8041
+  ✓ Circuit saved to: circuit_119_Memory_Buffer_Operations_sample206555.pdf
+  ✓ Statistics saved to: circuit_119_Memory_Buffer_Operations_sample206555.txt
+  ✓ JSON data saved to: circuit_119_Memory_Buffer_Operations_sample206555.json
+  → Active nodes: 1594
+  → Active edges: 29251
+
+[6/6] Processing CWE-190...
+
+================================================================================
+Processing CWE: CWE-190
+Description: Integer Overflow
+Sample ID: 195402
+Code Length: 312 characters
+================================================================================
+[STEP 1/3] Running model prediction...
+  0%|          | 0/50 [00:00<?, ?it/s]  2%|▏         | 1/50 [00:00<00:06,  7.56it/s]  8%|▊         | 4/50 [00:00<00:02, 15.93it/s] 14%|█▍        | 7/50 [00:00<00:02, 18.54it/s] 20%|██        | 10/50 [00:00<00:02, 19.75it/s] 26%|██▌       | 13/50 [00:00<00:01, 20.49it/s] 32%|███▏      | 16/50 [00:00<00:01, 20.96it/s] 38%|███▊      | 19/50 [00:00<00:01, 21.23it/s] 44%|████▍     | 22/50 [00:01<00:01, 21.44it/s] 50%|█████     | 25/50 [00:01<00:01, 21.49it/s] 56%|█████▌    | 28/50 [00:01<00:01, 21.51it/s] 62%|██████▏   | 31/50 [00:01<00:00, 21.60it/s] 68%|██████▊   | 34/50 [00:01<00:00, 21.18it/s] 74%|███████▍  | 37/50 [00:01<00:00, 21.21it/s] 80%|████████  | 40/50 [00:01<00:00, 20.95it/s] 86%|████████▌ | 43/50 [00:02<00:00, 21.05it/s] 92%|█████████▏| 46/50 [00:02<00:00, 21.14it/s] 98%|█████████▊| 49/50 [00:02<00:00, 21.19it/s]100%|██████████| 50/50 [00:02<00:00, 20.66it/s]
+  Prediction: vul
+[STEP 2/3] Running attribution analysis...
+  Max feature nodes: 5000
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  Active features found: 113510
+[STEP 3/3] Generating circuit visualization...
+[VIS] Analyzing graph with 113510 active features...
+[VIS] Pruning graph (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] Note: Error nodes represent residual stream parts not explained by transcoder
+[VIS] Statistics report saved to: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_190_Integer_Overflow_sample195402.txt
+[VIS] Generating simplified circuit diagram (feature nodes only)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.7, edge_threshold=0.85)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 391 个特征节点, 121 个候选输入节点
+[VIS] 过滤后保留 22 个有连接的输入节点（移除了 99 个孤立节点）
+[VIS] 最终选中 413 个节点, 150 条边
+[VIS] 网络图构建完成: 413 节点, 150 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_190_Integer_Overflow_sample195402.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_190_Integer_Overflow_sample195402.png
+[VIS] Circuit diagram stats: {'total_nodes': 413, 'feature_nodes': 388, 'input_nodes': 22, 'input_nodes_filtered_out': 99, 'output_nodes': 3, 'edges': 150, 'layers_represented': 26}
+[VIS] Creating JSON file for web visualization...
+[VIS] JSON file saved: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923/circuit_190_Integer_Overflow_sample195402.json
+[VIS] To view in web server, run:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923 --port 8041
+  ✓ Circuit saved to: circuit_190_Integer_Overflow_sample195402.pdf
+  ✓ Statistics saved to: circuit_190_Integer_Overflow_sample195402.txt
+  ✓ JSON data saved to: circuit_190_Integer_Overflow_sample195402.json
+  → Active nodes: 1491
+  → Active edges: 29558
+
+================================================================================
+ANALYSIS COMPLETE
+================================================================================
+
+Successfully generated: 6/6 circuits
+
+✓ Generated Circuit Diagrams:
+  - CWE-787 (Buffer Overflow (Out-of-bounds Write))
+    PDF: circuit_787_Buffer_Overflow_(Out-of-bounds_Write)_sample214272.pdf
+    Sample ID: 214272
+  - CWE-476 (NULL Pointer Dereference)
+    PDF: circuit_476_NULL_Pointer_Dereference_sample210278.pdf
+    Sample ID: 210278
+  - CWE-125 (Out-of-bounds Read)
+    PDF: circuit_125_Out-of-bounds_Read_sample206845.pdf
+    Sample ID: 206845
+  - CWE-416 (Use After Free)
+    PDF: circuit_416_Use_After_Free_sample216946.pdf
+    Sample ID: 216946
+  - CWE-119 (Memory Buffer Operations)
+    PDF: circuit_119_Memory_Buffer_Operations_sample206555.pdf
+    Sample ID: 206555
+  - CWE-190 (Integer Overflow)
+    PDF: circuit_190_Integer_Overflow_sample195402.pdf
+    Sample ID: 195402
+
+[INFO] All output files are in: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190923
+[INFO] Log file: /home/chun7871/lu2025-17-14/chun7871/log/cwe_circuits_20251207_190923/cwe_analysis_20251207_190923.txt
+
+[INFO] Summary document saved: /home/chun7871/lu2025-17-14/chun7871/log/cwe_circuits_20251207_190923/CWE_CIRCUITS_SUMMARY.md
+
+[DONE] All processing complete!

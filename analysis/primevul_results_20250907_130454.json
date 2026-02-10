@@ -1,0 +1,5368 @@
+{
+  "timestamp": "20250907_130454",
+  "threshold": 862.6484806347388,
+  "auc": 0.47053548230285047,
+  "confusion": {
+    "TP": 485,
+    "FP": 466,
+    "TN": 20,
+    "FN": 6
+  },
+  "results": [
+    {
+      "idx": 0,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (10155) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 1,
+      "label": 1,
+      "score": 941.0741410488246
+    },
+    {
+      "idx": 2,
+      "label": 1,
+      "score": 1034.2524271844661
+    },
+    {
+      "idx": 3,
+      "label": 1,
+      "score": 1000.5714285714286
+    },
+    {
+      "idx": 4,
+      "label": 1,
+      "score": 979.2767295597484
+    },
+    {
+      "idx": 5,
+      "label": 1,
+      "score": 1010.5628415300547
+    },
+    {
+      "idx": 6,
+      "label": 1,
+      "score": 952.7718631178707
+    },
+    {
+      "idx": 7,
+      "label": 1,
+      "score": 923.7703081232493
+    },
+    {
+      "idx": 8,
+      "label": 1,
+      "score": 1072.5748987854251
+    },
+    {
+      "idx": 9,
+      "label": 1,
+      "score": 999.8639053254437
+    },
+    {
+      "idx": 10,
+      "label": 1,
+      "score": 1004.572347266881
+    },
+    {
+      "idx": 11,
+      "label": 1,
+      "score": 942.0015503875969
+    },
+    {
+      "idx": 12,
+      "label": 1,
+      "score": 1075.5403225806451
+    },
+    {
+      "idx": 13,
+      "label": 1,
+      "score": 911.4899497487437
+    },
+    {
+      "idx": 14,
+      "label": 1,
+      "score": 1098.5022065313328
+    },
+    {
+      "idx": 15,
+      "label": 1,
+      "score": 1019.5783475783476
+    },
+    {
+      "idx": 16,
+      "label": 1,
+      "score": 993.0994923857868
+    },
+    {
+      "idx": 17,
+      "label": 1,
+      "score": 966.1772805507745
+    },
+    {
+      "idx": 18,
+      "label": 1,
+      "score": 906.5302197802198
+    },
+    {
+      "idx": 19,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.34 GiB. GPU 0 has a total capacity of 79.25 GiB of which 676.75 MiB is free. Including non-PyTorch memory, this process has 78.58 GiB memory in use. Of the allocated memory 77.51 GiB is allocated by PyTorch, and 585.79 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 20,
+      "label": 1,
+      "score": 953.7485380116959
+    },
+    {
+      "idx": 21,
+      "label": 1,
+      "score": 1016.962453066333
+    },
+    {
+      "idx": 22,
+      "label": 1,
+      "score": 1004.6835043409629
+    },
+    {
+      "idx": 23,
+      "label": 1,
+      "score": 991.070058381985
+    },
+    {
+      "idx": 24,
+      "label": 1,
+      "score": 1035.7231503579953
+    },
+    {
+      "idx": 25,
+      "label": 1,
+      "score": 969.067385444744
+    },
+    {
+      "idx": 26,
+      "label": 1,
+      "score": 1053.3111111111111
+    },
+    {
+      "idx": 27,
+      "label": 1,
+      "score": 1020.5106382978723
+    },
+    {
+      "idx": 28,
+      "label": 1,
+      "score": 1044.5752895752896
+    },
+    {
+      "idx": 29,
+      "label": 1,
+      "score": 939.0339116719243
+    },
+    {
+      "idx": 30,
+      "label": 1,
+      "score": 978.7055837563452
+    },
+    {
+      "idx": 31,
+      "label": 1,
+      "score": 918.7486910994764
+    },
+    {
+      "idx": 32,
+      "label": 1,
+      "score": 963.9970717423133
+    },
+    {
+      "idx": 33,
+      "label": 1,
+      "score": 1065.01376146789
+    },
+    {
+      "idx": 34,
+      "label": 1,
+      "score": 1052.9957264957266
+    },
+    {
+      "idx": 35,
+      "label": 1,
+      "score": 903.530612244898
+    },
+    {
+      "idx": 36,
+      "label": 1,
+      "score": 971.3262295081968
+    },
+    {
+      "idx": 37,
+      "label": 1,
+      "score": 951.0920634920635
+    },
+    {
+      "idx": 38,
+      "label": 1,
+      "score": 1053.3111111111111
+    },
+    {
+      "idx": 39,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.24 GiB. GPU 0 has a total capacity of 79.25 GiB of which 912.75 MiB is free. Including non-PyTorch memory, this process has 78.35 GiB memory in use. Of the allocated memory 77.34 GiB is allocated by PyTorch, and 520.40 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 40,
+      "label": 1,
+      "score": 1013.8704883227176
+    },
+    {
+      "idx": 41,
+      "label": 1,
+      "score": 977.6565420560747
+    },
+    {
+      "idx": 42,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (9305) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 43,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.25 GiB. GPU 0 has a total capacity of 79.25 GiB of which 946.75 MiB is free. Including non-PyTorch memory, this process has 78.32 GiB memory in use. Of the allocated memory 77.29 GiB is allocated by PyTorch, and 533.26 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 44,
+      "label": 1,
+      "score": 1006.3163371488033
+    },
+    {
+      "idx": 45,
+      "label": 1,
+      "score": 986.0021030494216
+    },
+    {
+      "idx": 46,
+      "label": 1,
+      "score": 880.0543259557344
+    },
+    {
+      "idx": 47,
+      "label": 1,
+      "score": 1022.2857142857143
+    },
+    {
+      "idx": 48,
+      "label": 1,
+      "score": 918.7486910994764
+    },
+    {
+      "idx": 49,
+      "label": 1,
+      "score": 964.6156716417911
+    },
+    {
+      "idx": 50,
+      "label": 1,
+      "score": 1023.1056977704377
+    },
+    {
+      "idx": 51,
+      "label": 1,
+      "score": 1053.3111111111111
+    },
+    {
+      "idx": 52,
+      "label": 1,
+      "score": 938.4155844155844
+    },
+    {
+      "idx": 53,
+      "label": 1,
+      "score": 912.716136631331
+    },
+    {
+      "idx": 54,
+      "label": 1,
+      "score": 1000.886019590383
+    },
+    {
+      "idx": 55,
+      "label": 1,
+      "score": 989.6368876080692
+    },
+    {
+      "idx": 56,
+      "label": 1,
+      "score": 940.5118942731277
+    },
+    {
+      "idx": 57,
+      "label": 1,
+      "score": 1072.0408921933085
+    },
+    {
+      "idx": 58,
+      "label": 1,
+      "score": 975.2895752895753
+    },
+    {
+      "idx": 59,
+      "label": 1,
+      "score": 1105.7078189300412
+    },
+    {
+      "idx": 60,
+      "label": 1,
+      "score": 934.4052132701422
+    },
+    {
+      "idx": 61,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (14091) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 62,
+      "label": 1,
+      "score": 1045.4621513944223
+    },
+    {
+      "idx": 63,
+      "label": 1,
+      "score": 1028.4007220216606
+    },
+    {
+      "idx": 64,
+      "label": 1,
+      "score": 1024.689256198347
+    },
+    {
+      "idx": 65,
+      "label": 1,
+      "score": 941.1185185185185
+    },
+    {
+      "idx": 66,
+      "label": 1,
+      "score": 940.7809523809524
+    },
+    {
+      "idx": 67,
+      "label": 1,
+      "score": 962.1294117647059
+    },
+    {
+      "idx": 68,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.41 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.06 GiB is free. Including non-PyTorch memory, this process has 78.18 GiB memory in use. Of the allocated memory 77.40 GiB is allocated by PyTorch, and 289.48 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 69,
+      "label": 1,
+      "score": 951.2547169811321
+    },
+    {
+      "idx": 70,
+      "label": 1,
+      "score": 910.4916666666667
+    },
+    {
+      "idx": 71,
+      "label": 1,
+      "score": 1039.3844086021506
+    },
+    {
+      "idx": 72,
+      "label": 1,
+      "score": 938.2350780532598
+    },
+    {
+      "idx": 73,
+      "label": 1,
+      "score": 996.5858208955224
+    },
+    {
+      "idx": 74,
+      "label": 1,
+      "score": 903.9656690140845
+    },
+    {
+      "idx": 75,
+      "label": 1,
+      "score": 993.4037267080745
+    },
+    {
+      "idx": 76,
+      "label": 1,
+      "score": 986.2941176470588
+    },
+    {
+      "idx": 77,
+      "label": 1,
+      "score": 884.6082725060827
+    },
+    {
+      "idx": 78,
+      "label": 1,
+      "score": 876.3312757201646
+    },
+    {
+      "idx": 79,
+      "label": 1,
+      "score": 996.6046332046332
+    },
+    {
+      "idx": 80,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (18861) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 81,
+      "label": 1,
+      "score": 1010.8815028901735
+    },
+    {
+      "idx": 82,
+      "label": 1,
+      "score": 1065.3157338965152
+    },
+    {
+      "idx": 83,
+      "label": 1,
+      "score": 901.7917808219178
+    },
+    {
+      "idx": 84,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.38 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.02 GiB is free. Including non-PyTorch memory, this process has 78.22 GiB memory in use. Of the allocated memory 77.46 GiB is allocated by PyTorch, and 259.89 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 85,
+      "label": 1,
+      "score": 1008.9556135770235
+    },
+    {
+      "idx": 86,
+      "label": 1,
+      "score": 1048.1812297734627
+    },
+    {
+      "idx": 87,
+      "label": 1,
+      "score": 983.9827586206897
+    },
+    {
+      "idx": 88,
+      "label": 1,
+      "score": 996.738880918221
+    },
+    {
+      "idx": 89,
+      "label": 1,
+      "score": 985.6073170731707
+    },
+    {
+      "idx": 90,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.84 GiB. GPU 0 has a total capacity of 79.25 GiB of which 368.75 MiB is free. Including non-PyTorch memory, this process has 78.88 GiB memory in use. Of the allocated memory 78.01 GiB is allocated by PyTorch, and 382.51 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 91,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (21551) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 92,
+      "label": 1,
+      "score": 933.8601583113457
+    },
+    {
+      "idx": 93,
+      "label": 1,
+      "score": 1072.086330935252
+    },
+    {
+      "idx": 94,
+      "label": 1,
+      "score": 936.527950310559
+    },
+    {
+      "idx": 95,
+      "label": 1,
+      "score": 999.6985294117648
+    },
+    {
+      "idx": 96,
+      "label": 1,
+      "score": 1052.019693654267
+    },
+    {
+      "idx": 97,
+      "label": 1,
+      "score": 906.6034482758621
+    },
+    {
+      "idx": 98,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.46 GiB. GPU 0 has a total capacity of 79.25 GiB of which 178.75 MiB is free. Including non-PyTorch memory, this process has 79.07 GiB memory in use. Of the allocated memory 78.03 GiB is allocated by PyTorch, and 543.98 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 99,
+      "label": 1,
+      "score": 989.9179331306991
+    },
+    {
+      "idx": 100,
+      "label": 1,
+      "score": 1045.4965753424658
+    },
+    {
+      "idx": 101,
+      "label": 1,
+      "score": 922.6206030150754
+    },
+    {
+      "idx": 102,
+      "label": 1,
+      "score": 1010.105937136205
+    },
+    {
+      "idx": 103,
+      "label": 1,
+      "score": 954.3
+    },
+    {
+      "idx": 104,
+      "label": 1,
+      "score": 1061.320284697509
+    },
+    {
+      "idx": 105,
+      "label": 1,
+      "score": 935.9689119170985
+    },
+    {
+      "idx": 106,
+      "label": 1,
+      "score": 925.984496124031
+    },
+    {
+      "idx": 107,
+      "label": 1,
+      "score": 1053.02296819788
+    },
+    {
+      "idx": 108,
+      "label": 1,
+      "score": 1002.0771349862259
+    },
+    {
+      "idx": 109,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.21 GiB. GPU 0 has a total capacity of 79.25 GiB of which 988.75 MiB is free. Including non-PyTorch memory, this process has 78.28 GiB memory in use. Of the allocated memory 77.41 GiB is allocated by PyTorch, and 374.66 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 110,
+      "label": 1,
+      "score": 1067.1168582375478
+    },
+    {
+      "idx": 111,
+      "label": 1,
+      "score": 963.5547785547785
+    },
+    {
+      "idx": 112,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (18591) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 113,
+      "label": 1,
+      "score": 850.5625
+    },
+    {
+      "idx": 114,
+      "label": 1,
+      "score": 1001.748
+    },
+    {
+      "idx": 115,
+      "label": 1,
+      "score": 956.4545454545455
+    },
+    {
+      "idx": 116,
+      "label": 1,
+      "score": 975.5317919075145
+    },
+    {
+      "idx": 117,
+      "label": 1,
+      "score": 1055.5487465181059
+    },
+    {
+      "idx": 118,
+      "label": 1,
+      "score": 1014.6989737742304
+    },
+    {
+      "idx": 119,
+      "label": 1,
+      "score": 1026.6875612144956
+    },
+    {
+      "idx": 120,
+      "label": 1,
+      "score": 943.1032258064516
+    },
+    {
+      "idx": 121,
+      "label": 1,
+      "score": 1008.8827586206896
+    },
+    {
+      "idx": 122,
+      "label": 1,
+      "score": 974.3111111111111
+    },
+    {
+      "idx": 123,
+      "label": 1,
+      "score": 916.1148825065275
+    },
+    {
+      "idx": 124,
+      "label": 1,
+      "score": 997.2489626556016
+    },
+    {
+      "idx": 125,
+      "label": 1,
+      "score": 1016.3598326359833
+    },
+    {
+      "idx": 126,
+      "label": 1,
+      "score": 933.3552123552123
+    },
+    {
+      "idx": 127,
+      "label": 1,
+      "score": 1076.565400843882
+    },
+    {
+      "idx": 128,
+      "label": 1,
+      "score": 1005.9084967320262
+    },
+    {
+      "idx": 129,
+      "label": 1,
+      "score": 984.5514285714286
+    },
+    {
+      "idx": 130,
+      "label": 1,
+      "score": 918.7486910994764
+    },
+    {
+      "idx": 131,
+      "label": 1,
+      "score": 987.1626794258373
+    },
+    {
+      "idx": 132,
+      "label": 1,
+      "score": 1004.1948924731183
+    },
+    {
+      "idx": 133,
+      "label": 1,
+      "score": 981.2003311258278
+    },
+    {
+      "idx": 134,
+      "label": 1,
+      "score": 871.520737327189
+    },
+    {
+      "idx": 135,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.32 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.22 GiB is free. Including non-PyTorch memory, this process has 78.02 GiB memory in use. Of the allocated memory 77.15 GiB is allocated by PyTorch, and 372.96 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 136,
+      "label": 1,
+      "score": 1091.4935064935064
+    },
+    {
+      "idx": 137,
+      "label": 1,
+      "score": 1042.728650137741
+    },
+    {
+      "idx": 138,
+      "label": 1,
+      "score": 1025.4025157232704
+    },
+    {
+      "idx": 139,
+      "label": 1,
+      "score": 1052.5882352941176
+    },
+    {
+      "idx": 140,
+      "label": 1,
+      "score": 1019.4722222222222
+    },
+    {
+      "idx": 141,
+      "label": 1,
+      "score": 961.5059701492537
+    },
+    {
+      "idx": 142,
+      "label": 1,
+      "score": 984.7054794520548
+    },
+    {
+      "idx": 143,
+      "label": 1,
+      "score": 1053.912037037037
+    },
+    {
+      "idx": 144,
+      "label": 1,
+      "score": 1019.7439916405434
+    },
+    {
+      "idx": 145,
+      "label": 1,
+      "score": 948.8058577405858
+    },
+    {
+      "idx": 146,
+      "label": 1,
+      "score": 1018.940379403794
+    },
+    {
+      "idx": 147,
+      "label": 1,
+      "score": 994.3333333333334
+    },
+    {
+      "idx": 148,
+      "label": 1,
+      "score": 1072.3763440860216
+    },
+    {
+      "idx": 149,
+      "label": 1,
+      "score": 997.4084084084084
+    },
+    {
+      "idx": 150,
+      "label": 1,
+      "score": 889.7019867549669
+    },
+    {
+      "idx": 151,
+      "label": 1,
+      "score": 1002.934065934066
+    },
+    {
+      "idx": 152,
+      "label": 1,
+      "score": 1018.8223684210526
+    },
+    {
+      "idx": 153,
+      "label": 1,
+      "score": 935.7458432304038
+    },
+    {
+      "idx": 154,
+      "label": 1,
+      "score": 870.3987915407855
+    },
+    {
+      "idx": 155,
+      "label": 1,
+      "score": 1075.4820261437908
+    },
+    {
+      "idx": 156,
+      "label": 1,
+      "score": 957.7314439946019
+    },
+    {
+      "idx": 157,
+      "label": 1,
+      "score": 1064.4733333333334
+    },
+    {
+      "idx": 158,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.38 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.16 GiB is free. Including non-PyTorch memory, this process has 78.08 GiB memory in use. Of the allocated memory 77.30 GiB is allocated by PyTorch, and 288.08 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 159,
+      "label": 1,
+      "score": 978.310621242485
+    },
+    {
+      "idx": 160,
+      "label": 1,
+      "score": 906.6627393225332
+    },
+    {
+      "idx": 161,
+      "label": 1,
+      "score": 1022.9513381995134
+    },
+    {
+      "idx": 162,
+      "label": 1,
+      "score": 937.900826446281
+    },
+    {
+      "idx": 163,
+      "label": 1,
+      "score": 1108.3243243243244
+    },
+    {
+      "idx": 164,
+      "label": 1,
+      "score": 1078.2996389891696
+    },
+    {
+      "idx": 165,
+      "label": 1,
+      "score": 954.4758364312268
+    },
+    {
+      "idx": 166,
+      "label": 1,
+      "score": 1011.2053231939163
+    },
+    {
+      "idx": 167,
+      "label": 1,
+      "score": 971.0881612090681
+    },
+    {
+      "idx": 168,
+      "label": 1,
+      "score": 1051.3683010262257
+    },
+    {
+      "idx": 169,
+      "label": 1,
+      "score": 911.5760368663595
+    },
+    {
+      "idx": 170,
+      "label": 1,
+      "score": 1070.2424242424242
+    },
+    {
+      "idx": 171,
+      "label": 1,
+      "score": 1028.1663157894736
+    },
+    {
+      "idx": 172,
+      "label": 1,
+      "score": 1105.7078189300412
+    },
+    {
+      "idx": 173,
+      "label": 1,
+      "score": 1024.6818181818182
+    },
+    {
+      "idx": 174,
+      "label": 1,
+      "score": 946.7414330218069
+    },
+    {
+      "idx": 175,
+      "label": 1,
+      "score": 1036.9666666666667
+    },
+    {
+      "idx": 176,
+      "label": 1,
+      "score": 1098.457627118644
+    },
+    {
+      "idx": 177,
+      "label": 1,
+      "score": 1042.1476355247983
+    },
+    {
+      "idx": 178,
+      "label": 1,
+      "score": 948.0313588850174
+    },
+    {
+      "idx": 179,
+      "label": 1,
+      "score": 1022.5831578947368
+    },
+    {
+      "idx": 180,
+      "label": 1,
+      "score": 1007.8374892519347
+    },
+    {
+      "idx": 181,
+      "label": 1,
+      "score": 961.5997865528282
+    },
+    {
+      "idx": 182,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.60 GiB. GPU 0 has a total capacity of 79.25 GiB of which 810.75 MiB is free. Including non-PyTorch memory, this process has 78.45 GiB memory in use. Of the allocated memory 77.49 GiB is allocated by PyTorch, and 472.28 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 183,
+      "label": 1,
+      "score": 974.0994318181819
+    },
+    {
+      "idx": 184,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (18651) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 185,
+      "label": 1,
+      "score": 1017.364394993046
+    },
+    {
+      "idx": 186,
+      "label": 1,
+      "score": 1022.9861932938855
+    },
+    {
+      "idx": 187,
+      "label": 1,
+      "score": 934.08375
+    },
+    {
+      "idx": 188,
+      "label": 1,
+      "score": 1006.6604823747681
+    },
+    {
+      "idx": 189,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (18647) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 190,
+      "label": 1,
+      "score": 989.7378640776699
+    },
+    {
+      "idx": 191,
+      "label": 1,
+      "score": 963.6989247311828
+    },
+    {
+      "idx": 192,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.72 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.24 GiB is free. Including non-PyTorch memory, this process has 78.00 GiB memory in use. Of the allocated memory 77.15 GiB is allocated by PyTorch, and 358.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 193,
+      "label": 1,
+      "score": 951.4779969650987
+    },
+    {
+      "idx": 194,
+      "label": 1,
+      "score": 903.427927927928
+    },
+    {
+      "idx": 195,
+      "label": 1,
+      "score": 961.2537313432836
+    },
+    {
+      "idx": 196,
+      "label": 1,
+      "score": 985.6155303030303
+    },
+    {
+      "idx": 197,
+      "label": 1,
+      "score": 989.2100313479624
+    },
+    {
+      "idx": 198,
+      "label": 1,
+      "score": 999.9761273209549
+    },
+    {
+      "idx": 199,
+      "label": 1,
+      "score": 906.5610465116279
+    },
+    {
+      "idx": 200,
+      "label": 1,
+      "score": 997.3295019157088
+    },
+    {
+      "idx": 201,
+      "label": 1,
+      "score": 965.832380952381
+    },
+    {
+      "idx": 202,
+      "label": 1,
+      "score": 933.4580645161291
+    },
+    {
+      "idx": 203,
+      "label": 1,
+      "score": 977.5104477611941
+    },
+    {
+      "idx": 204,
+      "label": 1,
+      "score": 993.0072595281307
+    },
+    {
+      "idx": 205,
+      "label": 1,
+      "score": 1038.9907975460123
+    },
+    {
+      "idx": 206,
+      "label": 1,
+      "score": 1166.2295081967213
+    },
+    {
+      "idx": 207,
+      "label": 1,
+      "score": 947.4191919191919
+    },
+    {
+      "idx": 208,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (10198) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 209,
+      "label": 1,
+      "score": 909.5534351145038
+    },
+    {
+      "idx": 210,
+      "label": 1,
+      "score": 965.8247978436658
+    },
+    {
+      "idx": 211,
+      "label": 1,
+      "score": 990.9916666666667
+    },
+    {
+      "idx": 212,
+      "label": 1,
+      "score": 971.9358974358975
+    },
+    {
+      "idx": 213,
+      "label": 1,
+      "score": 952.8836633663366
+    },
+    {
+      "idx": 214,
+      "label": 1,
+      "score": 944.9756097560976
+    },
+    {
+      "idx": 215,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (8282) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 216,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (11338) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 217,
+      "label": 1,
+      "score": 964.755376344086
+    },
+    {
+      "idx": 218,
+      "label": 1,
+      "score": 1008.2130177514792
+    },
+    {
+      "idx": 219,
+      "label": 1,
+      "score": 1021.8285714285714
+    },
+    {
+      "idx": 220,
+      "label": 1,
+      "score": 1059.5754475703325
+    },
+    {
+      "idx": 221,
+      "label": 1,
+      "score": 935.5928143712575
+    },
+    {
+      "idx": 222,
+      "label": 1,
+      "score": 939.412658227848
+    },
+    {
+      "idx": 223,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (15433) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 224,
+      "label": 1,
+      "score": 958.1975308641976
+    },
+    {
+      "idx": 225,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.68 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.16 GiB is free. Including non-PyTorch memory, this process has 78.08 GiB memory in use. Of the allocated memory 77.28 GiB is allocated by PyTorch, and 306.82 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 226,
+      "label": 1,
+      "score": 989.252
+    },
+    {
+      "idx": 227,
+      "label": 1,
+      "score": 898.8531598513011
+    },
+    {
+      "idx": 228,
+      "label": 1,
+      "score": 971.2064372918979
+    },
+    {
+      "idx": 229,
+      "label": 1,
+      "score": 937.9565217391304
+    },
+    {
+      "idx": 230,
+      "label": 1,
+      "score": 938.1020408163265
+    },
+    {
+      "idx": 231,
+      "label": 1,
+      "score": 975.5925
+    },
+    {
+      "idx": 232,
+      "label": 1,
+      "score": 1031.7542016806722
+    },
+    {
+      "idx": 233,
+      "label": 1,
+      "score": 908.8588957055215
+    },
+    {
+      "idx": 234,
+      "label": 1,
+      "score": 1087.3972602739725
+    },
+    {
+      "idx": 235,
+      "label": 1,
+      "score": 1003.3199268738574
+    },
+    {
+      "idx": 236,
+      "label": 1,
+      "score": 950.2853403141361
+    },
+    {
+      "idx": 237,
+      "label": 1,
+      "score": 917.7138888888888
+    },
+    {
+      "idx": 238,
+      "label": 1,
+      "score": 934.8081761006289
+    },
+    {
+      "idx": 239,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.81 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.13 GiB is free. Including non-PyTorch memory, this process has 78.12 GiB memory in use. Of the allocated memory 77.28 GiB is allocated by PyTorch, and 345.02 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 240,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (13561) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 241,
+      "label": 1,
+      "score": 1031.263723150358
+    },
+    {
+      "idx": 242,
+      "label": 1,
+      "score": 945.6935483870968
+    },
+    {
+      "idx": 243,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 206.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 48.75 MiB is free. Including non-PyTorch memory, this process has 79.20 GiB memory in use. Of the allocated memory 78.00 GiB is allocated by PyTorch, and 709.02 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 244,
+      "label": 1,
+      "score": 991.4784688995215
+    },
+    {
+      "idx": 245,
+      "label": 1,
+      "score": 965.2283105022831
+    },
+    {
+      "idx": 246,
+      "label": 1,
+      "score": 1015.5098684210526
+    },
+    {
+      "idx": 247,
+      "label": 1,
+      "score": 953.345139412208
+    },
+    {
+      "idx": 248,
+      "label": 1,
+      "score": 950.9376218323587
+    },
+    {
+      "idx": 249,
+      "label": 1,
+      "score": 909.756446991404
+    },
+    {
+      "idx": 250,
+      "label": 1,
+      "score": 950.1329787234042
+    },
+    {
+      "idx": 251,
+      "label": 1,
+      "score": 1017.990675990676
+    },
+    {
+      "idx": 252,
+      "label": 1,
+      "score": 957.7604395604395
+    },
+    {
+      "idx": 253,
+      "label": 1,
+      "score": 953.938864628821
+    },
+    {
+      "idx": 254,
+      "label": 1,
+      "score": 930.6781115879828
+    },
+    {
+      "idx": 255,
+      "label": 1,
+      "score": 1040.3850806451612
+    },
+    {
+      "idx": 256,
+      "label": 1,
+      "score": 927.8142414860681
+    },
+    {
+      "idx": 257,
+      "label": 1,
+      "score": 972.3170731707318
+    },
+    {
+      "idx": 258,
+      "label": 1,
+      "score": 968.2101967799642
+    },
+    {
+      "idx": 259,
+      "label": 1,
+      "score": 867.0416666666666
+    },
+    {
+      "idx": 260,
+      "label": 1,
+      "score": 1045.4281914893618
+    },
+    {
+      "idx": 261,
+      "label": 1,
+      "score": 1046.1341463414635
+    },
+    {
+      "idx": 262,
+      "label": 1,
+      "score": 883.3194805194805
+    },
+    {
+      "idx": 263,
+      "label": 1,
+      "score": 1000.922619047619
+    },
+    {
+      "idx": 264,
+      "label": 1,
+      "score": 1010.3112244897959
+    },
+    {
+      "idx": 265,
+      "label": 1,
+      "score": 895.7945619335347
+    },
+    {
+      "idx": 266,
+      "label": 1,
+      "score": 949.2008658008658
+    },
+    {
+      "idx": 267,
+      "label": 1,
+      "score": 1038.2261904761904
+    },
+    {
+      "idx": 268,
+      "label": 1,
+      "score": 989.6131447587354
+    },
+    {
+      "idx": 269,
+      "label": 1,
+      "score": 986.8352649006622
+    },
+    {
+      "idx": 270,
+      "label": 1,
+      "score": 996.0851262862489
+    },
+    {
+      "idx": 271,
+      "label": 1,
+      "score": 1004.6774193548387
+    },
+    {
+      "idx": 272,
+      "label": 1,
+      "score": 981.7833698030635
+    },
+    {
+      "idx": 273,
+      "label": 1,
+      "score": 1013.2295918367347
+    },
+    {
+      "idx": 274,
+      "label": 1,
+      "score": 878.5274725274726
+    },
+    {
+      "idx": 275,
+      "label": 1,
+      "score": 1010.8172588832488
+    },
+    {
+      "idx": 276,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.84 GiB. GPU 0 has a total capacity of 79.25 GiB of which 884.75 MiB is free. Including non-PyTorch memory, this process has 78.38 GiB memory in use. Of the allocated memory 77.43 GiB is allocated by PyTorch, and 460.77 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 277,
+      "label": 1,
+      "score": 945.3068783068783
+    },
+    {
+      "idx": 278,
+      "label": 1,
+      "score": 919.993031358885
+    },
+    {
+      "idx": 279,
+      "label": 1,
+      "score": 1040.0958904109589
+    },
+    {
+      "idx": 280,
+      "label": 1,
+      "score": 974.828418230563
+    },
+    {
+      "idx": 281,
+      "label": 1,
+      "score": 931.5398230088496
+    },
+    {
+      "idx": 282,
+      "label": 1,
+      "score": 952.3121495327102
+    },
+    {
+      "idx": 283,
+      "label": 1,
+      "score": 1056.979498861048
+    },
+    {
+      "idx": 284,
+      "label": 1,
+      "score": 1026.7992087042533
+    },
+    {
+      "idx": 285,
+      "label": 1,
+      "score": 1034.6920731707316
+    },
+    {
+      "idx": 286,
+      "label": 1,
+      "score": 1025.111111111111
+    },
+    {
+      "idx": 287,
+      "label": 1,
+      "score": 944.3826589595376
+    },
+    {
+      "idx": 288,
+      "label": 1,
+      "score": 974.7932489451476
+    },
+    {
+      "idx": 289,
+      "label": 1,
+      "score": 1042.0542635658915
+    },
+    {
+      "idx": 290,
+      "label": 1,
+      "score": 966.3623693379791
+    },
+    {
+      "idx": 291,
+      "label": 1,
+      "score": 950.1151832460733
+    },
+    {
+      "idx": 292,
+      "label": 1,
+      "score": 1028.3401360544217
+    },
+    {
+      "idx": 293,
+      "label": 1,
+      "score": 1042.7055214723925
+    },
+    {
+      "idx": 294,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.70 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.34 GiB is free. Including non-PyTorch memory, this process has 77.91 GiB memory in use. Of the allocated memory 76.97 GiB is allocated by PyTorch, and 447.01 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 295,
+      "label": 1,
+      "score": 1050.2286902286903
+    },
+    {
+      "idx": 296,
+      "label": 1,
+      "score": 848.1989528795812
+    },
+    {
+      "idx": 297,
+      "label": 1,
+      "score": 1020.1428571428571
+    },
+    {
+      "idx": 298,
+      "label": 1,
+      "score": 1025.0071428571428
+    },
+    {
+      "idx": 299,
+      "label": 1,
+      "score": 894.6606334841629
+    },
+    {
+      "idx": 300,
+      "label": 1,
+      "score": 1037.5495495495495
+    },
+    {
+      "idx": 301,
+      "label": 1,
+      "score": 948.372654155496
+    },
+    {
+      "idx": 302,
+      "label": 1,
+      "score": 952.6945107398568
+    },
+    {
+      "idx": 303,
+      "label": 1,
+      "score": 1036.5833333333333
+    },
+    {
+      "idx": 304,
+      "label": 1,
+      "score": 947.77950310559
+    },
+    {
+      "idx": 305,
+      "label": 1,
+      "score": 919.3643410852713
+    },
+    {
+      "idx": 306,
+      "label": 1,
+      "score": 951.4563591022444
+    },
+    {
+      "idx": 307,
+      "label": 1,
+      "score": 1027.2288828337876
+    },
+    {
+      "idx": 308,
+      "label": 1,
+      "score": 1026.5380434782608
+    },
+    {
+      "idx": 309,
+      "label": 1,
+      "score": 934.1071428571429
+    },
+    {
+      "idx": 310,
+      "label": 1,
+      "score": 1018.728947368421
+    },
+    {
+      "idx": 311,
+      "label": 1,
+      "score": 999.2748603351955
+    },
+    {
+      "idx": 312,
+      "label": 1,
+      "score": 929.1301775147929
+    },
+    {
+      "idx": 313,
+      "label": 1,
+      "score": 843.3826219512196
+    },
+    {
+      "idx": 314,
+      "label": 1,
+      "score": 972.1594684385382
+    },
+    {
+      "idx": 315,
+      "label": 1,
+      "score": 1006.2805507745267
+    },
+    {
+      "idx": 316,
+      "label": 1,
+      "score": 955.9747474747475
+    },
+    {
+      "idx": 317,
+      "label": 1,
+      "score": 931.5103857566766
+    },
+    {
+      "idx": 318,
+      "label": 1,
+      "score": 976.6811224489796
+    },
+    {
+      "idx": 319,
+      "label": 1,
+      "score": 953.429347826087
+    },
+    {
+      "idx": 320,
+      "label": 1,
+      "score": 925.0893271461717
+    },
+    {
+      "idx": 321,
+      "label": 1,
+      "score": 875.5979643765903
+    },
+    {
+      "idx": 322,
+      "label": 1,
+      "score": 998.9826187717265
+    },
+    {
+      "idx": 323,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.30 GiB. GPU 0 has a total capacity of 79.25 GiB of which 428.75 MiB is free. Including non-PyTorch memory, this process has 78.83 GiB memory in use. Of the allocated memory 77.96 GiB is allocated by PyTorch, and 371.75 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 324,
+      "label": 1,
+      "score": 957.9276315789474
+    },
+    {
+      "idx": 325,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (13528) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 326,
+      "label": 1,
+      "score": 953.4222797927462
+    },
+    {
+      "idx": 327,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 2.09 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.16 GiB is free. Including non-PyTorch memory, this process has 78.08 GiB memory in use. Of the allocated memory 77.19 GiB is allocated by PyTorch, and 398.20 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 328,
+      "label": 1,
+      "score": 989.6918767507003
+    },
+    {
+      "idx": 329,
+      "label": 1,
+      "score": 962.0714285714286
+    },
+    {
+      "idx": 330,
+      "label": 1,
+      "score": 958.878453038674
+    },
+    {
+      "idx": 331,
+      "label": 1,
+      "score": 983.4618096357227
+    },
+    {
+      "idx": 332,
+      "label": 1,
+      "score": 949.7916666666666
+    },
+    {
+      "idx": 333,
+      "label": 1,
+      "score": 958.300283286119
+    },
+    {
+      "idx": 334,
+      "label": 1,
+      "score": 960.3090909090909
+    },
+    {
+      "idx": 335,
+      "label": 1,
+      "score": 979.0
+    },
+    {
+      "idx": 336,
+      "label": 1,
+      "score": 926.7183098591549
+    },
+    {
+      "idx": 337,
+      "label": 1,
+      "score": 1010.1691176470588
+    },
+    {
+      "idx": 338,
+      "label": 1,
+      "score": 981.198275862069
+    },
+    {
+      "idx": 339,
+      "label": 1,
+      "score": 902.848635235732
+    },
+    {
+      "idx": 340,
+      "label": 1,
+      "score": 916.4931506849315
+    },
+    {
+      "idx": 341,
+      "label": 1,
+      "score": 943.1576470588235
+    },
+    {
+      "idx": 342,
+      "label": 1,
+      "score": 931.5103857566766
+    },
+    {
+      "idx": 343,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.62 GiB. GPU 0 has a total capacity of 79.25 GiB of which 508.75 MiB is free. Including non-PyTorch memory, this process has 78.75 GiB memory in use. Of the allocated memory 77.93 GiB is allocated by PyTorch, and 318.23 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 344,
+      "label": 1,
+      "score": 936.3748148148148
+    },
+    {
+      "idx": 345,
+      "label": 1,
+      "score": 945.8201438848921
+    },
+    {
+      "idx": 346,
+      "label": 1,
+      "score": 1098.9383561643835
+    },
+    {
+      "idx": 347,
+      "label": 1,
+      "score": 957.5431754874652
+    },
+    {
+      "idx": 348,
+      "label": 1,
+      "score": 936.6044973544973
+    },
+    {
+      "idx": 349,
+      "label": 1,
+      "score": 1040.7775229357799
+    },
+    {
+      "idx": 350,
+      "label": 1,
+      "score": 1071.5951882845188
+    },
+    {
+      "idx": 351,
+      "label": 1,
+      "score": 888.0964566929134
+    },
+    {
+      "idx": 352,
+      "label": 1,
+      "score": 920.9886749716874
+    },
+    {
+      "idx": 353,
+      "label": 1,
+      "score": 931.5790960451977
+    },
+    {
+      "idx": 354,
+      "label": 1,
+      "score": 927.1933174224343
+    },
+    {
+      "idx": 355,
+      "label": 1,
+      "score": 960.1273031825796
+    },
+    {
+      "idx": 356,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.75 GiB. GPU 0 has a total capacity of 79.25 GiB of which 752.75 MiB is free. Including non-PyTorch memory, this process has 78.51 GiB memory in use. Of the allocated memory 77.61 GiB is allocated by PyTorch, and 405.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 357,
+      "label": 1,
+      "score": 936.7062146892655
+    },
+    {
+      "idx": 358,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (11464) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 359,
+      "label": 1,
+      "score": 984.827806122449
+    },
+    {
+      "idx": 360,
+      "label": 1,
+      "score": 949.9054054054054
+    },
+    {
+      "idx": 361,
+      "label": 1,
+      "score": 897.5462427745665
+    },
+    {
+      "idx": 362,
+      "label": 1,
+      "score": 1028.1641791044776
+    },
+    {
+      "idx": 363,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.55 GiB. GPU 0 has a total capacity of 79.25 GiB of which 714.75 MiB is free. Including non-PyTorch memory, this process has 78.55 GiB memory in use. Of the allocated memory 77.65 GiB is allocated by PyTorch, and 399.21 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 364,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 164.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 50.75 MiB is free. Including non-PyTorch memory, this process has 79.20 GiB memory in use. Of the allocated memory 78.01 GiB is allocated by PyTorch, and 694.77 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 365,
+      "label": 1,
+      "score": 1019.769820971867
+    },
+    {
+      "idx": 366,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (9429) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 367,
+      "label": 1,
+      "score": 949.4857768052516
+    },
+    {
+      "idx": 368,
+      "label": 1,
+      "score": 906.275
+    },
+    {
+      "idx": 369,
+      "label": 1,
+      "score": 1017.7981220657277
+    },
+    {
+      "idx": 370,
+      "label": 1,
+      "score": 1006.6363636363636
+    },
+    {
+      "idx": 371,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 170.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 30.75 MiB is free. Including non-PyTorch memory, this process has 79.21 GiB memory in use. Of the allocated memory 77.94 GiB is allocated by PyTorch, and 791.12 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 372,
+      "label": 1,
+      "score": 978.1181923522596
+    },
+    {
+      "idx": 373,
+      "label": 1,
+      "score": 889.3846153846154
+    },
+    {
+      "idx": 374,
+      "label": 1,
+      "score": 993.3235294117648
+    },
+    {
+      "idx": 375,
+      "label": 1,
+      "score": 975.2202111613876
+    },
+    {
+      "idx": 376,
+      "label": 1,
+      "score": 988.8468309859155
+    },
+    {
+      "idx": 377,
+      "label": 1,
+      "score": 1085.3
+    },
+    {
+      "idx": 378,
+      "label": 1,
+      "score": 919.1971830985915
+    },
+    {
+      "idx": 379,
+      "label": 1,
+      "score": 975.1294117647059
+    },
+    {
+      "idx": 380,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.79 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.03 GiB is free. Including non-PyTorch memory, this process has 78.22 GiB memory in use. Of the allocated memory 77.39 GiB is allocated by PyTorch, and 329.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 381,
+      "label": 1,
+      "score": 957.5769230769231
+    },
+    {
+      "idx": 382,
+      "label": 1,
+      "score": 918.8413793103448
+    },
+    {
+      "idx": 383,
+      "label": 1,
+      "score": 989.6451612903226
+    },
+    {
+      "idx": 384,
+      "label": 1,
+      "score": 1057.8217821782177
+    },
+    {
+      "idx": 385,
+      "label": 1,
+      "score": 938.4155844155844
+    },
+    {
+      "idx": 386,
+      "label": 1,
+      "score": 1034.6633119853614
+    },
+    {
+      "idx": 387,
+      "label": 1,
+      "score": 934.9460317460317
+    },
+    {
+      "idx": 388,
+      "label": 1,
+      "score": 948.4763593380615
+    },
+    {
+      "idx": 389,
+      "label": 1,
+      "score": 1049.890756302521
+    },
+    {
+      "idx": 390,
+      "label": 1,
+      "score": 963.0827586206897
+    },
+    {
+      "idx": 391,
+      "label": 1,
+      "score": 1024.0
+    },
+    {
+      "idx": 392,
+      "label": 1,
+      "score": 1037.7465918203688
+    },
+    {
+      "idx": 393,
+      "label": 1,
+      "score": 1038.5141955835961
+    },
+    {
+      "idx": 394,
+      "label": 1,
+      "score": 960.3513513513514
+    },
+    {
+      "idx": 395,
+      "label": 1,
+      "score": 1011.0358306188925
+    },
+    {
+      "idx": 396,
+      "label": 1,
+      "score": 986.7416020671834
+    },
+    {
+      "idx": 397,
+      "label": 1,
+      "score": 931.1787072243346
+    },
+    {
+      "idx": 398,
+      "label": 1,
+      "score": 923.3617021276596
+    },
+    {
+      "idx": 399,
+      "label": 1,
+      "score": 1014.5738161559889
+    },
+    {
+      "idx": 400,
+      "label": 1,
+      "score": 984.0268817204301
+    },
+    {
+      "idx": 401,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.66 GiB. GPU 0 has a total capacity of 79.25 GiB of which 964.75 MiB is free. Including non-PyTorch memory, this process has 78.30 GiB memory in use. Of the allocated memory 77.31 GiB is allocated by PyTorch, and 501.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 402,
+      "label": 1,
+      "score": 1014.9733688415446
+    },
+    {
+      "idx": 403,
+      "label": 1,
+      "score": 903.6288244766506
+    },
+    {
+      "idx": 404,
+      "label": 1,
+      "score": 939.1101321585903
+    },
+    {
+      "idx": 405,
+      "label": 1,
+      "score": 854.2875536480686
+    },
+    {
+      "idx": 406,
+      "label": 1,
+      "score": 1015.0660714285714
+    },
+    {
+      "idx": 407,
+      "label": 1,
+      "score": 955.7082748948106
+    },
+    {
+      "idx": 408,
+      "label": 1,
+      "score": 1093.6864686468648
+    },
+    {
+      "idx": 409,
+      "label": 1,
+      "score": 1042.8431372549019
+    },
+    {
+      "idx": 410,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (10326) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 411,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (10373) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 412,
+      "label": 1,
+      "score": 1013.8313758389262
+    },
+    {
+      "idx": 413,
+      "label": 1,
+      "score": 1011.7342833193629
+    },
+    {
+      "idx": 414,
+      "label": 1,
+      "score": 1015.6802270577105
+    },
+    {
+      "idx": 415,
+      "label": 1,
+      "score": 949.3164097914778
+    },
+    {
+      "idx": 416,
+      "label": 1,
+      "score": 941.3183279742765
+    },
+    {
+      "idx": 417,
+      "label": 1,
+      "score": 949.3266475644699
+    },
+    {
+      "idx": 418,
+      "label": 1,
+      "score": 1009.2740384615385
+    },
+    {
+      "idx": 419,
+      "label": 1,
+      "score": 958.0537084398977
+    },
+    {
+      "idx": 420,
+      "label": 1,
+      "score": 923.029197080292
+    },
+    {
+      "idx": 421,
+      "label": 1,
+      "score": 958.300283286119
+    },
+    {
+      "idx": 422,
+      "label": 1,
+      "score": 1019.0748663101605
+    },
+    {
+      "idx": 423,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 166.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 106.75 MiB is free. Including non-PyTorch memory, this process has 79.14 GiB memory in use. Of the allocated memory 77.92 GiB is allocated by PyTorch, and 730.12 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 424,
+      "label": 1,
+      "score": 1005.9775784753364
+    },
+    {
+      "idx": 425,
+      "label": 1,
+      "score": 1022.2307692307693
+    },
+    {
+      "idx": 426,
+      "label": 1,
+      "score": 945.2054380664653
+    },
+    {
+      "idx": 427,
+      "label": 1,
+      "score": 955.4184782608696
+    },
+    {
+      "idx": 428,
+      "label": 1,
+      "score": 993.445054945055
+    },
+    {
+      "idx": 429,
+      "label": 1,
+      "score": 1085.3482142857142
+    },
+    {
+      "idx": 430,
+      "label": 1,
+      "score": 995.5501519756839
+    },
+    {
+      "idx": 431,
+      "label": 1,
+      "score": 963.8179271708683
+    },
+    {
+      "idx": 432,
+      "label": 1,
+      "score": 927.7640449438202
+    },
+    {
+      "idx": 433,
+      "label": 1,
+      "score": 929.6801346801346
+    },
+    {
+      "idx": 434,
+      "label": 1,
+      "score": 923.098402018503
+    },
+    {
+      "idx": 435,
+      "label": 1,
+      "score": 980.1708542713568
+    },
+    {
+      "idx": 436,
+      "label": 1,
+      "score": 1050.8083560399637
+    },
+    {
+      "idx": 437,
+      "label": 1,
+      "score": 900.4726148409894
+    },
+    {
+      "idx": 438,
+      "label": 1,
+      "score": 1013.0042194092827
+    },
+    {
+      "idx": 439,
+      "label": 1,
+      "score": 963.9634980988593
+    },
+    {
+      "idx": 440,
+      "label": 1,
+      "score": 1039.6150537634408
+    },
+    {
+      "idx": 441,
+      "label": 1,
+      "score": 834.8142857142857
+    },
+    {
+      "idx": 442,
+      "label": 1,
+      "score": 963.9230769230769
+    },
+    {
+      "idx": 443,
+      "label": 1,
+      "score": 955.1736585365853
+    },
+    {
+      "idx": 444,
+      "label": 1,
+      "score": 969.1098901098901
+    },
+    {
+      "idx": 445,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 170.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 28.75 MiB is free. Including non-PyTorch memory, this process has 79.22 GiB memory in use. Of the allocated memory 77.94 GiB is allocated by PyTorch, and 786.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 446,
+      "label": 1,
+      "score": 993.9694656488549
+    },
+    {
+      "idx": 447,
+      "label": 1,
+      "score": 894.0723270440252
+    },
+    {
+      "idx": 448,
+      "label": 1,
+      "score": 985.203488372093
+    },
+    {
+      "idx": 449,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (8918) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 450,
+      "label": 1,
+      "score": 949.2421052631579
+    },
+    {
+      "idx": 451,
+      "label": 1,
+      "score": 945.6381766381767
+    },
+    {
+      "idx": 452,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (9910) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 453,
+      "label": 1,
+      "score": 980.5592105263158
+    },
+    {
+      "idx": 454,
+      "label": 1,
+      "score": 905.9014925373134
+    },
+    {
+      "idx": 455,
+      "label": 1,
+      "score": 961.1995614035088
+    },
+    {
+      "idx": 456,
+      "label": 1,
+      "score": 1018.4153005464481
+    },
+    {
+      "idx": 457,
+      "label": 1,
+      "score": 980.5302619692864
+    },
+    {
+      "idx": 458,
+      "label": 1,
+      "score": 995.1365705614568
+    },
+    {
+      "idx": 459,
+      "label": 1,
+      "score": 985.4919786096257
+    },
+    {
+      "idx": 460,
+      "label": 1,
+      "score": 1012.1592592592592
+    },
+    {
+      "idx": 461,
+      "label": 1,
+      "score": 913.2464985994397
+    },
+    {
+      "idx": 462,
+      "label": 1,
+      "score": 959.5251141552511
+    },
+    {
+      "idx": 463,
+      "label": 1,
+      "score": 975.4179104477612
+    },
+    {
+      "idx": 464,
+      "label": 1,
+      "score": 926.488
+    },
+    {
+      "idx": 465,
+      "label": 1,
+      "score": 965.4617169373549
+    },
+    {
+      "idx": 466,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.15 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.03 GiB is free. Including non-PyTorch memory, this process has 78.21 GiB memory in use. Of the allocated memory 77.11 GiB is allocated by PyTorch, and 608.26 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 467,
+      "label": 1,
+      "score": 1026.3255813953488
+    },
+    {
+      "idx": 468,
+      "label": 1,
+      "score": 1025.8125
+    },
+    {
+      "idx": 469,
+      "label": 1,
+      "score": 875.6528301886792
+    },
+    {
+      "idx": 470,
+      "label": 1,
+      "score": 1002.4474708171206
+    },
+    {
+      "idx": 471,
+      "label": 1,
+      "score": 929.1656804733727
+    },
+    {
+      "idx": 472,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.78 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.53 GiB is free. Including non-PyTorch memory, this process has 77.71 GiB memory in use. Of the allocated memory 76.80 GiB is allocated by PyTorch, and 415.15 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 473,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.72 GiB. GPU 0 has a total capacity of 79.25 GiB of which 910.75 MiB is free. Including non-PyTorch memory, this process has 78.36 GiB memory in use. Of the allocated memory 77.49 GiB is allocated by PyTorch, and 368.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 474,
+      "label": 1,
+      "score": 940.7116104868913
+    },
+    {
+      "idx": 475,
+      "label": 1,
+      "score": 930.0819277108434
+    },
+    {
+      "idx": 476,
+      "label": 1,
+      "score": 989.9067796610169
+    },
+    {
+      "idx": 477,
+      "label": 1,
+      "score": 957.9487179487179
+    },
+    {
+      "idx": 478,
+      "label": 1,
+      "score": 978.8435689455388
+    },
+    {
+      "idx": 479,
+      "label": 1,
+      "score": 871.9706405693951
+    },
+    {
+      "idx": 480,
+      "label": 1,
+      "score": 1146.811320754717
+    },
+    {
+      "idx": 481,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (9297) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 482,
+      "label": 1,
+      "score": 954.5450367647059
+    },
+    {
+      "idx": 483,
+      "label": 1,
+      "score": 966.8070456365092
+    },
+    {
+      "idx": 484,
+      "label": 1,
+      "score": 897.5043988269795
+    },
+    {
+      "idx": 485,
+      "label": 1,
+      "score": 955.4431554524361
+    },
+    {
+      "idx": 486,
+      "label": 1,
+      "score": 953.9569495694957
+    },
+    {
+      "idx": 487,
+      "label": 1,
+      "score": 860.3665835411472
+    },
+    {
+      "idx": 488,
+      "label": 1,
+      "score": 879.2716049382716
+    },
+    {
+      "idx": 489,
+      "label": 1,
+      "score": 1003.1686046511628
+    },
+    {
+      "idx": 490,
+      "label": 1,
+      "score": 927.7089371980676
+    },
+    {
+      "idx": 491,
+      "label": 1,
+      "score": 1000.8600508905853
+    },
+    {
+      "idx": 492,
+      "label": 1,
+      "score": 930.0299401197605
+    },
+    {
+      "idx": 493,
+      "label": 1,
+      "score": 1055.1061452513966
+    },
+    {
+      "idx": 494,
+      "label": 1,
+      "score": 1006.6475327291038
+    },
+    {
+      "idx": 495,
+      "label": 1,
+      "score": 896.9777777777778
+    },
+    {
+      "idx": 496,
+      "label": 1,
+      "score": 1121.987012987013
+    },
+    {
+      "idx": 497,
+      "label": 1,
+      "score": 1034.2354948805462
+    },
+    {
+      "idx": 498,
+      "label": 1,
+      "score": 959.953488372093
+    },
+    {
+      "idx": 499,
+      "label": 1,
+      "score": 956.9386973180077
+    },
+    {
+      "idx": 500,
+      "label": 1,
+      "score": 1054.019541206457
+    },
+    {
+      "idx": 501,
+      "label": 1,
+      "score": 975.5032258064516
+    },
+    {
+      "idx": 502,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (15787) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 503,
+      "label": 1,
+      "score": 1107.2201591511937
+    },
+    {
+      "idx": 504,
+      "label": 1,
+      "score": 1062.9045226130654
+    },
+    {
+      "idx": 505,
+      "label": 1,
+      "score": 1049.890756302521
+    },
+    {
+      "idx": 506,
+      "label": 1,
+      "score": 955.9296875
+    },
+    {
+      "idx": 507,
+      "label": 1,
+      "score": 1017.3458646616541
+    },
+    {
+      "idx": 508,
+      "label": 1,
+      "score": 926.7260981912144
+    },
+    {
+      "idx": 509,
+      "label": 1,
+      "score": 883.9209302325581
+    },
+    {
+      "idx": 510,
+      "label": 1,
+      "score": 988.2827380952381
+    },
+    {
+      "idx": 511,
+      "label": 1,
+      "score": 1004.6990595611285
+    },
+    {
+      "idx": 512,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (22801) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 513,
+      "label": 1,
+      "score": 1024.734306569343
+    },
+    {
+      "idx": 514,
+      "label": 1,
+      "score": 995.2947615324472
+    },
+    {
+      "idx": 515,
+      "label": 1,
+      "score": 1033.168284789644
+    },
+    {
+      "idx": 516,
+      "label": 1,
+      "score": 1034.1782945736434
+    },
+    {
+      "idx": 517,
+      "label": 1,
+      "score": 1016.4960317460317
+    },
+    {
+      "idx": 518,
+      "label": 1,
+      "score": 926.1632492113565
+    },
+    {
+      "idx": 519,
+      "label": 1,
+      "score": 950.2447368421052
+    },
+    {
+      "idx": 520,
+      "label": 1,
+      "score": 913.2381530984204
+    },
+    {
+      "idx": 521,
+      "label": 1,
+      "score": 906.2064
+    },
+    {
+      "idx": 522,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.52 GiB. GPU 0 has a total capacity of 79.25 GiB of which 806.75 MiB is free. Including non-PyTorch memory, this process has 78.46 GiB memory in use. Of the allocated memory 77.64 GiB is allocated by PyTorch, and 322.65 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 523,
+      "label": 1,
+      "score": 927.2762762762762
+    },
+    {
+      "idx": 524,
+      "label": 1,
+      "score": 944.4822274881517
+    },
+    {
+      "idx": 525,
+      "label": 1,
+      "score": 982.4776386404293
+    },
+    {
+      "idx": 526,
+      "label": 1,
+      "score": 916.4389086595493
+    },
+    {
+      "idx": 527,
+      "label": 1,
+      "score": 1001.625641025641
+    },
+    {
+      "idx": 528,
+      "label": 1,
+      "score": 988.8517110266159
+    },
+    {
+      "idx": 529,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.43 GiB. GPU 0 has a total capacity of 79.25 GiB of which 968.75 MiB is free. Including non-PyTorch memory, this process has 78.30 GiB memory in use. Of the allocated memory 77.48 GiB is allocated by PyTorch, and 321.76 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 530,
+      "label": 1,
+      "score": 1017.1883116883117
+    },
+    {
+      "idx": 531,
+      "label": 1,
+      "score": 974.162206001622
+    },
+    {
+      "idx": 532,
+      "label": 1,
+      "score": 953.439705882353
+    },
+    {
+      "idx": 533,
+      "label": 1,
+      "score": 870.9448818897638
+    },
+    {
+      "idx": 534,
+      "label": 1,
+      "score": 957.7317073170732
+    },
+    {
+      "idx": 535,
+      "label": 1,
+      "score": 1002.2432432432432
+    },
+    {
+      "idx": 536,
+      "label": 1,
+      "score": 946.1406844106464
+    },
+    {
+      "idx": 537,
+      "label": 1,
+      "score": 934.6746411483253
+    },
+    {
+      "idx": 538,
+      "label": 1,
+      "score": 906.6984126984127
+    },
+    {
+      "idx": 539,
+      "label": 1,
+      "score": 976.2552552552553
+    },
+    {
+      "idx": 540,
+      "label": 1,
+      "score": 938.3327370304114
+    },
+    {
+      "idx": 541,
+      "label": 1,
+      "score": 958.609756097561
+    },
+    {
+      "idx": 542,
+      "label": 1,
+      "score": 894.3459595959596
+    },
+    {
+      "idx": 543,
+      "label": 1,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.33 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.08 GiB is free. Including non-PyTorch memory, this process has 78.16 GiB memory in use. Of the allocated memory 77.35 GiB is allocated by PyTorch, and 314.28 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 544,
+      "label": 1,
+      "score": 946.8110882956879
+    },
+    {
+      "idx": 545,
+      "label": 1,
+      "score": 922.3916449086162
+    },
+    {
+      "idx": 546,
+      "label": 1,
+      "score": 944.9755178907722
+    },
+    {
+      "idx": 547,
+      "label": 1,
+      "score": 1008.3846153846154
+    },
+    {
+      "idx": 548,
+      "label": 1,
+      "score": null,
+      "error": "The size of tensor a (9909) must match the size of tensor b (8192) at non-singleton dimension 1"
+    },
+    {
+      "idx": 0,
+      "label": 0,
+      "score": 953.21875
+    },
+    {
+      "idx": 1,
+      "label": 0,
+      "score": 1074.9251336898396
+    },
+    {
+      "idx": 2,
+      "label": 0,
+      "score": 958.9668508287293
+    },
+    {
+      "idx": 3,
+      "label": 0,
+      "score": 986.5322580645161
+    },
+    {
+      "idx": 4,
+      "label": 0,
+      "score": 1068.6666666666667
+    },
+    {
+      "idx": 5,
+      "label": 0,
+      "score": 1050.3257142857142
+    },
+    {
+      "idx": 6,
+      "label": 0,
+      "score": 955.1875
+    },
+    {
+      "idx": 7,
+      "label": 0,
+      "score": 996.8032407407408
+    },
+    {
+      "idx": 8,
+      "label": 0,
+      "score": 1062.8081632653061
+    },
+    {
+      "idx": 9,
+      "label": 0,
+      "score": 947.6902654867257
+    },
+    {
+      "idx": 10,
+      "label": 0,
+      "score": 970.9862542955326
+    },
+    {
+      "idx": 11,
+      "label": 0,
+      "score": 927.6335616438356
+    },
+    {
+      "idx": 12,
+      "label": 0,
+      "score": 1040.361111111111
+    },
+    {
+      "idx": 13,
+      "label": 0,
+      "score": 1000.6658673061551
+    },
+    {
+      "idx": 14,
+      "label": 0,
+      "score": 901.6482939632546
+    },
+    {
+      "idx": 15,
+      "label": 0,
+      "score": 956.9125683060109
+    },
+    {
+      "idx": 16,
+      "label": 0,
+      "score": 975.7570093457944
+    },
+    {
+      "idx": 17,
+      "label": 0,
+      "score": 1088.9864864864865
+    },
+    {
+      "idx": 18,
+      "label": 0,
+      "score": 976.5439330543933
+    },
+    {
+      "idx": 19,
+      "label": 0,
+      "score": 933.9642857142857
+    },
+    {
+      "idx": 20,
+      "label": 0,
+      "score": 954.7878787878788
+    },
+    {
+      "idx": 21,
+      "label": 0,
+      "score": 893.3488372093024
+    },
+    {
+      "idx": 22,
+      "label": 0,
+      "score": 919.7948717948718
+    },
+    {
+      "idx": 23,
+      "label": 0,
+      "score": 885.9451697127937
+    },
+    {
+      "idx": 24,
+      "label": 0,
+      "score": 1006.9234693877551
+    },
+    {
+      "idx": 25,
+      "label": 0,
+      "score": 1045.4601226993866
+    },
+    {
+      "idx": 26,
+      "label": 0,
+      "score": 962.5318181818182
+    },
+    {
+      "idx": 27,
+      "label": 0,
+      "score": 932.0135135135135
+    },
+    {
+      "idx": 28,
+      "label": 0,
+      "score": 1056.5127388535032
+    },
+    {
+      "idx": 29,
+      "label": 0,
+      "score": 940.0254237288135
+    },
+    {
+      "idx": 30,
+      "label": 0,
+      "score": 1051.25
+    },
+    {
+      "idx": 31,
+      "label": 0,
+      "score": 850.557915057915
+    },
+    {
+      "idx": 32,
+      "label": 0,
+      "score": 1083.215053763441
+    },
+    {
+      "idx": 33,
+      "label": 0,
+      "score": 913.3018867924528
+    },
+    {
+      "idx": 34,
+      "label": 0,
+      "score": 1036.8072562358277
+    },
+    {
+      "idx": 35,
+      "label": 0,
+      "score": 1017.7741935483871
+    },
+    {
+      "idx": 36,
+      "label": 0,
+      "score": 1005.5384615384615
+    },
+    {
+      "idx": 37,
+      "label": 0,
+      "score": 1019.4540942928039
+    },
+    {
+      "idx": 38,
+      "label": 0,
+      "score": 906.3932038834952
+    },
+    {
+      "idx": 39,
+      "label": 0,
+      "score": 958.2151755379389
+    },
+    {
+      "idx": 40,
+      "label": 0,
+      "score": 1015.4262295081967
+    },
+    {
+      "idx": 41,
+      "label": 0,
+      "score": 1086.5576923076924
+    },
+    {
+      "idx": 42,
+      "label": 0,
+      "score": 815.2093023255813
+    },
+    {
+      "idx": 43,
+      "label": 0,
+      "score": 1113.811320754717
+    },
+    {
+      "idx": 44,
+      "label": 0,
+      "score": 1038.7753623188405
+    },
+    {
+      "idx": 45,
+      "label": 0,
+      "score": 1060.3764705882354
+    },
+    {
+      "idx": 46,
+      "label": 0,
+      "score": 913.5135135135135
+    },
+    {
+      "idx": 47,
+      "label": 0,
+      "score": 1063.28
+    },
+    {
+      "idx": 48,
+      "label": 0,
+      "score": 1063.1920529801325
+    },
+    {
+      "idx": 49,
+      "label": 0,
+      "score": 949.6206896551724
+    },
+    {
+      "idx": 50,
+      "label": 0,
+      "score": 1082.1894409937888
+    },
+    {
+      "idx": 51,
+      "label": 0,
+      "score": 905.5584415584416
+    },
+    {
+      "idx": 52,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.73 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.02 GiB is free. Including non-PyTorch memory, this process has 78.22 GiB memory in use. Of the allocated memory 77.30 GiB is allocated by PyTorch, and 428.90 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 53,
+      "label": 0,
+      "score": 986.6415094339623
+    },
+    {
+      "idx": 54,
+      "label": 0,
+      "score": 1085.9420289855072
+    },
+    {
+      "idx": 55,
+      "label": 0,
+      "score": 1116.7401960784314
+    },
+    {
+      "idx": 56,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.73 GiB. GPU 0 has a total capacity of 79.25 GiB of which 350.75 MiB is free. Including non-PyTorch memory, this process has 78.90 GiB memory in use. Of the allocated memory 78.00 GiB is allocated by PyTorch, and 402.05 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 57,
+      "label": 0,
+      "score": 1014.4989733059548
+    },
+    {
+      "idx": 58,
+      "label": 0,
+      "score": 993.5157894736842
+    },
+    {
+      "idx": 59,
+      "label": 0,
+      "score": 1012.8181818181819
+    },
+    {
+      "idx": 60,
+      "label": 0,
+      "score": 976.662447257384
+    },
+    {
+      "idx": 61,
+      "label": 0,
+      "score": 1084.2769953051643
+    },
+    {
+      "idx": 62,
+      "label": 0,
+      "score": 969.4358974358975
+    },
+    {
+      "idx": 63,
+      "label": 0,
+      "score": 918.15625
+    },
+    {
+      "idx": 64,
+      "label": 0,
+      "score": 995.9174917491749
+    },
+    {
+      "idx": 65,
+      "label": 0,
+      "score": 995.7459677419355
+    },
+    {
+      "idx": 66,
+      "label": 0,
+      "score": 917.3765112262522
+    },
+    {
+      "idx": 67,
+      "label": 0,
+      "score": 994.5265392781316
+    },
+    {
+      "idx": 68,
+      "label": 0,
+      "score": 1037.372340425532
+    },
+    {
+      "idx": 69,
+      "label": 0,
+      "score": 1002.9444444444445
+    },
+    {
+      "idx": 70,
+      "label": 0,
+      "score": 904.9
+    },
+    {
+      "idx": 71,
+      "label": 0,
+      "score": 956.8863636363636
+    },
+    {
+      "idx": 72,
+      "label": 0,
+      "score": 910.644908616188
+    },
+    {
+      "idx": 73,
+      "label": 0,
+      "score": 995.6659192825113
+    },
+    {
+      "idx": 74,
+      "label": 0,
+      "score": 870.7941176470588
+    },
+    {
+      "idx": 75,
+      "label": 0,
+      "score": 940.8045112781955
+    },
+    {
+      "idx": 76,
+      "label": 0,
+      "score": 920.4326923076923
+    },
+    {
+      "idx": 77,
+      "label": 0,
+      "score": 1032.052511415525
+    },
+    {
+      "idx": 78,
+      "label": 0,
+      "score": 1063.5243902439024
+    },
+    {
+      "idx": 79,
+      "label": 0,
+      "score": 932.1188811188811
+    },
+    {
+      "idx": 80,
+      "label": 0,
+      "score": 989.8873626373627
+    },
+    {
+      "idx": 81,
+      "label": 0,
+      "score": 958.630303030303
+    },
+    {
+      "idx": 82,
+      "label": 0,
+      "score": 936.32
+    },
+    {
+      "idx": 83,
+      "label": 0,
+      "score": 1108.016393442623
+    },
+    {
+      "idx": 84,
+      "label": 0,
+      "score": 884.3247126436781
+    },
+    {
+      "idx": 85,
+      "label": 0,
+      "score": 1014.8877805486285
+    },
+    {
+      "idx": 86,
+      "label": 0,
+      "score": 978.9507042253521
+    },
+    {
+      "idx": 87,
+      "label": 0,
+      "score": 957.3228346456693
+    },
+    {
+      "idx": 88,
+      "label": 0,
+      "score": 961.559633027523
+    },
+    {
+      "idx": 89,
+      "label": 0,
+      "score": 1044.2121212121212
+    },
+    {
+      "idx": 90,
+      "label": 0,
+      "score": 1042.576923076923
+    },
+    {
+      "idx": 91,
+      "label": 0,
+      "score": 1084.776595744681
+    },
+    {
+      "idx": 92,
+      "label": 0,
+      "score": 927.1111111111111
+    },
+    {
+      "idx": 93,
+      "label": 0,
+      "score": 820.0327868852459
+    },
+    {
+      "idx": 94,
+      "label": 0,
+      "score": 946.5308641975308
+    },
+    {
+      "idx": 95,
+      "label": 0,
+      "score": 993.0977835723598
+    },
+    {
+      "idx": 96,
+      "label": 0,
+      "score": 954.2403846153846
+    },
+    {
+      "idx": 97,
+      "label": 0,
+      "score": 890.0416666666666
+    },
+    {
+      "idx": 98,
+      "label": 0,
+      "score": 1202.629258517034
+    },
+    {
+      "idx": 99,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 76.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 64.75 MiB is free. Including non-PyTorch memory, this process has 79.18 GiB memory in use. Of the allocated memory 78.35 GiB is allocated by PyTorch, and 337.04 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 100,
+      "label": 0,
+      "score": 1000.9075144508671
+    },
+    {
+      "idx": 101,
+      "label": 0,
+      "score": 1109.698275862069
+    },
+    {
+      "idx": 102,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.56 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.53 GiB is free. Including non-PyTorch memory, this process has 77.72 GiB memory in use. Of the allocated memory 76.85 GiB is allocated by PyTorch, and 370.46 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 103,
+      "label": 0,
+      "score": 953.9779005524862
+    },
+    {
+      "idx": 104,
+      "label": 0,
+      "score": 1019.8524590163935
+    },
+    {
+      "idx": 105,
+      "label": 0,
+      "score": 912.158064516129
+    },
+    {
+      "idx": 106,
+      "label": 0,
+      "score": 945.8227848101266
+    },
+    {
+      "idx": 107,
+      "label": 0,
+      "score": 938.6463414634146
+    },
+    {
+      "idx": 108,
+      "label": 0,
+      "score": 1012.188679245283
+    },
+    {
+      "idx": 109,
+      "label": 0,
+      "score": 1012.4186046511628
+    },
+    {
+      "idx": 110,
+      "label": 0,
+      "score": 937.1666666666666
+    },
+    {
+      "idx": 111,
+      "label": 0,
+      "score": 1016.5136612021857
+    },
+    {
+      "idx": 112,
+      "label": 0,
+      "score": 898.6514851485149
+    },
+    {
+      "idx": 113,
+      "label": 0,
+      "score": 1072.888655462185
+    },
+    {
+      "idx": 114,
+      "label": 0,
+      "score": 852.0674157303371
+    },
+    {
+      "idx": 115,
+      "label": 0,
+      "score": 1017.4746543778801
+    },
+    {
+      "idx": 116,
+      "label": 0,
+      "score": 979.3953488372093
+    },
+    {
+      "idx": 117,
+      "label": 0,
+      "score": 933.1996007984031
+    },
+    {
+      "idx": 118,
+      "label": 0,
+      "score": 1029.3311258278145
+    },
+    {
+      "idx": 119,
+      "label": 0,
+      "score": 975.0301075268817
+    },
+    {
+      "idx": 120,
+      "label": 0,
+      "score": 967.9444444444445
+    },
+    {
+      "idx": 121,
+      "label": 0,
+      "score": 898.3636363636364
+    },
+    {
+      "idx": 122,
+      "label": 0,
+      "score": 1022.8505747126437
+    },
+    {
+      "idx": 123,
+      "label": 0,
+      "score": 923.4544554455446
+    },
+    {
+      "idx": 124,
+      "label": 0,
+      "score": 985.7198364008179
+    },
+    {
+      "idx": 125,
+      "label": 0,
+      "score": 1005.5376884422111
+    },
+    {
+      "idx": 126,
+      "label": 0,
+      "score": 984.3818181818182
+    },
+    {
+      "idx": 127,
+      "label": 0,
+      "score": 1078.315245478036
+    },
+    {
+      "idx": 128,
+      "label": 0,
+      "score": 918.965
+    },
+    {
+      "idx": 129,
+      "label": 0,
+      "score": 963.6530612244898
+    },
+    {
+      "idx": 130,
+      "label": 0,
+      "score": 1013.6666666666666
+    },
+    {
+      "idx": 131,
+      "label": 0,
+      "score": 978.5745614035088
+    },
+    {
+      "idx": 132,
+      "label": 0,
+      "score": 981.9501385041551
+    },
+    {
+      "idx": 133,
+      "label": 0,
+      "score": 909.5090909090909
+    },
+    {
+      "idx": 134,
+      "label": 0,
+      "score": 990.4715909090909
+    },
+    {
+      "idx": 135,
+      "label": 0,
+      "score": 1021.4519230769231
+    },
+    {
+      "idx": 136,
+      "label": 0,
+      "score": 966.8076923076923
+    },
+    {
+      "idx": 137,
+      "label": 0,
+      "score": 920.1451612903226
+    },
+    {
+      "idx": 138,
+      "label": 0,
+      "score": 965.8938428874735
+    },
+    {
+      "idx": 139,
+      "label": 0,
+      "score": 967.8275
+    },
+    {
+      "idx": 140,
+      "label": 0,
+      "score": 926.2183908045977
+    },
+    {
+      "idx": 141,
+      "label": 0,
+      "score": 1072.367303609342
+    },
+    {
+      "idx": 142,
+      "label": 0,
+      "score": 1039.8351648351647
+    },
+    {
+      "idx": 143,
+      "label": 0,
+      "score": 1030.3789237668161
+    },
+    {
+      "idx": 144,
+      "label": 0,
+      "score": 974.5471698113207
+    },
+    {
+      "idx": 145,
+      "label": 0,
+      "score": 1066.9622641509434
+    },
+    {
+      "idx": 146,
+      "label": 0,
+      "score": 843.2592592592592
+    },
+    {
+      "idx": 147,
+      "label": 0,
+      "score": 968.7465277777778
+    },
+    {
+      "idx": 148,
+      "label": 0,
+      "score": 944.6173120728929
+    },
+    {
+      "idx": 149,
+      "label": 0,
+      "score": 975.8795180722891
+    },
+    {
+      "idx": 150,
+      "label": 0,
+      "score": 979.8409090909091
+    },
+    {
+      "idx": 151,
+      "label": 0,
+      "score": 880.6203007518797
+    },
+    {
+      "idx": 152,
+      "label": 0,
+      "score": 943.8944099378882
+    },
+    {
+      "idx": 153,
+      "label": 0,
+      "score": 1047.3853820598006
+    },
+    {
+      "idx": 154,
+      "label": 0,
+      "score": 843.4920634920635
+    },
+    {
+      "idx": 155,
+      "label": 0,
+      "score": 1017.3235294117648
+    },
+    {
+      "idx": 156,
+      "label": 0,
+      "score": 956.6632653061224
+    },
+    {
+      "idx": 157,
+      "label": 0,
+      "score": 932.6133333333333
+    },
+    {
+      "idx": 158,
+      "label": 0,
+      "score": 942.108
+    },
+    {
+      "idx": 159,
+      "label": 0,
+      "score": 957.9548611111111
+    },
+    {
+      "idx": 160,
+      "label": 0,
+      "score": 953.5778301886793
+    },
+    {
+      "idx": 161,
+      "label": 0,
+      "score": 909.0742049469965
+    },
+    {
+      "idx": 162,
+      "label": 0,
+      "score": 1022.4462365591398
+    },
+    {
+      "idx": 163,
+      "label": 0,
+      "score": 841.1818181818181
+    },
+    {
+      "idx": 164,
+      "label": 0,
+      "score": 1000.082191780822
+    },
+    {
+      "idx": 165,
+      "label": 0,
+      "score": 996.4444444444445
+    },
+    {
+      "idx": 166,
+      "label": 0,
+      "score": 947.4032258064516
+    },
+    {
+      "idx": 167,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.63 GiB. GPU 0 has a total capacity of 79.25 GiB of which 668.75 MiB is free. Including non-PyTorch memory, this process has 78.59 GiB memory in use. Of the allocated memory 77.71 GiB is allocated by PyTorch, and 387.69 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 168,
+      "label": 0,
+      "score": 1011.6819787985866
+    },
+    {
+      "idx": 169,
+      "label": 0,
+      "score": 999.1914618369987
+    },
+    {
+      "idx": 170,
+      "label": 0,
+      "score": 1126.5972222222222
+    },
+    {
+      "idx": 171,
+      "label": 0,
+      "score": 879.8282442748092
+    },
+    {
+      "idx": 172,
+      "label": 0,
+      "score": 882.0777777777778
+    },
+    {
+      "idx": 173,
+      "label": 0,
+      "score": 949.3037037037037
+    },
+    {
+      "idx": 174,
+      "label": 0,
+      "score": 1012.6341463414634
+    },
+    {
+      "idx": 175,
+      "label": 0,
+      "score": 891.8297872340426
+    },
+    {
+      "idx": 176,
+      "label": 0,
+      "score": 1035.1783783783783
+    },
+    {
+      "idx": 177,
+      "label": 0,
+      "score": 1041.7569444444443
+    },
+    {
+      "idx": 178,
+      "label": 0,
+      "score": 951.5
+    },
+    {
+      "idx": 179,
+      "label": 0,
+      "score": 1003.7868217054264
+    },
+    {
+      "idx": 180,
+      "label": 0,
+      "score": 1094.0
+    },
+    {
+      "idx": 181,
+      "label": 0,
+      "score": 997.9245283018868
+    },
+    {
+      "idx": 182,
+      "label": 0,
+      "score": 980.1004464285714
+    },
+    {
+      "idx": 183,
+      "label": 0,
+      "score": 969.2127659574468
+    },
+    {
+      "idx": 184,
+      "label": 0,
+      "score": 963.3315789473684
+    },
+    {
+      "idx": 185,
+      "label": 0,
+      "score": 832.948275862069
+    },
+    {
+      "idx": 186,
+      "label": 0,
+      "score": 1011.8526315789474
+    },
+    {
+      "idx": 187,
+      "label": 0,
+      "score": 924.5852272727273
+    },
+    {
+      "idx": 188,
+      "label": 0,
+      "score": 907.3023255813954
+    },
+    {
+      "idx": 189,
+      "label": 0,
+      "score": 924.1494252873563
+    },
+    {
+      "idx": 190,
+      "label": 0,
+      "score": 943.0592592592593
+    },
+    {
+      "idx": 191,
+      "label": 0,
+      "score": 1132.6
+    },
+    {
+      "idx": 192,
+      "label": 0,
+      "score": 945.9583333333334
+    },
+    {
+      "idx": 193,
+      "label": 0,
+      "score": 850.6366559485531
+    },
+    {
+      "idx": 194,
+      "label": 0,
+      "score": 1060.6842105263158
+    },
+    {
+      "idx": 195,
+      "label": 0,
+      "score": 1030.448695652174
+    },
+    {
+      "idx": 196,
+      "label": 0,
+      "score": 893.6935483870968
+    },
+    {
+      "idx": 197,
+      "label": 0,
+      "score": 1085.804347826087
+    },
+    {
+      "idx": 198,
+      "label": 0,
+      "score": 976.6176470588235
+    },
+    {
+      "idx": 199,
+      "label": 0,
+      "score": 881.7339901477833
+    },
+    {
+      "idx": 200,
+      "label": 0,
+      "score": 835.136
+    },
+    {
+      "idx": 201,
+      "label": 0,
+      "score": 944.5121107266436
+    },
+    {
+      "idx": 202,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.82 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.65 GiB is free. Including non-PyTorch memory, this process has 77.59 GiB memory in use. Of the allocated memory 76.79 GiB is allocated by PyTorch, and 306.35 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 203,
+      "label": 0,
+      "score": 1044.322695035461
+    },
+    {
+      "idx": 204,
+      "label": 0,
+      "score": 993.2336448598131
+    },
+    {
+      "idx": 205,
+      "label": 0,
+      "score": 945.4912280701755
+    },
+    {
+      "idx": 206,
+      "label": 0,
+      "score": 1035.475982532751
+    },
+    {
+      "idx": 207,
+      "label": 0,
+      "score": 1013.8912830558277
+    },
+    {
+      "idx": 208,
+      "label": 0,
+      "score": 1003.0363636363636
+    },
+    {
+      "idx": 209,
+      "label": 0,
+      "score": 998.3325499412456
+    },
+    {
+      "idx": 210,
+      "label": 0,
+      "score": 920.3653846153846
+    },
+    {
+      "idx": 211,
+      "label": 0,
+      "score": 1030.097902097902
+    },
+    {
+      "idx": 212,
+      "label": 0,
+      "score": 972.560975609756
+    },
+    {
+      "idx": 213,
+      "label": 0,
+      "score": 1055.58
+    },
+    {
+      "idx": 214,
+      "label": 0,
+      "score": 1095.88
+    },
+    {
+      "idx": 215,
+      "label": 0,
+      "score": 1019.9407051282051
+    },
+    {
+      "idx": 216,
+      "label": 0,
+      "score": 999.5488721804511
+    },
+    {
+      "idx": 217,
+      "label": 0,
+      "score": 1066.0
+    },
+    {
+      "idx": 218,
+      "label": 0,
+      "score": 1060.5698924731182
+    },
+    {
+      "idx": 219,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.64 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.20 GiB is free. Including non-PyTorch memory, this process has 78.05 GiB memory in use. Of the allocated memory 76.89 GiB is allocated by PyTorch, and 663.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 220,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.70 GiB. GPU 0 has a total capacity of 79.25 GiB of which 452.75 MiB is free. Including non-PyTorch memory, this process has 78.80 GiB memory in use. Of the allocated memory 77.76 GiB is allocated by PyTorch, and 547.59 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 221,
+      "label": 0,
+      "score": 1008.8148148148148
+    },
+    {
+      "idx": 222,
+      "label": 0,
+      "score": 988.0977620730271
+    },
+    {
+      "idx": 223,
+      "label": 0,
+      "score": 1018.3753753753754
+    },
+    {
+      "idx": 224,
+      "label": 0,
+      "score": 847.9191049913942
+    },
+    {
+      "idx": 225,
+      "label": 0,
+      "score": 891.1358695652174
+    },
+    {
+      "idx": 226,
+      "label": 0,
+      "score": 1019.0555555555555
+    },
+    {
+      "idx": 227,
+      "label": 0,
+      "score": 896.6573426573426
+    },
+    {
+      "idx": 228,
+      "label": 0,
+      "score": 971.768115942029
+    },
+    {
+      "idx": 229,
+      "label": 0,
+      "score": 1092.786941580756
+    },
+    {
+      "idx": 230,
+      "label": 0,
+      "score": 1051.8990825688074
+    },
+    {
+      "idx": 231,
+      "label": 0,
+      "score": 987.1058823529412
+    },
+    {
+      "idx": 232,
+      "label": 0,
+      "score": 1068.3617021276596
+    },
+    {
+      "idx": 233,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.77 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.41 GiB is free. Including non-PyTorch memory, this process has 77.83 GiB memory in use. Of the allocated memory 76.99 GiB is allocated by PyTorch, and 339.62 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 234,
+      "label": 0,
+      "score": 991.0194174757281
+    },
+    {
+      "idx": 235,
+      "label": 0,
+      "score": 1075.7971014492753
+    },
+    {
+      "idx": 236,
+      "label": 0,
+      "score": 966.9366754617414
+    },
+    {
+      "idx": 237,
+      "label": 0,
+      "score": 1042.48
+    },
+    {
+      "idx": 238,
+      "label": 0,
+      "score": 853.06
+    },
+    {
+      "idx": 239,
+      "label": 0,
+      "score": 928.7272727272727
+    },
+    {
+      "idx": 240,
+      "label": 0,
+      "score": 1005.7861635220125
+    },
+    {
+      "idx": 241,
+      "label": 0,
+      "score": 1031.93
+    },
+    {
+      "idx": 242,
+      "label": 0,
+      "score": 1072.509090909091
+    },
+    {
+      "idx": 243,
+      "label": 0,
+      "score": 1030.065934065934
+    },
+    {
+      "idx": 244,
+      "label": 0,
+      "score": 1122.8333333333333
+    },
+    {
+      "idx": 245,
+      "label": 0,
+      "score": 989.8605577689243
+    },
+    {
+      "idx": 246,
+      "label": 0,
+      "score": 926.2027491408935
+    },
+    {
+      "idx": 247,
+      "label": 0,
+      "score": 884.030303030303
+    },
+    {
+      "idx": 248,
+      "label": 0,
+      "score": 1053.910447761194
+    },
+    {
+      "idx": 249,
+      "label": 0,
+      "score": 917.1447368421053
+    },
+    {
+      "idx": 250,
+      "label": 0,
+      "score": 1146.2349397590363
+    },
+    {
+      "idx": 251,
+      "label": 0,
+      "score": 861.0245901639345
+    },
+    {
+      "idx": 252,
+      "label": 0,
+      "score": 988.5581395348837
+    },
+    {
+      "idx": 253,
+      "label": 0,
+      "score": 956.4588235294118
+    },
+    {
+      "idx": 254,
+      "label": 0,
+      "score": 1045.9463414634147
+    },
+    {
+      "idx": 255,
+      "label": 0,
+      "score": 943.7758620689655
+    },
+    {
+      "idx": 256,
+      "label": 0,
+      "score": 964.9486404833837
+    },
+    {
+      "idx": 257,
+      "label": 0,
+      "score": 1092.55
+    },
+    {
+      "idx": 258,
+      "label": 0,
+      "score": 922.9380165289256
+    },
+    {
+      "idx": 259,
+      "label": 0,
+      "score": 970.9155555555556
+    },
+    {
+      "idx": 260,
+      "label": 0,
+      "score": 967.0555555555555
+    },
+    {
+      "idx": 261,
+      "label": 0,
+      "score": 1042.8
+    },
+    {
+      "idx": 262,
+      "label": 0,
+      "score": 839.1925925925926
+    },
+    {
+      "idx": 263,
+      "label": 0,
+      "score": 1030.6333333333334
+    },
+    {
+      "idx": 264,
+      "label": 0,
+      "score": 1063.473372781065
+    },
+    {
+      "idx": 265,
+      "label": 0,
+      "score": 975.7077922077922
+    },
+    {
+      "idx": 266,
+      "label": 0,
+      "score": 856.974358974359
+    },
+    {
+      "idx": 267,
+      "label": 0,
+      "score": 962.4251968503937
+    },
+    {
+      "idx": 268,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.95 GiB. GPU 0 has a total capacity of 79.25 GiB of which 30.75 MiB is free. Including non-PyTorch memory, this process has 79.21 GiB memory in use. Of the allocated memory 78.42 GiB is allocated by PyTorch, and 298.41 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 269,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.80 GiB. GPU 0 has a total capacity of 79.25 GiB of which 170.75 MiB is free. Including non-PyTorch memory, this process has 79.08 GiB memory in use. Of the allocated memory 78.19 GiB is allocated by PyTorch, and 395.96 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 270,
+      "label": 0,
+      "score": 981.8490566037735
+    },
+    {
+      "idx": 271,
+      "label": 0,
+      "score": 984.4651162790698
+    },
+    {
+      "idx": 272,
+      "label": 0,
+      "score": 983.280487804878
+    },
+    {
+      "idx": 273,
+      "label": 0,
+      "score": 900.418918918919
+    },
+    {
+      "idx": 274,
+      "label": 0,
+      "score": 1013.4458128078818
+    },
+    {
+      "idx": 275,
+      "label": 0,
+      "score": 997.2700348432056
+    },
+    {
+      "idx": 276,
+      "label": 0,
+      "score": 966.6056338028169
+    },
+    {
+      "idx": 277,
+      "label": 0,
+      "score": 874.2068965517242
+    },
+    {
+      "idx": 278,
+      "label": 0,
+      "score": 982.0439393939394
+    },
+    {
+      "idx": 279,
+      "label": 0,
+      "score": 932.6327044025157
+    },
+    {
+      "idx": 280,
+      "label": 0,
+      "score": 1012.7094017094017
+    },
+    {
+      "idx": 281,
+      "label": 0,
+      "score": 914.360774818402
+    },
+    {
+      "idx": 282,
+      "label": 0,
+      "score": 1002.2758620689655
+    },
+    {
+      "idx": 283,
+      "label": 0,
+      "score": 934.6428571428571
+    },
+    {
+      "idx": 284,
+      "label": 0,
+      "score": 977.1181818181818
+    },
+    {
+      "idx": 285,
+      "label": 0,
+      "score": 1058.450819672131
+    },
+    {
+      "idx": 286,
+      "label": 0,
+      "score": 1009.7784431137725
+    },
+    {
+      "idx": 287,
+      "label": 0,
+      "score": 938.1408450704225
+    },
+    {
+      "idx": 288,
+      "label": 0,
+      "score": 1072.7009345794393
+    },
+    {
+      "idx": 289,
+      "label": 0,
+      "score": 969.5523255813954
+    },
+    {
+      "idx": 290,
+      "label": 0,
+      "score": 979.223623853211
+    },
+    {
+      "idx": 291,
+      "label": 0,
+      "score": 1039.5160256410256
+    },
+    {
+      "idx": 292,
+      "label": 0,
+      "score": 903.7063711911358
+    },
+    {
+      "idx": 293,
+      "label": 0,
+      "score": 1075.1739130434783
+    },
+    {
+      "idx": 294,
+      "label": 0,
+      "score": 942.8686131386861
+    },
+    {
+      "idx": 295,
+      "label": 0,
+      "score": 1000.3768768768768
+    },
+    {
+      "idx": 296,
+      "label": 0,
+      "score": 1002.6666666666666
+    },
+    {
+      "idx": 297,
+      "label": 0,
+      "score": 986.0538922155689
+    },
+    {
+      "idx": 298,
+      "label": 0,
+      "score": 983.1011235955057
+    },
+    {
+      "idx": 299,
+      "label": 0,
+      "score": 864.3529411764706
+    },
+    {
+      "idx": 300,
+      "label": 0,
+      "score": 962.790404040404
+    },
+    {
+      "idx": 301,
+      "label": 0,
+      "score": 994.5755813953489
+    },
+    {
+      "idx": 302,
+      "label": 0,
+      "score": 1057.1363636363637
+    },
+    {
+      "idx": 303,
+      "label": 0,
+      "score": 1099.28
+    },
+    {
+      "idx": 304,
+      "label": 0,
+      "score": 985.4899536321484
+    },
+    {
+      "idx": 305,
+      "label": 0,
+      "score": 996.45
+    },
+    {
+      "idx": 306,
+      "label": 0,
+      "score": 1025.8947368421052
+    },
+    {
+      "idx": 307,
+      "label": 0,
+      "score": 950.936936936937
+    },
+    {
+      "idx": 308,
+      "label": 0,
+      "score": 1032.1147540983607
+    },
+    {
+      "idx": 309,
+      "label": 0,
+      "score": 971.869527145359
+    },
+    {
+      "idx": 310,
+      "label": 0,
+      "score": 1115.6464285714285
+    },
+    {
+      "idx": 311,
+      "label": 0,
+      "score": 1043.9885057471265
+    },
+    {
+      "idx": 312,
+      "label": 0,
+      "score": 931.9143968871596
+    },
+    {
+      "idx": 313,
+      "label": 0,
+      "score": 940.3216216216216
+    },
+    {
+      "idx": 314,
+      "label": 0,
+      "score": 991.7843137254902
+    },
+    {
+      "idx": 315,
+      "label": 0,
+      "score": 1006.2604166666666
+    },
+    {
+      "idx": 316,
+      "label": 0,
+      "score": 1024.8653846153845
+    },
+    {
+      "idx": 317,
+      "label": 0,
+      "score": 1051.0
+    },
+    {
+      "idx": 318,
+      "label": 0,
+      "score": 1009.6666666666666
+    },
+    {
+      "idx": 319,
+      "label": 0,
+      "score": 930.604938271605
+    },
+    {
+      "idx": 320,
+      "label": 0,
+      "score": 980.945652173913
+    },
+    {
+      "idx": 321,
+      "label": 0,
+      "score": 973.1337386018237
+    },
+    {
+      "idx": 322,
+      "label": 0,
+      "score": 1061.9701492537313
+    },
+    {
+      "idx": 323,
+      "label": 0,
+      "score": 1130.1749174917493
+    },
+    {
+      "idx": 324,
+      "label": 0,
+      "score": 999.6465863453815
+    },
+    {
+      "idx": 325,
+      "label": 0,
+      "score": 935.6781609195402
+    },
+    {
+      "idx": 326,
+      "label": 0,
+      "score": 961.75
+    },
+    {
+      "idx": 327,
+      "label": 0,
+      "score": 1000.9254385964912
+    },
+    {
+      "idx": 328,
+      "label": 0,
+      "score": 906.2692307692307
+    },
+    {
+      "idx": 329,
+      "label": 0,
+      "score": 861.516129032258
+    },
+    {
+      "idx": 330,
+      "label": 0,
+      "score": 962.074074074074
+    },
+    {
+      "idx": 331,
+      "label": 0,
+      "score": 1068.3070539419086
+    },
+    {
+      "idx": 332,
+      "label": 0,
+      "score": 966.5736434108527
+    },
+    {
+      "idx": 333,
+      "label": 0,
+      "score": 896.7832699619772
+    },
+    {
+      "idx": 334,
+      "label": 0,
+      "score": 1013.2278481012659
+    },
+    {
+      "idx": 335,
+      "label": 0,
+      "score": 876.7257142857143
+    },
+    {
+      "idx": 336,
+      "label": 0,
+      "score": 1095.125
+    },
+    {
+      "idx": 337,
+      "label": 0,
+      "score": 1040.9155844155844
+    },
+    {
+      "idx": 338,
+      "label": 0,
+      "score": 994.7683615819209
+    },
+    {
+      "idx": 339,
+      "label": 0,
+      "score": 1024.7692307692307
+    },
+    {
+      "idx": 340,
+      "label": 0,
+      "score": 982.2296296296296
+    },
+    {
+      "idx": 341,
+      "label": 0,
+      "score": 1098.2043343653252
+    },
+    {
+      "idx": 342,
+      "label": 0,
+      "score": 1022.5758754863813
+    },
+    {
+      "idx": 343,
+      "label": 0,
+      "score": 926.6466666666666
+    },
+    {
+      "idx": 344,
+      "label": 0,
+      "score": 933.6467889908257
+    },
+    {
+      "idx": 345,
+      "label": 0,
+      "score": 965.1363636363636
+    },
+    {
+      "idx": 346,
+      "label": 0,
+      "score": 868.741935483871
+    },
+    {
+      "idx": 347,
+      "label": 0,
+      "score": 960.0490196078431
+    },
+    {
+      "idx": 348,
+      "label": 0,
+      "score": 873.8170731707318
+    },
+    {
+      "idx": 349,
+      "label": 0,
+      "score": 1001.8440366972477
+    },
+    {
+      "idx": 350,
+      "label": 0,
+      "score": 946.5149700598803
+    },
+    {
+      "idx": 351,
+      "label": 0,
+      "score": 974.2391304347826
+    },
+    {
+      "idx": 352,
+      "label": 0,
+      "score": 1071.5555555555557
+    },
+    {
+      "idx": 353,
+      "label": 0,
+      "score": 1105.3859315589355
+    },
+    {
+      "idx": 354,
+      "label": 0,
+      "score": 953.4423076923077
+    },
+    {
+      "idx": 355,
+      "label": 0,
+      "score": 914.8102189781022
+    },
+    {
+      "idx": 356,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.35 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.05 GiB is free. Including non-PyTorch memory, this process has 78.20 GiB memory in use. Of the allocated memory 77.21 GiB is allocated by PyTorch, and 497.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 357,
+      "label": 0,
+      "score": 1042.3612334801762
+    },
+    {
+      "idx": 358,
+      "label": 0,
+      "score": 982.1743119266055
+    },
+    {
+      "idx": 359,
+      "label": 0,
+      "score": 1091.3434065934066
+    },
+    {
+      "idx": 360,
+      "label": 0,
+      "score": 922.1129032258065
+    },
+    {
+      "idx": 361,
+      "label": 0,
+      "score": 962.2142857142857
+    },
+    {
+      "idx": 362,
+      "label": 0,
+      "score": 925.4293193717277
+    },
+    {
+      "idx": 363,
+      "label": 0,
+      "score": 976.6615384615385
+    },
+    {
+      "idx": 364,
+      "label": 0,
+      "score": 943.4632843791723
+    },
+    {
+      "idx": 365,
+      "label": 0,
+      "score": 934.5616438356165
+    },
+    {
+      "idx": 366,
+      "label": 0,
+      "score": 921.9702970297029
+    },
+    {
+      "idx": 367,
+      "label": 0,
+      "score": 990.5196850393701
+    },
+    {
+      "idx": 368,
+      "label": 0,
+      "score": 964.4342105263158
+    },
+    {
+      "idx": 369,
+      "label": 0,
+      "score": 1023.0225563909775
+    },
+    {
+      "idx": 370,
+      "label": 0,
+      "score": 1061.6311475409836
+    },
+    {
+      "idx": 371,
+      "label": 0,
+      "score": 1095.7791878172588
+    },
+    {
+      "idx": 372,
+      "label": 0,
+      "score": 892.5767441860465
+    },
+    {
+      "idx": 373,
+      "label": 0,
+      "score": 980.7116564417178
+    },
+    {
+      "idx": 374,
+      "label": 0,
+      "score": 979.1907216494845
+    },
+    {
+      "idx": 375,
+      "label": 0,
+      "score": 1006.7545454545455
+    },
+    {
+      "idx": 376,
+      "label": 0,
+      "score": 922.8122662677637
+    },
+    {
+      "idx": 377,
+      "label": 0,
+      "score": 931.1219512195122
+    },
+    {
+      "idx": 378,
+      "label": 0,
+      "score": 1013.7911392405064
+    },
+    {
+      "idx": 379,
+      "label": 0,
+      "score": 1128.5503597122301
+    },
+    {
+      "idx": 380,
+      "label": 0,
+      "score": 1067.8
+    },
+    {
+      "idx": 381,
+      "label": 0,
+      "score": 938.4654377880184
+    },
+    {
+      "idx": 382,
+      "label": 0,
+      "score": 1031.0721040189126
+    },
+    {
+      "idx": 383,
+      "label": 0,
+      "score": 1054.8461538461538
+    },
+    {
+      "idx": 384,
+      "label": 0,
+      "score": 998.9585635359116
+    },
+    {
+      "idx": 385,
+      "label": 0,
+      "score": 887.6160990712075
+    },
+    {
+      "idx": 386,
+      "label": 0,
+      "score": 975.5758620689655
+    },
+    {
+      "idx": 387,
+      "label": 0,
+      "score": 1014.8125
+    },
+    {
+      "idx": 388,
+      "label": 0,
+      "score": 866.6301775147929
+    },
+    {
+      "idx": 389,
+      "label": 0,
+      "score": 921.5397196261682
+    },
+    {
+      "idx": 390,
+      "label": 0,
+      "score": 936.4
+    },
+    {
+      "idx": 391,
+      "label": 0,
+      "score": 1006.4745762711865
+    },
+    {
+      "idx": 392,
+      "label": 0,
+      "score": 971.645390070922
+    },
+    {
+      "idx": 393,
+      "label": 0,
+      "score": 979.1818181818181
+    },
+    {
+      "idx": 394,
+      "label": 0,
+      "score": 887.0212765957447
+    },
+    {
+      "idx": 395,
+      "label": 0,
+      "score": 1052.0
+    },
+    {
+      "idx": 396,
+      "label": 0,
+      "score": 1043.9942857142858
+    },
+    {
+      "idx": 397,
+      "label": 0,
+      "score": 970.4391304347826
+    },
+    {
+      "idx": 398,
+      "label": 0,
+      "score": 989.2329317269076
+    },
+    {
+      "idx": 399,
+      "label": 0,
+      "score": 880.3974358974359
+    },
+    {
+      "idx": 400,
+      "label": 0,
+      "score": 913.6075268817204
+    },
+    {
+      "idx": 401,
+      "label": 0,
+      "score": 965.6912114014252
+    },
+    {
+      "idx": 402,
+      "label": 0,
+      "score": 995.6834170854271
+    },
+    {
+      "idx": 403,
+      "label": 0,
+      "score": 1040.4318181818182
+    },
+    {
+      "idx": 404,
+      "label": 0,
+      "score": 1022.4473684210526
+    },
+    {
+      "idx": 405,
+      "label": 0,
+      "score": 1030.1809523809525
+    },
+    {
+      "idx": 406,
+      "label": 0,
+      "score": 1123.5611111111111
+    },
+    {
+      "idx": 407,
+      "label": 0,
+      "score": 963.4324324324324
+    },
+    {
+      "idx": 408,
+      "label": 0,
+      "score": 936.8679611650485
+    },
+    {
+      "idx": 409,
+      "label": 0,
+      "score": 1142.2446043165467
+    },
+    {
+      "idx": 410,
+      "label": 0,
+      "score": 1018.5578947368421
+    },
+    {
+      "idx": 411,
+      "label": 0,
+      "score": 1060.1720430107528
+    },
+    {
+      "idx": 412,
+      "label": 0,
+      "score": 972.1204819277109
+    },
+    {
+      "idx": 413,
+      "label": 0,
+      "score": 1020.5625
+    },
+    {
+      "idx": 414,
+      "label": 0,
+      "score": 950.32
+    },
+    {
+      "idx": 415,
+      "label": 0,
+      "score": 1009.3914728682171
+    },
+    {
+      "idx": 416,
+      "label": 0,
+      "score": 994.84
+    },
+    {
+      "idx": 417,
+      "label": 0,
+      "score": 1050.6698113207547
+    },
+    {
+      "idx": 418,
+      "label": 0,
+      "score": 1002.0948905109489
+    },
+    {
+      "idx": 419,
+      "label": 0,
+      "score": 986.8056042031524
+    },
+    {
+      "idx": 420,
+      "label": 0,
+      "score": 1060.2993630573249
+    },
+    {
+      "idx": 421,
+      "label": 0,
+      "score": 851.3452380952381
+    },
+    {
+      "idx": 422,
+      "label": 0,
+      "score": 896.6846590909091
+    },
+    {
+      "idx": 423,
+      "label": 0,
+      "score": 1079.0781893004116
+    },
+    {
+      "idx": 424,
+      "label": 0,
+      "score": 968.4812967581047
+    },
+    {
+      "idx": 425,
+      "label": 0,
+      "score": 972.7622950819672
+    },
+    {
+      "idx": 426,
+      "label": 0,
+      "score": 1093.0975609756097
+    },
+    {
+      "idx": 427,
+      "label": 0,
+      "score": 1021.5401069518716
+    },
+    {
+      "idx": 428,
+      "label": 0,
+      "score": 925.1260997067449
+    },
+    {
+      "idx": 429,
+      "label": 0,
+      "score": 993.0205761316872
+    },
+    {
+      "idx": 430,
+      "label": 0,
+      "score": 970.7037037037037
+    },
+    {
+      "idx": 431,
+      "label": 0,
+      "score": 1014.9041916167664
+    },
+    {
+      "idx": 432,
+      "label": 0,
+      "score": 923.7658959537572
+    },
+    {
+      "idx": 433,
+      "label": 0,
+      "score": 1035.7400722021662
+    },
+    {
+      "idx": 434,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 58.00 MiB. GPU 0 has a total capacity of 79.25 GiB of which 48.75 MiB is free. Including non-PyTorch memory, this process has 79.20 GiB memory in use. Of the allocated memory 78.18 GiB is allocated by PyTorch, and 528.38 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 435,
+      "label": 0,
+      "score": 1047.0333333333333
+    },
+    {
+      "idx": 436,
+      "label": 0,
+      "score": 946.5863509749304
+    },
+    {
+      "idx": 437,
+      "label": 0,
+      "score": 930.8062418725617
+    },
+    {
+      "idx": 438,
+      "label": 0,
+      "score": 1052.2314814814815
+    },
+    {
+      "idx": 439,
+      "label": 0,
+      "score": 942.2336448598131
+    },
+    {
+      "idx": 440,
+      "label": 0,
+      "score": 1017.9637096774194
+    },
+    {
+      "idx": 441,
+      "label": 0,
+      "score": 965.2692307692307
+    },
+    {
+      "idx": 442,
+      "label": 0,
+      "score": 903.4905660377359
+    },
+    {
+      "idx": 443,
+      "label": 0,
+      "score": 1021.9391100702576
+    },
+    {
+      "idx": 444,
+      "label": 0,
+      "score": 844.377358490566
+    },
+    {
+      "idx": 445,
+      "label": 0,
+      "score": 1051.3684210526317
+    },
+    {
+      "idx": 446,
+      "label": 0,
+      "score": 926.26
+    },
+    {
+      "idx": 447,
+      "label": 0,
+      "score": 923.4878048780488
+    },
+    {
+      "idx": 448,
+      "label": 0,
+      "score": 962.4405144694534
+    },
+    {
+      "idx": 449,
+      "label": 0,
+      "score": 995.4975369458128
+    },
+    {
+      "idx": 450,
+      "label": 0,
+      "score": 896.2985074626865
+    },
+    {
+      "idx": 451,
+      "label": 0,
+      "score": 1167.990990990991
+    },
+    {
+      "idx": 452,
+      "label": 0,
+      "score": 937.592375366569
+    },
+    {
+      "idx": 453,
+      "label": 0,
+      "score": 1048.501582278481
+    },
+    {
+      "idx": 454,
+      "label": 0,
+      "score": 969.4970760233919
+    },
+    {
+      "idx": 455,
+      "label": 0,
+      "score": 1005.2752293577981
+    },
+    {
+      "idx": 456,
+      "label": 0,
+      "score": 945.0190476190476
+    },
+    {
+      "idx": 457,
+      "label": 0,
+      "score": 972.968253968254
+    },
+    {
+      "idx": 458,
+      "label": 0,
+      "score": 896.1908893709327
+    },
+    {
+      "idx": 459,
+      "label": 0,
+      "score": 979.3947368421053
+    },
+    {
+      "idx": 460,
+      "label": 0,
+      "score": 907.0
+    },
+    {
+      "idx": 461,
+      "label": 0,
+      "score": 968.7213114754098
+    },
+    {
+      "idx": 462,
+      "label": 0,
+      "score": 1142.2380952380952
+    },
+    {
+      "idx": 463,
+      "label": 0,
+      "score": 935.6046511627907
+    },
+    {
+      "idx": 464,
+      "label": 0,
+      "score": 1080.0833333333333
+    },
+    {
+      "idx": 465,
+      "label": 0,
+      "score": 1016.5993150684932
+    },
+    {
+      "idx": 466,
+      "label": 0,
+      "score": 1127.448717948718
+    },
+    {
+      "idx": 467,
+      "label": 0,
+      "score": 990.8545454545455
+    },
+    {
+      "idx": 468,
+      "label": 0,
+      "score": 1010.6732673267327
+    },
+    {
+      "idx": 469,
+      "label": 0,
+      "score": null,
+      "error": "OOM_retry_failed: CUDA out of memory. Tried to allocate 1.54 GiB. GPU 0 has a total capacity of 79.25 GiB of which 1.13 GiB is free. Including non-PyTorch memory, this process has 78.12 GiB memory in use. Of the allocated memory 77.16 GiB is allocated by PyTorch, and 461.56 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+    },
+    {
+      "idx": 470,
+      "label": 0,
+      "score": 1000.4760330578513
+    },
+    {
+      "idx": 471,
+      "label": 0,
+      "score": 979.4848024316109
+    },
+    {
+      "idx": 472,
+      "label": 0,
+      "score": 1061.6458333333333
+    },
+    {
+      "idx": 473,
+      "label": 0,
+      "score": 850.5853658536586
+    },
+    {
+      "idx": 474,
+      "label": 0,
+      "score": 835.9243027888447
+    },
+    {
+      "idx": 475,
+      "label": 0,
+      "score": 873.55
+    },
+    {
+      "idx": 476,
+      "label": 0,
+      "score": 987.4181818181818
+    },
+    {
+      "idx": 477,
+      "label": 0,
+      "score": 907.8920187793427
+    },
+    {
+      "idx": 478,
+      "label": 0,
+      "score": 1006.8070175438596
+    },
+    {
+      "idx": 479,
+      "label": 0,
+      "score": 960.9455782312925
+    },
+    {
+      "idx": 480,
+      "label": 0,
+      "score": 973.7931034482758
+    },
+    {
+      "idx": 481,
+      "label": 0,
+      "score": 1073.155303030303
+    },
+    {
+      "idx": 482,
+      "label": 0,
+      "score": 979.5374149659864
+    },
+    {
+      "idx": 483,
+      "label": 0,
+      "score": 1031.7591240875913
+    },
+    {
+      "idx": 484,
+      "label": 0,
+      "score": 1006.2486631016043
+    },
+    {
+      "idx": 485,
+      "label": 0,
+      "score": 971.7721518987341
+    },
+    {
+      "idx": 486,
+      "label": 0,
+      "score": 945.0655737704918
+    },
+    {
+      "idx": 487,
+      "label": 0,
+      "score": 1128.5347593582887
+    },
+    {
+      "idx": 488,
+      "label": 0,
+      "score": 1064.8
+    },
+    {
+      "idx": 489,
+      "label": 0,
+      "score": 965.1240310077519
+    },
+    {
+      "idx": 490,
+      "label": 0,
+      "score": 1065.1997126436781
+    },
+    {
+      "idx": 491,
+      "label": 0,
+      "score": 1004.6811594202899
+    },
+    {
+      "idx": 492,
+      "label": 0,
+      "score": 1043.2551440329219
+    },
+    {
+      "idx": 493,
+      "label": 0,
+      "score": 926.5746268656717
+    },
+    {
+      "idx": 494,
+      "label": 0,
+      "score": 945.2923076923076
+    },
+    {
+      "idx": 495,
+      "label": 0,
+      "score": 1050.5542857142857
+    },
+    {
+      "idx": 496,
+      "label": 0,
+      "score": 1047.6279069767443
+    },
+    {
+      "idx": 497,
+      "label": 0,
+      "score": 969.5833333333334
+    },
+    {
+      "idx": 498,
+      "label": 0,
+      "score": 1099.3
+    },
+    {
+      "idx": 499,
+      "label": 0,
+      "score": 944.1615044247787
+    }
+  ],
+  "statistics": {
+    "total_samples": 1049,
+    "successful_samples": 977,
+    "failed_samples": 72,
+    "error_breakdown": {
+      "The size of tensor a (10155) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "OOM_retry_failed": 48,
+      "The size of tensor a (9305) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (14091) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (18861) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (21551) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (18591) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (18651) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (18647) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (10198) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (8282) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (11338) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (15433) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (13561) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (13528) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (11464) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (9429) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (10326) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (10373) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (8918) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (9910) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (9297) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (15787) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (22801) must match the size of tensor b (8192) at non-singleton dimension 1": 1,
+      "The size of tensor a (9909) must match the size of tensor b (8192) at non-singleton dimension 1": 1
+    }
+  },
+  "paths": {
+    "log_file": "/home/chun7871/lu2025-17-14/chun7871/log/run_20250907_130454.log",
+    "json_file": "/home/chun7871/lu2025-17-14/chun7871/analysis/primevul_results_20250907_130454.json",
+    "roc_plot": "/home/chun7871/lu2025-17-14/chun7871/analysis/plots/20250907_130454/roc_curve.png",
+    "confusion_text": "/home/chun7871/lu2025-17-14/chun7871/analysis/plots/20250907_130454/confusion_text.txt"
+  }
+}

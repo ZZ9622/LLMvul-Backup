@@ -1,0 +1,73 @@
+[START] Single prompt evaluation started at 20251123_160058
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:08,  2.96it/s]Fetching 26 files:  12%|#1        | 3/26 [00:00<00:03,  6.57it/s]Fetching 26 files:  85%|########4 | 22/26 [00:00<00:00, 53.22it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 38.13it/s]
+Traceback (most recent call last):
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 402, in hf_raise_for_status
+    response.raise_for_status()
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://huggingface.co/google/gemma-2-2b/resolve/main/config.json
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformers/utils/hub.py", line 479, in cached_files
+    hf_hub_download(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1007, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1114, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1655, in _raise_on_head_call_error
+    raise head_call_error
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1543, in _get_metadata_or_catch_error
+    metadata = get_hf_file_metadata(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1460, in get_hf_file_metadata
+    r = _request_wrapper(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 283, in _request_wrapper
+    response = _request_wrapper(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 307, in _request_wrapper
+    hf_raise_for_status(response)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 419, in hf_raise_for_status
+    raise _format(GatedRepoError, message, response) from e
+huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-692321c5-4bc4c58269cf674f77f842a6;d5a10b4a-466a-47fc-93d3-82f21d11849a)
+
+Cannot access gated repo for url https://huggingface.co/google/gemma-2-2b/resolve/main/config.json.
+Access to model google/gemma-2-2b is restricted. You must have access to it and be authenticated to access it. Please log in.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/lunarc/nobackup/projects/lu2024-17-13/chun7871/script/t.py", line 83, in <module>
+    rm = ReplacementModel.from_pretrained(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/circuit_tracer/replacement_model.py", line 138, in from_pretrained
+    return cls.from_pretrained_and_transcoders(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/circuit_tracer/replacement_model.py", line 104, in from_pretrained_and_transcoders
+    model = super().from_pretrained(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformer_lens/HookedTransformer.py", line 1370, in from_pretrained
+    state_dict = loading.get_pretrained_state_dict(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformer_lens/loading_from_pretrained.py", line 1939, in get_pretrained_state_dict
+    hf_model = AutoModelForCausalLM.from_pretrained(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 549, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1332, in from_pretrained
+    config_dict, unused_kwargs = PretrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformers/configuration_utils.py", line 662, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformers/configuration_utils.py", line 721, in _get_config_dict
+    resolved_config_file = cached_file(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformers/utils/hub.py", line 322, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/transformers/utils/hub.py", line 543, in cached_files
+    raise OSError(
+OSError: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/google/gemma-2-2b.
+401 Client Error. (Request ID: Root=1-692321c5-4bc4c58269cf674f77f842a6;d5a10b4a-466a-47fc-93d3-82f21d11849a)
+
+Cannot access gated repo for url https://huggingface.co/google/gemma-2-2b/resolve/main/config.json.
+Access to model google/gemma-2-2b is restricted. You must have access to it and be authenticated to access it. Please log in.

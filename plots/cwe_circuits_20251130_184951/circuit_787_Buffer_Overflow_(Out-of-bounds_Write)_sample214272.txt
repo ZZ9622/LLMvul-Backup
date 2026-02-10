@@ -1,0 +1,71 @@
+================================================================================
+电路分析报告 (Circuit Analysis Report)
+================================================================================
+
+输入文本 (Input): <bos>Code: find_next_quote(
+    char_u	*line,
+    int		col,
+    int		quotechar,
+    char_u	*escape)	// escape characters, can be NULL
+{
+    int		c;
+
+    for (;;)
+    {
+	c = line[col];
+	if (c == NUL)
+	...
+
+节点统计 (Node Statistics):
+  总节点数 (Total nodes): 9944
+  活跃节点数 (Active nodes after pruning): 1597 (16.1%)
+    - 特征节点 (Feature nodes): 1119
+    - 错误节点 (Error nodes): 292
+      [注: Error 节点代表 transcoder 未解释的残差流，属正常现象]
+    - 嵌入节点 (Embedding nodes): 183
+    - 输出节点 (Logit nodes): 3
+
+边统计 (Edge Statistics):
+  活跃边数 (Active edges): 34008
+
+层分布 (Layer Distribution of Active Features):
+  Layer 0: 414 nodes
+  Layer 1: 130 nodes
+  Layer 2: 90 nodes
+  Layer 3: 80 nodes
+  Layer 4: 88 nodes
+  Layer 5: 31 nodes
+  Layer 6: 45 nodes
+  Layer 7: 13 nodes
+  Layer 8: 17 nodes
+  Layer 9: 18 nodes
+  Layer 10: 9 nodes
+  Layer 11: 7 nodes
+  Layer 12: 7 nodes
+  Layer 13: 8 nodes
+  Layer 14: 13 nodes
+  Layer 15: 11 nodes
+  Layer 16: 11 nodes
+  Layer 17: 13 nodes
+  Layer 18: 17 nodes
+  Layer 19: 13 nodes
+  Layer 20: 11 nodes
+  Layer 21: 6 nodes
+  Layer 22: 12 nodes
+  Layer 23: 19 nodes
+  Layer 24: 17 nodes
+  Layer 25: 19 nodes
+
+最有影响力的特征节点 (Top Influential Feature Nodes):
+[注: 以下只显示特征节点，不包括 Error 节点]
+
+  1. Feature L2 P173 F14618 (score: 0.7001)
+  2. Feature L2 P175 F4772 (score: 0.6999)
+  3. Feature L4 P170 F1187 (score: 0.6998)
+  4. Feature L6 P182 F12681 (score: 0.6996)
+  5. Feature L0 P179 F8982 (score: 0.6994)
+  6. Feature L8 P172 F2171 (score: 0.6993)
+  7. Feature L5 P177 F541 (score: 0.6992)
+  8. Feature L1 P178 F11777 (score: 0.6991)
+  9. Feature L2 P171 F14266 (score: 0.6990)
+  10. Feature L0 P176 F7841 (score: 0.6988)

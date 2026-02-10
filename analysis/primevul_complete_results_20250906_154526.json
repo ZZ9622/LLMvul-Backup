@@ -1,0 +1,39 @@
+{
+  "timestamp": "20250906_154526",
+  "processing_time_hours": 0.13290490722222223,
+  "dataset_info": {
+    "vulnerable_file": "/home/chun7871/lu2025-17-14/chun7871/data/primevul1.jsonl",
+    "clean_file": "/home/chun7871/lu2025-17-14/chun7871/data/primenonvul1_500.jsonl",
+    "total_vulnerable": 0,
+    "total_clean": 0
+  },
+  "parameters": {
+    "threshold": 0.5,
+    "max_token_length": 2048,
+    "max_feature_nodes": 200,
+    "max_n_logits": 3
+  },
+  "confusion_matrix": {
+    "TP": 0,
+    "TN": 0,
+    "FP": 0,
+    "FN": 0
+  },
+  "metrics": {
+    "precision": 0,
+    "recall": 0,
+    "specificity": 0,
+    "f1_score": 0,
+    "accuracy": 0,
+    "false_positive_rate": 1,
+    "false_negative_rate": 0
+  },
+  "summary": {
+    "total_processed": 0,
+    "total_attempted": 906,
+    "errors": 906,
+    "plots_generated": 0,
+    "summary_plot": "/home/chun7871/lu2025-17-14/chun7871/analysis/plots/analysis_20250906_154526/summary_analysis.png"
+  },
+  "results": []
+}

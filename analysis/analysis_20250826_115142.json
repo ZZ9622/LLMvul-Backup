@@ -1,0 +1,4 @@
+{
+  "query": "France's capital city is called",
+  "error": "name 'reasoning_chain' is not defined"
+}

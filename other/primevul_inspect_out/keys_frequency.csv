@@ -1,0 +1,16 @@
+key,count,coverage
+idx,24788,1.0
+project,24788,1.0
+commit_id,24788,1.0
+project_url,24788,1.0
+commit_url,24788,1.0
+commit_message,24788,1.0
+target,24788,1.0
+func,24788,1.0
+func_hash,24788,1.0
+file_name,24788,1.0
+file_hash,24788,1.0
+cwe,24788,1.0
+cve,24788,1.0
+cve_desc,24788,1.0
+nvd_url,24788,1.0

@@ -1,0 +1,127 @@
+[INFO] Target IDs: [196316, 90797, 205736, 220195]
+[INFO] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:13,  1.79it/s]Fetching 26 files:  54%|█████▍    | 14/26 [00:00<00:00, 27.47it/s]Fetching 26 files:  85%|████████▍ | 22/26 [00:00<00:00, 34.65it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 27.31it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:14,  7.36s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:19<00:10, 10.40s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:20<00:00,  6.06s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:20<00:00,  6.93s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] Model Loaded.
+[INFO] Loading and filtering data...
+[INFO] Found 4 samples matching your IDs.
+
+[1/4] Processing Sample 196316 (VUL)...
+  0%|          | 0/50 [00:00<?, ?it/s]  2%|▏         | 1/50 [00:00<00:13,  3.77it/s]  6%|▌         | 3/50 [00:00<00:05,  9.40it/s] 12%|█▏        | 6/50 [00:00<00:03, 14.62it/s] 18%|█▊        | 9/50 [00:00<00:02, 17.61it/s] 20%|██        | 10/50 [00:00<00:02, 13.89it/s]
+   True: vul | Pred: vul
+   Running attribution (finding the circuit)...
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+   Drawing graph (Threshold: Edge=0.01, Node=0.2)...
+[VIS] 分析图，活跃特征数: 120312...
+[VIS] 修剪图 (node_threshold=0.2, edge_threshold=0.01)...
+[VIS] 注意: Error 节点代表 transcoder 未解释的残差流部分，这是正常的
+[VIS] 统计报告已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_196316.txt
+[VIS] 生成简化电路图 (只显示特征节点，不显示 Error 节点)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.2, edge_threshold=0.01)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 3 个特征节点, 132 个候选输入节点
+[VIS] 过滤后保留 1 个有连接的输入节点（移除了 131 个孤立节点）
+[VIS] 最终选中 4 个节点, 1 条边
+[VIS] 网络图构建完成: 4 节点, 1 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_196316.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_196316.png
+[VIS] 电路图统计: {'total_nodes': 4, 'feature_nodes': 0, 'input_nodes': 1, 'input_nodes_filtered_out': 131, 'output_nodes': 3, 'edges': 1, 'layers_represented': 0}
+[VIS] 创建 JSON 文件用于 web 可视化...
+[VIS] JSON 文件已保存: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_196316.json
+[VIS] 使用以下命令启动 web 服务器查看:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits --port 8041
+   [SUCCESS] Graph saved to /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_196316.pdf
+
+[2/4] Processing Sample 205736 (VUL)...
+  0%|          | 0/50 [00:00<?, ?it/s]  6%|▌         | 3/50 [00:00<00:02, 21.13it/s] 12%|█▏        | 6/50 [00:00<00:02, 21.64it/s] 18%|█▊        | 9/50 [00:00<00:01, 22.04it/s] 24%|██▍       | 12/50 [00:00<00:01, 22.29it/s] 30%|███       | 15/50 [00:00<00:01, 22.42it/s] 36%|███▌      | 18/50 [00:00<00:01, 22.52it/s] 42%|████▏     | 21/50 [00:00<00:01, 22.54it/s] 48%|████▊     | 24/50 [00:01<00:01, 22.60it/s] 54%|█████▍    | 27/50 [00:01<00:01, 22.34it/s] 60%|██████    | 30/50 [00:01<00:00, 22.35it/s] 66%|██████▌   | 33/50 [00:01<00:00, 22.36it/s] 72%|███████▏  | 36/50 [00:01<00:00, 22.46it/s] 78%|███████▊  | 39/50 [00:01<00:00, 22.55it/s] 84%|████████▍ | 42/50 [00:01<00:00, 22.60it/s] 90%|█████████ | 45/50 [00:02<00:00, 22.63it/s] 96%|█████████▌| 48/50 [00:02<00:00, 22.51it/s]100%|██████████| 50/50 [00:02<00:00, 22.42it/s]
+   True: vul | Pred: vul
+   Running attribution (finding the circuit)...
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+   Drawing graph (Threshold: Edge=0.01, Node=0.2)...
+[VIS] 分析图，活跃特征数: 57356...
+[VIS] 修剪图 (node_threshold=0.2, edge_threshold=0.01)...
+[VIS] 注意: Error 节点代表 transcoder 未解释的残差流部分，这是正常的
+[VIS] 统计报告已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_205736.txt
+[VIS] 生成简化电路图 (只显示特征节点，不显示 Error 节点)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.2, edge_threshold=0.01)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 3 个特征节点, 58 个候选输入节点
+[VIS] 过滤后保留 1 个有连接的输入节点（移除了 57 个孤立节点）
+[VIS] 最终选中 4 个节点, 1 条边
+[VIS] 网络图构建完成: 4 节点, 1 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_205736.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_205736.png
+[VIS] 电路图统计: {'total_nodes': 4, 'feature_nodes': 0, 'input_nodes': 1, 'input_nodes_filtered_out': 57, 'output_nodes': 3, 'edges': 1, 'layers_represented': 0}
+[VIS] 创建 JSON 文件用于 web 可视化...
+[VIS] JSON 文件已保存: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_205736.json
+[VIS] 使用以下命令启动 web 服务器查看:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits --port 8041
+   [SUCCESS] Graph saved to /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_VUL_205736.pdf
+
+[3/4] Processing Sample 90797 (NONVUL)...
+  0%|          | 0/50 [00:00<?, ?it/s]  6%|▌         | 3/50 [00:00<00:02, 21.82it/s] 12%|█▏        | 6/50 [00:00<00:01, 22.47it/s] 18%|█▊        | 9/50 [00:00<00:01, 22.62it/s] 24%|██▍       | 12/50 [00:00<00:01, 22.67it/s] 30%|███       | 15/50 [00:00<00:01, 22.53it/s] 36%|███▌      | 18/50 [00:00<00:01, 22.41it/s] 42%|████▏     | 21/50 [00:00<00:01, 22.44it/s] 48%|████▊     | 24/50 [00:01<00:01, 22.46it/s] 54%|█████▍    | 27/50 [00:01<00:01, 22.48it/s] 60%|██████    | 30/50 [00:01<00:00, 22.50it/s] 66%|██████▌   | 33/50 [00:01<00:00, 22.50it/s] 72%|███████▏  | 36/50 [00:01<00:00, 22.49it/s] 78%|███████▊  | 39/50 [00:01<00:00, 22.49it/s] 84%|████████▍ | 42/50 [00:01<00:00, 22.39it/s] 90%|█████████ | 45/50 [00:02<00:00, 22.46it/s] 96%|█████████▌| 48/50 [00:02<00:00, 22.50it/s]100%|██████████| 50/50 [00:02<00:00, 22.48it/s]
+   True: nonvul | Pred: vul
+   Running attribution (finding the circuit)...
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+   Drawing graph (Threshold: Edge=0.01, Node=0.2)...
+[VIS] 分析图，活跃特征数: 138302...
+[VIS] 修剪图 (node_threshold=0.2, edge_threshold=0.01)...
+[VIS] 注意: Error 节点代表 transcoder 未解释的残差流部分，这是正常的
+[VIS] 统计报告已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_90797.txt
+[VIS] 生成简化电路图 (只显示特征节点，不显示 Error 节点)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.2, edge_threshold=0.01)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 3 个特征节点, 136 个候选输入节点
+[VIS] 过滤后保留 1 个有连接的输入节点（移除了 135 个孤立节点）
+[VIS] 最终选中 4 个节点, 1 条边
+[VIS] 网络图构建完成: 4 节点, 1 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_90797.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_90797.png
+[VIS] 电路图统计: {'total_nodes': 4, 'feature_nodes': 0, 'input_nodes': 1, 'input_nodes_filtered_out': 135, 'output_nodes': 3, 'edges': 1, 'layers_represented': 0}
+[VIS] 创建 JSON 文件用于 web 可视化...
+[VIS] JSON 文件已保存: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_90797.json
+[VIS] 使用以下命令启动 web 服务器查看:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits --port 8041
+   [SUCCESS] Graph saved to /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_90797.pdf
+
+[4/4] Processing Sample 220195 (NONVUL)...
+  0%|          | 0/50 [00:00<?, ?it/s]  4%|▍         | 2/50 [00:00<00:02, 17.27it/s] 10%|█         | 5/50 [00:00<00:02, 20.58it/s] 16%|█▌        | 8/50 [00:00<00:01, 21.56it/s] 22%|██▏       | 11/50 [00:00<00:01, 22.00it/s] 28%|██▊       | 14/50 [00:00<00:01, 22.26it/s] 34%|███▍      | 17/50 [00:00<00:01, 22.39it/s] 40%|████      | 20/50 [00:00<00:01, 22.47it/s] 46%|████▌     | 23/50 [00:01<00:01, 22.52it/s] 52%|█████▏    | 26/50 [00:01<00:01, 22.57it/s] 58%|█████▊    | 29/50 [00:01<00:00, 22.57it/s] 64%|██████▍   | 32/50 [00:01<00:00, 22.58it/s] 70%|███████   | 35/50 [00:01<00:00, 22.59it/s] 76%|███████▌  | 38/50 [00:01<00:00, 22.61it/s] 82%|████████▏ | 41/50 [00:01<00:00, 22.60it/s] 88%|████████▊ | 44/50 [00:01<00:00, 22.63it/s] 94%|█████████▍| 47/50 [00:02<00:00, 22.62it/s]100%|██████████| 50/50 [00:02<00:00, 22.64it/s]100%|██████████| 50/50 [00:02<00:00, 22.36it/s]
+   True: nonvul | Pred: vul
+   Running attribution (finding the circuit)...
+sys:1: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+   Drawing graph (Threshold: Edge=0.01, Node=0.2)...
+[VIS] 分析图，活跃特征数: 76288...
+[VIS] 修剪图 (node_threshold=0.2, edge_threshold=0.01)...
+[VIS] 注意: Error 节点代表 transcoder 未解释的残差流部分，这是正常的
+[VIS] 统计报告已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_220195.txt
+[VIS] 生成简化电路图 (只显示特征节点，不显示 Error 节点)...
+[VIS] 开始生成优化的 circuit 图...
+[VIS] 修剪图 (node_threshold=0.2, edge_threshold=0.01)...
+[VIS] 选择重要节点...
+[VIS] 初步选中 3 个特征节点, 84 个候选输入节点
+[VIS] 过滤后保留 1 个有连接的输入节点（移除了 83 个孤立节点）
+[VIS] 最终选中 4 个节点, 1 条边
+[VIS] 网络图构建完成: 4 节点, 1 边
+[VIS] 图形已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_220195.pdf
+[VIS] PNG 已保存到: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_220195.png
+[VIS] 电路图统计: {'total_nodes': 4, 'feature_nodes': 0, 'input_nodes': 1, 'input_nodes_filtered_out': 83, 'output_nodes': 3, 'edges': 1, 'layers_represented': 0}
+[VIS] 创建 JSON 文件用于 web 可视化...
+[VIS] JSON 文件已保存: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_220195.json
+[VIS] 使用以下命令启动 web 服务器查看:
+      cd /home/chun7871/lu2025-17-14/chun7871/circuit-tracer/circuit-tracer
+      export PATH="/home/chun7871/.conda/envs/ct-env/bin:$PATH"
+      python -m circuit_tracer start-server --graph_file_dir /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits --port 8041
+   [SUCCESS] Graph saved to /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits/circuit_NONVUL_220195.pdf
+
+[DONE] All tasks completed.
+[INFO] Please check /home/chun7871/lu2025-17-14/chun7871/plots/20251130_182137/circuits for your PDF files.

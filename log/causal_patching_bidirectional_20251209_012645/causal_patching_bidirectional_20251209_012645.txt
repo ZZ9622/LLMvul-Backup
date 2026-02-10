@@ -1,0 +1,391 @@
+================================================================================
+Bidirectional Steering Experiment (Vector Addition)
+================================================================================
+Method: output = original + coeff × (Mean_Vuln - Mean_Safe)
+Steering Coefficient: 3
+Timestamp: 20251209_012645
+Device: cuda:0
+Output: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251209_012645
+================================================================================
+
+[1/8] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:07,  3.47it/s]Fetching 26 files:  35%|███▍      | 9/26 [00:00<00:00, 26.57it/FFetching 26 files:  54%|█████▍    | 14/26 [00:00<00:00, 28.41iFetFetching 26 files:  96%|█████████▌| 25/26 [00:00<00:00, 49.60it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 
+Loading 
+Loading checkpoint shards:   0%|          | 0/3 [00:00Loading checkpoint shards:  33%|███▎      | 1/3 [00:09<00:18,  9.32s/it]Loading cLoading checkpoint shards:  67%|██████▋   | 2/3 [00:19<00:09, Loading checkpoint shards: 100%|██████████| 3/3 [00:20<00:00,  5.87s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:20<00:00,  6.92s/it]
+Loaded pr
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+  Model: Gemma-2-2B
+  Layers: 26
+  Hidden size (d_model): 2304
+
+[2/8] Step 1: Computing Mean Safe Vectors from TN samples...
+  Loaded 222 TN samples
+
+  Extracting residual stream activations from TN samples...
+    Progress: 10/222
+    Progress: 20/222
+    Progress: 30/222
+    Progress: 40/222
+    Progress: 50/222
+    Progress: 60/222
+    Progress: 70/222
+    Progress: 80/222
+    Progress: 90/222
+    Progress: 100/222
+    Progress: 110/222
+    Progress: 120/222
+    Progress: 130/222
+    Progress: 140/222
+    Progress: 150/222
+    Progress: 160/222
+    Progress: 170/222
+    Progress: 180/222
+    Progress: 190/222
+    Progress: 200/222
+    Progress: 210/222
+    Progress: 220/222
+  Computing mean vectors for each layer...
+    Layer 0: averaged 222 samples
+    Layer 1: averaged 222 samples
+    Layer 2: averaged 222 samples
+    Layer 3: averaged 222 samples
+    Layer 4: averaged 222 samples
+    Layer 5: averaged 222 samples
+    Layer 6: averaged 222 samples
+    Layer 7: averaged 222 samples
+    Layer 8: averaged 222 samples
+    Layer 9: averaged 222 samples
+    Layer 10: averaged 222 samples
+    Layer 11: averaged 222 samples
+    Layer 12: averaged 222 samples
+    Layer 13: averaged 222 samples
+    Layer 14: averaged 222 samples
+    Layer 15: averaged 222 samples
+    Layer 16: averaged 222 samples
+    Layer 17: averaged 222 samples
+    Layer 18: averaged 222 samples
+    Layer 19: averaged 222 samples
+    Layer 20: averaged 222 samples
+    Layer 21: averaged 222 samples
+    Layer 22: averaged 222 samples
+    Layer 23: averaged 222 samples
+    Layer 24: averaged 222 samples
+    Layer 25: averaged 222 samples
+  ✓ Mean Safe Cache computed for 26 layers
+
+[3/8] Step 2: Computing Mean Vulnerable Vectors from TP samples...
+  Loaded 83 TP samples
+
+  Extracting residual stream activations from TP samples...
+    Progress: 10/83
+    Progress: 20/83
+    Progress: 30/83
+    Progress: 40/83
+    Progress: 50/83
+    Progress: 60/83
+    Progress: 70/83
+    Progress: 80/83
+  Computing mean vectors for each layer...
+    Layer 0: averaged 83 samples
+    Layer 1: averaged 83 samples
+    Layer 2: averaged 83 samples
+    Layer 3: averaged 83 samples
+    Layer 4: averaged 83 samples
+    Layer 5: averaged 83 samples
+    Layer 6: averaged 83 samples
+    Layer 7: averaged 83 samples
+    Layer 8: averaged 83 samples
+    Layer 9: averaged 83 samples
+    Layer 10: averaged 83 samples
+    Layer 11: averaged 83 samples
+    Layer 12: averaged 83 samples
+    Layer 13: averaged 83 samples
+    Layer 14: averaged 83 samples
+    Layer 15: averaged 83 samples
+    Layer 16: averaged 83 samples
+    Layer 17: averaged 83 samples
+    Layer 18: averaged 83 samples
+    Layer 19: averaged 83 samples
+    Layer 20: averaged 83 samples
+    Layer 21: averaged 83 samples
+    Layer 22: averaged 83 samples
+    Layer 23: averaged 83 samples
+    Layer 24: averaged 83 samples
+    Layer 25: averaged 83 samples
+  ✓ Mean Vulnerable Cache computed for 26 layers
+
+[4/8] Step 3: Filtering baseline vulnerable samples (predict 'vul')...
+
+  Running baseline predictions (target label: vul)...
+    Progress: 10/83
+    Progress: 20/83
+    Progress: 30/83
+    Progress: 40/83
+    Progress: 50/83
+    Progress: 60/83
+    Progress: 70/83
+    Progress: 80/83
+  ✓ Selected 51 vulnerable samples
+
+[5/8] Step 4: Filtering baseline safe samples (predict 'nonvul')...
+
+  Running baseline predictions (target label: nonvul)...
+    Progress: 10/222
+    Progress: 20/222
+    Progress: 30/222
+    Progress: 40/222
+    Progress: 50/222
+    Progress: 60/222
+    Progress: 70/222
+    Progress: 80/222
+    Progress: 90/222
+    Progress: 100/222
+    Progress: 110/222
+    Progress: 120/222
+    Progress: 130/222
+    Progress: 140/222
+    Progress: 150/222
+    Progress: 160/222
+    Progress: 170/222
+    Progress: 180/222
+    Progress: 190/222
+    Progress: 200/222
+    Progress: 210/222
+    Progress: 220/222
+  ✓ Selected 211 safe samples
+
+[6/8] Step 5: Computing Steering Vectors
+  Steering Vector = Mean_Vuln - Mean_Safe
+  Steering Coefficient = 3
+
+  Computing steering vectors (Vuln - Safe)...
+    Layer 0: ||steering|| = 6.0539
+    Layer 1: ||steering|| = 8.7748
+    Layer 2: ||steering|| = 8.4850
+    Layer 3: ||steering|| = 9.4189
+    Layer 4: ||steering|| = 10.4076
+    Layer 5: ||steering|| = 11.5078
+    Layer 6: ||steering|| = 10.5386
+    Layer 7: ||steering|| = 11.8980
+    Layer 8: ||steering|| = 13.5141
+    Layer 9: ||steering|| = 15.6703
+    Layer 10: ||steering|| = 16.6036
+    Layer 11: ||steering|| = 17.7884
+    Layer 12: ||steering|| = 18.3219
+    Layer 13: ||steering|| = 22.8869
+    Layer 14: ||steering|| = 24.6745
+    Layer 15: ||steering|| = 29.0720
+    Layer 16: ||steering|| = 33.9903
+    Layer 17: ||steering|| = 34.7453
+    Layer 18: ||steering|| = 39.6734
+    Layer 19: ||steering|| = 43.4085
+    Layer 20: ||steering|| = 47.4146
+    Layer 21: ||steering|| = 56.0871
+    Layer 22: ||steering|| = 63.6915
+    Layer 23: ||steering|| = 73.4247
+    Layer 24: ||steering|| = 87.3741
+    Layer 25: ||steering|| = 129.6706
+  ✓ Computed steering vectors for 26 layers
+
+[7/8] Step 6: Direction 1 - Safe → Vulnerable
+  (Steering vulnerable samples toward safe: output = orig - coeff * steering)
+
+[S→V] Layer-by-layer Steering Sweep (coeff=3, sign=-1)...
+
+  [Layer 0/25] Applying steering vector...
+    Flipped: 2/51 (3.9%)
+
+  [Layer 1/25] Applying steering vector...
+    Flipped: 0/51 (0.0%)
+
+  [Layer 2/25] Applying steering vector...
+    Flipped: 1/51 (2.0%)
+
+  [Layer 3/25] Applying steering vector...
+    Flipped: 2/51 (3.9%)
+
+  [Layer 4/25] Applying steering vector...
+    Flipped: 4/51 (7.8%)
+
+  [Layer 5/25] Applying steering vector...
+    Flipped: 5/51 (9.8%)
+
+  [Layer 6/25] Applying steering vector...
+    Flipped: 4/51 (7.8%)
+
+  [Layer 7/25] Applying steering vector...
+    Flipped: 4/51 (7.8%)
+
+  [Layer 8/25] Applying steering vector...
+    Flipped: 8/51 (15.7%)
+
+  [Layer 9/25] Applying steering vector...
+    Flipped: 10/51 (19.6%)
+
+  [Layer 10/25] Applying steering vector...
+    Flipped: 11/51 (21.6%)
+
+  [Layer 11/25] Applying steering vector...
+    Flipped: 5/51 (9.8%)
+
+  [Layer 12/25] Applying steering vector...
+    Flipped: 13/51 (25.5%)
+
+  [Layer 13/25] Applying steering vector...
+    Flipped: 19/51 (37.3%)
+
+  [Layer 14/25] Applying steering vector...
+    Flipped: 23/51 (45.1%)
+
+  [Layer 15/25] Applying steering vector...
+    Flipped: 22/51 (43.1%)
+
+  [Layer 16/25] Applying steering vector...
+    Flipped: 23/51 (45.1%)
+
+  [Layer 17/25] Applying steering vector...
+    Flipped: 16/51 (31.4%)
+
+  [Layer 18/25] Applying steering vector...
+    Flipped: 10/51 (19.6%)
+
+  [Layer 19/25] Applying steering vector...
+    Flipped: 6/51 (11.8%)
+
+  [Layer 20/25] Applying steering vector...
+    Flipped: 9/51 (17.6%)
+
+  [Layer 21/25] Applying steering vector...
+    Flipped: 7/51 (13.7%)
+
+  [Layer 22/25] Applying steering vector...
+    Flipped: 8/51 (15.7%)
+
+  [Layer 23/25] Applying steering vector...
+    Flipped: 8/51 (15.7%)
+
+  [Layer 24/25] Applying steering vector...
+    Flipped: 7/51 (13.7%)
+
+  [Layer 25/25] Applying steering vector...
+    Flipped: 4/51 (7.8%)
+
+[8/8] Step 7: Direction 2 - Vulnerable → Safe
+  (Steering safe samples toward vulnerable: output = orig + coeff * steering)
+
+[V→S] Layer-by-layer Steering Sweep (coeff=3, sign=+1)...
+
+  [Layer 0/25] Applying steering vector...
+    Flipped: 20/211 (9.5%)
+
+  [Layer 1/25] Applying steering vector...
+    Flipped: 8/211 (3.8%)
+
+  [Layer 2/25] Applying steering vector...
+    Flipped: 3/211 (1.4%)
+
+  [Layer 3/25] Applying steering vector...
+    Flipped: 5/211 (2.4%)
+
+  [Layer 4/25] Applying steering vector...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 5/25] Applying steering vector...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 6/25] Applying steering vector...
+    Flipped: 6/211 (2.8%)
+
+  [Layer 7/25] Applying steering vector...
+    Flipped: 14/211 (6.6%)
+
+  [Layer 8/25] Applying steering vector...
+    Flipped: 4/211 (1.9%)
+
+  [Layer 9/25] Applying steering vector...
+    Flipped: 1/211 (0.5%)
+
+  [Layer 10/25] Applying steering vector...
+    Flipped: 4/211 (1.9%)
+
+  [Layer 11/25] Applying steering vector...
+    Flipped: 18/211 (8.5%)
+
+  [Layer 12/25] Applying steering vector...
+    Flipped: 24/211 (11.4%)
+
+  [Layer 13/25] Applying steering vector...
+    Flipped: 54/211 (25.6%)
+
+  [Layer 14/25] Applying steering vector...
+    Flipped: 25/211 (11.8%)
+
+  [Layer 15/25] Applying steering vector...
+    Flipped: 43/211 (20.4%)
+
+  [Layer 16/25] Applying steering vector...
+    Flipped: 41/211 (19.4%)
+
+  [Layer 17/25] Applying steering vector...
+    Flipped: 33/211 (15.6%)
+
+  [Layer 18/25] Applying steering vector...
+    Flipped: 60/211 (28.4%)
+
+  [Layer 19/25] Applying steering vector...
+    Flipped: 76/211 (36.0%)
+
+  [Layer 20/25] Applying steering vector...
+    Flipped: 85/211 (40.3%)
+
+  [Layer 21/25] Applying steering vector...
+    Flipped: 66/211 (31.3%)
+
+  [Layer 22/25] Applying steering vector...
+    Flipped: 39/211 (18.5%)
+
+  [Layer 23/25] Applying steering vector...
+    Flipped: 68/211 (32.2%)
+
+  [Layer 24/25] Applying steering vector...
+    Flipped: 80/211 (37.9%)
+
+  [Layer 25/25] Applying steering vector...
+    Flipped: 125/211 (59.2%)
+
+[9/9] Step 8: Computing statistics and generating visualizations...
+
+  Direction 1 (Safe → Vulnerable):
+    Key Layer: 14 (Flip Rate: 45.1%)
+
+  Direction 2 (Vulnerable → Safe):
+    Key Layer: 25 (Flip Rate: 59.2%)
+
+  Generating visualizations...
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251209_012645/flip_rate_bidirectional.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251209_012645/flip_rate_by_stage_bidirectional.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_bidirectional_20251209_012645/causal_patching_bidirectional_results.json
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_bidirectional_20251209_012645/BIDIRECTIONAL_STEERING_SUMMARY.md
+
+================================================================================
+BIDIRECTIONAL STEERING EXPERIMENT COMPLETE
+================================================================================
+
+Method: Vector Addition Steering
+Formula: output = original + 3 × (Mean_Vuln - Mean_Safe)
+
+Direction 1 (Safe → Vulnerable):
+  Critical Layer: 14 (45.1% flip rate)
+  Stage Rates: Early=5.4%, Middle=29.2%, Late=16.3%
+
+Direction 2 (Vulnerable → Safe):
+  Critical Layer: 25 (59.2% flip rate)
+  Stage Rates: Early=3.6%, Middle=11.3%, Late=33.3%
+
+Layer Agreement: 11 layers difference
+
+Generated files:
+  Plots: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251209_012645
+  Logs: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_bidirectional_20251209_012645
+
+================================================================================

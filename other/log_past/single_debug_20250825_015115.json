@@ -1,0 +1,38 @@
+{
+  "prompt": "France's capital is",
+  "tokens": [
+    2,
+    21456,
+    235303,
+    235256,
+    6037,
+    603
+  ],
+  "token_strings": [
+    "<bos>",
+    "France",
+    "'",
+    "s",
+    " capital",
+    " is"
+  ],
+  "predictions": [
+    [
+      " a",
+      0.2127685546875
+    ],
+    [
+      " one",
+      0.10369873046875
+    ],
+    [
+      " the",
+      0.09295654296875
+    ]
+  ],
+  "total_features": 4311,
+  "layer_distribution": {
+    "0": 21
+  },
+  "unique_layers": 1
+}

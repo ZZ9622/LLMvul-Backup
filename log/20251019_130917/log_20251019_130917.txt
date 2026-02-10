@@ -1,0 +1,1790 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:04,  5.28it/s]Fetching 26 files:   8%|7         | 2/26 [00:00<00:03,  6.85it/s]Fetching 26 files:  38%|###8      | 10/26 [00:00<00:00, 28.84it/s]Fetching 26 files:  85%|########4 | 22/26 [00:00<00:00, 54.85it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 45.75it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:14,  7.12s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:18<00:09,  9.79s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:19<00:00,  5.72s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:19<00:00,  6.56s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=61]
+[VUL] Sample 10/400 [len=67]
+→ Sample 1/400 | True: vul | Pred: vul | Output: GetDeviceForInput(const EagerOperation& op, const EagerContext& ctx,
+           ...
+→ Sample 2/400 | True: vul | Pred: vul | Output: min, float clamp_max, int bias_size,
+                         c... Choose A(Vuln...
+→ Sample 3/400 | True: vul | Pred: vul | Output: A
+  u1 =... Choose A(
+→ Sample 4/400 | True: vul | Pred: vul | Output: const uint8_t *m... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vuln...
+→ Sample 5/400 | True: vul | Pred: vul | Output: **argv, libcrun_error_t... Choose A(Vulnerable) or B(Safe). Answer: A. The code ...
+→ Sample 6/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is
+[VUL] Sample 20/400 [len=62]
+→ Sample 7/400 | True: vul | Pred: vul | Output: ,
+             unsigned dyn_t... Choose A(Vulnerable) or B(Safe). Answer: A.
+   ...
+→ Sample 8/400 | True: vul | Pred: nonvul | Output: A(Vulnerable) or B(Safe). Answer: B
+	if (status == 0)
+→ Sample 9/400 | True: vul | Pred: unknown | Output: Choose A(Vulnerable) or B(Safe). Answer:
+    char_typ   *p;
+→ Sample 10/400 | True: vul | Pred: unknown | Output: A(Vulnerable)
+→ Sample 11/400 | True: vul | Pred: vul | Output: t *buf,
+                               in... Choose A(Vulnerable) or B(Safe). An...
+→ Sample 12/400 | True: vul | Pred: vul | Output: field,
+                                   co... Choose A(Vulnerable) or B(Safe)....
+→ Sample 13/400 | True: vul | Pred: unknown | Output: ... Choose A(Vulnerable) or B(Safe). Answer:
+#endif
+}
+
+I'm not
+→ Sample 14/400 | True: vul | Pred: vul | Output: Dir         *self,
+                                  GFile ... Choose A(Vulnerab...
+→ Sample 15/400 | True: vul | Pred: vul | Output: struct inode **i... Choose A(Vulnerable) or B(Safe). Answer: A.
+static struct di...
+→ Sample 16/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+  for (j = 0
+[VUL] Sample 30/400 [len=52]
+→ Sample 17/400 | True: vul | Pred: vul | Output: _ =... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // Choose A(Vulnerable
+→ Sample 18/400 | True: vul | Pred: vul | Output: A*/
+	if (bs->bit_
+→ Sample 19/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+	static int vidioc_query
+→ Sample 20/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+    njs_function_frame
+→ Sample 21/400 | True: vul | Pred: vul | Output: Reader::CopySliceData(const string& name,
+                                      ...
+→ Sample 22/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable. The
+→ Sample 23/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+void *memslot_get
+→ Sample 24/400 | True: vul | Pred: vul | Output: if (!IsIdentity(node) ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  Explanat...
+→ Sample 25/400 | True: vul | Pred: vul | Output: ). Answer: A.
+			   Explanation: The code is
+→ Sample 26/400 | True: vul | Pred: nonvul | Output: A(Vulnerable) or B(Safe). Answer: B.
+    const Tensor&... Choose A
+[VUL] Sample 40/400 [len=54]
+→ Sample 27/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+	if (len > 0
+→ Sample 28/400 | True: vul | Pred: vul | Output: A.
+Is this code vulnerable? static int
+→ Sample 29/400 | True: vul | Pred: vul | Output: A
+{
+    char_u	*
+→ Sample 30/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 31/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+static int __io_sync_
+→ Sample 32/400 | True: vul | Pred: vul | Output: ou... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The co...
+→ Sample 33/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 34/400 | True: vul | Pred: vul | Output: i... Choose A(Vulnerable) or B(Safe). Answer: A.
+static struct dir *squashfs
+→ Sample 35/400 | True: vul | Pred: vul | Output: ). Answer: A.
+	
+	static int do_
+→ Sample 36/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+	GF_HintMediaHeaderBox
+[VUL] Sample 50/400 [len=56]
+→ Sample 37/400 | True: vul | Pred: vul | Output: KernelContext* const context,
+                            const ModelW... Choose...
+→ Sample 38/400 | True: vul | Pred: vul | Output: ). Answer: A.
+    int i;
+    for
+→ Sample 39/400 | True: vul | Pred: vul | Output: A.
+    int ssl3_get_
+→ Sample 40/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+	struct usb_device *dev
+→ Sample 41/400 | True: vul | Pred: vul | Output: A.
+Is this code vulnerable? static int
+→ Sample 42/400 | True: vul | Pred: vul | Output: KernelContext* context,
+                               AsyncOpKerne... Choose A(...
+→ Sample 43/400 | True: vul | Pred: vul | Output: );
+    const ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    const Tensor& i...
+→ Sample 44/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+    static int print_media_
+→ Sample 45/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+The code is vulnerable because it is
+→ Sample 46/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+    }
+}
+I think
+[VUL] Sample 60/400 [len=58]
+→ Sample 47/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+	if (x->spi_
+→ Sample 48/400 | True: vul | Pred: vul | Output: _size = s... Choose A(Vulnerable) or B(Safe). Answer: A.
+  int size = 0;
+→ Sample 49/400 | True: vul | Pred: vul | Output: windows... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. T...
+→ Sample 50/400 | True: vul | Pred: vul | Output: A.
+}
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 52/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+  struct addrinfo *res =
+→ Sample 53/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+}
+}
+}
+}
+→ Sample 54/400 | True: vul | Pred: vul | Output: A. Explanation: The code is vulnerable because the
+→ Sample 55/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+    static void agent_disconnect(
+→ Sample 56/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+    // Create a new SparseTensor
+[VUL] Sample 70/400 [len=62]
+→ Sample 57/400 | True: vul | Pred: vul | Output: A.
+	The code is vulnerable. The
+→ Sample 58/400 | True: vul | Pred: vul | Output: ,
+                         int en... Choose A(Vulnerable) or B(Safe). Answer: A....
+→ Sample 59/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+				       The code is vulnerable.
+→ Sample 60/400 | True: vul | Pred: vul | Output: ). Answer: A.
+→ Sample 61/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+    The code is vulnerable.
+→ Sample 62/400 | True: vul | Pred: vul | Output: ). Answer: A.
+	static RzDyldRe
+→ Sample 63/400 | True: vul | Pred: vul | Output: Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 64/400 | True: vul | Pred: vul | Output: A
+	}
+}
+→ Sample 65/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 66/400 | True: vul | Pred: vul | Output: REQUIRE... Choose A(Vulnerable) or B(Safe). Answer: A.
+    OP_REQUIRE... Choose ...
+[VUL] Sample 80/400 [len=40]
+→ Sample 67/400 | True: vul | Pred: vul | Output: ,
+                     ... Choose A(Vulnerable) or B(Safe). Answer: A.
+         ...
+→ Sample 68/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+  ShapeHandle output = c->
+→ Sample 69/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 70/400 | True: vul | Pred: vul | Output: A.
+	st_entry 			*
+→ Sample 71/400 | True: vul | Pred: vul | Output: unsigned char ... Choose A(Vulnerable) or B(Safe). Answer: A.
+	const unsigned ch...
+→ Sample 72/400 | True: vul | Pred: vul | Output: ige... Choose A(Vulnerable) or B(Safe). Answer: A.
+    void Compute(OpKernelCont...
+→ Sample 73/400 | True: vul | Pred: vul | Output: double *X,double ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  double *Y,dou...
+→ Sample 74/400 | True: vul | Pred: vul | Output: limit ne... Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 75/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+→ Sample 76/400 | True: vul | Pred: vul | Output: , QDict *options, int flags,
+                         ... Choose A(Vulnerable) o...
+[VUL] Sample 90/400 [len=43]
+→ Sample 77/400 | True: vul | Pred: vul | Output: id = ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    const Tensor& val = ctx
+→ Sample 78/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 79/400 | True: vul | Pred: vul | Output: A.
+}
+
+The code is vulnerable because
+→ Sample 80/400 | True: vul | Pred: vul | Output: * context,
+                   checkpoint::TensorSliceReader::OpenT... Choose A(V...
+→ Sample 81/400 | True: vul | Pred: vul | Output: Answer: A.
+	
+	if (str[
+→ Sample 82/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+  int type = n... Choose
+→ Sample 83/400 | True: vul | Pred: unknown | Output: ). Answer: ");
+	if (scanf("%c", &
+→ Sample 84/400 | True: vul | Pred: vul | Output: (kInputTensorIndex... Choose A(Vulnerable) or B(Safe). Answer: A.
+    const Tens...
+→ Sample 85/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+→ Sample 86/400 | True: vul | Pred: vul | Output: THD *thd,
+                                            Li... Choose A(Vulnerable)...
+[VUL] Sample 100/400 [len=46]
+→ Sample 87/400 | True: vul | Pred: unknown | Output: A(Vulnerable)
+  if (!...
+→ Sample 88/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+→ Sample 89/400 | True: vul | Pred: vul | Output: (int index, const File& targetDirectory, bool shouldOverwriteFiles)... Choose A...
+→ Sample 90/400 | True: vul | Pred: vul | Output: LiteTensor* input1, const TfLiteTensor* input2,
+                   ... Choose A(...
+→ Sample 91/400 | True: vul | Pred: vul | Output: }
+... Choose A(Vulnerable) or B(Safe). Answer: A.
+void qemu_ram_free
+→ Sample 92/400 | True: vul | Pred: vul | Output: A.
+    }
+    }
+→ Sample 93/400 | True: vul | Pred: vul | Output: a terminfo push */
+{
+    unsigned char c ... Choose A(Vulnerable) or B(Safe). An...
+→ Sample 94/400 | True: vul | Pred: vul | Output: Def& arg_def, AttrSlice attr_values,
+                     ... Choose A(Vulnerabl...
+→ Sample 95/400 | True: vul | Pred: vul | Output: Nd(TfLiteContext* context, const TfLiteTensor* params,
+                      ......
+→ Sample 96/400 | True: vul | Pred: vul | Output: ftp_status_message status... Choose A(Vulnerable) or B(Safe). Answer: A.
+  sftp_...
+[VUL] Sample 110/400 [len=57]
+→ Sample 97/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+static int elo_probe(struct
+→ Sample 98/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+  static char **split(const
+→ Sample 99/400 | True: vul | Pred: vul | Output: A.
+  ...
+  if (msg
+→ Sample 100/400 | True: vul | Pred: nonvul | Output: (1);
+
+    //... Choose A(Vulnerable) or B(Safe). Answer: B.
+    // A(Vulnerable)
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A. The code is vulnerable. The reason is
+→ Sample 102/400 | True: vul | Pred: vul | Output: ). Answer: A.
+#define DATA_SIZE (LINE
+→ Sample 103/400 | True: vul | Pred: vul | Output: struct inode **i... Choose A(Vulnerable) or B(Safe). Answer: A.
+static struct di...
+→ Sample 104/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+static struct rpmsg_device *
+→ Sample 105/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+	struct fast_pool	*
+→ Sample 106/400 | True: vul | Pred: vul | Output: struct inode **i... Choose A(Vulnerable) or B(Safe). Answer: A.
+static struct di...
+[VUL] Sample 120/400 [len=54]
+→ Sample 107/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+			    Explanation: The code is
+→ Sample 108/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+  ...
+  ...
+→ Sample 109/400 | True: vul | Pred: vul | Output: A.
+Is this code vulnerable? static int
+→ Sample 110/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A(Vulnerable)
+  if (options
+→ Sample 111/400 | True: vul | Pred: vul | Output: );
+    c... Choose A(Vulnerable) or B(Safe). Answer: A.
+    const Tensor& output...
+→ Sample 112/400 | True: vul | Pred: unknown | Output: : A.
+→ Sample 113/400 | True: vul | Pred: vul | Output: Context* video, BYTE PresentationId,
+... Choose A(Vulnerable) or B(Safe). Answer...
+→ Sample 114/400 | True: vul | Pred: vul | Output: ,
+                         const Tensor &input_indi... Choose A(Vulnerable) or B...
+→ Sample 115/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+	struct vfsmount *new
+→ Sample 116/400 | True: vul | Pred: vul | Output: A.
+[VUL] Sample 130/400 [len=60]
+→ Sample 117/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+The code is vulnerable because it alloc
+→ Sample 118/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+  if (next_unit->
+→ Sample 119/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+  void TensorSliceReader::Load
+→ Sample 120/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	static int xfrm_expand
+→ Sample 121/400 | True: vul | Pred: vul | Output: A.
+→ Sample 122/400 | True: vul | Pred: vul | Output: width... Choose A(Vulnerable) or B(Safe). Answer: A.
+    void Compute(tensorflow...
+→ Sample 123/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+  int type = n... Choose
+→ Sample 124/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+    static size_t send_
+→ Sample 125/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+    OP_REQUIRES_OK(
+→ Sample 126/400 | True: vul | Pred: vul | Output: ). Answer: A.
+	struct rtas_args *
+[VUL] Sample 140/400 [len=42]
+→ Sample 127/400 | True: vul | Pred: vul | Output: : A. The code is vulnerable. The code is
+→ Sample 128/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    const Tensor& values = conte...
+→ Sample 129/400 | True: vul | Pred: unknown | Output: : A.
+	u16 **p2
+→ Sample 130/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+  lua_pushstring(L
+→ Sample 131/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+	for (i = 0
+→ Sample 132/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+    // boxes: [batch_
+→ Sample 133/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+	struct nfs_open_context
+→ Sample 134/400 | True: vul | Pred: vul | Output: A.
+    njs_array_prototype
+→ Sample 135/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+→ Sample 136/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	struct tipc_crypto *
+[VUL] Sample 150/400 [len=58]
+→ Sample 137/400 | True: vul | Pred: vul | Output: is_readonly(req)) {
+        ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    ...
+→ Sample 138/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+				     const pj_uint8
+→ Sample 139/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+→ Sample 140/400 | True: vul | Pred: vul | Output: _indices, const Tensor *a_values,
+                      const T... Choose A(Vuln...
+→ Sample 141/400 | True: vul | Pred: vul | Output: Answer: A.
+    pos_T	pos;
+→ Sample 142/400 | True: vul | Pred: vul | Output: & meta_graph_def,
+                 stri... Choose A(Vulnerable) or B(Safe). Answ...
+→ Sample 143/400 | True: vul | Pred: vul | Output: A
+    return value;
+}
+static
+→ Sample 144/400 | True: vul | Pred: vul | Output: this timer i... Choose A(Vulnerable) or B(Safe). Answer: A.
+	 *
+	 * The code
+→ Sample 145/400 | True: vul | Pred: unknown | Output: : A.
+	Track... Choose A(Vul
+→ Sample 146/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+    The code is vulnerable to a
+[VUL] Sample 160/400 [len=68]
+→ Sample 147/400 | True: vul | Pred: vul | Output: ). Answer: A */
+  lastBorder = border;
+→ Sample 148/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+    The code is vulnerable.
+→ Sample 149/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 150/400 | True: vul | Pred: vul | Output: A.
+	Why?
+	A.
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+    const Tensor& output = context
+→ Sample 152/400 | True: vul | Pred: vul | Output: A.
+  int edge1;
+→ Sample 153/400 | True: vul | Pred: vul | Output: /*
+               ... Choose A(Vulnerable) or B(Safe). Answer: A.
+              ...
+→ Sample 154/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	RList *bins = r
+→ Sample 155/400 | True: vul | Pred: vul | Output: unsigned... Choose A(Vulnerable) or B(Safe). Answer: A.
+		    Explanation: The f...
+→ Sample 156/400 | True: vul | Pred: vul | Output: TfLiteIntArrayGetSizeInBytes(siz... Choose A(Vulnerable) or B(Safe). Answer: A.
+...
+[VUL] Sample 170/400 [len=38]
+→ Sample 157/400 | True: vul | Pred: unknown | Output: : A.
+	char *gf_text_
+→ Sample 158/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    OP_REQUIRES_OK(
+→ Sample 159/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+	}
+}
+
+PlayerGeneric
+→ Sample 160/400 | True: vul | Pred: vul | Output: A
+	GF_ItemLoc *item_
+→ Sample 161/400 | True: vul | Pred: vul | Output: A.
+    The code is vulnerable to buffer
+→ Sample 162/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 163/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+static int nft_set_desc
+→ Sample 164/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+	struct iovec *vec;
+→ Sample 165/400 | True: vul | Pred: vul | Output: unsigned char *... Choose A(Vulnerable) or B(Safe). Answer: A.
+		Explanation: Th...
+→ Sample 166/400 | True: vul | Pred: vul | Output: size_t ro... Choose A(Vulnerable) or B(Safe). Answer: A.
+  static MagickBooleanT...
+[VUL] Sample 180/400 [len=51]
+→ Sample 167/400 | True: vul | Pred: vul | Output: data... Choose A(Vulnerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 168/400 | True: vul | Pred: vul | Output: Answer: A.
+    njs_array_t
+→ Sample 169/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+	if (odata->edata->
+→ Sample 170/400 | True: vul | Pred: vul | Output: const NodeDef& node,
+                                   ... Choose A(Vulnerable)...
+→ Sample 171/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+    swaps(&stuff->length
+→ Sample 172/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+    const Tensor& in1 =
+→ Sample 173/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 174/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+static void *__bpf_ringbuf
+→ Sample 175/400 | True: vul | Pred: vul | Output: A. The code is vulnerable. The code is
+→ Sample 176/400 | True: vul | Pred: vul | Output: ). Answer: A. Explanation: The code is vulnerable because the
+[VUL] Sample 190/400 [len=65]
+→ Sample 177/400 | True: vul | Pred: vul | Output: _t uxQueueLength,
+                               ... Choose A(Vulnerable) or B(...
+→ Sample 178/400 | True: vul | Pred: vul | Output: Slice& attrs,
+                                     co... Choose A(Vulnerable) or...
+→ Sample 179/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+The code is vulnerable because it is
+→ Sample 180/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+  ...
+  ...
+→ Sample 181/400 | True: vul | Pred: vul | Output: simplifyBroadcast(ShapeComponentAnalysis& analysis,
+                          .....
+→ Sample 182/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    )
+    {
+→ Sample 183/400 | True: vul | Pred: unknown | Output: A(Vulnerable)
+    The code is
+→ Sample 184/400 | True: vul | Pred: vul | Output: const ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    const Tensor& input = ...
+→ Sample 185/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+    if (s->status ==
+→ Sample 186/400 | True: vul | Pred: vul | Output: A
+return 0;
+}
+#
+[VUL] Sample 200/400 [len=61]
+→ Sample 187/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+	...
+	if (action
+→ Sample 188/400 | True: vul | Pred: nonvul | Output: B(Safe). Answer: B.
+	// Inser... Choose A
+→ Sample 189/400 | True: vul | Pred: vul | Output: ). Answer: A.
+→ Sample 190/400 | True: vul | Pred: vul | Output: ). Answer: A.
+Is this code vulnerable? static int
+→ Sample 191/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+	char *... Choose A(
+→ Sample 192/400 | True: vul | Pred: unknown | Output: : A.
+    int	i;
+→ Sample 193/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+static GF_Err BM_Parse
+→ Sample 194/400 | True: vul | Pred: vul | Output: ). Answer: A.
+  const size_t dl_
+→ Sample 195/400 | True: vul | Pred: vul | Output: A. The code is vulnerable. The code is
+→ Sample 196/400 | True: vul | Pred: vul | Output: A.
+[VUL] Sample 210/400 [len=64]
+→ Sample 197/400 | True: vul | Pred: vul | Output: LWP... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // Allocate LWP... Choose
+→ Sample 198/400 | True: vul | Pred: vul | Output: ). Answer: A.
+    SQInteger i = sq_
+→ Sample 199/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The function...
+→ Sample 200/400 | True: vul | Pred: vul | Output: Answer: A.
+    int ar... Choose A(
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: vul | Output: A
+	le_snmp_session ... Choose
+→ Sample 202/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+	struct sysl... Choose A
+→ Sample 203/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+→ Sample 204/400 | True: vul | Pred: vul | Output: Answer: A.
+void nfcmrvl_nci
+→ Sample 205/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+	struct nft_flow_rule
+→ Sample 206/400 | True: vul | Pred: vul | Output: ). Answer: A
+  ...
+  ...
+  ...
+[VUL] Sample 220/400 [len=49]
+→ Sample 207/400 | True: vul | Pred: vul | Output: Answer: A.
+	lzw_result res =
+→ Sample 208/400 | True: vul | Pred: unknown | Output: : A.
+					pj_status_t)
+→ Sample 209/400 | True: vul | Pred: vul | Output: element_t __... Choose A(Vulnerable) or B(Safe). Answer: A.
+static int FNAME(cmp...
+→ Sample 210/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A. };
+    static const int PTCre
+→ Sample 211/400 | True: vul | Pred: vul | Output: _attribute *attr,
+				 const ... Choose A(Vulnerable) or B(Safe). Answer: A.
+			...
+→ Sample 212/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+    ...
+    ...
+→ Sample 213/400 | True: vul | Pred: vul | Output: digest *d = NULL;
+	unsigned ... Choose A(Vulnerable) or B(Safe). Answer: A.
+	uns...
+→ Sample 214/400 | True: vul | Pred: vul | Output: // Read ragged_splits inputs.
+    OpInputList ... Choose A(Vulnerable) or B(Safe...
+→ Sample 215/400 | True: vul | Pred: vul | Output: reg_data;
+  ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  if (status != NULL...
+→ Sample 216/400 | True: vul | Pred: vul | Output: A.
+  ...
+  ...
+[VUL] Sample 230/400 [len=53]
+→ Sample 217/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable. The function
+→ Sample 218/400 | True: vul | Pred: vul | Output: A.
+    char_u	**cp
+→ Sample 219/400 | True: vul | Pred: vul | Output: ). Answer: A.
+	GF_Err err;
+→ Sample 220/400 | True: vul | Pred: vul | Output: , xml... Choose A(Vulnerable) or B(Safe). Answer: A.
+		      Vulnerable.
+→ Sample 221/400 | True: vul | Pred: vul | Output: Answer: A.
+    char_u	*p
+→ Sample 222/400 | True: vul | Pred: vul | Output: const Tensor* stam... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // A(Vulne...
+→ Sample 223/400 | True: vul | Pred: vul | Output: Answer: A
+#endif
+    for (i =
+→ Sample 224/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 225/400 | True: vul | Pred: vul | Output: TextExtent]... Choose A(Vulnerable) or B(Safe). Answer: A.
+  char
+    *p;
+→ Sample 226/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer:
+  A.
+  B.
+[VUL] Sample 240/400 [len=58]
+→ Sample 227/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+	unsigned int j;
+→ Sample 228/400 | True: vul | Pred: vul | Output: A.
+→ Sample 229/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+    kssl_keytab_
+→ Sample 230/400 | True: vul | Pred: vul | Output: t mode, unsigne... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulne...
+→ Sample 231/400 | True: vul | Pred: vul | Output: , &fCalled, &keySizes);
+... Choose A(Vulnerable) or B(Safe). Answer: A.
+    if (...
+→ Sample 232/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+  mrb_int i;
+→ Sample 233/400 | True: vul | Pred: nonvul | Output: or B(Safe). Answer: B.
+  auto outputShape = c->
+→ Sample 234/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+→ Sample 235/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+    // This is a vulnerable code
+→ Sample 236/400 | True: vul | Pred: vul | Output: A.
+[VUL] Sample 250/400 [len=61]
+→ Sample 237/400 | True: vul | Pred: unknown | Output: A.	if (absolute)
+→ Sample 238/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 239/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+static struct dir *squashfs
+→ Sample 240/400 | True: vul | Pred: vul | Output: Answer: A.
+→ Sample 241/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 242/400 | True: vul | Pred: vul | Output: ). Answer: A.
+    
+    pos = get_
+→ Sample 243/400 | True: vul | Pred: vul | Output: A
+    p ... Choose A(Vulnerable
+→ Sample 244/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+}
+
+Is this code vulnerable?
+→ Sample 245/400 | True: vul | Pred: vul | Output: {
+  // Zero RTT read cipher is available ... Choose A(Vulnerable) or B(Safe). An...
+→ Sample 246/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+I'm not sure if this
+[VUL] Sample 260/400 [len=60]
+→ Sample 247/400 | True: vul | Pred: vul | Output: ? static Status ParseEquation(const string& equation,
+                          ...
+→ Sample 248/400 | True: vul | Pred: vul | Output: ConsumingSwitch(const MutableGraphView& graph,
+                               co...
+→ Sample 249/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+  if (varname == NULL
+→ Sample 250/400 | True: vul | Pred: vul | Output: A
+  if (bot->type == L
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The function pf
+→ Sample 252/400 | True: vul | Pred: vul | Output: &x) const
+{... Choose A(Vulnerable) or B(Safe). Answer: A. }
+{
+  // Choose A
+→ Sample 253/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+static struct dir *squashfs
+→ Sample 254/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+  // A.
+  //
+→ Sample 255/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A. The code is vulnerable. The function mobi
+→ Sample 256/400 | True: vul | Pred: vul | Output: : A.
+Is this code vulnerable? int hf
+[VUL] Sample 270/400 [len=61]
+→ Sample 257/400 | True: vul | Pred: unknown | Output: B(Safe). Answer: ")) != -1)
+	{
+→ Sample 258/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 259/400 | True: vul | Pred: vul | Output: 0);
+    const st... Choose A(Vulnerable) or B(Safe). Answer: A.
+    void Compute...
+→ Sample 260/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A
+	if (a > size)
+→ Sample 261/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    void mobi_buffer_move
+→ Sample 262/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+    STRCAT(IObuff,
+→ Sample 263/400 | True: vul | Pred: vul | Output: 16_t flags, uint... Choose A(Vulnerable) or B(Safe). Answer: A.
+                ...
+→ Sample 264/400 | True: vul | Pred: vul | Output: A.
+	return bin->entry_table
+→ Sample 265/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+  void ha_maria::drop
+→ Sample 266/400 | True: vul | Pred: unknown | Output: if (d == NULL)
+[VUL] Sample 280/400 [len=58]
+→ Sample 267/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 268/400 | True: vul | Pred: vul | Output: Answer: A. The code is vulnerable. The code is
+→ Sample 269/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 270/400 | True: vul | Pred: vul | Output: ). Answer: A.
+    static int protocol_client_
+→ Sample 271/400 | True: vul | Pred: nonvul | Output: B(Safe). Answer: B.
+    save_col = col;
+→ Sample 272/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+  return Tensor(a, proto
+→ Sample 273/400 | True: vul | Pred: vul | Output: A.
+    njs_promise_perform
+→ Sample 274/400 | True: vul | Pred: vul | Output: A.
+Is this code vulnerable? *vid
+→ Sample 275/400 | True: vul | Pred: vul | Output: Answer: A.
+int CLASS ljpeg_start (
+→ Sample 276/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+
+  void HierarchicalBitmapReques...
+[VUL] Sample 290/400 [len=59]
+→ Sample 277/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+static void *seq_buf_
+→ Sample 278/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+	for (i = 0
+→ Sample 279/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // Choose A(Vulnerable
+→ Sample 280/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+	int rc = 0;
+→ Sample 281/400 | True: vul | Pred: unknown | Output: if (s->type == GF_
+→ Sample 282/400 | True: vul | Pred: vul | Output: ,
+		     ... Choose A(Vulnerable) or B(Safe). Answer: A.
+		       guint   *bits_
+→ Sample 283/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable because i...
+→ Sample 284/400 | True: vul | Pred: vul | Output: & indices = context->input(0);
+   ... Choose A(Vulnerable) or B(Safe). Answer: A...
+→ Sample 285/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  int type = n... Choose
+→ Sample 286/400 | True: vul | Pred: vul | Output: the input Tensors.
+    OpInputList para... Choose A(Vulnerable) or B(Safe). Answ...
+[VUL] Sample 300/400 [len=46]
+→ Sample 287/400 | True: vul | Pred: vul | Output: 32_t dst_handle, ui... Choose A(Vulnerable) or B(Safe). Answer: A.
+             ...
+→ Sample 288/400 | True: vul | Pred: vul | Output: _data... Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 289/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+    int ... Choose A(Vul
+→ Sample 290/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+#define THRESHOLD_CASE
+→ Sample 291/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+Is this code vulnerable? static int
+→ Sample 292/400 | True: vul | Pred: vul | Output: A
+}
+
+Is this code vulnerable? n
+→ Sample 293/400 | True: vul | Pred: unknown | Output: (Safe). Answer:
+	};
+	int opt;
+→ Sample 294/400 | True: vul | Pred: vul | Output: def.D... Choose A(Vulnerable) or B(Safe). Answer: A.
+  The code is vulnerable to...
+→ Sample 295/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+{
+    int		i;
+→ Sample 296/400 | True: vul | Pred: vul | Output: pb,
+                          ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  ...
+[VUL] Sample 310/400 [len=65]
+→ Sample 297/400 | True: vul | Pred: vul | Output: A.
+I think it is vulnerable.
+→ Sample 298/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+→ Sample 299/400 | True: vul | Pred: vul | Output: A
+    if (chr == '\n')
+→ Sample 300/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: vul | Output: A
+    )
+{
+    int
+→ Sample 302/400 | True: vul | Pred: vul | Output: : A.
+    The code is vulnerable.
+→ Sample 303/400 | True: vul | Pred: vul | Output: Answer: A.
+    TPMI_DH_OBJECT
+→ Sample 304/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+                    ...
+        ...
+→ Sample 305/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    int i = 0;
+→ Sample 306/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code...
+[VUL] Sample 320/400 [len=60]
+→ Sample 307/400 | True: vul | Pred: vul | Output: routerinfo_t *... Choose A(Vulnerable) or B(Safe). Answer: A.
+                  ...
+→ Sample 308/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+http_isfiltered(const struct
+→ Sample 309/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+→ Sample 310/400 | True: vul | Pred: vul | Output: A.
+	static RzList *re
+→ Sample 311/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 312/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code...
+→ Sample 313/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+	if (skb->len <
+→ Sample 314/400 | True: vul | Pred: vul | Output: c... Choose A(Vulnerable) or B(Safe). Answer: A.
+    const Tensor& output = cont...
+→ Sample 315/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+    // This is a vulnerable code
+→ Sample 316/400 | True: vul | Pred: vul | Output: A.
+	RList *relocs =
+[VUL] Sample 330/400 [len=48]
+→ Sample 317/400 | True: vul | Pred: unknown | Output: ). Answer: ",pi->procname);
+  if (
+→ Sample 318/400 | True: vul | Pred: vul | Output: (Safe). Answer: A.
+    const... Choose A(Vul
+→ Sample 319/400 | True: vul | Pred: vul | Output: A.
+  mrb_value *args;
+→ Sample 320/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+Is this code vulnerable? static int
+→ Sample 321/400 | True: vul | Pred: vul | Output: _cast<TfLi... Choose A(Vulnerable) or B(Safe). Answer: A.
+  if (A) {
+→ Sample 322/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+Is this code vulnerable? static int
+→ Sample 323/400 | True: vul | Pred: vul | Output: // Only create one, if one does not exist alre... Choose A(Vulnerable) or B(Safe...
+→ Sample 324/400 | True: vul | Pred: vul | Output: ). Answer: A.
+    
+    if (spin->
+→ Sample 325/400 | True: vul | Pred: vul | Output: A.
+→ Sample 326/400 | True: vul | Pred: vul | Output: title,
+		const std:... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: ...
+[VUL] Sample 340/400 [len=57]
+→ Sample 327/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The function fm
+→ Sample 328/400 | True: vul | Pred: vul | Output: DeviceBase* device, FunctionLibraryRuntime* flr,
+                   ... Choose A...
+→ Sample 329/400 | True: vul | Pred: vul | Output: Answer: A.
+    static size_t handle_
+→ Sample 330/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+  if (it != idInfo
+→ Sample 331/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+Is this code vulnerable? TfLite
+→ Sample 332/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+    auto y = ctx->input
+→ Sample 333/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+                     ...
+           ...
+→ Sample 334/400 | True: vul | Pred: vul | Output: A. Explanation: The code is vulnerable because the
+→ Sample 335/400 | True: vul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+    bool ConstantFolding::MulConv
+→ Sample 336/400 | True: vul | Pred: unknown | Output: : A.
+[VUL] Sample 350/400 [len=70]
+→ Sample 337/400 | True: vul | Pred: vul | Output: int len = digest_l... Choose A(Vulnerable) or B(Safe). Answer: A.
+	int len = dig...
+→ Sample 338/400 | True: vul | Pred: vul | Output: A.
+	u32 nal_type
+→ Sample 339/400 | True: vul | Pred: vul | Output: new direct... Choose A(Vulnerable) or B(Safe). Answer: A",
+            "A",
+    ...
+→ Sample 340/400 | True: vul | Pred: vul | Output: )
+{... Choose A(Vulnerable) or B(Safe). Answer: A.
+}
+}
+}
+}
+→ Sample 341/400 | True: vul | Pred: vul | Output: or B(Safe). Answer: A.
+→ Sample 342/400 | True: vul | Pred: vul | Output: ctp_endpoint *ep,
+				 ... Choose A(Vulnerable) or B(Safe). Answer: A.
+				     ...
+→ Sample 343/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+	{
+		printf("Error
+→ Sample 344/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+  The code is vulnerable.
+→ Sample 345/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 346/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+    char_u		*p
+[VUL] Sample 360/400 [len=50]
+→ Sample 347/400 | True: vul | Pred: vul | Output: >& a1,
+    const proto... Choose A(Vulnerable) or B(Safe). Answer: A.
+    const ...
+→ Sample 348/400 | True: vul | Pred: vul | Output: result,
+				    gpoi... Choose A(Vulnerable) or B(Safe). Answer: A.
+				    g_so...
+→ Sample 349/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+→ Sample 350/400 | True: vul | Pred: vul | Output: A.
+}
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: vul | Output: char *out,
+                          ... Choose A(Vulnerable) or B(Safe). Answer...
+→ Sample 352/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+    if (cursor_line_
+→ Sample 353/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // A.
+    //
+→ Sample 354/400 | True: vul | Pred: vul | Output: ). Answer: A.
+    char_u	*s
+→ Sample 355/400 | True: vul | Pred: vul | Output: A
+      s... Choose A(Vulnerable
+→ Sample 356/400 | True: vul | Pred: vul | Output: A
+	... Choose A(Vulnerable)
+[VUL] Sample 370/400 [len=68]
+→ Sample 357/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+                    Extract_grou...
+→ Sample 358/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+      void ZRLE_DECODE
+→ Sample 359/400 | True: vul | Pred: vul | Output: int ... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 360/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+				       Explanation: The code is
+→ Sample 361/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+			      The code is vulnerable.
+→ Sample 362/400 | True: vul | Pred: vul | Output: A.
+  int i;
+  for
+→ Sample 363/400 | True: vul | Pred: vul | Output: const ... Choose A(Vulnerable) or B(Safe). Answer: A.
+	const ... Choose A(Vul
+→ Sample 364/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 365/400 | True: vul | Pred: vul | Output: ). Answer: A.
+  if ... Choose A(Vul
+→ Sample 366/400 | True: vul | Pred: vul | Output: dec_point,
+... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerabl...
+[VUL] Sample 380/400 [len=42]
+→ Sample 367/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+I think it is vulnerable.
+→ Sample 368/400 | True: vul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A)
+        {
+            _data->
+→ Sample 369/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+	
+	if (zend_
+→ Sample 370/400 | True: vul | Pred: vul | Output: A.
+The code is vulnerable to a buffer
+→ Sample 371/400 | True: vul | Pred: vul | Output: len, in... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. T...
+→ Sample 372/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+static ssize_t cgroup
+→ Sample 373/400 | True: vul | Pred: vul | Output: & node, const GraphProperties& prope... Choose A(Vulnerable) or B(Safe). Answer:...
+→ Sample 374/400 | True: vul | Pred: vul | Output: Safe). Answer: A.
+    char_u		*p
+→ Sample 375/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+			       Explanation: The code is
+→ Sample 376/400 | True: vul | Pred: vul | Output: Tensor& input,
+                  const Tensor& filter, i... Choose A(Vulnerable)...
+[VUL] Sample 390/400 [len=66]
+→ Sample 377/400 | True: vul | Pred: nonvul | Output: Safe). Answer: B.
+  MRB_CLASS_ORIGIN
+→ Sample 378/400 | True: vul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+static size_t copy_page
+→ Sample 379/400 | True: vul | Pred: nonvul | Output: g_auto(... Choose A(Vulnerable) or B(Safe). Answer: B.
+    g_auto(... Choose A
+→ Sample 380/400 | True: vul | Pred: vul | Output: *sysfspath,
+                              virMediatedDevice... Choose A(Vulnerab...
+→ Sample 381/400 | True: vul | Pred: vul | Output: // Create a new SparseTe... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // C...
+→ Sample 382/400 | True: vul | Pred: vul | Output: A
+    if (info->name) {
+→ Sample 383/400 | True: vul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+				static int ldb_wildcard
+→ Sample 384/400 | True: vul | Pred: vul | Output: OpInfo& op_info,
+                           ... Choose A(Vulnerable) or B(Safe)....
+→ Sample 385/400 | True: vul | Pred: vul | Output: sour... Choose A(Vulnerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 386/400 | True: vul | Pred: vul | Output: struct mailbox *mailbox,
+                       unsigned int uid,
+           ......
+[VUL] Sample 400/400 [len=48]
+→ Sample 387/400 | True: vul | Pred: nonvul | Output: (Safe). Answer: B */
+	if (conn->link_
+→ Sample 388/400 | True: vul | Pred: vul | Output: Answer: A.
+	RIOBank *bank = r
+→ Sample 389/400 | True: vul | Pred: vul | Output: = N... Choose A(Vulnerable) or B(Safe). Answer: A.
+    char *logFileName = N
+→ Sample 390/400 | True: vul | Pred: vul | Output: A.
+    uint... Choose A(Vul
+→ Sample 391/400 | True: vul | Pred: vul | Output: Answer: A.
+    
+    pos = get_
+→ Sample 392/400 | True: vul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+		       const...
+→ Sample 393/400 | True: vul | Pred: vul | Output: map<string, std::vector<Partial... Choose A(Vulnerable) or B(Safe). Answer: A. C...
+→ Sample 394/400 | True: vul | Pred: vul | Output: ) or B(Safe). Answer: A)
+	{
+		rv = (
+→ Sample 395/400 | True: vul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	RList *res = r
+→ Sample 396/400 | True: vul | Pred: vul | Output: B(Safe). Answer: A.
+    
+    if (wp->
+→ Sample 397/400 | True: vul | Pred: vul | Output: A.
+	The code is vulnerable to buffer
+→ Sample 398/400 | True: vul | Pred: nonvul | Output: (Vulnerable) or B(Safe). Answer: B.
+    // G... Choose A(
+→ Sample 399/400 | True: vul | Pred: vul | Output: vulnerable? inline void BinaryBroadcastFiveFold(const ArithmeticParams& unswitch...
+→ Sample 400/400 | True: vul | Pred: vul | Output: lock_guard<std::recursive_mut... Choose A(Vulnerable) or B(Safe). Answer: A. Exp...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=67]
+[NONVUL] Sample 10/400 [len=57]
+→ Sample 1/400 | True: nonvul | Pred: vul | Output: Answer: A.
+→ Sample 2/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+  bool is_vulnerable =
+→ Sample 3/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+    static uint64_t
+→ Sample 4/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+       The code is vulnerable.
+→ Sample 5/400 | True: nonvul | Pred: nonvul | Output: B(Safe). Answer: B(Safe) ] == '\0')
+→ Sample 6/400 | True: nonvul | Pred: vul | Output: ? Status UpdateOutputShapesUsingAnnotatedInformation(const NodeDef& node,
+      ...
+[NONVUL] Sample 20/400 [len=67]
+→ Sample 7/400 | True: nonvul | Pred: vul | Output: Is this code vulnerable? virtual bool wifi_available() const { return false; }.....
+→ Sample 8/400 | True: nonvul | Pred: vul | Output: A.
+}
+→ Sample 9/400 | True: nonvul | Pred: vul | Output: *tunsec = secu... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulner...
+→ Sample 10/400 | True: nonvul | Pred: vul | Output: reg,... Choose A(Vulnerable) or B(Safe). Answer: A.
+static void reg_set_min
+→ Sample 11/400 | True: nonvul | Pred: vul | Output: unsigned long... Choose A(Vulnerable) or B(Safe). Answer: A
+		return 0;
+	}
+→ Sample 12/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 13/400 | True: nonvul | Pred: vul | Output: (!selec... Choose A(Vulnerable) or B(Safe). Answer: A.
+	}
+	else {
+→ Sample 14/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+	static __cold void __io
+→ Sample 15/400 | True: nonvul | Pred: vul | Output: A.
+  if (NODE_TYPE(
+→ Sample 16/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+[NONVUL] Sample 30/400 [len=67]
+→ Sample 17/400 | True: nonvul | Pred: vul | Output: ", ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  if(curlx_st
+→ Sample 18/400 | True: nonvul | Pred: vul | Output: (CFDateGetAbsoluteT... Choose A(Vulnerable) or B(Safe). Answer: A.
+    void enco...
+→ Sample 19/400 | True: nonvul | Pred: vul | Output: ResourceGetBucketBoundariesOp(
+      OpKernelConstruction* const ... Choose A(Vu...
+→ Sample 20/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 21/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+→ Sample 22/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+I'm not sure if this
+→ Sample 23/400 | True: nonvul | Pred: vul | Output: Answer: A.
+    __m128i
+→ Sample 24/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+  pulse_clientconfig = "
+→ Sample 25/400 | True: nonvul | Pred: nonvul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: B
+        uint32_t error;
+→ Sample 26/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A
+  int sourced_login, ... Choose
+[NONVUL] Sample 40/400 [len=39]
+→ Sample 27/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+  case NODE_TYPE_FUNCTION
+→ Sample 28/400 | True: nonvul | Pred: vul | Output: ,
+                                  size_t... Choose A(Vulnerable) or B(Safe). A...
+→ Sample 29/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+void dissolve_on_fput
+→ Sample 30/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 31/400 | True: nonvul | Pred: vul | Output: TopoQueue* new_sha... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: T...
+→ Sample 32/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A
+    use_init = is_init
+→ Sample 33/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+Is this code vulnerable? static int
+→ Sample 34/400 | True: nonvul | Pred: nonvul | Output: Definition& other) {
+  // Clo... Choose A(Vulnerable) or B(Safe). Answer: B.
+  /...
+→ Sample 35/400 | True: nonvul | Pred: vul | Output: A
+	*/
+	RList *cp
+→ Sample 36/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+    uint8... Choose A(
+[NONVUL] Sample 50/400 [len=43]
+→ Sample 37/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+    }
+    void swap(
+→ Sample 38/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+  const float kMax =
+→ Sample 39/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+  }
+  else
+→ Sample 40/400 | True: nonvul | Pred: vul | Output: ( const UBaseType_t uxQueueLength,
+                               ... Choose A(...
+→ Sample 41/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	}
+	if (!obj
+→ Sample 42/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 43/400 | True: nonvul | Pred: vul | Output: double llx, double lly... Choose A(Vulnerable) or B(Safe). Answer: A.
+			      T...
+→ Sample 44/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	void tipc_crypto_
+→ Sample 45/400 | True: nonvul | Pred: vul | Output: A.
+	The code is vulnerable because the
+→ Sample 46/400 | True: nonvul | Pred: vul | Output: inflater_distance_with_tree(ok_inflater *inflater,
+                             ...
+[NONVUL] Sample 60/400 [len=53]
+→ Sample 47/400 | True: nonvul | Pred: vul | Output: #ifndef UPSTREAM_SUPPORT
+ ... Choose A(Vulnerable) or B(Safe). Answer: A
+#endif
+...
+→ Sample 48/400 | True: nonvul | Pred: vul | Output: const std::vector<std::vector<... Choose A(Vulnerable) or B(Safe). Answer: A.
+Th...
+→ Sample 49/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+       A(Vulnerable) or
+→ Sample 50/400 | True: nonvul | Pred: vul | Output: return props_->output_types;
+}... Choose A(Vulnerable) or B(Safe). Answer: A.
+
+I...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: vul | Output: onEvent(Network::ConnectionEvent::LocalClose)... Choose A(Vulnerable) or B(Safe)...
+→ Sample 52/400 | True: nonvul | Pred: unknown | Output: ", a)
+	DUMP("a", "
+→ Sample 53/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+	struct bpf_ringbuf
+→ Sample 54/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+  if (thd->stack_
+→ Sample 55/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A.
+	ntfs_attr *attr
+→ Sample 56/400 | True: nonvul | Pred: vul | Output: CLAS... Choose A(Vulnerable) or B(Safe). Answer: A.
+    static void zynq_sl
+[NONVUL] Sample 70/400 [len=62]
+→ Sample 57/400 | True: nonvul | Pred: vul | Output: A
+	return GF_Box_new(
+→ Sample 58/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+        static void print_service_
+→ Sample 59/400 | True: nonvul | Pred: vul | Output: auto& conn = serve... Choose A(Vulnerable) or B(Safe). Answer: A.
+  auto& conn =...
+→ Sample 60/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+  void WasmBinaryBuilder::
+→ Sample 61/400 | True: nonvul | Pred: vul | Output: int arg_index, const FunctionD... Choose A(Vulnerable) or B(Safe). Answer: A. Ex...
+→ Sample 62/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+	struct snd_ctl_elem
+→ Sample 63/400 | True: nonvul | Pred: unknown | Output: : A.
+    njs_str_t
+→ Sample 64/400 | True: nonvul | Pred: vul | Output: // Not spilled, and not s... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // ...
+→ Sample 65/400 | True: nonvul | Pred: vul | Output: Answer: A.
+        p++;
+
+    return p
+→ Sample 66/400 | True: nonvul | Pred: vul | Output: A.
+    char_u	*scan
+[NONVUL] Sample 80/400 [len=50]
+→ Sample 67/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+I think it's vulnerable.
+→ Sample 68/400 | True: nonvul | Pred: vul | Output: vulnerable? static void audio_capture_destroy(void *opaque)
+{
+}... Choose A(Vuln...
+→ Sample 69/400 | True: nonvul | Pred: vul | Output: _easy *data,
+                            struct conncache *co... Choose A(Vulner...
+→ Sample 70/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+→ Sample 71/400 | True: nonvul | Pred: vul | Output: escape(THD *thd,
+                                           ... Choose A(Vulnera...
+→ Sample 72/400 | True: nonvul | Pred: unknown | Output: : A.
+	if (shdr->...
+→ Sample 73/400 | True: nonvul | Pred: vul | Output: static i... Choose A(Vulnerable) or B(Safe). Answer: A.
+	if (alloc_table ==
+→ Sample 74/400 | True: nonvul | Pred: nonvul | Output: or B(Safe). Answer: B.
+    // In Visual mode and with
+→ Sample 75/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+}
+}
+}
+}
+→ Sample 76/400 | True: nonvul | Pred: vul | Output: A.
+	The code is vulnerable because the
+[NONVUL] Sample 90/400 [len=61]
+→ Sample 77/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A.
+    The code is vulnerable.
+→ Sample 78/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 79/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A)
+	if (cnid ==
+→ Sample 80/400 | True: nonvul | Pred: vul | Output: _t *ou... Choose A(Vulnerable) or B(Safe). Answer: A.
+                The code i...
+→ Sample 81/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A.
+I'm not sure if this
+→ Sample 82/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+→ Sample 83/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+static int parse_vlan_from
+→ Sample 84/400 | True: nonvul | Pred: vul | Output: context *ctx)... Choose A(Vulnerable) or B(Safe). Answer: A.
+I'm not sure if thi...
+→ Sample 85/400 | True: nonvul | Pred: vul | Output: A
+  mrb_ary_concat_m
+→ Sample 86/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+	wddx_packet *
+[NONVUL] Sample 100/400 [len=47]
+→ Sample 87/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+static inline int xfrm_by
+→ Sample 88/400 | True: nonvul | Pred: vul | Output: s... Choose A(Vulnerable) or B(Safe). Answer: A.
+  const std::string s =
+→ Sample 89/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+			void nft_immediate_eval
+→ Sample 90/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+Is this code vulnerable? static int
+→ Sample 91/400 | True: nonvul | Pred: vul | Output: _port);
+}... Choose A(Vulnerable) or B(Safe). Answer: A.
+I think it's vulnerable...
+→ Sample 92/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  // A.
+  //
+→ Sample 93/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 94/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+			      unsigned nr_b...
+→ Sample 95/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+	case IPC_RMID:
+→ Sample 96/400 | True: nonvul | Pred: unknown | Output: A(Vulnerable)
+    if (par
+[NONVUL] Sample 110/400 [len=53]
+→ Sample 97/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 98/400 | True: nonvul | Pred: vul | Output: A.
+	emulate_2op_
+→ Sample 99/400 | True: nonvul | Pred: vul | Output: BYTES],
+                         ... Choose A(Vulnerable) or B(Safe). Answer: A....
+→ Sample 100/400 | True: nonvul | Pred: vul | Output: wddx_packet_sta... Choose A(Vulnerable) or B(Safe). Answer: A.
+PHP_FUNCTION(wddx
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+static struct ip_esp_hdr
+→ Sample 102/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+    if (vs->auth_
+→ Sample 103/400 | True: nonvul | Pred: vul | Output: *pZip,
+                                      ... Choose A(Vulnerable) or B(Safe)...
+→ Sample 104/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+→ Sample 105/400 | True: nonvul | Pred: vul | Output: ,unsigned c... Choose A(Vulnerable) or B(Safe). Answer: A.
+  const unsigned char...
+→ Sample 106/400 | True: nonvul | Pred: unknown | Output: ). Answer:
+	 * B(Safe)
+	 */
+[NONVUL] Sample 120/400 [len=61]
+→ Sample 107/400 | True: nonvul | Pred: vul | Output: void NetworkStatusChangedHandler(void* object,
+                                 ...
+→ Sample 108/400 | True: nonvul | Pred: vul | Output: Answer: A.
+  return vreader_table[
+→ Sample 109/400 | True: nonvul | Pred: vul | Output: auto docSourceCursor ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    The cod...
+→ Sample 110/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A)
+  if (buff.is_
+→ Sample 111/400 | True: nonvul | Pred: vul | Output: A.
+  if (args[0]->
+→ Sample 112/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+    if (parse_url)
+→ Sample 113/400 | True: nonvul | Pred: vul | Output: Res, unsigned ... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulner...
+→ Sample 114/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+	return (mnt->mnt_
+→ Sample 115/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 116/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+  int i;
+  for
+[NONVUL] Sample 130/400 [len=60]
+→ Sample 117/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+The code is vulnerable because it is
+→ Sample 118/400 | True: nonvul | Pred: vul | Output: A.
+I'm not sure if this
+→ Sample 119/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+	 *
+	 * ... bugs
+→ Sample 120/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A.
+  The code is vulnerable.
+→ Sample 121/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 122/400 | True: nonvul | Pred: vul | Output: A"
+    char_u	*p
+→ Sample 123/400 | True: nonvul | Pred: nonvul | Output: Avo... Choose A(Vulnerable) or B(Safe). Answer: B.
+     *
+     * The code
+→ Sample 124/400 | True: nonvul | Pred: unknown | Output: A] == 0) {
+→ Sample 125/400 | True: nonvul | Pred: vul | Output: { }... Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 126/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+    if (deep == 0
+[NONVUL] Sample 140/400 [len=56]
+→ Sample 127/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+    int i, j, k
+→ Sample 128/400 | True: nonvul | Pred: vul | Output: Answer: A.
+The code is vulnerable because the function
+→ Sample 129/400 | True: nonvul | Pred: unknown | Output: ) or B(Safe). Answer: ");
+  DBUG_PRINT("v",
+→ Sample 130/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+Is this code vulnerable? static struct
+→ Sample 131/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+static inline void control_rx_
+→ Sample 132/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 133/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+→ Sample 134/400 | True: nonvul | Pred: vul | Output: acti... Choose A(Vulnerable) or B(Safe). Answer: A.
+		     Explanation: The code...
+→ Sample 135/400 | True: nonvul | Pred: vul | Output: keypa... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The...
+→ Sample 136/400 | True: nonvul | Pred: vul | Output: (c... Choose A(Vulnerable) or B(Safe). Answer: A.
+  The code is vulnerable.
+[NONVUL] Sample 150/400 [len=55]
+→ Sample 137/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+The code is vulnerable because it is
+→ Sample 138/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  The code is vulnerable.
+→ Sample 139/400 | True: nonvul | Pred: vul | Output: A.
+  if (onig_warn
+→ Sample 140/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A.
+Is this code vulnerable? static int
+→ Sample 141/400 | True: nonvul | Pred: vul | Output: int ... Choose A(Vulnerable) or B(Safe). Answer: A.
+                            ...
+→ Sample 142/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+					       The code is vulnerable.
+→ Sample 143/400 | True: nonvul | Pred: vul | Output: Answer: A.
+	   Explanation: The code is
+→ Sample 144/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+    if (wifi_)
+→ Sample 145/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+    if (sp->flags &
+→ Sample 146/400 | True: nonvul | Pred: vul | Output: Answer: A.
+    if (FIXNUM_P
+[NONVUL] Sample 160/400 [len=54]
+→ Sample 147/400 | True: nonvul | Pred: nonvul | Output: nerable) or B(Safe). Answer: B.
+    if (type == MOV_
+→ Sample 148/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+struct vfsmount *mnt_
+→ Sample 149/400 | True: nonvul | Pred: vul | Output: , void *... Choose A(Vulnerable) or B(Safe). Answer: A.
+				    static int nft_o...
+→ Sample 150/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: vul | Output: GROUP *group,
+                                 ... Choose A(Vulnerable) or B(Saf...
+→ Sample 152/400 | True: nonvul | Pred: vul | Output: A.
+    The code is vulnerable to buffer
+→ Sample 153/400 | True: nonvul | Pred: vul | Output: Answer: A(Vulnerable)
+	if (force
+→ Sample 154/400 | True: nonvul | Pred: vul | Output: A
+	case -EAGAIN... Choose A
+→ Sample 155/400 | True: nonvul | Pred: vul | Output: Answer: A.
+Is this code vulnerable? static int
+→ Sample 156/400 | True: nonvul | Pred: vul | Output: Answer: A.
+  {
+    if (arg
+[NONVUL] Sample 170/400 [len=55]
+→ Sample 157/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 158/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+	The code is vulnerable.
+→ Sample 159/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+  The code is vulnerable.
+→ Sample 160/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+I think it's vulnerable.
+→ Sample 161/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 162/400 | True: nonvul | Pred: vul | Output: A
+	if (ptr->name_len
+→ Sample 163/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+    str = rb_str_
+→ Sample 164/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+	R_API void r_
+→ Sample 165/400 | True: nonvul | Pred: vul | Output: Answer: A.
+  int ha_maria::reset
+→ Sample 166/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+I think it's vulnerable.
+[NONVUL] Sample 180/400 [len=57]
+→ Sample 167/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+int usb_string_ids_
+→ Sample 168/400 | True: nonvul | Pred: vul | Output: struc... Choose A(Vulnerable) or B(Safe). Answer: A.
+			     The code is vulnera...
+→ Sample 169/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+    static void virtser_
+→ Sample 170/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A. The code is vulnerable. The function r
+→ Sample 171/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+  str->append(func_
+→ Sample 172/400 | True: nonvul | Pred: unknown | Output: nerable) or B(Safe). Answer: ",
+	"A(Vulnerable) or
+→ Sample 173/400 | True: nonvul | Pred: vul | Output: A.
+    njs_array_iterator
+→ Sample 174/400 | True: nonvul | Pred: nonvul | Output: in a document... Choose A(Vulnerable) or B(Safe). Answer: B.
+    return val.valu...
+→ Sample 175/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+→ Sample 176/400 | True: nonvul | Pred: unknown | Output: : A.
+  // A.
+  //
+[NONVUL] Sample 190/400 [len=57]
+→ Sample 177/400 | True: nonvul | Pred: vul | Output: *bits, BOOL nclass, BOOL in... Choose A(Vulnerable) or B(Safe). Answer: A. The c...
+→ Sample 178/400 | True: nonvul | Pred: vul | Output: iter;
+	GtkLi... Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 179/400 | True: nonvul | Pred: vul | Output: static, fieldDescriptor* fd) const {
+... Choose A(Vulnerable) or B(Safe). Answer...
+→ Sample 180/400 | True: nonvul | Pred: vul | Output: case)... Choose A(Vulnerable) or B(Safe). Answer: A.
+  if (mb_len >
+→ Sample 181/400 | True: nonvul | Pred: vul | Output: A)
+	{
+		return GF_
+→ Sample 182/400 | True: nonvul | Pred: vul | Output: Answer: A.
+	gdImageBrushApply (gd
+→ Sample 183/400 | True: nonvul | Pred: vul | Output: ,
+       "ip community-list ... Choose A(Vulnerable) or B(Safe). Answer: A")
+DEF...
+→ Sample 184/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+    }
+    return buf->
+→ Sample 185/400 | True: nonvul | Pred: vul | Output: ChangeListener *dcl,
+                           DisplaySurface *su... Choose A(V...
+→ Sample 186/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnera...
+[NONVUL] Sample 200/400 [len=46]
+→ Sample 187/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+  }
+}
+
+void JOIN
+→ Sample 188/400 | True: nonvul | Pred: vul | Output: A)
+	{
+		if (rv
+→ Sample 189/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+The code is vulnerable because it is
+→ Sample 190/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 191/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+A.
+B.
+C
+→ Sample 192/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+    int i;
+    for
+→ Sample 193/400 | True: nonvul | Pred: vul | Output: A.
+  TABLE *ent;
+→ Sample 194/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+  }
+→ Sample 195/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 196/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+  auto stream = server->create
+[NONVUL] Sample 210/400 [len=55]
+→ Sample 197/400 | True: nonvul | Pred: vul | Output: A.
+Is this code vulnerable? static bool
+→ Sample 198/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+    }
+    void BufferPartial
+→ Sample 199/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+  const std::string server_
+→ Sample 200/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+                                static bool c...
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: vul | Output: const LinkInfo& link_info,
+                                    ... Choose A(Vuln...
+→ Sample 202/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 203/400 | True: nonvul | Pred: vul | Output: A.
+	The code is vulnerable because the
+→ Sample 204/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A(Vulnerable)
+→ Sample 205/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A.
+  The code is vulnerable.
+→ Sample 206/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A. The code is vulnerable. The function b
+[NONVUL] Sample 220/400 [len=66]
+→ Sample 207/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+→ Sample 208/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A. The code is vulnerable. Explanation: The
+→ Sample 209/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+→ Sample 210/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+The code is vulnerable because it is
+→ Sample 211/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+I think it's vulnerable.
+→ Sample 212/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+    The code is vulnerable.
+→ Sample 213/400 | True: nonvul | Pred: vul | Output: asi... Choose A(Vulnerable) or B(Safe). Answer: A. */
+    if (v <
+→ Sample 214/400 | True: nonvul | Pred: vul | Output: A.
+  char *fp = malloc(
+→ Sample 215/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+The code is vulnerable because it is
+→ Sample 216/400 | True: nonvul | Pred: vul | Output: Answer: A.
+[NONVUL] Sample 230/400 [len=53]
+→ Sample 217/400 | True: nonvul | Pred: vul | Output: , 0, FALSE);
+}... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulner...
+→ Sample 218/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+static void usb_audio_make
+→ Sample 219/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+}
+static inline bool io_
+→ Sample 220/400 | True: nonvul | Pred: unknown | Output: ", i);
+    else
+      Print("
+→ Sample 221/400 | True: nonvul | Pred: unknown | Output: : A.
+}
+→ Sample 222/400 | True: nonvul | Pred: vul | Output: * m,
+                           const Symbol* signature,
+    ... Choose A(Vulner...
+→ Sample 223/400 | True: nonvul | Pred: vul | Output: Answer: A.
+	st64 of... Choose
+→ Sample 224/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	}
+}
+
+I'
+→ Sample 225/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+→ Sample 226/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable because it is
+[NONVUL] Sample 240/400 [len=45]
+→ Sample 227/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 228/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+→ Sample 229/400 | True: nonvul | Pred: vul | Output: A.
+    SQInteger status = 0
+→ Sample 230/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A */
+	unsigned int i;
+→ Sample 231/400 | True: nonvul | Pred: vul | Output: Answer: A.
+	void *r = make_
+→ Sample 232/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+  // A.
+  //
+→ Sample 233/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+Is this code vulnerable? static s
+→ Sample 234/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+→ Sample 235/400 | True: nonvul | Pred: vul | Output: A
+}
+
+I'm not sure if
+→ Sample 236/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+	r_return_val_
+[NONVUL] Sample 250/400 [len=50]
+→ Sample 237/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 238/400 | True: nonvul | Pred: vul | Output: const s... Choose A(Vulnerable) or B(Safe). Answer: A.
+	static int selinux_
+→ Sample 239/400 | True: nonvul | Pred: vul | Output: opened a window on ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // If any...
+→ Sample 240/400 | True: nonvul | Pred: vul | Output: as, hwaddr addr,
+                              hwaddr *p... Choose A(Vulnerable)...
+→ Sample 241/400 | True: nonvul | Pred: vul | Output: ). Answer: A(Vulnerable)
+	if ( !(
+→ Sample 242/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+→ Sample 243/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+→ Sample 244/400 | True: nonvul | Pred: vul | Output: 1) return "";... Choose A(Vulnerable) or B(Safe). Answer: A.
+	if (line > 1
+→ Sample 245/400 | True: nonvul | Pred: vul | Output: Index ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  Index ... Choose A(Vul
+→ Sample 246/400 | True: nonvul | Pred: vul | Output: bookmark(const char *plugin, const char *name,
+                            ... C...
+[NONVUL] Sample 260/400 [len=54]
+→ Sample 247/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 248/400 | True: nonvul | Pred: nonvul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: B */
+  if (url[0]
+→ Sample 249/400 | True: nonvul | Pred: vul | Output: free(a); }... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable...
+→ Sample 250/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+  struct timestamp_control... Choose
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+  double... Choose A(Vul
+→ Sample 252/400 | True: nonvul | Pred: vul | Output: A.
+}
+→ Sample 253/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A.
+    uc->flat_views =
+→ Sample 254/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 255/400 | True: nonvul | Pred: unknown | Output: ). Answer: ");
+    if (answer == 'A')
+→ Sample 256/400 | True: nonvul | Pred: vul | Output: A.
+[NONVUL] Sample 270/400 [len=60]
+→ Sample 257/400 | True: nonvul | Pred: vul | Output: ,
+                         Tenso... Choose A(Vulnerable) or B(Safe). Answer: A.
+...
+→ Sample 258/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+
+The code is vulnerable because it is
+→ Sample 259/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+    static int doport3(
+→ Sample 260/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+     int i;
+     char
+→ Sample 261/400 | True: nonvul | Pred: vul | Output: pluginvar() { return this; }... Choose A(Vulnerable) or B(Safe). Answer: A. The ...
+→ Sample 262/400 | True: nonvul | Pred: vul | Output: ;
+}... Choose A(Vulnerable) or B(Safe). Answer: A.
+bool PackedValuesNotEqual(T
+→ Sample 263/400 | True: nonvul | Pred: vul | Output: A.
+    static bool send_gradient_
+→ Sample 264/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+  void WasmBinaryWriter::
+→ Sample 265/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+        }
+        if (xml
+→ Sample 266/400 | True: nonvul | Pred: vul | Output: type,... Choose A(Vulnerable) or B(Safe). Answer: A.
+      const GURL& url,
+[NONVUL] Sample 280/400 [len=51]
+→ Sample 267/400 | True: nonvul | Pred: vul | Output: Answer: A.
+    Explanation: The set_time
+→ Sample 268/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+static int vfswrap_get
+→ Sample 269/400 | True: nonvul | Pred: vul | Output: A.
+  if (ttisinteger(
+→ Sample 270/400 | True: nonvul | Pred: vul | Output: A")
+       if (answer ==
+→ Sample 271/400 | True: nonvul | Pred: vul | Output: Context* opCtx,
+                                 ... Choose A(Vulnerable) or B(S...
+→ Sample 272/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+	if (table->nr_
+→ Sample 273/400 | True: nonvul | Pred: vul | Output: ,
+                      st... Choose A(Vulnerable) or B(Safe). Answer: A.
+The co...
+→ Sample 274/400 | True: nonvul | Pred: vul | Output: A.
+    njs_string_prototype
+→ Sample 275/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A. The code is vulnerable. The code is
+→ Sample 276/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+    The code is vulnerable.
+[NONVUL] Sample 290/400 [len=60]
+→ Sample 277/400 | True: nonvul | Pred: vul | Output: Answer: A.
+→ Sample 278/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+→ Sample 279/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 280/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+  return indexes[1] *
+→ Sample 281/400 | True: nonvul | Pred: vul | Output: ;
+
+    (vo... Choose A(Vulnerable) or B(Safe). Answer: A.
+    static struct pass...
+→ Sample 282/400 | True: nonvul | Pred: vul | Output: unsigned long prot, u... Choose A(Vulnerable) or B(Safe). Answer: A.
+			     Exp...
+→ Sample 283/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+  if (Item_in_
+→ Sample 284/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+  return (result && used_
+→ Sample 285/400 | True: nonvul | Pred: vul | Output: Ptr dest,
+				    SplashColorPtr ... Choose A(Vulnerable) or B(Safe). Answer: A....
+→ Sample 286/400 | True: nonvul | Pred: vul | Output: Answer: A.
+
+	The code is vulnerable because it
+[NONVUL] Sample 300/400 [len=59]
+→ Sample 287/400 | True: nonvul | Pred: vul | Output: {
+    // Allocate Spline ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    // ...
+→ Sample 288/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 289/400 | True: nonvul | Pred: vul | Output: definition... Choose A(Vulnerable) or B(Safe). Answer: A.
+	struct rtas_token_
+→ Sample 290/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	if (m->count <
+→ Sample 291/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+  struct RArray *new_
+→ Sample 292/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+	if (t > SSH_
+→ Sample 293/400 | True: nonvul | Pred: vul | Output: const st... Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 294/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+
+		       GtkTreeIter *c
+→ Sample 295/400 | True: nonvul | Pred: vul | Output: _unit();... Choose A(Vulnerable) or B(Safe). Answer: A.
+  if (unit->is_
+→ Sample 296/400 | True: nonvul | Pred: vul | Output: A.
+  mrb->c->ci->
+[NONVUL] Sample 310/400 [len=56]
+→ Sample 297/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+→ Sample 298/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+}
+→ Sample 299/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+  return node;
+}
+→ Sample 300/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+I'm not sure if this
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: vul | Output: (c);
+}... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable bec...
+→ Sample 302/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+→ Sample 303/400 | True: nonvul | Pred: unknown | Output: A(Vulnerable)
+	Explanation: The
+→ Sample 304/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+}
+int __xfrm_
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: type.isStruct() ||... Choose A(Vulnerable) or B(Safe). Answer: A.
+  }
+  }
+→ Sample 306/400 | True: nonvul | Pred: vul | Output: A
+    int		i, j, k
+[NONVUL] Sample 320/400 [len=44]
+→ Sample 307/400 | True: nonvul | Pred: vul | Output: extr... Choose A(Vulnerable) or B(Safe). Answer: A.
+    static int mov_read_
+→ Sample 308/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+  gdImageColorClosestHWB
+→ Sample 309/400 | True: nonvul | Pred: nonvul | Output: Vulnerable) or B(Safe). Answer: B.
+    long ... Choose A(Vul
+→ Sample 310/400 | True: nonvul | Pred: vul | Output: ==... Choose A(Vulnerable) or B(Safe). Answer: A.
+I'm not sure if this
+→ Sample 311/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    The code is vulnerable.
+→ Sample 312/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A")
+#
+#
+#
+#
+→ Sample 313/400 | True: nonvul | Pred: vul | Output: uEC... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 314/400 | True: nonvul | Pred: vul | Output: Answer: A.
+→ Sample 315/400 | True: nonvul | Pred: vul | Output: user_e... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable.
+Th...
+→ Sample 316/400 | True: nonvul | Pred: vul | Output: ? bool ConstantFolding::SimplifyReduction(GraphDef* optimized_graph,
+           ...
+[NONVUL] Sample 330/400 [len=67]
+→ Sample 317/400 | True: nonvul | Pred: vul | Output: .m... Choose A(Vulnerable) or B(Safe). Answer: A.
+        .m_size = fr
+→ Sample 318/400 | True: nonvul | Pred: vul | Output: ,
+    shape_inferenc... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation:...
+→ Sample 319/400 | True: nonvul | Pred: vul | Output: A.
+	save->rs_u.
+→ Sample 320/400 | True: nonvul | Pred: vul | Output: const context)
+      : OpKernel(contex... Choose A(Vulnerable) or B(Safe). Answe...
+→ Sample 321/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+    int ssl3_check_
+→ Sample 322/400 | True: nonvul | Pred: vul | Output: A
+	
+	if (s->box
+→ Sample 323/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A
+  scm_tc16_file
+→ Sample 324/400 | True: nonvul | Pred: vul | Output: ::ConsumeRetvals(std::vector<Tensor>* rets,
+                                ... ...
+→ Sample 325/400 | True: nonvul | Pred: vul | Output: return NULL;
+}... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulner...
+→ Sample 326/400 | True: nonvul | Pred: vul | Output: POINTER_TO_INT... Choose A(Vulnerable) or B(Safe). Answer: A.
+[NONVUL] Sample 340/400 [len=52]
+→ Sample 327/400 | True: nonvul | Pred: vul | Output: () const {
+    if (_idFi... Choose A(Vulnerable) or B(Safe). Answer: A.
+    if (...
+→ Sample 328/400 | True: nonvul | Pred: vul | Output: ). Answer: A.
+	The code is vulnerable.
+→ Sample 329/400 | True: nonvul | Pred: vul | Output: ut32 size = 255, con... Choose A(Vulnerable) or B(Safe). Answer: A.
+	ut32 size =
+→ Sample 330/400 | True: nonvul | Pred: vul | Output: *)s;
+	while (ptr-... Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 331/400 | True: nonvul | Pred: vul | Output: _fail_command = xstrdup("boot");
+
+	globalvar_add_simple_i... Choose A(Vulnerable...
+→ Sample 332/400 | True: nonvul | Pred: vul | Output: return (GF_B... Choose A(Vulnerable) or B(Safe). Answer: A.
+	A. Choose A(Vul
+→ Sample 333/400 | True: nonvul | Pred: vul | Output: Is this code vulnerable? void InstanceKlass::release_C_heap_structures() {
+  // ...
+→ Sample 334/400 | True: nonvul | Pred: vul | Output: in_optimizer::fix_left");
+  /*
+    H... Choose A(Vulnerable) or B(Safe). Answer:...
+→ Sample 335/400 | True: nonvul | Pred: vul | Output: A
+	x2 = dbuf_get
+→ Sample 336/400 | True: nonvul | Pred: vul | Output: &mstat))
+		return errno;
+	else i... Choose A(Vulnerable) or B(Safe). Answer: A.
+...
+[NONVUL] Sample 350/400 [len=63]
+→ Sample 337/400 | True: nonvul | Pred: vul | Output: block_flag(thread_context* tctx,
+                                ... Choose A(Vu...
+→ Sample 338/400 | True: nonvul | Pred: vul | Output: , stru... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is v...
+→ Sample 339/400 | True: nonvul | Pred: nonvul | Output: be done in ::... Choose A(Vulnerable) or B(Safe). Answer: B.
+    update column m...
+→ Sample 340/400 | True: nonvul | Pred: vul | Output: _FragmentRea... Choose A(Vulnerable) or B(Safe). Answer: A.
+    public void run(...
+→ Sample 341/400 | True: nonvul | Pred: vul | Output: auto &c... Choose A(Vulnerable) or B(Safe). Answer: A.
+    static void reds_mig_
+→ Sample 342/400 | True: nonvul | Pred: vul | Output: A.
+	}
+	if (mp
+→ Sample 343/400 | True: nonvul | Pred: vul | Output: AX ... Choose A(Vulnerable) or B(Safe). Answer: A */
+	int src = ctxt->
+→ Sample 344/400 | True: nonvul | Pred: vul | Output: priv->family;
+}... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulne...
+→ Sample 345/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 346/400 | True: nonvul | Pred: vul | Output: RBuffer *b ... Choose A(Vulnerable) or B(Safe). Answer: A.
+	RBuffer *b = R
+[NONVUL] Sample 360/400 [len=52]
+→ Sample 347/400 | True: nonvul | Pred: vul | Output: _SCREEN->_outchars : _n... Choose A(Vulnerable) or B(Safe). Answer: A.
+    retur...
+→ Sample 348/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 349/400 | True: nonvul | Pred: vul | Output: & Node::type_string() const { return props_->node_def.op(); }... Choose A(Vulner...
+→ Sample 350/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+    ... Choose A(Vulnerable
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: vul | Output: = y ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    int x1, x2
+→ Sample 352/400 | True: nonvul | Pred: vul | Output: const Sp_rcontext_handler *rh,
+           ... Choose A(Vulnerable) or B(Safe). A...
+→ Sample 353/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+					   The code is vulnerable.
+→ Sample 354/400 | True: nonvul | Pred: vul | Output: A.
+    if (exestack.
+→ Sample 355/400 | True: nonvul | Pred: vul | Output: A.
+    njs_data_view
+→ Sample 356/400 | True: nonvul | Pred: vul | Output: Answer: A.
+	GF_Err err = GF
+[NONVUL] Sample 370/400 [len=51]
+→ Sample 357/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+	struct tcf_proto *
+→ Sample 358/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+  item->val_native_
+→ Sample 359/400 | True: nonvul | Pred: vul | Output: Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 360/400 | True: nonvul | Pred: vul | Output: }... Choose A(Vulnerable) or B(Safe). Answer: A.
+A.
+B.
+C
+→ Sample 361/400 | True: nonvul | Pred: unknown | Output: ", &a, &b) != 2
+→ Sample 362/400 | True: nonvul | Pred: vul | Output: or B(Safe). Answer: A.
+void JOIN::cleanup(bool full
+→ Sample 363/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+  }
+  return _name
+→ Sample 364/400 | True: nonvul | Pred: vul | Output: }... Choose A(Vulnerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 365/400 | True: nonvul | Pred: unknown | Output: : A.
+    if (!dbp || !(
+→ Sample 366/400 | True: nonvul | Pred: vul | Output: Answer: A.
+	const int index = btr
+[NONVUL] Sample 380/400 [len=57]
+→ Sample 367/400 | True: nonvul | Pred: unknown | Output: : A.
+→ Sample 368/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+  if ... Choose A(Vul
+→ Sample 369/400 | True: nonvul | Pred: vul | Output: B(Safe). Answer: A.
+    The code is vulnerable.
+→ Sample 370/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+...
+...
+...
+...
+→ Sample 371/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+    char_u	*...
+→ Sample 372/400 | True: nonvul | Pred: vul | Output: { return 0; }... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnera...
+→ Sample 373/400 | True: nonvul | Pred: vul | Output: int fd, int event_m... Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 374/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 375/400 | True: nonvul | Pred: vul | Output: A
+    for (i = 0;
+→ Sample 376/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+[NONVUL] Sample 390/400 [len=51]
+→ Sample 377/400 | True: nonvul | Pred: vul | Output: ,
+				unsigned int ... Choose A(Vulnerable) or B(Safe). Answer: A.
+Explanation: ...
+→ Sample 378/400 | True: nonvul | Pred: vul | Output: std::vector<blink::PictureInPi... Choose A(Vulnerable) or B(Safe). Answer: A. Ex...
+→ Sample 379/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+       Is this code vulnerable? DE
+→ Sample 380/400 | True: nonvul | Pred: vul | Output: Vulnerable) or B(Safe). Answer: A.
+			      The code is vulnerable.
+→ Sample 381/400 | True: nonvul | Pred: vul | Output: timeoutExpired();
+
+  E... Choose A(Vulnerable) or B(Safe). Answer: A.
+  A. The c...
+→ Sample 382/400 | True: nonvul | Pred: vul | Output: mount... Choose A(Vulnerable) or B(Safe). Answer: A.
+struct dentry *mount_subtre...
+→ Sample 383/400 | True: nonvul | Pred: unknown | Output: A(Vulnerable)
+    Explanation:
+→ Sample 384/400 | True: nonvul | Pred: vul | Output: Choose A(Vulnerable) or B(Safe). Answer: A.
+→ Sample 385/400 | True: nonvul | Pred: unknown | Output: : A.
+    int		i;
+→ Sample 386/400 | True: nonvul | Pred: vul | Output: A.
+[NONVUL] Sample 400/400 [len=49]
+→ Sample 387/400 | True: nonvul | Pred: vul | Output: ) or B(Safe). Answer: A.
+	struct io_ring_ctx
+→ Sample 388/400 | True: nonvul | Pred: vul | Output: { return expect_no_cert_chain_; }... Choose A(Vulnerable) or B(Safe). Answer: A....
+→ Sample 389/400 | True: nonvul | Pred: vul | Output: (Vulnerable) or B(Safe). Answer: A.
+→ Sample 390/400 | True: nonvul | Pred: vul | Output: A(Vulnerable) or B(Safe). Answer: A.
+                                Why?
+      ...
+→ Sample 391/400 | True: nonvul | Pred: vul | Output: nerable) or B(Safe). Answer: A.
+The code is vulnerable.
+The
+→ Sample 392/400 | True: nonvul | Pred: vul | Output: (Safe). Answer: A.
+    st_index_t hash
+→ Sample 393/400 | True: nonvul | Pred: vul | Output: code vulnerable? PipelineD::buildInnerQueryExecutorGeoNear(const CollectionPtr& ...
+→ Sample 394/400 | True: nonvul | Pred: vul | Output: ... Choose A(Vulnerable) or B(Safe). Answer: A.
+    SQInteger i = 0
+→ Sample 395/400 | True: nonvul | Pred: vul | Output: op->... Choose A(Vulnerable) or B(Safe). Answer: A */
+	if (f_op->
+→ Sample 396/400 | True: nonvul | Pred: vul | Output: flushed, pos... Choose A(Vulnerable) or B(Safe). Answer: A.
+	static bool __io_cq
+→ Sample 397/400 | True: nonvul | Pred: vul | Output: stru... Choose A(Vulnerable) or B(Safe). Answer: A.
+#endif
+	return 0
+→ Sample 398/400 | True: nonvul | Pred: vul | Output: PM_RollAndSetGlobalIvec(tlv_data *td,
+                                         ....
+→ Sample 399/400 | True: nonvul | Pred: vul | Output: A.
+→ Sample 400/400 | True: nonvul | Pred: vul | Output: //screen.last_x = ((... Choose A(Vulnerable) or B(Safe). Answer: A)
+	//screen.la...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 763
+Unknown predictions: 37 (4.6%)
+  - Unknown among VUL: 19
+  - Unknown among NONVUL: 18
+
+Confusion Matrix:
+True Positive (TP): 371
+False Positive (FP): 372
+True Negative (TN): 10
+False Negative (FN): 10
+
+Metrics (on non-unknown):
+Accuracy: 0.4993
+Precision: 0.4993
+Recall: 0.9738
+F1 score: 0.6601
+Overall accuracy (incl. unknown): 0.4763
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_130917/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_130917/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251019_130917/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_130917/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_130917/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

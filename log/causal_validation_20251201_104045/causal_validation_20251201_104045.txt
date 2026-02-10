@@ -1,0 +1,272 @@
+================================================================================
+Causal Validation Experiment: Ablation Studies
+================================================================================
+Timestamp: 20251201_104045
+Device: cuda:0
+================================================================================
+
+[1/7] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:10,  2.30it/s]Fetching 26 files:  42%|████▏     | 11/26 [00:00<00:00, 25.27it/s]Fetching 26 files:  65%|██████▌   | 17/26 [00:00<00:00, 30.93it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 43.72it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 32.08it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:14,  7.22s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:19<00:10, 10.34s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:20<00:00,  6.12s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:20<00:00,  6.95s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+  Model: Gemma-2-2B
+  Layers: 26, Heads: 8, d_model: 2304
+
+[2/7] Loading TP/TN samples from /home/chun7871/lu2025-17-14/chun7871/data/tp_tn_samples.jsonl...
+  Loaded 71 TP samples (vulnerable)
+  Loaded 100 TN samples (safe)
+  Total: 171 samples
+
+[3/7] Computing Baseline (No Ablation)...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Baseline:
+      TP Accuracy: 52.11% (37/71)
+      TN Accuracy: 91.00% (91/100)
+      Overall Accuracy: 74.85%
+
+[4/7] Experiment 1: Layer-wise Ablation...
+
+  Testing KEY layers (should cause accuracy drop):
+
+  Ablating Layer 6...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Layer 6 Ablated:
+      TP Accuracy: 5.63% (4/71)
+      TN Accuracy: 96.00% (96/100)
+      Overall Accuracy: 58.48%
+
+  Ablating Layer 7...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Layer 7 Ablated:
+      TP Accuracy: 1.41% (1/71)
+      TN Accuracy: 52.00% (52/100)
+      Overall Accuracy: 30.99%
+
+  Ablating Layer 10...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Layer 10 Ablated:
+      TP Accuracy: 9.86% (7/71)
+      TN Accuracy: 79.00% (79/100)
+      Overall Accuracy: 50.29%
+
+  Ablating Layer 11...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Layer 11 Ablated:
+      TP Accuracy: 1.41% (1/71)
+      TN Accuracy: 48.00% (48/100)
+      Overall Accuracy: 28.65%
+
+  Testing CONTROL layers (should have minimal impact):
+
+  Ablating Layer 1...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Layer 1 Ablated:
+      TP Accuracy: 32.39% (23/71)
+      TN Accuracy: 47.00% (47/100)
+      Overall Accuracy: 40.94%
+
+  Ablating Layer 2...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Layer 2 Ablated:
+      TP Accuracy: 4.23% (3/71)
+      TN Accuracy: 62.00% (62/100)
+      Overall Accuracy: 38.01%
+
+  Ablating Layer 15...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Layer 15 Ablated:
+      TP Accuracy: 0.00% (0/71)
+      TN Accuracy: 97.00% (97/100)
+      Overall Accuracy: 56.73%
+
+  Ablating Layer 16...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    Layer 16 Ablated:
+      TP Accuracy: 5.63% (4/71)
+      TN Accuracy: 76.00% (76/100)
+      Overall Accuracy: 46.78%
+
+[5/7] Experiment 2: Attention Head Ablation...
+
+  Testing Top-3 important heads:
+
+  Ablating Layer 0, Head 2...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    L0H2 Ablated:
+      TP Accuracy: 52.11% (37/71)
+      TN Accuracy: 91.00% (91/100)
+      Overall Accuracy: 74.85%
+
+  Ablating Layer 5, Head 2...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    L5H2 Ablated:
+      TP Accuracy: 52.11% (37/71)
+      TN Accuracy: 91.00% (91/100)
+      Overall Accuracy: 74.85%
+
+  Ablating Layer 2, Head 2...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    L2H2 Ablated:
+      TP Accuracy: 52.11% (37/71)
+      TN Accuracy: 91.00% (91/100)
+      Overall Accuracy: 74.85%
+
+[6/7] Experiment 3: MLP Neuron Ablation...
+
+  Testing Top-20 neurons in key layers:
+
+  Ablating Layer 6 Top-20 neurons...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    L6 Neurons Ablated:
+      TP Accuracy: 54.93% (39/71)
+      TN Accuracy: 92.00% (92/100)
+      Overall Accuracy: 76.61%
+
+  Ablating Layer 7 Top-20 neurons...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    L7 Neurons Ablated:
+      TP Accuracy: 52.11% (37/71)
+      TN Accuracy: 91.00% (91/100)
+      Overall Accuracy: 74.85%
+
+  Ablating Layer 10 Top-20 neurons...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    L10 Neurons Ablated:
+      TP Accuracy: 50.70% (36/71)
+      TN Accuracy: 91.00% (91/100)
+      Overall Accuracy: 74.27%
+
+  Ablating Layer 11 Top-20 neurons...
+    Progress: 20/171
+    Progress: 40/171
+    Progress: 60/171
+    Progress: 80/171
+    Progress: 100/171
+    Progress: 120/171
+    Progress: 140/171
+    Progress: 160/171
+    L11 Neurons Ablated:
+      TP Accuracy: 52.11% (37/71)
+      TN Accuracy: 91.00% (91/100)
+      Overall Accuracy: 74.85%
+
+[7/7] Generating Results...
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_validation_20251201_104045/ablation_results.json
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_validation_20251201_104045/ablation_comparison.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_validation_20251201_104045/tp_tn_breakdown.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_validation_20251201_104045/ABLATION_REPORT.md
+
+================================================================================
+CAUSAL VALIDATION COMPLETE
+================================================================================
+
+Generated files:
+  Results: /home/chun7871/lu2025-17-14/chun7871/log/causal_validation_20251201_104045
+  Plots: /home/chun7871/lu2025-17-14/chun7871/plots/causal_validation_20251201_104045
+
+================================================================================

@@ -1,0 +1,98 @@
+[INFO] Loading tokenizer...
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:05,  4.72it/s]Fetching 26 files:   8%|7         | 2/26 [00:00<00:03,  6.74it/s]Fetching 26 files:  38%|###8      | 10/26 [00:00<00:00, 27.94it/s]Fetching 26 files:  69%|######9   | 18/26 [00:00<00:00, 40.50it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 48.34it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 36.12it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:10<00:21, 10.51s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:23<00:12, 12.16s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:25<00:00,  7.16s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:25<00:00,  8.34s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] Model loaded.
+[START] Loading Data...
+[VUL] Running Predictions...
+[VUL] Running Attribution...
+[VUL] Attr Progress: 0/236
+[VUL] Attr Progress: 10/236
+[VUL] Attr Progress: 20/236
+[VUL] Attr Progress: 30/236
+[VUL] Attr Progress: 40/236
+[VUL] Attr Progress: 50/236
+[VUL] Attr Progress: 60/236
+[VUL] Attr Progress: 70/236
+[VUL] Attr Progress: 80/236
+[VUL] Attr Progress: 90/236
+[VUL] Attr Progress: 100/236
+[VUL] Attr Progress: 110/236
+[VUL] Attr Progress: 120/236
+[VUL] Attr Progress: 130/236
+[VUL] Attr Progress: 140/236
+[VUL] Attr Progress: 150/236
+[VUL] Attr Progress: 160/236
+[VUL] Attr Progress: 170/236
+[VUL] Attr Progress: 180/236
+[VUL] Attr Progress: 190/236
+[VUL] Attr Progress: 200/236
+[VUL] Attr Progress: 210/236
+[VUL] Attr Progress: 220/236
+[VUL] Attr Progress: 230/236
+[NONVUL] Running Predictions...
+[NONVUL] Running Attribution...
+[NONVUL] Attr Progress: 0/236
+[NONVUL] Attr Progress: 10/236
+[NONVUL] Attr Progress: 20/236
+[NONVUL] Attr Progress: 30/236
+[NONVUL] Attr Progress: 40/236
+[NONVUL] Attr Progress: 50/236
+[NONVUL] Attr Progress: 60/236
+[NONVUL] Attr Progress: 70/236
+[NONVUL] Attr Progress: 80/236
+[NONVUL] Attr Progress: 90/236
+[NONVUL] Attr Progress: 100/236
+[NONVUL] Attr Progress: 110/236
+[NONVUL] Attr Progress: 120/236
+[NONVUL] Attr Progress: 130/236
+[NONVUL] Attr Progress: 140/236
+[NONVUL] Attr Progress: 150/236
+[NONVUL] Attr Progress: 160/236
+[NONVUL] Attr Progress: 170/236
+[NONVUL] Attr Progress: 180/236
+[NONVUL] Attr Progress: 190/236
+[NONVUL] Attr Progress: 200/236
+[NONVUL] Attr Progress: 210/236
+[NONVUL] Attr Progress: 220/236
+[NONVUL] Attr Progress: 230/236
+[INFO] Generating Report...
+
+========================================
+LATEX OUTPUT FOR PAPER (COPY THIS)
+========================================
+% --- Table: Top Critical Attention Heads ---
+\begin{table}[h]
+  \caption{Top-5 Attention Heads for Vulnerability Detection (Identified via Circuit Tracer)}
+  \label{tab:attention_heads}
+  \begin{tabular}{cccl}
+    \toprule
+    Layer & Head & Attr. Score & Potential Role \\
+    \midrule
+    4 & 27 & 0.301 & Syntax/Local patterns \\
+    8 & 29 & 0.233 & Data flow tracking \\
+    14 & 4 & 0.199 & Control structures \\
+    6 & 0 & 0.195 & API calls \\
+    18 & 5 & 0.195 & Global context \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+[INFO] Heatmap saved to /home/chun7871/lu2025-17-14/chun7871/plots/20251128_232054/neuron_heatmap.png
+
+[INFO] Saving segmented results to /home/chun7871/lu2025-17-14/chun7871/log/20251128_232054...
+[SAVED] Summary saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251128_232054/analysis_summary.json
+[INFO] Saving VUL details to /home/chun7871/lu2025-17-14/chun7871/log/20251128_232054/details...
+  -> Saved vul_samples_part0.json (50 samples)
+  -> Saved vul_samples_part1.json (50 samples)
+  -> Saved vul_samples_part2.json (50 samples)
+  -> Saved vul_samples_part3.json (50 samples)
+  -> Saved vul_samples_part4.json (36 samples)
+[INFO] Saving NONVUL details to /home/chun7871/lu2025-17-14/chun7871/log/20251128_232054/details...
+  -> Saved nonvul_samples_part0.json (50 samples)
+  -> Saved nonvul_samples_part1.json (50 samples)
+  -> Saved nonvul_samples_part2.json (50 samples)
+  -> Saved nonvul_samples_part3.json (50 samples)
+  -> Saved nonvul_samples_part4.json (36 samples)
+[DONE] All processing complete. Logs in /home/chun7871/lu2025-17-14/chun7871/log/20251128_232054

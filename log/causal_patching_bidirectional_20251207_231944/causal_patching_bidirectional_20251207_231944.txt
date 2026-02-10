@@ -1,0 +1,351 @@
+================================================================================
+Bidirectional Causal Patching Experiment
+================================================================================
+Timestamp: 20251207_231944
+Device: cuda:0
+Output: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251207_231944
+================================================================================
+
+[1/8] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:05,  4.30it/s]Fetching 26 files:  12%|█▏        | 3/26 [00:00<00:02,  9.96it/s]Fetching 26 files:  38%|███▊      | 10/26 [00:00<00:00, 30.19it/s]Fetching 26 files:  54%|█████▍    | 14/26 [00:00<00:00, 32.08it/s]Fetching 26 files:  92%|█████████▏| 24/26 [00:00<00:00, 46.33it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 36.71it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:13<00:26, 13.15s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:29<00:14, 14.78s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:30<00:00,  8.78s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:30<00:00, 10.24s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+  Model: Gemma-2-2B
+  Layers: 26
+  Hidden size (d_model): 2304
+
+[2/8] Step 1: Computing Mean Safe Vectors from TN samples...
+  Loaded 222 TN samples
+
+  Extracting residual stream activations from TN samples...
+    Progress: 10/222
+    Progress: 20/222
+    Progress: 30/222
+    Progress: 40/222
+    Progress: 50/222
+    Progress: 60/222
+    Progress: 70/222
+    Progress: 80/222
+    Progress: 90/222
+    Progress: 100/222
+    Progress: 110/222
+    Progress: 120/222
+    Progress: 130/222
+    Progress: 140/222
+    Progress: 150/222
+    Progress: 160/222
+    Progress: 170/222
+    Progress: 180/222
+    Progress: 190/222
+    Progress: 200/222
+    Progress: 210/222
+    Progress: 220/222
+  Computing mean vectors for each layer...
+    Layer 0: averaged 222 samples
+    Layer 1: averaged 222 samples
+    Layer 2: averaged 222 samples
+    Layer 3: averaged 222 samples
+    Layer 4: averaged 222 samples
+    Layer 5: averaged 222 samples
+    Layer 6: averaged 222 samples
+    Layer 7: averaged 222 samples
+    Layer 8: averaged 222 samples
+    Layer 9: averaged 222 samples
+    Layer 10: averaged 222 samples
+    Layer 11: averaged 222 samples
+    Layer 12: averaged 222 samples
+    Layer 13: averaged 222 samples
+    Layer 14: averaged 222 samples
+    Layer 15: averaged 222 samples
+    Layer 16: averaged 222 samples
+    Layer 17: averaged 222 samples
+    Layer 18: averaged 222 samples
+    Layer 19: averaged 222 samples
+    Layer 20: averaged 222 samples
+    Layer 21: averaged 222 samples
+    Layer 22: averaged 222 samples
+    Layer 23: averaged 222 samples
+    Layer 24: averaged 222 samples
+    Layer 25: averaged 222 samples
+  ✓ Mean Safe Cache computed for 26 layers
+
+[3/8] Step 2: Computing Mean Vulnerable Vectors from TP samples...
+  Loaded 83 TP samples
+
+  Extracting residual stream activations from TP samples...
+    Progress: 10/83
+    Progress: 20/83
+    Progress: 30/83
+    Progress: 40/83
+    Progress: 50/83
+    Progress: 60/83
+    Progress: 70/83
+    Progress: 80/83
+  Computing mean vectors for each layer...
+    Layer 0: averaged 83 samples
+    Layer 1: averaged 83 samples
+    Layer 2: averaged 83 samples
+    Layer 3: averaged 83 samples
+    Layer 4: averaged 83 samples
+    Layer 5: averaged 83 samples
+    Layer 6: averaged 83 samples
+    Layer 7: averaged 83 samples
+    Layer 8: averaged 83 samples
+    Layer 9: averaged 83 samples
+    Layer 10: averaged 83 samples
+    Layer 11: averaged 83 samples
+    Layer 12: averaged 83 samples
+    Layer 13: averaged 83 samples
+    Layer 14: averaged 83 samples
+    Layer 15: averaged 83 samples
+    Layer 16: averaged 83 samples
+    Layer 17: averaged 83 samples
+    Layer 18: averaged 83 samples
+    Layer 19: averaged 83 samples
+    Layer 20: averaged 83 samples
+    Layer 21: averaged 83 samples
+    Layer 22: averaged 83 samples
+    Layer 23: averaged 83 samples
+    Layer 24: averaged 83 samples
+    Layer 25: averaged 83 samples
+  ✓ Mean Vulnerable Cache computed for 26 layers
+
+[4/8] Step 3: Filtering baseline vulnerable samples (predict 'vul')...
+
+  Running baseline predictions (target label: vul)...
+    Progress: 10/83
+    Progress: 20/83
+    Progress: 30/83
+    Progress: 40/83
+    Progress: 50/83
+    Progress: 60/83
+    Progress: 70/83
+    Progress: 80/83
+  ✓ Selected 51 vulnerable samples
+
+[5/8] Step 4: Filtering baseline safe samples (predict 'nonvul')...
+
+  Running baseline predictions (target label: nonvul)...
+    Progress: 10/222
+    Progress: 20/222
+    Progress: 30/222
+    Progress: 40/222
+    Progress: 50/222
+    Progress: 60/222
+    Progress: 70/222
+    Progress: 80/222
+    Progress: 90/222
+    Progress: 100/222
+    Progress: 110/222
+    Progress: 120/222
+    Progress: 130/222
+    Progress: 140/222
+    Progress: 150/222
+    Progress: 160/222
+    Progress: 170/222
+    Progress: 180/222
+    Progress: 190/222
+    Progress: 200/222
+    Progress: 210/222
+    Progress: 220/222
+  ✓ Selected 211 safe samples
+
+[6/8] Step 5: Direction 1 - Safe → Vulnerable
+  (Injecting safe vectors into vulnerable samples)
+
+[S→V] Layer-by-layer Patching Sweep...
+
+  [Layer 0/25] Patching residual stream...
+    Flipped: 6/51 (11.8%)
+
+  [Layer 1/25] Patching residual stream...
+    Flipped: 5/51 (9.8%)
+
+  [Layer 2/25] Patching residual stream...
+    Flipped: 3/51 (5.9%)
+
+  [Layer 3/25] Patching residual stream...
+    Flipped: 4/51 (7.8%)
+
+  [Layer 4/25] Patching residual stream...
+    Flipped: 4/51 (7.8%)
+
+  [Layer 5/25] Patching residual stream...
+    Flipped: 6/51 (11.8%)
+
+  [Layer 6/25] Patching residual stream...
+    Flipped: 6/51 (11.8%)
+
+  [Layer 7/25] Patching residual stream...
+    Flipped: 6/51 (11.8%)
+
+  [Layer 8/25] Patching residual stream...
+    Flipped: 3/51 (5.9%)
+
+  [Layer 9/25] Patching residual stream...
+    Flipped: 8/51 (15.7%)
+
+  [Layer 10/25] Patching residual stream...
+    Flipped: 9/51 (17.6%)
+
+  [Layer 11/25] Patching residual stream...
+    Flipped: 11/51 (21.6%)
+
+  [Layer 12/25] Patching residual stream...
+    Flipped: 17/51 (33.3%)
+
+  [Layer 13/25] Patching residual stream...
+    Flipped: 18/51 (35.3%)
+
+  [Layer 14/25] Patching residual stream...
+    Flipped: 21/51 (41.2%)
+
+  [Layer 15/25] Patching residual stream...
+    Flipped: 18/51 (35.3%)
+
+  [Layer 16/25] Patching residual stream...
+    Flipped: 21/51 (41.2%)
+
+  [Layer 17/25] Patching residual stream...
+    Flipped: 14/51 (27.5%)
+
+  [Layer 18/25] Patching residual stream...
+    Flipped: 13/51 (25.5%)
+
+  [Layer 19/25] Patching residual stream...
+    Flipped: 12/51 (23.5%)
+
+  [Layer 20/25] Patching residual stream...
+    Flipped: 13/51 (25.5%)
+
+  [Layer 21/25] Patching residual stream...
+    Flipped: 13/51 (25.5%)
+
+  [Layer 22/25] Patching residual stream...
+    Flipped: 10/51 (19.6%)
+
+  [Layer 23/25] Patching residual stream...
+    Flipped: 10/51 (19.6%)
+
+  [Layer 24/25] Patching residual stream...
+    Flipped: 10/51 (19.6%)
+
+  [Layer 25/25] Patching residual stream...
+    Flipped: 8/51 (15.7%)
+
+[7/8] Step 6: Direction 2 - Vulnerable → Safe
+  (Injecting vulnerable vectors into safe samples)
+
+[V→S] Layer-by-layer Patching Sweep...
+
+  [Layer 0/25] Patching residual stream...
+    Flipped: 6/211 (2.8%)
+
+  [Layer 1/25] Patching residual stream...
+    Flipped: 5/211 (2.4%)
+
+  [Layer 2/25] Patching residual stream...
+    Flipped: 6/211 (2.8%)
+
+  [Layer 3/25] Patching residual stream...
+    Flipped: 5/211 (2.4%)
+
+  [Layer 4/25] Patching residual stream...
+    Flipped: 3/211 (1.4%)
+
+  [Layer 5/25] Patching residual stream...
+    Flipped: 5/211 (2.4%)
+
+  [Layer 6/25] Patching residual stream...
+    Flipped: 10/211 (4.7%)
+
+  [Layer 7/25] Patching residual stream...
+    Flipped: 6/211 (2.8%)
+
+  [Layer 8/25] Patching residual stream...
+    Flipped: 6/211 (2.8%)
+
+  [Layer 9/25] Patching residual stream...
+    Flipped: 7/211 (3.3%)
+
+  [Layer 10/25] Patching residual stream...
+    Flipped: 5/211 (2.4%)
+
+  [Layer 11/25] Patching residual stream...
+    Flipped: 5/211 (2.4%)
+
+  [Layer 12/25] Patching residual stream...
+    Flipped: 4/211 (1.9%)
+
+  [Layer 13/25] Patching residual stream...
+    Flipped: 4/211 (1.9%)
+
+  [Layer 14/25] Patching residual stream...
+    Flipped: 4/211 (1.9%)
+
+  [Layer 15/25] Patching residual stream...
+    Flipped: 3/211 (1.4%)
+
+  [Layer 16/25] Patching residual stream...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 17/25] Patching residual stream...
+    Flipped: 3/211 (1.4%)
+
+  [Layer 18/25] Patching residual stream...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 19/25] Patching residual stream...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 20/25] Patching residual stream...
+    Flipped: 3/211 (1.4%)
+
+  [Layer 21/25] Patching residual stream...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 22/25] Patching residual stream...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 23/25] Patching residual stream...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 24/25] Patching residual stream...
+    Flipped: 2/211 (0.9%)
+
+  [Layer 25/25] Patching residual stream...
+    Flipped: 2/211 (0.9%)
+
+[8/8] Step 7: Computing statistics and generating visualizations...
+
+  Direction 1 (Safe → Vulnerable):
+    Key Layer: 14 (Flip Rate: 41.2%)
+
+  Direction 2 (Vulnerable → Safe):
+    Key Layer: 6 (Flip Rate: 4.7%)
+
+  Generating visualizations...
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251207_231944/flip_rate_bidirectional.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251207_231944/flip_rate_by_stage_bidirectional.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_bidirectional_20251207_231944/causal_patching_bidirectional_results.json
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_bidirectional_20251207_231944/BIDIRECTIONAL_CAUSAL_PATCHING_SUMMARY.md
+
+================================================================================
+BIDIRECTIONAL EXPERIMENT COMPLETE
+================================================================================
+
+Direction 1 (Safe → Vulnerable):
+  Critical Layer: 14 (41.2% flip rate)
+  Stage Rates: Early=9.8%, Middle=27.5%, Late=22.4%
+
+Direction 2 (Vulnerable → Safe):
+  Critical Layer: 6 (4.7% flip rate)
+  Stage Rates: Early=2.7%, Middle=2.1%, Late=1.1%
+
+Layer Agreement: 8 layers difference
+
+Generated files:
+  Plots: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251207_231944
+  Logs: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_bidirectional_20251207_231944
+
+================================================================================

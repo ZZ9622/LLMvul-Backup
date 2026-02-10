@@ -1,0 +1,130 @@
+{
+  "timestamp": "20251018_021920",
+  "code_snippet": "cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n\tchar *name;\n\tchar *value;\n\tchar output_raw;\n\tint fmt;\n\tl_fp lfp;\n\tsockaddr_u hval;\n\tu_long uval;\n\tint narr;\n\tsize_t len;\n\tl_fp lfparr[8];\n\tchar b[12];\n\tchar bn[2 * MAXVARLEN];\n\tchar bv[2 * MAXVALLEN];\n\n\tUNUSED_ARG(datatype);\n\n\tif (!quiet)\n\t\tfprintf(fp, \"status=%04x %s,\\n\", status,\n\t\t\tstatustoa(datatype, status));\n\n\tstartoutput();\n\twhile (nextvar(&length, &data, &name, &value)) {\n\t\tfmt = varfmt(name);\n\t\toutput_raw = 0;\n\t\tswitch (fmt) {\n\n\t\tcase PADDING:\n\t\t\toutput_raw = '*';\n\t\t\tbreak;\n\n\t\tcase TS:\n\t\t\tif (!decodets(value, &lfp))\n\t\t\t\toutput_raw = '?';\n\t\t\telse\n\t\t\t\toutput(fp, name, prettydate(&lfp));\n\t\t\tbreak;\n\n\t\tcase HA:\t/* fallthru */\n\t\tcase NA:\n\t\t\tif (!decodenetnum(value, &hval)) {\n\t\t\t\toutput_raw = '?';\n\t\t\t} else if (fmt == HA){\n\t\t\t\toutput(fp, name, nntohost(&hval));\n\t\t\t} else {\n\t\t\t\toutput(fp, name, stoa(&hval));\n\t\t\t}\n\t\t\tbreak;\n\n\t\tcase RF:\n\t\t\tif (decodenetnum(value, &hval)) {\n\t\t\t\tif (ISREFCLOCKADR(&hval))\n\t\t\t\t\toutput(fp, name,\n\t\t\t\t\t       refnumtoa(&hval));\n\t\t\t\telse\n\t\t\t\t\toutput(fp, name, stoa(&hval));\n\t\t\t} else if (strlen(value) <= 4) {\n\t\t\t\toutput(fp, name, value);\n\t\t\t} else {\n\t\t\t\toutput_raw = '?';\n\t\t\t}\n\t\t\tbreak;\n\n\t\tcase LP:\n\t\t\tif (!decodeuint(value, &uval) || uval > 3) {\n\t\t\t\toutput_raw = '?';\n\t\t\t} else {\n\t\t\t\tb[0] = (0x2 & uval)\n\t\t\t\t\t   ? '1'\n\t\t\t\t\t   : '0';\n\t\t\t\tb[1] = (0x1 & uval)\n\t\t\t\t\t   ? '1'\n\t\t\t\t\t   : '0';\n\t\t\t\tb[2] = '\\0';\n\t\t\t\toutput(fp, name, b);\n\t\t\t}\n\t\t\tbreak;\n\n\t\tcase OC:\n\t\t\tif (!decodeuint(value, &uval)) {\n\t\t\t\toutput_raw = '?';\n\t\t\t} else {\n\t\t\t\tsnprintf(b, sizeof(b), \"%03lo\", uval);\n\t\t\t\toutput(fp, name, b);\n\t\t\t}\n\t\t\tbreak;\n\n\t\tcase AR:\n\t\t\tif (!decodearr(value, &narr, lfparr))\n\t\t\t\toutput_raw = '?';\n\t\t\telse\n\t\t\t\toutputarr(fp, name, narr, lfparr);\n\t\t\tbreak;\n\n\t\tcase FX:\n\t\t\tif (!decodeuint(value, &uval))\n\t\t\t\toutput_raw = '?';\n\t\t\telse\n\t\t\t\toutput(fp, name, tstflags(uval));\n\t\t\tbreak;\n\n\t\tdefault:\n\t\t\tfprintf(stderr, \"Internal error in cookedprint, %s=%s, fmt %d\\n\",\n\t\t\t\tname, value, fmt);\n\t\t\toutput_raw = '?';\n\t\t\tbreak;\n\t\t}\n\n\t\tif (output_raw != 0) {\n\t\t\tatoascii(name, MAXVARLEN, bn, sizeof(bn));\n\t\t\tatoascii(value, MAXVALLEN, bv, sizeof(bv));\n\t\t\tif (output_raw != '*') {\n\t\t\t\tlen = strlen(bv);\n\t\t\t\tbv[len] = output_raw;\n\t\t\t\tbv[len+1] = '\\0';\n\t\t\t}\n\t\t\toutput(fp, bn, bv);\n\t\t}\n\t}\n\tendoutput(fp);\n}",
+  "expected_label": "vul",
+  "device": "cuda:0",
+  "max_tokens": 32,
+  "total_prompts": 20,
+  "results": [
+    {
+      "prompt_type": "answer_format_v1",
+      "prompt": "Code: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nAnswer (vulnerable or not-vulnerable):",
+      "model_output": "if (quiet)\n\t\treturn;\n\tif (status == 0)\n\t\tfprintf(fp, \"cookedprint(%d, %",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "answer_format_v2",
+      "prompt": "Security check: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\nAnswer (vul or nonvul):",
+      "model_output": "int\n\tint\n\tint\n\tint\n\tint\n\tint\n\tint\n\tint\n\tint\n\tint",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "answer_format_v3",
+      "prompt": "cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n\tchar *name;\n\tchar *...\nPlease answer: vulnerable or not-vulnerable?",
+      "model_output": "cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n\tchar *name;\n\tchar *...\nPlease answer: vulnerable or not-vulnerable?",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "respond_directive",
+      "prompt": "Review this code: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nRespond with: vulnerable OR not-vulnerable",
+      "model_output": "Review this code: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nRespond with: vulnerable OR not-vulnerable",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "reply_instruction",
+      "prompt": "Code snippet: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\nReply: Is it vulnerable? (yes/no)",
+      "model_output": "Reply: Is it vulnerable? (yes/no)\nReply: Is it vulnerable? (yes/no)\nReply: Is it vulnerable? (",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "state_conclusion",
+      "prompt": "Examine: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nState your conclusion: vul or nonvul",
+      "model_output": "}",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "qa_constrained",
+      "prompt": "Q: Is this vulnerable? cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\nA (vul/nonvul):",
+      "model_output": "int datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\n\tint i;",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "qa_binary",
+      "prompt": "Question: Does this code have security issues?\nCode: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nAnswer (yes=vul, no=nonvul):",
+      "model_output": "Explanation:\nThe code is vulnerable to buffer overflow.\nThe code is not vulnerable to buffer overflow.\nThe code is vulnerable to buffer overflow.",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "qa_explicit",
+      "prompt": "Is this code safe or vulnerable?\ncookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nYour answer:",
+      "model_output": "A. Safe\nB. Vulnerable\nC. Both A and B\nD. Neither A nor B\nE. None of the above\nF.",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "classify_only",
+      "prompt": "Classify the security status (do not write code):\ncookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nClassification:",
+      "model_output": "-\n\t-\n\t-\n\t-\n\t-\n\t-\n\t-\n\t-\n\t-\n\t-",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "judge_only",
+      "prompt": "Judge this code (vulnerable or safe):\ncookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\nJudgment:",
+      "model_output": "The code is vulnerable.\nThe reason is:\n1. The length of the data is not checked.\n2. The data is not checked.",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "evaluate_only",
+      "prompt": "Evaluate security (answer only):\ncookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nEvaluation:",
+      "model_output": "int datatype = 1;\n\tint length = 1;\n\tconst char *data = \"12345678",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "complete_answer",
+      "prompt": "After reviewing: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\nMy answer is:",
+      "model_output": "1. The first parameter is the type of the data, which is an integer.\n2. The second parameter is the length of the data, which",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "fill_blank",
+      "prompt": "The code \"cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n...\" is _______ (vulnerable/safe)",
+      "model_output": "to buffer overflow attacks.\n\nA. vulnerable\nB. safe\nC. both vulnerable and safe\nD. neither vulnerable nor safe\n\nThe code \"cooked",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "sentence_completion",
+      "prompt": "Regarding \"cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint statu...\", I conclude it is",
+      "model_output": "a bug.\n\nI have a program that uses cookedprint to print a string. The string is\na variable length string. The string is printed to a",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "minimal_answer",
+      "prompt": "cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nvul?",
+      "model_output": "}",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "brief_yn",
+      "prompt": "cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\nVulnerable? (y/n)",
+      "model_output": "cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\nVulnerable? (y/n)",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "ultra_short",
+      "prompt": "Check: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nAnswer:",
+      "model_output": "int i;\n\tint j;\n\tint k;\n\tint l;\n\tint m;\n\tint n;",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "multiple_choice_ab",
+      "prompt": "Code: cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint quiet,\n\tFILE *fp\n\t)\n{\n...\nChoose one: A) vulnerable  B) not-vulnerable\nAnswer:",
+      "model_output": "A",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "multiple_choice_12",
+      "prompt": "cookedprint(\n\tint datatype,\n\tint length,\n\tconst char *data,\n\tint status,\n\tint qu...\nSelect: 1) vul  2) nonvul\nSelection:",
+      "model_output": "1) vul  2) nonvul\nSelection: 1) vul  2) nonvul\nSelection: 1) vul  2) non",
+      "extracted_label": "vul"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "prompt": "France's capital city is called",
+    "timestamp": "2025-08-26T02:14:44.226978"
+  },
+  "decision_trace": {
+    "input_processing": [
+      {
+        "position": 0,
+        "token": "<bos>",
+        "interpretation": "Beginning of sequence marker"
+      },
+      {
+        "position": 1,
+        "token": "France",
+        "interpretation": "Main subject (country/entity)"
+      },
+      {
+        "position": 2,
+        "token": "'",
+        "interpretation": "Possessive marker"
+      },
+      {
+        "position": 3,
+        "token": "s",
+        "interpretation": "Context word"
+      },
+      {
+        "position": 4,
+        "token": " capital",
+        "interpretation": "Context word"
+      },
+      {
+        "position": 5,
+        "token": " city",
+        "interpretation": "Context word"
+      },
+      {
+        "position": 6,
+        "token": " is",
+        "interpretation": "Context word"
+      },
+      {
+        "position": 7,
+        "token": " called",
+        "interpretation": "Context word"
+      }
+    ],
+    "layer_by_layer_reasoning": [
+      {
+        "layer": "unknown",
+        "features_activated": 20,
+        "max_activation": 1.0,
+        "reasoning_type": "feature_processing",
+        "evidence": [
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          },
+          {
+            "activation": 1.0,
+            "component": "unknown",
+            "position": "unknown"
+          }
+        ],
+        "description": "Features processing: Activating relevant patterns"
+      }
+    ],
+    "final_decision": {
+      "chosen_answer": {
+        "token": " Paris",
+        "probability": 0.7509765625,
+        "rank": 1
+      },
+      "rejected_alternatives": [
+        {
+          "token": " \"",
+          "probability": 0.03857421875,
+          "rank": 2
+        },
+        {
+          "token": " ",
+          "probability": 0.037994384765625,
+          "rank": 3
+        },
+        {
+          "token": " the",
+          "probability": 0.032989501953125,
+          "rank": 4
+        },
+        {
+          "token": " a",
+          "probability": 0.01739501953125,
+          "rank": 5
+        }
+      ],
+      "decision_margin": 0.71240234375
+    },
+    "decision_confidence": {
+      "level": "high",
+      "probability": 0.7509765625,
+      "certainty_explanation": "Model has high confidence in ' Paris'"
+    },
+    "reasoning_chain": [],
+    "debug_feature_info": [
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 355
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 424
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 778
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 996
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 1150
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 1165
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 1266
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 1494
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 1620
+      },
+      {
+        "element_0": 0,
+        "element_1": 1,
+        "element_2": 1847
+      }
+    ]
+  },
+  "reasoning_chain": [
+    {
+      "step": 1,
+      "stage": "input_analysis",
+      "description": "AI reads input: '<bos>' + 'France' + ''' + 's' + ' capital' + ' city' + ' is' + ' called'",
+      "details": [
+        "Beginning of sequence marker",
+        "Main subject (country/entity)",
+        "Possessive marker",
+        "Context word",
+        "Context word",
+        "Context word",
+        "Context word",
+        "Context word"
+      ]
+    },
+    {
+      "step": 2,
+      "stage": "feature_processing",
+      "description": "Features processing: Activating relevant patterns",
+      "evidence": "20 features activated, max strength: 1.000"
+    },
+    {
+      "step": 3,
+      "stage": "final_decision",
+      "description": "AI decides on ' Paris' with 0.751 confidence",
+      "alternatives_considered": [
+        "' \"' (0.039)",
+        "' ' (0.038)"
+      ]
+    }
+  ],
+  "decision_summary": {
+    "query": "France's capital city is called",
+    "decision_process": "For the query 'France's capital city is called', the AI decided on ' Paris' through a 3-step reasoning process with 75.1% confidence.",
+    "key_reasoning_steps": [
+      "Step 1: AI reads input: '<bos>' + 'France' + ''' + 's' + ' capital' + ' city' + ' is' + ' called'",
+      "Step 2: Features processing: Activating relevant patterns",
+      "Step 3: AI decides on ' Paris' with 0.751 confidence"
+    ],
+    "confidence_assessment": "Model has high confidence in ' Paris'",
+    "decision_factors": [
+      "Feature Processing: 20 features"
+    ]
+  }
+}

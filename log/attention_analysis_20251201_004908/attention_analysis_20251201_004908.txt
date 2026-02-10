@@ -1,0 +1,106 @@
+================================================================================
+Attention Head Importance Analysis
+================================================================================
+Timestamp: 20251201_004908
+Device: cuda:0
+Output: /home/chun7871/lu2025-17-14/chun7871/plots/attention_analysis_20251201_004908
+================================================================================
+
+[1/5] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:06,  4.01it/s]Fetching 26 files:  38%|███▊      | 10/26 [00:00<00:00, 34.16it/s]Fetching 26 files:  58%|█████▊    | 15/26 [00:00<00:00, 37.72it/s]Fetching 26 files:  88%|████████▊ | 23/26 [00:00<00:00, 47.63it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 42.93it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:15,  7.60s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:20<00:10, 10.48s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  6.17s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  7.04s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+  Model: Gemma-2-2B
+  Layers: 26
+  Heads per layer: 8
+  Total heads: 208
+
+[2/5] Loading TP/TN samples from /home/chun7871/lu2025-17-14/chun7871/data/tp_tn_samples.jsonl...
+  Loaded 83 TP samples (Vulnerable, correctly detected)
+  Loaded 222 TN samples (Safe, correctly detected)
+  Limited to 100 TN samples
+
+[3/5] Extracting attention patterns from TP samples...
+  Progress: 10/83
+  Progress: 20/83
+  Progress: 30/83
+  Progress: 40/83
+  Progress: 50/83
+  Progress: 60/83
+  Progress: 70/83
+  Progress: 80/83
+  Successfully processed 83/83 samples
+
+[3/5] Extracting attention patterns from TN samples...
+  Progress: 10/100
+  Progress: 20/100
+  Progress: 30/100
+  Progress: 40/100
+  Progress: 50/100
+  Progress: 60/100
+  Progress: 70/100
+  Progress: 80/100
+  Progress: 90/100
+  Progress: 100/100
+  Successfully processed 100/100 samples
+
+[4/5] Computing Attention Importance Scores...
+
+  Top-10 Most Important Attention Heads:
+  Rank   Layer    Head     Importance      Max(TP)         Max(TN)        
+  ---------------------------------------------------------------------------
+  1      5        2             -0.488989       0.360679       0.493675
+  2      2        2             -0.423475       0.432143       0.554277
+  3      21       5             -0.411157       0.287021       0.427162
+  4      7        6             -0.411024       0.012600       0.020895
+  5      0        2             -0.406797       0.072489       0.086013
+  6      1        6             -0.360858       0.068183       0.112466
+  7      17       3             -0.359640       0.236725       0.323649
+  8      0        5             -0.313146       0.308931       0.355298
+  9      7        4             -0.309863       0.026461       0.032993
+  10     0        3             -0.301709       0.108375       0.148999
+
+  Results saved to: /home/chun7871/lu2025-17-14/chun7871/log/attention_analysis_20251201_004908/attention_head_importance.json
+
+[5/5] Generating attention heatmaps for Top-3 heads...
+
+  [1/3] Layer 5, Head 2
+      Importance: -0.488989
+      Saved: /home/chun7871/lu2025-17-14/chun7871/plots/attention_analysis_20251201_004908/attention_rank1_L5H2.png
+      TP: Sink=6.89%, Code Max=0.1016
+      TN: Sink=9.15%, Code Max=0.3732
+
+  [2/3] Layer 2, Head 2
+      Importance: -0.423475
+      Saved: /home/chun7871/lu2025-17-14/chun7871/plots/attention_analysis_20251201_004908/attention_rank2_L2H2.png
+      TP: Sink=6.40%, Code Max=0.5434
+      TN: Sink=4.28%, Code Max=0.9077
+
+  [3/3] Layer 21, Head 5
+      Importance: -0.411157
+      Saved: /home/chun7871/lu2025-17-14/chun7871/plots/attention_analysis_20251201_004908/attention_rank3_L21H5.png
+      TP: Sink=14.66%, Code Max=0.0658
+      TN: Sink=12.25%, Code Max=0.2364
+
+  Generating summary visualizations...
+      Saved: /home/chun7871/lu2025-17-14/chun7871/plots/attention_analysis_20251201_004908/attention_importance_ranking.png
+      Saved: /home/chun7871/lu2025-17-14/chun7871/plots/attention_analysis_20251201_004908/attention_layer_distribution.png
+
+  Generating summary report...
+      Saved: /home/chun7871/lu2025-17-14/chun7871/log/attention_analysis_20251201_004908/ATTENTION_ANALYSIS_SUMMARY.md
+
+================================================================================
+ANALYSIS COMPLETE
+================================================================================
+
+Generated files:
+  Plots: /home/chun7871/lu2025-17-14/chun7871/plots/attention_analysis_20251201_004908
+  Logs: /home/chun7871/lu2025-17-14/chun7871/log/attention_analysis_20251201_004908
+
+Key outputs:
+  - 3 attention heatmap comparisons
+  - Top-10 importance ranking chart
+  - Layer-wise distribution chart
+  - Summary report with interpretation guide
+
+================================================================================

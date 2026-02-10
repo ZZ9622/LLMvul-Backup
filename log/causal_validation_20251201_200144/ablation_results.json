@@ -1,0 +1,152 @@
+{
+  "baseline": {
+    "tp_correct": 37,
+    "tp_total": 83,
+    "tn_correct": 193,
+    "tn_total": 222,
+    "tp_accuracy": 0.4457831325301205,
+    "tn_accuracy": 0.8693693693693694,
+    "overall_accuracy": 0.7540983606557377
+  },
+  "layer_ablation": {
+    "layer_6": {
+      "tp_correct": 4,
+      "tp_total": 83,
+      "tn_correct": 206,
+      "tn_total": 222,
+      "tp_accuracy": 0.04819277108433735,
+      "tn_accuracy": 0.9279279279279279,
+      "overall_accuracy": 0.6885245901639344
+    },
+    "layer_7": {
+      "tp_correct": 1,
+      "tp_total": 83,
+      "tn_correct": 115,
+      "tn_total": 222,
+      "tp_accuracy": 0.012048192771084338,
+      "tn_accuracy": 0.5180180180180181,
+      "overall_accuracy": 0.380327868852459
+    },
+    "layer_10": {
+      "tp_correct": 7,
+      "tp_total": 83,
+      "tn_correct": 182,
+      "tn_total": 222,
+      "tp_accuracy": 0.08433734939759036,
+      "tn_accuracy": 0.8198198198198198,
+      "overall_accuracy": 0.6196721311475409
+    },
+    "layer_11": {
+      "tp_correct": 1,
+      "tp_total": 83,
+      "tn_correct": 130,
+      "tn_total": 222,
+      "tp_accuracy": 0.012048192771084338,
+      "tn_accuracy": 0.5855855855855856,
+      "overall_accuracy": 0.42950819672131146
+    },
+    "layer_1_control": {
+      "tp_correct": 23,
+      "tp_total": 83,
+      "tn_correct": 113,
+      "tn_total": 222,
+      "tp_accuracy": 0.27710843373493976,
+      "tn_accuracy": 0.509009009009009,
+      "overall_accuracy": 0.4459016393442623
+    },
+    "layer_2_control": {
+      "tp_correct": 3,
+      "tp_total": 83,
+      "tn_correct": 120,
+      "tn_total": 222,
+      "tp_accuracy": 0.03614457831325301,
+      "tn_accuracy": 0.5405405405405406,
+      "overall_accuracy": 0.40327868852459015
+    },
+    "layer_15_control": {
+      "tp_correct": 0,
+      "tp_total": 83,
+      "tn_correct": 209,
+      "tn_total": 222,
+      "tp_accuracy": 0.0,
+      "tn_accuracy": 0.9414414414414415,
+      "overall_accuracy": 0.6852459016393443
+    },
+    "layer_16_control": {
+      "tp_correct": 4,
+      "tp_total": 83,
+      "tn_correct": 172,
+      "tn_total": 222,
+      "tp_accuracy": 0.04819277108433735,
+      "tn_accuracy": 0.7747747747747747,
+      "overall_accuracy": 0.5770491803278689
+    }
+  },
+  "head_ablation": {
+    "L0H2": {
+      "tp_correct": 37,
+      "tp_total": 83,
+      "tn_correct": 193,
+      "tn_total": 222,
+      "tp_accuracy": 0.4457831325301205,
+      "tn_accuracy": 0.8693693693693694,
+      "overall_accuracy": 0.7540983606557377
+    },
+    "L5H2": {
+      "tp_correct": 37,
+      "tp_total": 83,
+      "tn_correct": 193,
+      "tn_total": 222,
+      "tp_accuracy": 0.4457831325301205,
+      "tn_accuracy": 0.8693693693693694,
+      "overall_accuracy": 0.7540983606557377
+    },
+    "L2H2": {
+      "tp_correct": 37,
+      "tp_total": 83,
+      "tn_correct": 193,
+      "tn_total": 222,
+      "tp_accuracy": 0.4457831325301205,
+      "tn_accuracy": 0.8693693693693694,
+      "overall_accuracy": 0.7540983606557377
+    }
+  },
+  "neuron_ablation": {
+    "layer_6_neurons": {
+      "tp_correct": 41,
+      "tp_total": 83,
+      "tn_correct": 188,
+      "tn_total": 222,
+      "tp_accuracy": 0.4939759036144578,
+      "tn_accuracy": 0.8468468468468469,
+      "overall_accuracy": 0.7508196721311475
+    },
+    "layer_7_neurons": {
+      "tp_correct": 29,
+      "tp_total": 83,
+      "tn_correct": 193,
+      "tn_total": 222,
+      "tp_accuracy": 0.3493975903614458,
+      "tn_accuracy": 0.8693693693693694,
+      "overall_accuracy": 0.7278688524590164
+    },
+    "layer_10_neurons": {
+      "tp_correct": 38,
+      "tp_total": 83,
+      "tn_correct": 192,
+      "tn_total": 222,
+      "tp_accuracy": 0.4578313253012048,
+      "tn_accuracy": 0.8648648648648649,
+      "overall_accuracy": 0.7540983606557377
+    },
+    "layer_11_neurons": {
+      "tp_correct": 38,
+      "tp_total": 83,
+      "tn_correct": 194,
+      "tn_total": 222,
+      "tp_accuracy": 0.4578313253012048,
+      "tn_accuracy": 0.8738738738738738,
+      "overall_accuracy": 0.760655737704918
+    }
+  }
+}

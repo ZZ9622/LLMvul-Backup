@@ -1,0 +1,3845 @@
+[
+  {
+    "idx": 194963,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "\\\n   for (component=0; component",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194989,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n  }\n  if (Sync",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194994,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "item->frame_name = frame_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194996,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "list().value_size() != 1) {\n      return errors::FailedPrecondition(\n          strings::StrCat(\"Expected exactly one main op in : \", export_dir));\n    }\n    *init_op_name = init_op_it->second.node_list().value(0);\n  }\n  return Status::OK();\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194998,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n  if (shape.dims()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195017,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "u32 GetHintFormat(GF_TrackBox *trak)\n{\n\tGF_HintMediaHeaderBox *hmhd = (GF_HintMediaHeaderBox *)trak->Media->information->InfoHeader;\n\tif (hmhd->type != GF_ISOM_BOX_TYPE_HMHD)\n\t\treturn 0;\n\t\t\n\tif (!hmhd || !hmhd->subType) {\n\t\tGF_Box *a = (GF_Box *)gf_list_get(trak->Media->information->sampleTable->SampleDescription->child_boxes, 0);\n\t\tif (!hmhd) return a ? a->type : 0;\n\t\tif (a) hmhd->subType = a->type;\n\t\treturn hmhd->subType;\n\t}\n\treturn hmhd->subType;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195019,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "RETURN_IF_ERROR(CheckAttrExists(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195022,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_error(\"Failed to update user session\");",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195023,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(\n            \"Sparse tensor must have at least",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195026,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\n\t\t\terr = -EOPENSTALE",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195028,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "TensorShape({height, width, decode.channels",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195029,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n        input_types.emplace_back",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195037,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "output_shape;\n    output_shape.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195038,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(a, 0);\n  }\n  else {\n    mrb_value *ptr = ARY_PTR(a);\n    mrb_int size = len-n;\n\n    while (size--) {\n      *ptr = *(ptr+n);\n      ++ptr;\n    }\n    ARY_SET_LEN(a, len-n);\n  }\n  return val;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195039,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "shuffle(input));\n\n    // Shuffle filter into",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195040,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "::flat_hash_map<string, int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195055,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "auto per_batch_values = Bat",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195056,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "12);\n      auto b0_vec",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195059,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(const auto& consumer : node_map_->GetOutputs(node.name())) {\n    if (node.input_size() > 1 && (IsRetval(*consumer) || IsMerge(*consumer))) {\n      return false;\n    }\n    if (IsSwitch(*input)) {\n      for (const string& consumer_input : consumer->input()) {\n        if (consumer_input == AsControlDependency(node.name())) {\n          return false;\n        }\n      }\n    }\n  }\n  return true;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195063,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ctx->dts = ts;\n\t\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195067,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n\nStatusOr<FullTypeDef> Map",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195069,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "log2_max_frame_num)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195073,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "width, decode.channels}), &output);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195074,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "frame_num = gf_bs_read_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195082,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "INTERCEPT; i++)\n\t\tc->intercepts[i] |= g->intercepts[i];\n\n\t/* If SMI is not intercepted, ignore guest SMI intercept as well  */\n\tif (!intercept_smi)\n\t\tvmcb_clr_intercept(c, INTERCEPT_SMI);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195083,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_ = shape;\n  set_dtype(proto.dtype());\n  UnrefIfNonNull(buf_);\n  buf_ = p;\n  // TODO(misard) add tracking of which kernels and steps are calling\n  // FromProto.\n  if (MemoryLoggingEnabled() && buf_ != nullptr && buf_->data() != nullptr) {\n    LogMemory::RecordTensorAllocation(\"Unknown (from Proto)\",\n                                      LogMemory::UNKNOWN_STEP_ID, *this);\n  }\n  return true;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195085,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "SCMP_SYS_DMSG, 0",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195091,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "the input.\n  auto builder = builder->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195092,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "return nullptr;\n}\n\nbool eval",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195095,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (!SSL_CTX_set_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195216,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "const auto& attr : *arg_attrs)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195218,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(s, sp, sp, val);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195220,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "working directory\");\n\n\tif (tmate_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195230,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(pjmedia_rtcp_xr_rb",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195231,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "U_SLICE:\n\t\tret =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195233,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Status SetUnknownShape(const NodeDef* node, int output_port) {\n    shape_inference::ShapeHandle shape =\n        GetUnknownOutputShape(node, output_port);\n    InferenceContext* ctx = GetContext(node);\n    if (ctx == nullptr) {\n      return errors::InvalidArgument(\"Missing context\");\n    }\n    ctx->set_output(output_port, shape);\n    return Status::OK();\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195234,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "gnode);\n      }\n      if (",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195237,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ".y=DefaultResolution;\n  if (",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195238,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{SCMP_SYS (dmesg",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195242,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Ref<int64_t> lhs,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195246,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ") {\n\t\tsi->slice_type =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195261,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "NodeProperties>(\n                                &op_reg_data->op_def, std::move(node_def),\n                                inputs, outputs, op_reg_data->fwd_type_fn),\n                            nullptr, node_class);\n  return node;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195264,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "#endif /* SUPPORT_UNICODE */",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195274,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "be preserved.\n  std::vector<Node",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195289,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "int64_t num_elements =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195291,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "OP_REQUIRES(context, reshaped_old",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195293,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ": It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195294,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "ctx->input(\"key\", &key_tensor));\n    OP_REQUIRES_OK(ctx, ctx->input(\"indices\", &indices_tensor));\n    OP_REQUIRES_OK(ctx, ctx->input_list(\"values\", &values_tensor));\n    OP_REQUIRES(ctx, key_tensor->NumElements() > 0,\n                errors::InvalidArgument(\"key must not be empty\"));\n\n    // Create copy for insertion into Staging Area\n    Tensor key(*key_tensor);\n\n    // Create the tuple to store\n    for (std::size_t i = 0; i < values_tensor.size(); ++i) {\n      tuple.push_back(values_tensor[i]);\n    }\n\n    // Store the tuple in the map\n    OP_REQUIRES_OK(ctx, map->put(&key, indices_tensor, &tuple));\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: This code is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195295,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(s, sp, sp, val);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195296,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "triggeredTopics[numTriggeredTopics++] = iterator",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195302,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "r_io_submap_to (bd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195308,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "* https://github.com/moby",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195309,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n\n    if (gopherState->conversion",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195328,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "i++;\n\t\t\t\t\tj++;\n\t\t\t\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195331,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "INT64) {\n    concat_dim",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195334,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_entry->extent_count = gf_bs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195338,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "else {\n\t\tassert(0);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195340,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "->shape().dim_size(0) ==",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195341,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "{\n  int64_t total_output_size = 0;\n  // Use float as default for calculations.\n  for (const auto& output : op_info.outputs()) {\n    DataType dt = output.dtype();\n    const auto& original_output_shape = output.shape();\n    int64_t output_size = DataTypeSize(BaseType(dt));\n    int num_dims = std::max(1, original_output_shape.dim_size());\n    auto output_shape = MaybeGetMinimumShape(original_output_shape, num_dims,\n                                             found_unknown_shapes);\n    for (const auto& dim : output_shape.dim()) {\n      output_size *= dim.size();\n    }\n    total_output_size += output_size;\n    VLOG(1) << \"Output Size: \" << output_size\n            << \" Total Output Size:\" << total_output_size;\n  }\n  return total_output_size;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195343,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "const int64_t orig_batch =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195385,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "key_file = g_key_file_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195388,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "addr_cur = conn->addr_cur->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195389,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "::AttrDef>& a1,\n    const protobuf::RepeatedPtrField<OpDef::AttrDef>& a2) {\n  std::unordered_map<string, const OpDef::AttrDef*> a1_set;\n  for (const OpDef::AttrDef& def : a1) {\n    DCHECK(a1_set.find(def.name()) == a1_set.end())\n        << \"AttrDef names must be unique, but '\" << def.name()\n        << \"' appears more than once\";\n    a1_set[def.name()] = &def;\n  }\n  for (const OpDef::AttrDef& def : a2) {\n    auto iter = a1_set.find(def.name());\n    if (iter == a1_set.end()) return false;\n    if (!AttrDefEqual(*iter->second, def)) return false;\n    a1_set.erase(iter);\n  }\n  if (!a1_set.empty()) return false;\n  return true;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195391,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "context->allocate_output(\n                       \"ng",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195398,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "V4L2_CAP_VIDEO_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195399,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "bool IsIdentityConsumingSwitch(const MutableGraphView& graph,\n                               const NodeDef& node) {\n  if ((IsIdentity(node) || IsIdentityNSingleInput(node)) &&\n      node.input_size() > 0) {\n    TensorId tensor_id = ParseTensorName(node.input(0));\n    if (IsTensorIdControlling(tensor_id)) {\n      return false;\n    }\n\n    NodeDef* input_node = graph.GetNode(tensor_id.node());\n    return IsSwitch(*input_node);\n  }\n  return false;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195402,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "int TfLiteIntArrayGetSizeInBytes(int size) {\n  static TfLiteIntArray dummy;\n\n  int computed_size = sizeof(dummy) + sizeof(dummy.data[0]) * size;\n#if defined(_MSC_VER)\n  // Context for why this is needed is in http://b/189926408#comment21\n  computed_size -= sizeof(dummy.data[0]);\n#endif\n  return computed_size;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195403,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "TfLiteIntArray* TfLiteIntArrayCreate(int size) {\n  int alloc_size = TfLiteIntArrayGetSizeInBytes(size);\n  if (alloc_size <= 0) return NULL;\n  TfLiteIntArray* ret = (TfLiteIntArray*)malloc(alloc_size);\n  if (!ret) return ret;\n  ret->size = size;\n  return ret;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195404,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "TensorShape({output_size[0], output",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195405,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Resolution;\n  if (image_info->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195409,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void gitn_box_del(GF_Box *s)\n{\n\tu32 i;\n\tGroupIdToNameBox *ptr = (GroupIdToNameBox *)s;\n\tif (ptr == NULL) return;\n\tfor (i=0; i<ptr->nb_entries; i++) {\n\t\tif (ptr->entries[i].name) gf_free(ptr->entries[i].name);\n\t}\n\tif (ptr->entries) gf_free(ptr->entries);\n\tgf_free(ptr);\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195410,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0; i < num_indices; ++",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195471,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ptr_nick, str_host);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195549,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n  bool const hack_arrays = options",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195565,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "separators */\n  if (thousand_sep)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195626,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static size_t send_control_msg(VirtIOSerial *vser, void *buf, size_t len)\n{\n    VirtQueueElement elem;\n    VirtQueue *vq;\n\n    vq = vser->c_ivq;\n    if (!virtio_queue_ready(vq)) {\n        return 0;\n    }\n    if (!virtqueue_pop(vq, &elem)) {\n        return 0;\n    }\n\n    memcpy(elem.in_sg[0].iov_base, buf, len);\n\n    virtqueue_push(vq, &elem, len);\n    virtio_notify(VIRTIO_DEVICE(vser), vq);\n    return len;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195629,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n    }\n  }\n  return",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195665,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*/\n\n    array = njs_array_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195668,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Question: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195670,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ch(scanner, '>', &end_name",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195691,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "regs[a] = pool[b].i",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195692,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "MISRA exception as the cast is only redundant for",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195720,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "conn.writeCodec->setOneRtt",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195740,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "] - a[cx];\n          d2",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195741,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "m_lRunIndex[0] += run",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195742,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "== GF_ISOM_OPEN_READ)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195752,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "OP_REQUIRES(ctx, previous_batch_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195768,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "&epsilon_t));\n    float epsilon = epsilon_t->scalar<float>()();\n    OP_REQUIRES(\n        context, epsilon > 0,\n        errors::InvalidArgument(\"An epsilon value of zero is not allowed.\"));\n\n    const Tensor* num_streams_t;\n    OP_REQUIRES_OK(context, context->input(kNumStreamsName, &num_streams_t));\n    int64_t num_streams = num_streams_t->scalar<int64>()();\n\n    auto result =\n        new QuantileStreamResource(epsilon, max_elements_, num_streams);\n    auto status = CreateResource(context, HandleFromInput(context, 0), result);\n    if (!status.ok() && status.code() != tensorflow::error::ALREADY_EXISTS) {\n      OP_REQUIRES(context, false, status);\n    }\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195800,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "pdwidth%2)\n\t\tbi->pd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195801,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0);\n\n\t\t\tif (Z_TYPE",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195908,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(BTRFS_DEV_STATE_WRITE",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195909,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "x=0;\n  previous_fb.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195954,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "pj_memcpy(&q->type, p, 2);\n    q->type = pj_ntohs(q->type);\n    p += 2;\n\n    /* Get the class */\n    pj_memcpy(&q->dnsclass, p, 2);\n    q->dnsclass = pj_ntohs(q->dnsclass);\n    p += 2;\n\n    *parsed_len = (int)(p - start);\n\n    return PJ_SUCCESS;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195965,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*truth_indices, *truth_values,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195984,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "GF_Err diST_box_read(GF_Box *s, GF_BitStream *bs)\n{\n\tu32 i;\n\tchar str[1024];\n\tGF_DIMSScriptTypesBox *p = (GF_DIMSScriptTypesBox *)s;\n\n\ti=0;\n\tstr[0]=0;\n\twhile (1) {\n\t\tstr[i] = gf_bs_read_u8(bs);\n\t\tif (!str[i]) break;\n\t\ti++;\n\t}\n\tISOM_DECREASE_SIZE(p, i);\n\n\tp->content_script_types = gf_strdup(str);\n\treturn GF_OK;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196231,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(const TensorSliceProto& tsp : ssm.slice()) {\n      TensorSlice ss_slice(tsp);\n      status_ = RegisterTensorSlice(ssm.name(), ssm_shape, ssm.type(), fname,\n                                    ss_slice, &tensors_);\n      if (!status_.ok()) return;\n    }\n  }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196276,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "eh_enc_sm_out)\n        qeh_begin_out(qeh);\n    return 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196316,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "int digest_generic_verify(struct digest *d, const unsigned char *md)\n{\n\tint ret;\n\tint len = digest_length(d);\n\tunsigned char *tmp;\n\n\ttmp = xmalloc(len);\n\n\tret = digest_final(d, tmp);\n\tif (ret)\n\t\tgoto end;\n\n\tret = memcmp(md, tmp, len);\n\tret = ret ? -EINVAL : 0;\nend:\n\tfree(tmp);\n\treturn ret;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196328,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "def_regmatch.regprog = NULL",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196578,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "new += bd->textlen;\n    vim_memset(pnew, ' ', (size_t)bd->endspaces);\n    pnew += bd->endspaces;\n    if (exclude_trailing_space)\n    {\n\tint s = bd->textlen + bd->endspaces;\n\n\twhile (VIM_ISWHITE(*(bd->textstart + s - 1)) && s > 0)\n\t{\n\t    s = s - (*mb_head_off)(bd->textstart, bd->textstart + s - 1) - 1;\n\t    pnew--;\n\t}\n    }\n    *pnew = NUL;\n    return OK;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196587,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "MemoryBase, T, Index, Index, Index",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196611,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "out;\n\n\n\t/* Per default the PID file name is derived from the\n\t * configuration name. */\n\tif (!cl.lockfile[0]) {\n\t\tsnprintf(cl.lockfile, sizeof(cl.lockfile)-1,\n\t\t\t\t\"%s/%s.pid\", BOOTH_RUN_DIR, booth_conf->name);\n\t}\n\nout:\n\treturn rv;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196620,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "auto flat_num_segments = num_segments",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196621,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "mrb_remove_method(mrb_state *mrb, struct RClass *c, mrb_sym mid)\n{\n  mt_tbl *h;\n\n  MRB_CLASS_ORIGIN(c);\n  h = c->mt;\n\n  if (h && mt_del(mrb, h, mid)) return;\n  mrb_name_error(mrb, mid, \"method '%n' not defined in %C\", mid, c);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196629,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ".\n    Tensor* input_copy = nullptr",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196689,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void Compute(OpKernelContext* ctx) override {\n    Buffer* buf = nullptr;\n    OP_REQUIRES_OK(ctx, GetBuffer(ctx, def(), &buf));\n    core::ScopedUnref scope(buf);\n    Buffer::Tuple tuple;\n\n    std::size_t index = ctx->input(0).scalar<int>()();\n\n    OP_REQUIRES_OK(ctx, buf->Peek(index, &tuple));\n\n    OP_REQUIRES(\n        ctx, tuple.size() == (size_t)ctx->num_outputs(),\n        errors::InvalidArgument(\"Mismatch stage/unstage: \", tuple.size(),\n                                \" vs. \", ctx->num_outputs()));\n\n    for (size_t i = 0; i < tuple.size(); ++i) {\n      ctx->set_output(i, tuple[i]);\n    }\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196691,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "8 *data;\n\t\t\t\tif (read->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196698,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Types<TIndex, TValue>>;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196705,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_shape_flat = a_shape->flat<Index>();\n  for (int i = 0; i < b->dims(); ++i) {\n    if (a_shape_flat(i) != b->dim_size(i)) {\n      return errors::InvalidArgument(\n          \"Dimension \", i,\n          \" does not equal (no broadcasting is supported): sparse side \",\n          a_shape_flat(i), \" vs dense side \", b->dim_size(i));\n    }\n  }\n  return Status::OK();\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196726,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(this);\n        len = array->length",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196790,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "return errors::InvalidArgument(\n        \"",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196801,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "remove_ocr = 1;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196805,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "regs[a] = pool[b].i",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196817,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "njs_object_prop_t  *prop;\n\n    njs_set_array(&value, array);\n    array->object.fast_array = 0;\n\n    length = array->length;\n\n    for (i = 0; i < length; i++) {\n        if (njs_is_valid(&array->start[i])) {\n            njs_uint32_to_string(&index, i);\n            prop = njs_object_property_add(vm, &value, &index, 0);\n            if (njs_slow_path(prop == NULL)) {\n                return NJS_ERROR;\n            }\n\n            prop->value = array->start[i];\n        }\n    }\n\n    /* GC: release value. */\n\n    njs_mp_free(vm->mem_pool, array->start);\n    array->start = NULL;\n\n    return NJS_OK;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196829,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "& val = ctx->input(0);\n    int64 id = ctx->session_state()->GetNewId();\n    TensorStore::TensorAndKey tk{val, id, requested_device()};\n    OP_REQUIRES_OK(ctx, ctx->tensor_store()->AddTensor(name(), tk));\n\n    Tensor* handle = nullptr;\n    OP_REQUIRES_OK(ctx, ctx->allocate_output(0, TensorShape({}), &handle));\n    if (ctx->expected_output_dtype(0) == DT_RESOURCE) {\n      ResourceHandle resource_handle = MakeResourceHandle<Tensor>(\n          ctx, SessionState::kTensorHandleResourceTypeName,\n          tk.GetHandle(name()));\n      resource_handle.set_maybe_type_name(\n          SessionState::kTensorHandleResourceTypeName);\n      handle->scalar<ResourceHandle>()() = resource_handle;\n    } else {\n      // Legacy behavior in V1.\n      handle->flat<tstring>().setConstant(tk.GetHandle(name()));\n    }\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196834,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Status SparseCountSparseOutputShapeFn(InferenceContext *c) {\n  auto rank = c->Dim(c->input(0), 1);\n  auto nvals = c->UnknownDim();\n  c->set_output(0, c->Matrix(nvals, rank));  // out.indices\n  c->set_output(1, c->Vector(nvals));        // out.values\n  c->set_output(2, c->Vector(rank));         // out.dense_shape\n  return Status::OK();\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196841,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "else {\n      ImGui::TableSetBgColor",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196846,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "} else if (output->type == kTfLiteUInt8) {\n    TF_LITE_ENSURE_OK(\n        context, EvalQuantized<kernel_type>(context, node, params, data, input1,\n                                            input2, output));\n  } else {\n    context->ReportError(\n        context,\n        \"Div only supports FLOAT32, INT32 and quantized UINT8 now, got %d.\",\n        output->type);\n    return kTfLiteError;\n  }\n\n  return kTfLiteOk;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196860,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Entry *ge = gf_malloc(sizeof(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196885,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "< depth; ++i) {\n      ranges",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196889,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "NULL) {\n\t    if (pkttype && pkt.tag != pkttype) {\n\t\tbreak;\n\t    } else {\n\t\tdigp = pgpDigParamsNew(pkt.tag);\n\t    }\n\t}\n\n\tif (pgpPrtPkt(&pkt, digp))\n\t    break;\n\n\tp += (pkt.body - pkt.head) + pkt.blen;\n\tif (pkttype == PGPTAG_SIGNATURE)\n\t    break;\n    }\n\n    rc = (digp && (p == pend)) ? 0 : -1;\n\n    if (ret && rc == 0) {\n\t*ret = digp;\n    } else {\n\tpgpDigParamsFree(digp);\n    }\n    return rc;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a man-in-the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196893,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "() *\n                              sizeof(std::remove_reference<decltype(hash)>::type::value_type));\n    RELEASE_ASSERT(rc == 1, Utility::getLastCryptoError().value_or(\"\"));\n  }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196894,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ");\n\ty = modn.Multiply(y, rInv);\t\t\t\t// unblind\n\ty = STDMIN(y, m_n-y);\n\tif (ApplyFunction(y) != x)\t\t\t\t// check\n\t\tthrow Exception(Exception::OTHER_ERROR, \"InvertibleRWFunction: computational error during private key operation\");\n\treturn y;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196993,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "2(chunkIHDR.p + 1",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197015,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "stsc) goto exit;\n\t\twriter->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197024,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void Compute(OpKernelContext* ctx) override {\n    const Tensor& in0 = ctx->input(0);\n    const Tensor& in1 = ctx->input(1);\n    auto in0_flat = in0.flat<Tin>();\n    auto in1_flat = in1.flat<Tin>();\n    const Device& eigen_device = ctx->eigen_device<Device>();\n\n    Tensor* out = nullptr;\n    if (std::is_same<Tin, Tout>::value) {\n      OP_REQUIRES_OK(ctx, ctx->forward_input_or_allocate_output(\n                              {0, 1}, 0, in0.shape(), &out));\n    } else {\n      OP_REQUIRES_OK(ctx, ctx->allocate_output(0, in0.shape(), &out));\n    }\n    auto out_flat = out->flat<Tout>();\n    functor::SimpleBinaryFunctor<Device, Functor>()(eigen_device, out_flat,\n                                                    in0_flat, in1_flat);\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197057,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "return -1;\n    filesystem::path fsPath(utils::toNativePath(path));\n    if (!fsPath.is_absolute() &&\n        (!fsPath.has_parent_path() ||\n         (fsPath.begin()->string() != \".\" && fsPath.begin()->string() != \"..\")))\n    {\n        filesystem::path fsUploadPath(utils::toNativePath(\n            HttpAppFrameworkImpl::instance().getUploadPath()));\n        fsPath = fsUploadPath / fsPath;\n    }\n    filesystem::path fsFileName(utils::toNativePath(fileName_));\n    if (!filesystem::exists(fsPath))\n    {\n        LOG_TRACE << \"create path:\" << fsPath;\n        drogon::error_code err;\n        filesystem::create_directories(fsPath, err);\n        if (err)\n        {\n            LOG_SYSERR;\n            return -1;\n        }\n    }\n    return saveTo(fsPath / fsFileName);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197095,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "are the same.\n  const T* y",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197110,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "nullptr;\n    OP_REQUIRES_OK(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197111,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "err) += ss.str();\n      }",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197128,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(s, sp, sp, val);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197135,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "p_inp = aes->inp;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197142,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "dim_size(i);\n      post_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197185,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "16);\n        put_bits(&",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197223,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "}\n\n\n    info->file.start = (u_char *) &info->path[0];\n    info->file.length = njs_strlen(info->file.start);\n\n    return NJS_OK;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197239,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(out_type_ == DT_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197242,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "node, kBiasTensor);\n  const Tf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197247,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n      return errors::Internal(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197262,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "b_float.reset(new Tensor(DT",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197305,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "p = (pj_uint8_t*)hdr + sizeof(*hdr);\n    padlen = *p++;\n    rpsi->pt = (*p++ & 0x7F);\n    rpsi->rpsi_bit_len = rpsi_len*8 - 16 - padlen;\n    pj_strset(&rpsi->rpsi, (char*)p, (rpsi->rpsi_bit_len + 7)/8);\n\n    return PJ_SUCCESS;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197318,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void Compute(OpKernelContext* ctx) override {\n    const Tensor& handle = ctx->input(0);\n    const string& name = handle.scalar<tstring>()();\n    auto session_state = ctx->session_state();\n    OP_REQUIRES(ctx, session_state != nullptr,\n                errors::FailedPrecondition(\n                    \"DeleteSessionTensor called on null session state\"));\n    OP_REQUIRES_OK(ctx, session_state->DeleteTensor(name));\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197326,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "has_ellipsis = true;\n    }",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197359,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "make_pair(div_const_node->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197395,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ");\n        HANDLE_REVERSE(5);\n        HANDLE_REVERSE(6);\n        HANDLE_REVERSE(7);\n        HANDLE_REVERSE(8);\n      }\n#undef HANDLE_REVERSE\n    }\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197466,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "at index \", restore_index));\n\n  //",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197499,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_sf_field(codec, bs, node",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197511,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "|| sy > 1) {\n        m_ppUpsampler[i] = UpsamplerBase::CreateUpsampler(m_pEnviron,sx,sy,\n                                                          m_ulPixelWidth,m_ulPixelHeight,\n                                                          m_pFrame->TablesOf()->isChromaCentered());\n        m_bSubsampling   = true;\n      }\n    }\n  }\n\n  if (m_pLargestScale)\n    m_pLargestScale->PrepareForDecoding();\n#endif\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197517,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_stmt) != 1) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197518,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "\", depth,\n                                  \" was \", input",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197565,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "wm_PendResp(&client->pendResp);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197593,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "js_set_undefined(p);\n        }\n\n        *local++ = p++;\n    }\n\n    return NJS_OK;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197615,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "not found in checkpoint file\");\n  }\n  std::swap(*out_tensor, t);\n\n  return Status::OK();\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197621,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "();\n\n    const Tensor* l3_t",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197632,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_tail(&data->reject_queue, &",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197666,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is_string_prop(value)) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197719,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "size();\n    OP_REQUIRES_OK(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197748,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "t> perm_vals;\n    TF_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197760,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "<int8_t, IndicesT>(params, indices, output);\n    case kTfLiteInt16:\n      return GatherNd<int16_t, IndicesT>(params, indices, output);\n    case kTfLiteInt32:\n      return GatherNd<int32_t, IndicesT>(params, indices, output);\n    case kTfLiteInt64:\n      return GatherNd<int64_t, IndicesT>(params, indices, output);\n    case kTfLiteString:\n      return GatherNdString<IndicesT>(params, indices, output);\n    default:\n      context->ReportError(context,\n                           \"Params type '%s' are not supported by gather_nd.\",\n                           TfLiteTypeGetName(params->type));\n      return kTfLiteError;\n  }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197796,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "u8(data, 2),",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197801,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ": It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197808,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n      regs[n] = mrb",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197824,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "sg_command_field_new(com);\n\tinf->new_node = node;\n\tinf->field_ptr = &inf->new_node;\n\tinf->fieldType = GF_SG_VRML_SFNODE;\n\tgf_list_add(com_list, com);\n\treturn GF_OK;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197826,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "the graph, we can't fold constant-",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197893,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "TfLiteStatus Gather(const TfLiteGatherParams& params, const TfLiteTensor* input,\n                    const TfLiteTensor* positions, TfLiteTensor* output) {\n  tflite::GatherParams op_params;\n  op_params.axis = params.axis;\n  op_params.batch_dims = params.batch_dims;\n  optimized_ops::Gather(op_params, GetTensorShape(input),\n                        GetTensorData<InputT>(input), GetTensorShape(positions),\n                        GetTensorData<PositionsT>(positions),\n                        GetTensorShape(output), GetTensorData<InputT>(output));\n  return kTfLiteOk;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: Yes, it is safe.\nQuestion: Is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197898,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "OP_REQUIRES_OK(ctx,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197973,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "; i++)\n        process->args[i",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197998,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_id(i) >= 0)),",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198003,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Tensor y = x;  // This creates an alias intentionally.\n    // Skip processing if tensors are empty.\n    if (x.NumElements() > 0 || v.NumElements() > 0) {\n      OP_REQUIRES_OK(ctx, DoCompute(ctx, i, v, &y));\n    }\n    ctx->set_output(0, y);\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198004,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "REQUIRES(context, TensorShapeUtils::IsScalar",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198010,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (ch) {\n\t\t\tif",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198013,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "to_new_col_map;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198116,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", 4> strides;\n    for (",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198117,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "const int64_t orig_batch =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198146,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n\n    const Tensor* l2_hes",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198161,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "HDR.Version) != 2)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198169,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "TfLiteTensor* GetVariableInput(TfLiteContext* context, const TfLiteNode* node,\n                               int index) {\n  TfLiteTensor* tensor = GetMutableInput(context, node, index);\n  return tensor->is_variable ? tensor : nullptr;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198170,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "LITE_ENSURE_OK(context,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198198,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "MemoryBase, T, Index, Index, Index",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198239,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "err;\n\n\t\tif (memcmp(passwd1",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198259,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(), num_values, context));\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: This code is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198282,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "product *= size;\n      output_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198350,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(ret < 0)\n\tcontinue;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198374,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_REQUIRES(ctx, h_prev_tensor",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198399,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "0, \"Invalid address '%s' given to PORT command\", addr);\n\t\tsend_msg(ctrl->sd, \"500 Illegal PORT command.\\r\\n\");\n\t\treturn;\n\t}\n\n\tstrlcpy(ctrl->data_address, addr, sizeof(ctrl->data_address));\n\tctrl->data_port = e * 256 + f;\n\n\tDBG(\"Client PORT command accepted for %s:%d\", ctrl->data_address, ctrl->data_port);\n\tsend_msg(ctrl->sd, \"200 PORT command successful.\\r\\n\");\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198439,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "regs[a] = pool[b].i",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198449,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n\t    PJ_LOG(4,(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198452,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "it possible to use the same code for both types",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198476,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "[NJS_LEVEL_CLOSURE] = cur",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198499,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "k by adding a random number\n       to k",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198512,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "regs[a] = pool[b].i",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198523,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "std::unique_ptr<BoostedTreesEnsembleResource> result(\n        new BoostedTreesEnsembleResource());\n    if (!result->InitFromSerialized(\n            tree_ensemble_serialized_t->scalar<tstring>()(), stamp_token)) {\n      result->Unref();\n      OP_REQUIRES(\n          context, false,\n          errors::InvalidArgument(\"Unable to parse tree ensemble proto.\"));\n    }\n\n    // Only create one, if one does not exist already. Report status for all\n    // other exceptions.\n    auto status =\n        CreateResource(context, HandleFromInput(context, 0), result.release());\n    if (status.code() != tensorflow::error::ALREADY_EXISTS) {\n      OP_REQUIRES_OK(context, status);\n    }\n  }\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198545,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "/*\n\t * If we are not repeating,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198552,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0;\n        if (EVP_P",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198556,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_PROC_NULL;\n    c->ci",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198566,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "> decoded + INDX_INFLBUF_SIZ",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198588,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ")\n\t\t\t\tbreak;\n\t\t\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198662,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "count++;\n    if (cmdmod.c",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198692,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (nx_new) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198695,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "header->mainvol = module->vol",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198703,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_only) return 1;\n  if",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198736,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "align_bytes = 0;\n\n\tskb = dev_alloc_skb(MAX_MGMT_PKT_SIZE);\n\tif (!skb)\n\t\treturn -ENOMEM;\n\n\tmemset(skb->data, 0, MAX_MGMT_PKT_SIZE);\n\n\tdword_align_bytes = ((unsigned long)skb->data & 0x3f);\n\tif (dword_align_bytes)\n\t\tskb_pull(skb, (64 - dword_align_bytes));\n\tif (rsi_prepare_beacon(common, skb)) {\n\t\trsi_dbg(ERR_ZONE, \"Failed to prepare beacon\\n\");\n\t\treturn -EINVAL;\n\t}\n\tskb_queue_tail(&common->tx_queue[MGMT_BEACON_Q], skb);\n\trsi_set_event(&common->tx_thread.event);\n\trsi_dbg(DATA_TX_ZONE, \"%s: Added to beacon queue\\n\", __func__);\n\n\treturn 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198743,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n  }\n  return",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198927,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "entry->bits = *(ut8 *)(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198983,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "len), length);\n        return TPM_BAD_PARAMETER;\n    }\n\n    if (bh->min_version > BLOB_HEADER_VERSION) {\n        if (!quiet)\n            logprintf(STDERR_FILENO,\n                      \"Minimum required version for the blob is %d, we \"\n                      \"only support version %d\\n\", bh->min_version,\n                      BLOB_HEADER_VERSION);\n        return TPM_BAD_VERSION;\n    }\n\n    *hdrversion = bh->version;\n    *dataoffset = ntohs(bh->hdrsize);\n    *hdrflags = ntohs(bh->flags);\n\n    return TPM_SUCCESS;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199159,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(format,\n\t\t\t\t\t\t   runtime->oss.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199681,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ret;\n\t}\n\n\t/* copyout",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199712,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static void rtrs_clt_dev_release(struct device *dev)\n{\n\tstruct rtrs_clt_sess *clt = container_of(dev, struct rtrs_clt_sess,\n\t\t\t\t\t\t dev);\n\n\tkfree(clt);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199767,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "net\" as the prefix, znc >=",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199778,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "27;\n\t} else if ( (*",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199833,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_extensions(gif)) != GIF_OK)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199834,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0)\n\t    inc_cursor();",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199836,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "PJ_DEF(int) pj_scan_get_char( pj_scanner *scanner )\n{\n    int chr = *scanner->curptr;\n\n    if (!chr) {\n\tpj_scan_syntax_err(scanner);\n\treturn 0;\n    }\n\n    ++scanner->curptr;\n\n    if (PJ_SCAN_IS_PROBABLY_SPACE(*scanner->curptr) && scanner->skip_ws) {\n\tpj_scan_skip_whitespace(scanner);\n    }\n    return chr;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199841,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "obj->prelink_range = prelink",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199851,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "strsave(eap->arg);\n#else",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199918,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "buf = vim_alloc(len +",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199952,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(hdrBuff+2);\n\theader->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199984,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "eap->cmdidx == CMD_tilde)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200113,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "else\n      {\n        HDR.n",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200157,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Ufopen(filename, \"rb\");",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200163,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "hid_hw_start(hdev, HID_CONNECT_DEFAULT);\n\tif (ret) {\n\t\thid_err(hdev, \"hw start failed\\n\");\n\t\tgoto err_free;\n\t}\n\n\tif (elo_broken_firmware(priv->usbdev)) {\n\t\thid_info(hdev, \"broken firmware found, installing workaround\\n\");\n\t\tqueue_delayed_work(wq, &priv->work, ELO_PERIODIC_READ_INTERVAL);\n\t}\n\n\treturn 0;\nerr_free:\n\tkfree(priv);\n\treturn ret;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200287,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n\n\tif (atype == TIPC",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200305,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "end) && (*from == data))\n                from += step;\n            /* Now (from - start) / step + 1 is the run length. */\n            while (from - start >= max_run) {\n                gp_fputc(0xc0 + MAX_RUN_COUNT, file);\n                gp_fputc(data, file);\n                start += max_run;\n            }\n            if (from > start || data >= 0xc0)\n                gp_fputc((from - start) / step + 0xc1, file);\n        }\n        gp_fputc(data, file);\n    }\n#undef MAX_RUN_COUNT\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200320,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "return_data = (char *)talloc_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200323,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "// word).  \"preword[]\" is the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200379,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "minAllocSz : 64000;\n\t\tbs->bits = R_SYS_BITS_16;\n\t\tbs->is_data = se->flags & IS_DATA;\n\t\tbs->perm = __translate_perms (se->flags);\n\t\tbs->paddr = (ut64)se->offset * bin->alignment;\n\t\tbs->name = r_str_newf (\"%s.%\" PFMT64d, se->flags & IS_MOVEABLE ? \"MOVEABLE\" : \"FIXED\", bs->paddr);\n\t\tbs->is_segment = true;\n\t\tr_list_append (segments, bs);\n\t}\n\tbin->segments = segments;\n\treturn segments;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200672,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n                    length -= block_size;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200695,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "*dmabuf,\n\t\t\t\t  struct dma_buf_attachment *attachment)\n{\n\tstruct fastrpc_dma_buf_attachment *a;\n\tstruct fastrpc_buf *buffer = dmabuf->priv;\n\tint ret;\n\n\ta = kzalloc(sizeof(*a), GFP_KERNEL);\n\tif (!a)\n\t\treturn -ENOMEM;\n\n\tret = dma_get_sgtable(buffer->dev, &a->sgt, buffer->virt,\n\t\t\t      FASTRPC_PHYS(buffer->phys), buffer->size);\n\tif (ret < 0) {\n\t\tdev_err(buffer->dev, \"failed to get scatterlist from DMA API\\n\");\n\t\treturn -EINVAL;\n\t}\n\n\ta->dev = attachment->dev;\n\tINIT_LIST_HEAD(&a->node);\n\tattachment->priv = a;\n\n\tmutex_lock(&buffer->lock);\n\tlist_add(&a->node, &buffer->attachments);\n\tmutex_unlock(&buffer->lock);\n\n\treturn 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200781,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0 + '0');\n\tdp = save",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200831,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(ri->cache_info.identity_digest",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200895,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "the right place to put this?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200934,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "1;\n    }\n\n    if (STRNEQ(xml, data->expect)) {\n        fprintf(stderr, \"\\n backing store string '%s'\\n\"\n                        \"expected storage source xml:\\n%s\\n\"\n                        \"actual storage source xml:\\n%s\\n\",\n                        data->backing, data->expect, xml);\n        return -1;\n    }\n\n    return 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200976,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "0;\n\tif (has_mbyte && *lenp > 0)\n\t    // Correct the length to include all bytes of the last character.\n\t    *lenp += (*mb_ptr2len)(*pp + (*lenp - 1)) - 1;\n    }\n    reset_VIsual_and_resel();\n    return OK;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201006,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(ret != orig_pte);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201007,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "print_bandwidth_info(m->bandw",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201343,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static int selinux_ptrace_traceme(struct task_struct *parent)\n{\n\treturn avc_has_perm(&selinux_state,\n\t\t\t    task_sid_subj(parent), task_sid_obj(current),\n\t\t\t    SECCLASS_PROCESS, PROCESS__PTRACE, NULL);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201353,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "fail_rx:\n\tkfree(rsi_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201382,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "\"\n\t\t       \"at line %ld in",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201384,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_u *)\"\\\\[\");\n\t    ga_concat_esc(gap, p, clen);\n\t    ga_concat(gap, (char_u *)\" occurs \");\n\t    vim_snprintf((char *)buf, NUMBUFLEN, \"%d\", same_len);\n\t    ga_concat(gap, buf);\n\t    ga_concat(gap, (char_u *)\" times]\");\n\t    p = s - 1;\n\t}\n\telse\n\t    ga_concat_esc(gap, p, clen);\n    }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201451,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "LSBEndian;\n  cin.endian=image",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201872,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "&pk_algos_size);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201885,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n\t    mch_errmsg(\"match",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201913,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "IOC_GETFLAGS\n#else",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201925,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(args.head->next)\n\t\t\targs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202081,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "gcc\n    curbuf->b_op_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202082,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "append (attr->info.bootstrap_methods_attr.bootstrap_methods, (void *) bsm);\n\t\t\t} else {\n\t\t\t\t// TODO eprintf Failed to read the %d boot strap method.\n\t\t\t}\n\t\t}\n\t\tattr->size = offset;\n\t}\n\treturn attr;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202125,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "composite.dst,\n\t\t\t\t      x0 +",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202256,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ".setAlphaF(0.5);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202276,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "else\n\t\toffset = bdp->text",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202304,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n\n// find_match_text(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202392,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "if (overflow2(windows_size, sizeof(double))) {\n\t\t\toverflow_error = 1;\n\t\t} else {\n\t\t\tres->ContribRow[u].Weights = (double *) gdMalloc(windows_size * sizeof(double));\n\t\t}\n\t\tif (overflow_error == 1 || res->ContribRow[u].Weights == NULL) {\n\t\t\tu--;\n\t\t\twhile (u >= 0) {\n\t\t\t\tgdFree(res->ContribRow[u].Weights);\n\t\t\t\tu--;\n\t\t\t}\n\t\t\treturn NULL;\n\t\t}\n\t}\n\treturn res;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202600,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "append_command(char_u *cmd)\n{\n    char_u *s = cmd;\n    char_u *d;\n\n    STRCAT(IObuff, \": \");\n    d = IObuff + STRLEN(IObuff);\n    while (*s != NUL && d - IObuff < IOSIZE - 7)\n    {\n\tif (enc_utf8 ? (s[0] == 0xc2 && s[1] == 0xa0) : *s == 0xa0)\n\t{\n\t    s += enc_utf8 ? 2 : 1;\n\t    STRCPY(d, \"<a0>\");\n\t    d += 4;\n\t}\n\telse\n\t    MB_COPY_CHAR(s, d);\n    }\n    *d = NUL;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.\nQuestion:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202659,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "->parms.name);\n\t\t} else if",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202677,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "lock);\n    return 0;\n\nfail:\n    g_free(s->catalog_bitmap);\n    return ret;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202688,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "lprn_is_black(gx_device_printer * pdev, int r, int h, int bx)\n{\n    gx_device_lprn *const lprn = (gx_device_lprn *) pdev;\n\n    int bh = lprn->nBh;\n    int bpl = gdev_mem_bytes_per_scan_line(pdev);\n    int x, y, y0;\n    byte *p;\n    int maxY = lprn->BlockLine / lprn->nBh * lprn->nBh;\n\n    y0 = (r + h - bh) % maxY;\n    for (y = 0; y < bh; y++) {\n        p = &lprn->ImageBuf[(y0 + y) * bpl + bx * lprn->nBw];\n        for (x = 0; x < lprn->nBw; x++)\n            if (p[x] != 0)\n                return 1;\n    }\n    return 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202708,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "fname_match(\n    regmatch_T\t*rmp,\n    char_u\t*name,\n    int\t\tignore_case)  // when TRUE ignore case, when FALSE use 'fic'\n{\n    char_u\t*match = NULL;\n    char_u\t*p;\n\n    if (name != NULL)\n    {\n\t// Ignore case when 'fileignorecase' or the argument is set.\n\trmp->rm_ic = p_fic || ignore_case;\n\tif (vim_regexec(rmp, name, (colnr_T)0))\n\t    match = name;\n\telse\n\t{\n\t    // Replace $(HOME) with '~' and try matching again.\n\t    p = home_replace_save(NULL, name);\n\t    if (p != NULL && vim_regexec(rmp, p, (colnr_T)0))\n\t\tmatch = name;\n\t    vim_free(p);\n\t}\n    }\n\n    return match;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202719,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202748,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(tga_info.image_type",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202783,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static Bigint * Balloc(int k)\n{\n\tint x;\n\tBigint *rv;\n\n\t_THREAD_PRIVATE_MUTEX_LOCK(dtoa_mutex);\n\tif ((rv = freelist[k])) {\n\t\tfreelist[k] = rv->next;\n\t} else {\n\t\tx = 1 << k;\n\t\trv = (Bigint *)MALLOC(sizeof(Bigint) + (x-1)*sizeof(Long));\n\t\trv->k = k;\n\t\trv->maxwds = x;\n\t}\n\t_THREAD_PRIVATE_MUTEX_UNLOCK(dtoa_mutex);\n\trv->sign = rv->wds = 0;\n\treturn rv;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202810,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "1.1.  */\n              rc =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202822,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "op1->value.bytes = ptr + size;\n    r_set_size(op1, count + (!forward ? (size - 1) : 0));\n    make_true(op);\n    return 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202888,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "goto skip_cow;\n\t\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202889,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n\t\t\tskb->tail += tailen;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202892,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "SANITY_FILE_FAILURE, name);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202943,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "l_noret luaG_runerror (lua_State *L, const char *fmt, ...) {\n  CallInfo *ci = L->ci;\n  const char *msg;\n  va_list argp;\n  luaC_checkGC(L);  /* error message uses memory */\n  va_start(argp, fmt);\n  msg = luaO_pushvfstring(L, fmt, argp);  /* format message */\n  va_end(argp);\n  if (isLua(ci))  /* if Lua function, add source:line information */\n    luaG_addinfo(L, msg, ci_func(ci)->p->source, getcurrentline(ci));\n  luaG_errormsg(L);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203614,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "->ready_last->next = buffer;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203622,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "if (!p2) {\n\t\tp2 = p1[n] = kmalloc_array(64, sizeof(u16), GFP_KERNEL);\n\t\tif (!p2) {\n\t\t\tkfree(p1);\n\t\t\tp->uni_pgdir[n] = NULL;\n\t\t\treturn -ENOMEM;\n\t\t}\n\t\tmemset(p2, 0xff, 64*sizeof(u16)); /* No glyphs for the characters (yet) */\n\t}\n\n\tp2[unicode & 0x3f] = fontpos;\n\t\n\tp->sum += (fontpos << 20) + unicode;\n\n\treturn 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203902,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "1] == CTRL_Z)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203980,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "mkiss *ax;\n\n\twrite_lock_irq(&disc_data_lock);\n\tax = tty->disc_data;\n\ttty->disc_data = NULL;\n\twrite_unlock_irq(&disc_data_lock);\n\n\tif (!ax)\n\t\treturn;\n\n\t/*\n\t * We have now ensured that nobody can start using ap from now on, but\n\t * we have to wait for all existing users to finish.\n\t */\n\tif (!refcount_dec_and_test(&ax->refcnt))\n\t\twait_for_completion(&ax->dead);\n\t/*\n\t * Halt the transmit queue so that a new transmit cannot scribble\n\t * on our buffers\n\t */\n\tnetif_stop_queue(ax->dev);\n\n\t/* Free all AX25 frame buffers. */\n\tkfree(ax->rbuff);\n\tkfree(ax->xbuff);\n\n\tax->tty = NULL;\n\n\tunregister_netdev(ax->dev);\n\tfree_netdev(ax->dev);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204016,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "else {\n\t\t\tres = read_directory_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204017,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n\t\t} else {\n\t\t\tres =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204019,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "%d\\n\",\n\t\t\tbytes);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204032,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "static void virtbt_rx_handle(struct virtio_bluetooth *vbt, struct sk_buff *skb)\n{\n\t__u8 pkt_type;\n\n\tpkt_type = *((__u8 *) skb->data);\n\tskb_pull(skb, 1);\n\n\tswitch (pkt_type) {\n\tcase HCI_EVENT_PKT:\n\tcase HCI_ACLDATA_PKT:\n\tcase HCI_SCODATA_PKT:\n\tcase HCI_ISODATA_PKT:\n\t\thci_skb_pkt_type(skb) = pkt_type;\n\t\thci_recv_frame(vbt->hdev, skb);\n\t\tbreak;\n\t}\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.\nQuestion:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204036,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "}\n\n\t\t*rpc = &self->rpc;\n\t}\n\nerr_exit:\n\treturn err;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204069,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "// don't replicate the quickfix buffer.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "; cptr = strtok(NULL, delim)) {\n    char **tmp = realloc (result, sizeof *result * (i + 1));\n    if (!tmp && result) {\n      while (i > 0) {\n\tfree(result[--i]);\n      }\n      free(result);\n      free(copy);\n      return NULL;\n    }\n    result = tmp;\n    result[i++] = dupstr(cptr);\n  }\n\n  free(copy);\n\n  if (i) {\n    char **tmp = realloc(result, sizeof *result * (i + 1));\n    if (!tmp) {\n      while (i > 0) {\n\tfree(result[--i]);\n      }\n      free(result);\n      free(copy);\n      return NULL;\n    }\n    result = tmp;\n    result[i++] = NULL;\n  }\n\n  return result;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow.\nQuestion",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204101,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "R_API RBinJavaAttrInfo *r_bin_java_constant_value_attr_new(RBinJavaObj *bin, ut8 *buffer, ut64 sz, ut64 buf_offset) {\n\tut64 offset = 6;\n\tRBinJavaAttrInfo *attr = r_bin_java_default_attr_new (bin, buffer, sz, buf_offset);\n\tif (attr) {\n\t\tattr->type = R_BIN_JAVA_ATTR_TYPE_CONST_VALUE_ATTR;\n\t\tattr->info.constant_value_attr.constantvalue_idx = R_BIN_JAVA_USHORT (buffer, offset);\n\t\toffset += 2;\n\t\tattr->size = offset;\n\t}\n\t// IFDBG r_bin_java_print_constant_value_attr_summary(attr);\n\treturn attr;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204115,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is optional */\n\t\t\tif ( x.bv",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204137,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "5] = x1 * xStep * c",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204138,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "dma_memory_write) {\n            s->dma_memory_write(s->dma_opaque,\n                                (uint8_t *)fifo8_pop_buf(&s->fifo, 2, &n), 2);\n            s->rregs[ESP_RSTAT] = STAT_TC | STAT_ST;\n            s->rregs[ESP_RINTR] |= INTR_BS | INTR_FC;\n            s->rregs[ESP_RSEQ] = SEQ_CD;\n        } else {\n            s->pdma_cb = write_response_pdma_cb;\n            esp_raise_drq(s);\n            return;\n        }\n    } else {\n        s->ti_size = 2;\n        s->rregs[ESP_RFLAGS] = 2;\n    }\n    esp_raise_irq(s);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204195,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static void parse_rtcp_bye(pjmedia_rtcp_session *sess,\n\t\t\t   const void *pkt,\n\t\t\t   pj_size_t size)\n{\n    pj_str_t reason = {\"-\", 1};\n\n    /* Check and get BYE reason */\n    if (size > 8) {\n\treason.slen = PJ_MIN(sizeof(sess->stat.peer_sdes_buf_),\n                             *((pj_uint8_t*)pkt+8));\n\tpj_memcpy(sess->stat.peer_sdes_buf_, ((pj_uint8_t*)pkt+9),\n\t\t  reason.slen);\n\treason.ptr = sess->stat.peer_sdes_buf_;\n    }\n\n    /* Just print RTCP BYE log */\n    PJ_LOG(5, (sess->name, \"Received RTCP BYE, reason: %.*s\",\n\t       reason.slen, reason.ptr));\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204243,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "alias);\n\t\tbreak;\n\n    /*",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204278,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "*p = '\\0';\n\t\t\tif (stat(src, &s) == 0 && S_ISDIR(s.st_mode)) {\n\t\t\t\t// Null-terminate the dst path and undo its previous\n\t\t\t\t// termination.\n\t\t\t\t*q = '\\0';\n\t\t\t\t*r = '/';\n\t\t\t\tr = q;\n\t\t\t\tmkdir_attr(dst, s.st_mode, 0, 0);\n\t\t\t}\n\t\t\tif (!last) {\n\t\t\t\t// If we're not at the final terminating null, restore\n\t\t\t\t// the slash so that we can continue our traversal.\n\t\t\t\t*p = '/';\n\t\t\t}\n\t\t}\n\t}\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204351,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "members->GetCount())));\n    _members->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204412,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "producer_pos, new_prod_pos);\n\n\tspin_unlock_irqrestore(&rb->spinlock, flags);\n\n\treturn (void *)hdr + BPF_RINGBUF_HDR_SZ;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204425,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "->flags, BGP_FLAG_OVERRIDE",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204438,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "arg2=InterpretImageProperties(_image_info",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204495,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int __io_sync_cancel(struct io_uring_task *tctx,\n\t\t\t    struct io_cancel_data *cd, int fd)\n{\n\tstruct io_ring_ctx *ctx = cd->ctx;\n\n\t/* fixed must be grabbed every time since we drop the uring_lock */\n\tif ((cd->flags & IORING_ASYNC_CANCEL_FD) &&\n\t    (cd->flags & IORING_ASYNC_CANCEL_FD_FIXED)) {\n\t\tunsigned long file_ptr;\n\n\t\tif (unlikely(fd > ctx->nr_user_files))\n\t\t\treturn -EBADF;\n\t\tfd = array_index_nospec(fd, ctx->nr_user_files);\n\t\tfile_ptr = io_fixed_file_slot(&ctx->file_table, fd)->file_ptr;\n\t\tcd->file = (struct file *) (file_ptr & FFS_MASK);\n\t\tif (!cd->file)\n\t\t\treturn -EBADF;\n\t}\n\n\treturn __io_async_cancel(cd, tctx, 0);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204534,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_neighbors(stl, facet, edge1,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204535,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "stl_update_connects_remove_1(stl_file *stl, int facet_num) {\n  int j;\n\n  if (stl->error) return;\n  /* Update list of connected edges */\n  j = ((stl->neighbors_start[facet_num].neighbor[0] == -1) +\n       (stl->neighbors_start[facet_num].neighbor[1] == -1) +\n       (stl->neighbors_start[facet_num].neighbor[2] == -1));\n  if(j == 0) {\t\t       /* Facet has 3 neighbors */\n    stl->stats.connected_facets_3_edge -= 1;\n  } else if(j == 1) {\t     /* Facet has 2 neighbors */\n    stl->stats.connected_facets_2_edge -= 1;\n  } else if(j == 2) {\t     /* Facet has 1 neighbor  */\n    stl->stats.connected_facets_1_edge -= 1;\n  }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204544,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "->num_altsetting,\n\t\t\t\t\t    sizeof",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204711,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "8_t *p = tree->u.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204751,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "num_matches = 0;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204814,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "* we have to wait for all existing users to finish.\n\t */\n\tif (!refcount_dec_and_test(&sp->refcnt))\n\t\twait_for_completion(&sp->dead);\n\n\t/* We must stop the queue to avoid potentially scribbling\n\t * on the free buffers. The sp->dead completion is not sufficient\n\t * to protect us from sp->xbuff access.\n\t */\n\tnetif_stop_queue(sp->dev);\n\n\tdel_timer_sync(&sp->tx_t);\n\tdel_timer_sync(&sp->resync_t);\n\n\tunregister_netdev(sp->dev);\n\n\t/* Free all 6pack frame buffers after unreg. */\n\tkfree(sp->rbuff);\n\tkfree(sp->xbuff);\n\n\tfree_netdev(sp->dev);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204830,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "struct vfsmount *clone_private_mount(const struct path *path)\n{\n\tstruct mount *old_mnt = real_mount(path->mnt);\n\tstruct mount *new_mnt;\n\n\tif (IS_MNT_UNBINDABLE(old_mnt))\n\t\treturn ERR_PTR(-EINVAL);\n\n\tnew_mnt = clone_mnt(old_mnt, path->dentry, CL_PRIVATE);\n\tif (IS_ERR(new_mnt))\n\t\treturn ERR_CAST(new_mnt);\n\n\t/* Longterm mount to be removed by kern_unmount*() */\n\tnew_mnt->mnt_ns = MNT_NS_INTERNAL;\n\n\treturn &new_mnt->mnt;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205570,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "reloc = r_bin_reloc_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205630,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It's safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205734,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(s1);\n\tret->data2",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205736,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "static inline void fuse_make_bad(struct inode *inode)\n{\n\tset_bit(FUSE_I_BAD, &get_fuse_inode(inode)->state);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable.\nExplanation: The fuse_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205747,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(!sp)\n\t\treturn;\n\n\t/*\n\t * We have now ensured that nobody can start using ap from now on, but\n\t * we have to wait for all existing users to finish.\n\t */\n\tif (!refcount_dec_and_test(&sp->refcnt))\n\t\twait_for_completion(&sp->dead);\n\n\t/* We must stop the queue to avoid potentially scribbling\n\t * on the free buffers. The sp->dead completion is not sufficient\n\t * to protect us from sp->xbuff access.\n\t */\n\tnetif_stop_queue(sp->dev);\n\n\tdel_timer_sync(&sp->tx_t);\n\tdel_timer_sync(&sp->resync_t);\n\n\t/* Free all 6pack frame buffers. */\n\tkfree(sp->rbuff);\n\tkfree(sp->xbuff);\n\n\tunregister_netdev(sp->dev);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205806,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "%s\\n\",filename);\n      om",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205823,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(dl_type == htons(ETH_TYPE_IPV6) &&\n                          ipf_is_valid_v6_frag(ipf, pkt)))) {\n\n            ovs_mutex_lock(&ipf->ipf_lock);\n            if (!ipf_handle_frag(ipf, pkt, dl_type, zone, now, hash_basis)) {\n                dp_packet_batch_refill(pb, pkt, pb_idx);\n            }\n            ovs_mutex_unlock(&ipf->ipf_lock);\n        } else {\n            dp_packet_batch_refill(pb, pkt, pb_idx);\n        }\n    }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205838,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "// Skip over any trailing CRs.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205870,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "}\n\t\t\tRBinSymbol *s = bin_symbol_from_symbol (element, sym);\n\t\t\tif (s) {\n\t\t\t\tr_list_append (res, s);\n\t\t\t}\n\t\t}\n\t}\n\tht_uu_free (hash);\n\treturn res;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206025,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "gpg_ctx_add_recipient (struct _GpgCtx *gpg,\n                       const gchar *keyid)\n{\n\tif (gpg->mode != GPG_CTX_MODE_ENCRYPT && gpg->mode != GPG_CTX_MODE_EXPORT)\n\t\treturn;\n\n\tif (!gpg->recipients)\n\t\tgpg->recipients = g_ptr_array_new ();\n\n\tg_ptr_array_add (gpg->recipients, g_strdup (keyid));\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206043,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "SIZE))\n    {\n      g_set",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206044,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "int i = 0; i < palSize",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206123,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(ut64)hdr->n_segments",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206210,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n\t\teap->cmd = (char_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206262,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "only)\n\t\tbreak;\n\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206273,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (op->dst->reg &&",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206417,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (revins_on)\n\tcan",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206510,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "info->i_data + iinfo->i",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206555,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static int dynamicGetbuf (gdIOCtxPtr ctx, void *buf, int len)\n{\n\tint rlen, remain;\n\tdpIOCtxPtr dctx;\n\tdynamicPtr *dp;\n\n\tdctx = (dpIOCtxPtr) ctx;\n\tdp = dctx->dp;\n\n\tremain = dp->logicalSize - dp->pos;\n\tif (remain >= len) {\n\t\trlen = len;\n\t} else {\n\t\tif (remain == 0) {\n\t\t\treturn EOF;\n\t\t}\n\t\trlen = remain;\n\t}\n\n\tmemcpy(buf, (void *) ((char *) dp->data + dp->pos), rlen);\n\tdp->pos += rlen;\n\n\treturn rlen;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206588,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "rightLimit); i++)\n\t{",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206625,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "scope(nstack, element->attributes[i",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206639,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_DESC_CHAIN_ID)\n\t\t\treturn",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206665,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_pc_relative;\n\t\treloc->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206670,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_EXPORT_NAME) {\n      nbd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206676,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "VALID_BOTLINE_AP;\n\tcur",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206677,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "wildoff && is_wildcard(path_end",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206736,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (size > 1024",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206771,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "&& vertexIndex<maxVertices) {\n                vertices[4*vertexIndex + (groupCode/10-1)] = toReal(groupValue);\n            }\n        } else if (groupCode==42 && vertexIndex<maxVertices) {\n            vertices[4*vertexIndex + 3] = toReal(groupValue);\n        }\n        return true;\n    }\n    return false;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206781,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "= PAGE_SIZE;\n\tiinfo->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206815,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(image_view,0,y,image",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206845,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static unsigned long get_ctl_id_hash(const struct snd_ctl_elem_id *id)\n{\n\tint i;\n\tunsigned long h;\n\n\th = id->iface;\n\th = MULTIPLIER * h + id->device;\n\th = MULTIPLIER * h + id->subdevice;\n\tfor (i = 0; id->name[i] && i < SNDRV_CTL_ELEM_ID_NAME_MAXLEN; i++)\n\t\th = MULTIPLIER * h + id->name[i];\n\th = MULTIPLIER * h + id->index;\n\th &= LONG_MAX;\n\treturn h;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206921,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n\t    mch_errmsg(\"match",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206942,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_string == NULL)\n\treturn FAIL;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206946,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "CMDOPT_DEBUG, \"debug\", 0",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206989,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0, NULL, error))\n    return FALSE",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207068,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static ssize_t remove_slot_store(struct kobject *kobj,\n\t\t\t\t struct kobj_attribute *attr,\n\t\t\t\t const char *buf, size_t nbytes)\n{\n\tchar drc_name[MAX_DRC_NAME_LEN];\n\tint rc;\n\tchar *end;\n\n\tif (nbytes >= MAX_DRC_NAME_LEN)\n\t\treturn 0;\n\n\tmemcpy(drc_name, buf, nbytes);\n\n\tend = strchr(drc_name, '\\n');\n\tif (!end)\n\t\tend = &drc_name[nbytes];\n\t*end = '\\0';\n\n\trc = dlpar_remove_slot(drc_name);\n\tif (rc)\n\t\treturn rc;\n\n\treturn nbytes;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207069,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static ssize_t add_slot_store(struct kobject *kobj, struct kobj_attribute *attr,\n\t\t\t      const char *buf, size_t nbytes)\n{\n\tchar drc_name[MAX_DRC_NAME_LEN];\n\tchar *end;\n\tint rc;\n\n\tif (nbytes >= MAX_DRC_NAME_LEN)\n\t\treturn 0;\n\n\tmemcpy(drc_name, buf, nbytes);\n\n\tend = strchr(drc_name, '\\n');\n\tif (!end)\n\t\tend = &drc_name[nbytes];\n\t*end = '\\0';\n\n\trc = dlpar_add_slot(drc_name);\n\tif (rc)\n\t\treturn rc;\n\n\treturn nbytes;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207071,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "i++)\n    {\n        _data->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207150,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "static SQInteger thread_call(HSQUIRRELVM v)\n{\n    SQObjectPtr o = stack_get(v,1);\n    if(sq_type(o) == OT_THREAD) {\n        SQInteger nparams = sq_gettop(v);\n        _thread(o)->Push(_thread(o)->_roottable);\n        for(SQInteger i = 2; i<(nparams+1); i++)\n            sq_move(_thread(o),v,i);\n        if(SQ_SUCCEEDED(sq_call(_thread(o),nparams,SQTrue,SQTrue))) {\n            sq_move(v,_thread(o),-1);\n            sq_pop(_thread(o),1);\n            return 1;\n        }\n        v->_lasterror = _thread(o)->_lasterror;\n        return SQ_ERROR;\n    }\n    return sq_throwerror(v,_SC(\"wrong parameter\"));\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a stack overflow.\nQuestion",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207280,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "p + len);\n\t}\n\telse",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207461,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "s is not a valid BMP file\", filename);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207520,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(name);\n\t\t\t}\n\t\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207700,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "TerminalUserInfo UserTerminalRouter::getInfoForId(const string &id) {\n  auto it = idInfoMap.find(id);\n  if (it == idInfoMap.end()) {\n    STFATAL << \" Tried to read from an id that no longer exists\";\n  }\n  return it->second;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207703,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ServerSockets.end()) {\n    throw runtime_error(\"Tried to listen twice on the same path\");\n  }\n\n  sockaddr_un local;\n\n  int fd = socket(AF_UNIX, SOCK_STREAM, 0);\n  FATAL_FAIL(fd);\n  initServerSocket(fd);\n  local.sun_family = AF_UNIX; /* local is declared before socket() ^ */\n  strcpy(local.sun_path, pipePath.c_str());\n  unlink(local.sun_path);\n\n  FATAL_FAIL(::bind(fd, (struct sockaddr*)&local, sizeof(sockaddr_un)));\n  ::listen(fd, 5);\n#ifndef WIN32\n  FATAL_FAIL(::chmod(local.sun_path, S_IRUSR | S_IWUSR | S_IXUSR));\n#endif\n\n  pipeServerSockets[pipePath] = set<int>({fd});\n  return pipeServerSockets[pipePath];\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a denial of service attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207719,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "display_dollar(colnr_T col)\n{\n    colnr_T save_col;\n\n    if (!redrawing())\n\treturn;\n\n    cursor_off();\n    save_col = curwin->w_cursor.col;\n    curwin->w_cursor.col = col;\n    if (has_mbyte)\n    {\n\tchar_u *p;\n\n\t// If on the last byte of a multi-byte move to the first byte.\n\tp = ml_get_curline();\n\tcurwin->w_cursor.col -= (*mb_head_off)(p, p + col);\n    }\n    curs_columns(FALSE);\t    // recompute w_wrow and w_wcol\n    if (curwin->w_wcol < curwin->w_width)\n    {\n\tedit_putchar('$', FALSE);\n\tdollar_vcol = curwin->w_virtcol;\n    }\n    curwin->w_cursor.col = save_col;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207753,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_page(page);\n\tbuf->page = page;\n\tbuf->offset = offset;\n\tbuf->len = bytes;\n\n\tpipe->head = i_head + 1;\n\ti->iov_offset = offset + bytes;\n\ti->head = i_head;\nout:\n\ti->count -= bytes;\n\treturn bytes;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207754,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "-= buf->len;\n\t\titer_head++;\n\t\tpipe->head = iter_head;\n\n\t\tif (left == 0)\n\t\t\treturn size;\n\t}\n\treturn size - left;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow.\nQuestion",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207755,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "len) {\n\t\tEVP_EncryptInit_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207762,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_EXPORT_NAME) {\n      nbd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207780,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "goto next;\n\t\t\t\t}\n\t\t\t\tpath",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207803,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "pool[0], sizeof(fast_pool->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207804,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void update_process_times(int user_tick)\n{\n\tstruct task_struct *p = current;\n\n\t/* Note: this timer irq context must be accounted for as well. */\n\taccount_process_tick(p, user_tick);\n\trun_local_timers();\n\trcu_sched_clock_irq(user_tick);\n#ifdef CONFIG_IRQ_WORK\n\tif (in_irq())\n\t\tirq_work_tick();\n#endif\n\tscheduler_tick();\n\tif (IS_ENABLED(CONFIG_POSIX_TIMERS))\n\t\trun_posix_cpu_timers();\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207826,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "inline int nci_request(struct nci_dev *ndev,\n\t\t       void (*req)(struct nci_dev *ndev,\n\t\t\t\t   const void *opt),\n\t\t       const void *opt, __u32 timeout)\n{\n\tint rc;\n\n\tif (!test_bit(NCI_UP, &ndev->flags))\n\t\treturn -ENETDOWN;\n\n\t/* Serialize all requests */\n\tmutex_lock(&ndev->req_lock);\n\trc = __nci_request(ndev, req, opt, timeout);\n\tmutex_unlock(&ndev->req_lock);\n\n\treturn rc;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207990,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\n    case OP_BRAPOS_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208076,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "entry);\n\t\t\t\tcontinue;\n\t\t\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208107,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "if (pols[i]->action != XFRM_POLICY_ALLOW) {\n\t\t\t*num_xfrms = -1;\n\t\t\tbreak;\n\t\t}\n\t}\n\n\treturn 0;\n\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208115,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n\t\tdev_err(dev, \"",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208140,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "b' },\n\t\t{ \"unbind\",",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208370,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "case paste_mode_T_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208411,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "/*\n\t * Check for a termcode",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208421,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "= 0; i < DB_COUNT;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208430,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_user(buffer + ret, &list->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208464,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "req->tp_block_size",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208505,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ") {\n      log_warn(LD_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208506,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "out = NULL;\n    krb5_error",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208522,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "return -1;\n        }\n        sprintf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208525,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "new_cmdpos = ccline.cmd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208533,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "c == '&') && (str[1]",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208535,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static RzList *relocs(RzBinFile *bf) {\n\trz_return_val_if_fail(bf && bf->o, NULL);\n\tQnxObj *qo = bf->o->bin_obj;\n\treturn rz_list_clone(qo->fixups);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208654,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_FORMAT\", SNMP_OID_OUTPUT_FORMAT",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208673,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n  g_autofree char *sandbox",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208680,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "refptr = ntarget = addr;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208912,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "// if we are in a conditional,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208983,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Get the third box.  This should be a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208987,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "PlayerGeneric::~PlayerGeneric()\n{\n\tif (mixer)\n\t\tdelete mixer;\n\n\tif (player)\n\t{\n\t\tif (mixer->isActive() && !mixer->isDeviceRemoved(player))\n\t\t\tmixer->removeDevice(player);\n\t\tdelete player;\n\t}\n\n\tdelete[] audioDriverName;\n\t\n\tdelete listener;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: Yes, it is safe.\nQuestion: Is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209026,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "virNodeDeviceGetMdevTypesCaps(const char *sysfspath,\n                              virMediatedDeviceTypePtr **mdev_types,\n                              size_t *nmdev_types)\n{\n    virMediatedDeviceTypePtr *types = NULL;\n    size_t ntypes = 0;\n    size_t i;\n\n    /* this could be a refresh, so clear out the old data */\n    for (i = 0; i < *nmdev_types; i++)\n       virMediatedDeviceTypeFree(*mdev_types[i]);\n    VIR_FREE(*mdev_types);\n    *nmdev_types = 0;\n\n    if (virMediatedDeviceGetMdevTypes(sysfspath, &types, &ntypes) < 0)\n        return -1;\n\n    *mdev_types = g_steal_pointer(&types);\n    *nmdev_types = ntypes;\n\n    return 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209049,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "while (RAW != '>') {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209102,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "return;\n    if (VIsual",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209106,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "5_DISC,\n\t\t\t\t\t\t  AX25",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209801,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void jsP_dumpsyntax(js_State *J, js_Ast *prog, int dominify)\n{\n\tminify = dominify;\n\tif (prog->type == AST_LIST)\n\t\tpstmlist(-1, prog);\n\telse {\n\t\tpstm(0, prog);\n\t\tnl();\n\t}\n\tif (minify > 1)\n\t\tputchar('\\n');\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209802,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "= qf_get_cur_idx(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209927,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n    }\n\n    agent_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209931,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Stream_Delete(ret->currentSample);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209955,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "1);\n\t}\n\n\tif (cfg",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209968,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (len < 0)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210050,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static void singlevar (LexState *ls, expdesc *var) {\n  TString *varname = str_checkname(ls);\n  FuncState *fs = ls->fs;\n  singlevaraux(fs, varname, var, 1);\n  if (var->k == VVOID) {  /* global name? */\n    expdesc key;\n    singlevaraux(fs, ls->envn, var, 1);  /* get environment variable */\n    lua_assert(var->k != VVOID);  /* this one must exist */\n    codestring(&key, varname);  /* key is variable name */\n    luaK_indexed(fs, var, &key);  /* env[varname] */\n  }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210090,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "df_check_stream_offset(sst,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210091,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "capacity - 1] = '\\0';\n\n\t/* zero-out the static buffer */\n\tmemset(tmp_pass, 0, strlen(tmp_pass));\n\n\treturn input;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It's safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210161,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "FIXED:\n\t\t\treturn gdImageRotateBicubicFixed(src, angle, bgcolor);\n\t\t\tbreak;\n\n\t\tdefault:\n\t\t\treturn gdImageRotateGeneric(src, angle, bgcolor);\n\t}\n\treturn NULL;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210203,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static void *seq_buf_alloc(unsigned long size)\n{\n\treturn kvmalloc(size, GFP_KERNEL_ACCOUNT);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210204,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(*sfa)->actions_len;\n\tacts->orig_len = (*sfa)->orig_len;\n\tkfree(*sfa);\n\t*sfa = acts;\n\nout:\n\t(*sfa)->actions_len += req_size;\n\treturn  (struct nlattr *) ((unsigned char *)(*sfa) + next_offset);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210206,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n\n    if (gopherState->conversion",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210223,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "base.format),\n                                   util_format",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210252,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "cin.endian=image->endian;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210271,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "tsalword[depth] = NUL;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210273,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "random cursor.\n        return std::pair{",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210278,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void qemu_ram_free(struct uc_struct *uc, RAMBlock *block)\n{\n    if (!block) {\n        return;\n    }\n\n    //if (block->host) {\n    //    ram_block_notify_remove(block->host, block->max_length);\n    //}\n\n    QLIST_REMOVE(block, next);\n    uc->ram_list.mru_block = NULL;\n    /* Write list before version */\n    //smp_wmb();\n    // call_rcu(block, reclaim_ramblock, rcu);\n    reclaim_ramblock(uc, block);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210282,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static int i2c_ddc_rx(I2CSlave *i2c)\n{\n    I2CDDCState *s = I2CDDC(i2c);\n\n    int value;\n    value = s->edid_blob[s->reg];\n    s->reg++;\n    return value;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210283,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "d\\n\",\n\t\t\tdev->ifname",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210284,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "msg.payload.inflight.num_queues",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210303,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "API);\n      (void) CloseBlob(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210378,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "* tag and the attribute list.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210393,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "alist = alist_lock();\n    if",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210420,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int right_width)\n{\n    byte *ptr_out_temp = dest_strip;\n    int ii;\n\n    /* Left part */\n    memcpy(dest_strip, src_strip + left_offset, left_width);\n    ptr_out_temp += left_width;\n    /* Now the full parts */\n    for (ii = 0; ii < num_tiles; ii++){\n        memcpy(ptr_out_temp, src_strip, src_width);\n        ptr_out_temp += src_width;\n    }\n    /* Now the remainder */\n    memcpy(ptr_out_temp, src_strip, right_width);\n#ifdef PACIFY_VALGRIND\n    ptr_out_temp += right_width;\n    ii = (dest_strip-ptr_out_temp) % (LAND_BITS-1);\n    if (ii > 0)\n        memset(ptr_out_temp, 0, ii);\n#endif\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.\nQuestion:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210453,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "row = data + i;\n                    *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210484,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "return -EAGAIN;\n\t\tret =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210511,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This is done to avoid the help window being closed",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210520,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ")\n\t\t\t\tbreak;\n\t\t\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210527,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "10,\n\t\t\t\t    &usb_msg",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210551,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ig_node_append_str(snode",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210555,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vhost_backend_cleanup(struct virtio_net *dev)\n{\n\tif (dev->mem) {\n\t\tfree_mem_region(dev);\n\t\trte_free(dev->mem);\n\t\tdev->mem = NULL;\n\t}\n\n\tfree(dev->guest_pages);\n\tdev->guest_pages = NULL;\n\n\tif (dev->log_addr) {\n\t\tmunmap((void *)(uintptr_t)dev->log_addr, dev->log_size);\n\t\tdev->log_addr = 0;\n\t}\n\n\tif (dev->slave_req_fd >= 0) {\n\t\tclose(dev->slave_req_fd);\n\t\tdev->slave_req_fd = -1;\n\t}\n\n\tif (dev->postcopy_ufd >= 0) {\n\t\tclose(dev->postcopy_ufd);\n\t\tdev->postcopy_ufd = -1;\n\t}\n\n\tdev->postcopy_listening = 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210570,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0000 0000",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210571,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "subdev_call(sd, ir, tx",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210619,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_(\"no changes\");\n    else\n    {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210620,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "the vrp */\n\tvch->vrp = vrp;\n\n\t/* Assign public information to the rpmsg_device */\n\trpdev_ctrl = &vch->rpdev;\n\trpdev_ctrl->ops = &virtio_rpmsg_ops;\n\n\trpdev_ctrl->dev.parent = &vrp->vdev->dev;\n\trpdev_ctrl->dev.release = virtio_rpmsg_release_device;\n\trpdev_ctrl->little_endian = virtio_is_little_endian(vrp->vdev);\n\n\terr = rpmsg_ctrldev_register_device(rpdev_ctrl);\n\tif (err) {\n\t\tkfree(vch);\n\t\treturn ERR_PTR(err);\n\t}\n\n\treturn rpdev_ctrl;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210636,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "write_lock_irq(&disc_data_lock);\n\tax = tty->disc_data;\n\ttty->disc_data = NULL;\n\twrite_unlock_irq(&disc_data_lock);\n\n\tif (!ax)\n\t\treturn;\n\n\t/*\n\t * We have now ensured that nobody can start using ap from now on, but\n\t * we have to wait for all existing users to finish.\n\t */\n\tif (!refcount_dec_and_test(&ax->refcnt))\n\t\twait_for_completion(&ax->dead);\n\t/*\n\t * Halt the transmit queue so that a new transmit cannot scribble\n\t * on our buffers\n\t */\n\tnetif_stop_queue(ax->dev);\n\n\tax->tty = NULL;\n\n\tunregister_netdev(ax->dev);\n\n\t/* Free all AX25 frame buffers after unreg. */\n\tkfree(ax->rbuff);\n\tkfree(ax->xbuff);\n\n\tfree_netdev(ax->dev);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210669,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*/\n    if (magick[0]",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210692,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*/\n    if (magick[0]",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210700,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_header_2 *dirh = (squ",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210701,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "dir_header_3 *dirh = (",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210702,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if(dirh.magic != SQU",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210814,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "cp_str if CP_ORIGINAL_TEXT is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210834,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "||\n                (asprintf(&oldLog, \"%s%s\", logFileName, suffix) == -1)) {\n                FatalError(\"Cannot allocate space for the log file name\\n\");\n            }\n            free(suffix);\n\n            if (rename(logFileName, oldLog) == -1) {\n                FatalError(\"Cannot move old log file \\\"%s\\\" to \\\"%s\\\"\\n\",\n                           logFileName, oldLog);\n            }\n            free(oldLog);\n        }\n    }\n    else {\n        if (remove(logFileName) != 0 && errno != ENOENT) {\n            FatalError(\"Cannot remove old log file \\\"%s\\\": %s\\n\",\n                       logFileName, strerror(errno));\n        }\n    }\n\n    return logFileName;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210866,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n                client->errorValue = _X",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210887,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "e1000_send_packet(E1000State *s, const uint8_t *buf, int size)\n{\n    static const int PTCregs[6] = { PTC64, PTC127, PTC255, PTC511,\n                                    PTC1023, PTC1522 };\n\n    NetClientState *nc = qemu_get_queue(s->nic);\n    if (s->phy_reg[PHY_CTRL] & MII_CR_LOOPBACK) {\n        nc->info->receive(nc, buf, size);\n    } else {\n        qemu_send_packet(nc, buf, size);\n    }\n    inc_tx_bcast_or_mcast_count(s, buf);\n    e1000x_increase_size_stats(s->mac_reg, PTCregs, size);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210896,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "generation);\n        return NULL;\n    }\n\n    h_virt = __get_clean_virt(info, addr);\n    h_virt += slot->address_delta;\n\n    if (!memslot_validate_virt(info, h_virt, slot_id, add_size, group_id)) {\n        return NULL;\n    }\n\n    return (void*)(uintptr_t)h_virt;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow.\nQuestion",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210904,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "va_start(ap, fmt);\n    va_start(ap, fmt);\n    len = vsnprintf(print_buffer, sizeof(print_buffer), fmt, ap);\n    va_end(ap);\n\n    ptr = print_buffer;\n    while(len > 0) {\n      fputs(WARN_PREFIX, config->errors);\n\n      if(len > (int)WARN_TEXTWIDTH) {\n        int cut = WARN_TEXTWIDTH-1;\n\n        while(!ISSPACE(ptr[cut]) && cut) {\n          cut--;\n        }\n\n        fwrite(ptr, cut + 1, 1, config->errors);\n        fputs(\"\\n\", config->errors);\n        ptr += cut+1; /* skip the space too */\n        len -= cut;\n      }\n      else {\n        fputs(ptr, config->errors);\n        len = 0;\n      }\n    }\n  }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210910,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "len += strlen((char *)p",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210928,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "empty(&ji->anon_inode_list));\n\n\tspin_lock_irq(&ji->ag_lock);\n\tif (ji->active_ag != -1) {\n\t\tstruct bmap *bmap = JFS_SBI(inode->i_sb)->bmap;\n\t\tatomic_dec(&bmap->db_active[ji->active_ag]);\n\t\tji->active_ag = -1;\n\t}\n\tspin_unlock_irq(&ji->ag_lock);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210944,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "\":while\" and \":for\"\n    //",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210961,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static int nft_set_desc_concat_parse(const struct nlattr *attr,\n\t\t\t\t     struct nft_set_desc *desc)\n{\n\tstruct nlattr *tb[NFTA_SET_FIELD_MAX + 1];\n\tu32 len;\n\tint err;\n\n\terr = nla_parse_nested_deprecated(tb, NFTA_SET_FIELD_MAX, attr,\n\t\t\t\t\t  nft_concat_policy, NULL);\n\tif (err < 0)\n\t\treturn err;\n\n\tif (!tb[NFTA_SET_FIELD_LEN])\n\t\treturn -EINVAL;\n\n\tlen = ntohl(nla_get_be32(tb[NFTA_SET_FIELD_LEN]));\n\n\tif (len * BITS_PER_BYTE / 32 > NFT_REG32_COUNT)\n\t\treturn -E2BIG;\n\n\tdesc->field_len[desc->field_count++] = len;\n\n\treturn 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211090,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "fstype;\n\tmountent.mnt_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211102,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "path), NULL);\n\t\tif (file)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211103,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n\t}\n}\n\nstatic void query",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211110,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ")bp[0]) << 24)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211113,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static void atusb_disconnect(struct usb_interface *interface)\n{\n\tstruct atusb *atusb = usb_get_intfdata(interface);\n\n\tdev_dbg(&atusb->usb_dev->dev, \"%s\\n\", __func__);\n\n\tatusb->shutdown = 1;\n\tcancel_delayed_work_sync(&atusb->work);\n\n\tusb_kill_anchored_urbs(&atusb->rx_urbs);\n\tatusb_free_urbs(atusb);\n\tusb_kill_urb(atusb->tx_urb);\n\tusb_free_urb(atusb->tx_urb);\n\n\tieee802154_unregister_hw(atusb->hw);\n\n\tieee802154_free_hw(atusb->hw);\n\n\tusb_set_intfdata(interface, NULL);\n\tusb_put_dev(atusb->usb_dev);\n\n\tpr_debug(\"%s done\\n\", __func__);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211126,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "label = text;\n    indx->entries[",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211136,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ut64 slide_infos_offset",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211155,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(n2);\n            }\n\n            if",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211179,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "break;\n                }\n\n                //",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211181,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "}\n\t\t\tif (files == maxfiles",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211461,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "case ADDR_LINES_IN",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211471,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_data));\n\n\t\t/* Check the capability code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211473,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n\t\t\t}\n\t\t}\n\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211506,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "gzip header */\n                if (state->wrap",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211522,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "eap->line1 = eap->cmd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211563,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "visual_lnum = curwin->w_cursor.lnum;\n    }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211567,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "static char *getsistring(FILE *f, uint32_t ptr, uint32_t len) {\n  char *name;\n  uint32_t i;\n\n  if (!len) return NULL;\n  if (len>400) len=400;\n  name = cli_malloc(len);\n  if (!name) {\n    cli_dbgmsg(\"SIS: OOM\\n\");\n    return NULL;\n  }\n  fseek(f, ptr, SEEK_SET);\n  if (fread(name, len, 1, f)!=1) {\n    cli_dbgmsg(\"SIS: Unable to read string\\n\");\n    free(name);\n    return NULL;\n  }\n  for (i = 0 ; i < len; i+=2) name[i/2] = name[i];\n  name[i/2]='\\0';\n  return name;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211594,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "WPG2Start\n    Start;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211650,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "valid_config(dev->hs_config,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211695,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "um == bot.lnum && col > bot",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211699,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "pattern[0] == '/')\n        begin =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211700,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "return r;\n}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211773,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "long(value, &uval)) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211785,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "1;\n\tmctvalid = false;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211832,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "\"))\n                    break;\n            }",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211839,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (buf == NULL)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211842,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "new_cursor_col;\n    else",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211845,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (image_info == (ImageInfo *)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211868,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "kfree(ctx);\n\tnft_flow_rule_destroy(flow);\n\n\treturn ERR_PTR(err);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211877,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*/\n  if (uri == NULL) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211915,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "\\n\");\n\t\tgoto error;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212083,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "* The I2C_SMBUS_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212095,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (group_cnt == 0 || !",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212144,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "copy symbols data from the next record */",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212152,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "disable_priv_mode ()\n{\n  int e;\n\n  if (setuid (current_user.uid) < 0)\n    {\n      e = errno;\n      sys_error (_(\"cannot set uid to %d: effective uid %d\"), current_user.uid, current_user.euid);\n#if defined (EXIT_ON_SETUID_FAILURE)\n      if (e == EAGAIN)\n\texit (e);\n#endif\n    }\n  if (setgid (current_user.gid) < 0)\n    sys_error (_(\"cannot set gid to %d: effective gid %d\"), current_user.gid, current_user.egid);\n\n  current_user.euid = current_user.uid;\n  current_user.egid = current_user.gid;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212165,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "lapic_irq irq;\n\tint ret, vector;\n\n\tif (sint >= ARRAY_SIZE(synic->sint))\n\t\treturn -EINVAL;\n\n\tvector = synic_get_sint_vector(synic_read_sint(synic, sint));\n\tif (vector < 0)\n\t\treturn -ENOENT;\n\n\tmemset(&irq, 0, sizeof(irq));\n\tirq.shorthand = APIC_DEST_SELF;\n\tirq.dest_mode = APIC_DEST_PHYSICAL;\n\tirq.delivery_mode = APIC_DM_FIXED;\n\tirq.vector = vector;\n\tirq.level = 1;\n\n\tret = kvm_irq_delivery_to_apic(vcpu->kvm, vcpu->arch.apic, &irq, NULL);\n\ttrace_kvm_hv_synic_set_irq(vcpu->vcpu_id, sint, irq.vector, ret);\n\treturn ret;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212339,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "if (strncasecmp (ptr, \"icecast-auth-message: \", 22) == 0)\n        {\n            char *eol;\n            snprintf (url->errormsg, sizeof (url->errormsg), \"%s\", (char*)ptr+22);\n            eol = strchr (url->errormsg, '\\r');\n            if (eol == NULL)\n                eol = strchr (url->errormsg, '\\n');\n            if (eol)\n                *eol = '\\0';\n        }\n    }\n\n    return bytes;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212347,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "append_command(char_u *cmd)\n{\n    char_u *s = cmd;\n    char_u *d;\n\n    STRCAT(IObuff, \": \");\n    d = IObuff + STRLEN(IObuff);\n    while (*s != NUL && d - IObuff + 5 < IOSIZE)\n    {\n\tif (enc_utf8 ? (s[0] == 0xc2 && s[1] == 0xa0) : *s == 0xa0)\n\t{\n\t    s += enc_utf8 ? 2 : 1;\n\t    STRCPY(d, \"<a0>\");\n\t    d += 4;\n\t}\n\telse if (d - IObuff + (*mb_ptr2len)(s) + 1 >= IOSIZE)\n\t    break;\n\telse\n\t    MB_COPY_CHAR(s, d);\n    }\n    *d = NUL;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.\nQuestion:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212403,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_copy;\n\n    cursor_save = curwin->w_cursor;\n    while ((trypos = findmatchlimit(NULL, '{', FM_BLOCKSTOP, 0)) != NULL)\n    {\n\tpos_copy = *trypos;\t// copy pos_T, next findmatch will change it\n\ttrypos = &pos_copy;\n\tcurwin->w_cursor = *trypos;\n\tpos = NULL;\n\t// ignore the { if it's in a // or / *  * / comment\n\tif ((colnr_T)cin_skip2pos(trypos) == trypos->col\n\t\t       && (pos = ind_find_start_CORS(NULL)) == NULL) // XXX\n\t    break;\n\tif (pos != NULL)\n\t    curwin->w_cursor.lnum = pos->lnum;\n    }\n    curwin->w_cursor = cursor_save;\n    return trypos;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It's safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212407,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "http_isfiltered(const struct http *fm, unsigned u, unsigned how)\n{\n\tconst char *e;\n\tconst struct http_hdrflg *f;\n\n\tif (fm->hdf[u] & HDF_FILTER)\n\t\treturn (1);\n\te = strchr(fm->hd[u].b, ':');\n\tif (e == NULL)\n\t\treturn (0);\n\tf = http_hdr_flags(fm->hd[u].b, e);\n\treturn (f != NULL && f->flag & how);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212414,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "tack,\n\t\t\t\t       \"No priority specified\");",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212433,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (matches)\n\t{",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212436,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static int prealloc_elems_and_freelist(struct bpf_stack_map *smap)\n{\n\tu32 elem_size = sizeof(struct stack_map_bucket) + smap->map.value_size;\n\tint err;\n\n\tsmap->elems = bpf_map_area_alloc(elem_size * smap->map.max_entries,\n\t\t\t\t\t smap->map.numa_node);\n\tif (!smap->elems)\n\t\treturn -ENOMEM;\n\n\terr = pcpu_freelist_init(&smap->freelist);\n\tif (err)\n\t\tgoto free_elems;\n\n\tpcpu_freelist_populate(&smap->freelist, smap->elems, elem_size,\n\t\t\t       smap->map.max_entries);\n\treturn 0;\n\nfree_elems:\n\tbpf_map_area_free(smap->elems);\n\treturn err;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212688,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "int hci_conn_check_link_mode(struct hci_conn *conn)\n{\n\tBT_DBG(\"hcon %p\", conn);\n\n\t/* In Secure Connections Only mode, it is required that Secure\n\t * Connections is used and the link is encrypted with AES-CCM\n\t * using a P-256 authenticated combination key.\n\t */\n\tif (hci_dev_test_flag(conn->hdev, HCI_SC_ONLY)) {\n\t\tif (!hci_conn_sc_enabled(conn) ||\n\t\t    !test_bit(HCI_CONN_AES_CCM, &conn->flags) ||\n\t\t    conn->key_type != HCI_LK_AUTH_COMBINATION_P256)\n\t\t\treturn 0;\n\t}\n\n\tif (hci_conn_ssp_enabled(conn) &&\n\t    !test_bit(HCI_CONN_ENCRYPT, &conn->flags))\n\t\treturn 0;\n\n\treturn 1;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212810,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "if(a > REGIONAL_LARGE_OBJECT_SIZE) {\n\t\ts = malloc(ALIGNMENT + size);\n\t\tif(!s) return NULL;\n\t\tr->total_large += ALIGNMENT+size;\n\t\t*(char**)s = r->large_list;\n\t\tr->large_list = (char*)s;\n\t\treturn (char*)s+ALIGNMENT;\n\t}\n\t/* create a new chunk */\n\tif(a > r->available) {\n\t\ts = malloc(REGIONAL_CHUNK_SIZE);\n\t\tif(!s) return NULL;\n\t\t*(char**)s = r->next;\n\t\tr->next = (char*)s;\n\t\tr->data = (char*)s + ALIGNMENT;\n\t\tr->available = REGIONAL_CHUNK_SIZE - ALIGNMENT;\n\t}\n\t/* put in this chunk */\n\tr->available -= a;\n\ts = r->data;\n\tr->data += a;\n\treturn s;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212818,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_t *buf,\n\t\t\t\t       const pj_stun_msg_hdr *msghdr, \n\t\t\t\t       void **p_attr)\n{\n    pj_stun_errcode_attr *attr;\n    pj_str_t value;\n\n    PJ_UNUSED_ARG(msghdr);\n\n    /* Create the attribute */\n    attr = PJ_POOL_ZALLOC_T(pool, pj_stun_errcode_attr);\n    GETATTRHDR(buf, &attr->hdr);\n\n    attr->err_code = buf[6] * 100 + buf[7];\n\n    /* Get pointer to the string in the message */\n    value.ptr = ((char*)buf + ATTR_HDR_LEN + 4);\n    value.slen = attr->hdr.length - 4;\n\n    /* Copy the string to the attribute */\n    pj_strdup(pool, &attr->reason, &value);\n\n    /* Done */\n    *p_attr = attr;\n\n    return PJ_SUCCESS;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212822,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "pcl_status_read(byte * data, uint max_data, pcl_state_t * pcs)\n{\n    uint count = min(max_data,\n                     pcs->status.write_pos - pcs->status.read_pos);\n\n    if (count)\n        memcpy(data, pcs->status.buffer + pcs->status.read_pos, count);\n    pcs->status.read_pos += count;\n    if (pcs->status.read_pos == pcs->status.write_pos) {\n        gs_free_object(pcs->memory, pcs->status.buffer, \"status buffer\");\n        pcs->status.write_pos = pcs->status.read_pos = 0;\n    }\n    return count;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.\nQuestion:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212829,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n\t\t\tZVAL_STRING(fname,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212834,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Error in received TCP message: \"\n\t\t\t\t\t\"",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212857,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "the function returns NULL, use the default text.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212871,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "<char *>(cmdline.c_str());\n\t\t\tmy_argv[3] = nullptr;\n\t\t\treturn utils::run_program(my_argv, \"\");\n\t\t}\n\t} else {\n\t\treturn _(\"bookmarking support is not configured. Please set the configuration variable `bookmark-cmd' accordingly.\");\n\t}\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: Yes, it is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212927,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static void sungem_send_packet(SunGEMState *s, const uint8_t *buf,\n                               int size)\n{\n    NetClientState *nc = qemu_get_queue(s->nic);\n\n    if (s->macregs[MAC_XIFCFG >> 2] & MAC_XIFCFG_LBCK) {\n        nc->info->receive(nc, buf, size);\n    } else {\n        qemu_send_packet(nc, buf, size);\n    }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212934,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*/\n        if (mdata) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212955,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ax25_stop_t4timer(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213037,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0 */\n\t\t\t\tw = w + 0",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213075,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void nfcmrvl_nci_unregister_dev(struct nfcmrvl_private *priv)\n{\n\tstruct nci_dev *ndev = priv->ndev;\n\n\tif (priv->ndev->nfc_dev->fw_download_in_progress)\n\t\tnfcmrvl_fw_dnld_abort(priv);\n\n\tnfcmrvl_fw_dnld_deinit(priv);\n\n\tif (gpio_is_valid(priv->config.reset_n_io))\n\t\tgpio_free(priv->config.reset_n_io);\n\n\tnci_unregister_device(ndev);\n\tnci_free_device(ndev);\n\tkfree(priv);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213076,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "#endif /* SUPPORT_UNICODE */",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213370,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "attempt);\n\n  /*\n   * The connection",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213482,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(count > UINT32_MAX) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213513,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "0*L/(u+13.0*L*(4.0*D65X/(D65X+15.0*D65Y+3.0*D65Z))))-1.0)/\n    3.0)-(-1.0/3.0));\n  *Z=(*X*(((52.0*L/(u+13.0*L*(4.0*D65X/(D65X+15.0*D65Y+3.0*D65Z))))-1.0)/3.0))-\n    5.0*(*Y);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213515,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "cursor.col = prev_cursor.col;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213528,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(ctx->release_agent)\n\t\t\treturn",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213589,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_int>\"); */\n    Strcat(tmp, Sprintf(\"<input_alt hseq=\\\"%d\\\" fid=\\\"%d\\\" type=\\\"%s\\\" \"\n                       \"name=\\\"%s\\\" value=\\\"%s\\\">\",\n                       cur_hseq++, cur_form_id, html_quote(p),\n                       html_quote(r), qq));\n    return tmp;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213998,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "FindEmptyObjectSlot(\n\t\t    TPMI_DH_OBJECT  *handle         // OUT: (optional)\n\t\t    )\n{\n    UINT32               i;\n    OBJECT              *object;\n    for(i = 0; i < MAX_LOADED_OBJECTS; i++)\n\t{\n\t    object = &s_objects[i];\n\t    if(object->attributes.occupied == CLEAR)\n\t\t{\n\t\t    if(handle)\n\t\t\t*handle = i + TRANSIENT_FIRST;\n\t\t    // Initialize the object attributes\n\t\t    MemorySet(&object->attributes, 0, sizeof(OBJECT_ATTRIBUTES));\n\t\t    return object;\n\t\t}\n\t}\n    return NULL;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214003,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "client->buffer, hdr.nSubrects * (4 + (BPP / 8))))\n\treturn FALSE;\n\n    ptr = (uint8_t *)client->buffer;\n\n    for (i = 0; i < hdr.nSubrects; i++) {\n\tpix = *(CARDBPP *)ptr;\n\tptr += BPP/8;\n\tx = *ptr++;\n\ty = *ptr++;\n\tw = *ptr++;\n\th = *ptr++;\n\n\tclient->GotFillRect(client, rx+x, ry+y, w, h, pix);\n    }\n\n    return TRUE;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.\nQuestion:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214124,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_code  = ctx->previous_code;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214160,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "IN)\n\t\t\tgoto unknown;\n\t\tif",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214272,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "find_next_quote(\n    char_u\t*line,\n    int\t\tcol,\n    int\t\tquotechar,\n    char_u\t*escape)\t// escape characters, can be NULL\n{\n    int\t\tc;\n\n    for (;;)\n    {\n\tc = line[col];\n\tif (c == NUL)\n\t    return -1;\n\telse if (escape != NULL && vim_strchr(escape, c))\n\t    ++col;\n\telse if (c == quotechar)\n\t    break;\n\tif (has_mbyte)\n\t    col += (*mb_ptr2len)(line + col);\n\telse\n\t    ++col;\n    }\n    return col;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214276,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "work(&rx->key_work,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214282,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "icattr->inner_class_access_flags",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214335,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (s->system_request &&",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214336,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "hdr->sadb_msg_satype))\n\t\t\treturn -EEXIST;\n\t\tpfk->registered |= (1<<hdr->sadb_msg_satype);\n\t}\n\n\txfrm_probe_algs();\n\n\tsupp_skb = compose_sadb_supported(hdr, GFP_KERNEL | __GFP_ZERO);\n\tif (!supp_skb) {\n\t\tif (hdr->sadb_msg_satype != SADB_SATYPE_UNSPEC)\n\t\t\tpfk->registered &= ~(1<<hdr->sadb_msg_satype);\n\n\t\treturn -ENOBUFS;\n\t}\n\n\tpfkey_broadcast(supp_skb, GFP_KERNEL, BROADCAST_REGISTERED, sk,\n\t\t\tsock_net(sk));\n\treturn 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a race condition.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214339,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "* If we failed to find a handler,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214358,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (C == 0) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214364,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "target->str) {\n         simplestring_init_str(target);\n      }\n      if(target->len + add_len + 1 > target->size) {\n         /* newsize is current length + new length */\n         int newsize = target->len + add_len + 1;\n         int incr = target->size * 2;\n\n         /* align to SIMPLESTRING_INCR increments */\n         newsize = newsize - (newsize % incr) + incr;\n         target->str = (char*)realloc(target->str, newsize);\n\n         target->size = target->str ? newsize : 0;\n      }\n\n      if(target->str) {\n         if(add_len) {\n            memcpy(target->str + target->len, source, add_len);\n         }\n         target->len += add_len;\n         target->str[target->len] = 0; /* null terminate */\n      }\n   }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214909,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_cq_wq_destroy;\n\t}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214948,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nsock_printf(sd, \"%-10s %s\\n\", qh->name, qh->description ? qh->description : \"(No description available)\");\n\t\t}\n\n\t\tnsock_printf(sd, \"%c\", 0);\n\t\treturn 0;\n\t}\n\n\tqh = qh_find_handler(buf);\n\tif (qh == NULL) {\n\n\t\tnsock_printf_nul(sd, \"No handler named '%s' is registered\\n\", buf);\n\n\t} else if (qh->handler(sd, \"help\", 4) > 200) {\n\n\t\tnsock_printf_nul(sd, \"The handler %s doesn't have any help yet.\", buf);\n\t}\n\n\treturn 0;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214997,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "table, displayTable, inScopeMacros);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215038,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "X_MAGICHDR_FLI) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215073,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static ssize_t cgroup_release_agent_write(struct kernfs_open_file *of,\n\t\t\t\t\t  char *buf, size_t nbytes, loff_t off)\n{\n\tstruct cgroup *cgrp;\n\n\tBUILD_BUG_ON(sizeof(cgrp->root->release_agent_path) < PATH_MAX);\n\n\tcgrp = cgroup_kn_lock_live(of->kn, false);\n\tif (!cgrp)\n\t\treturn -ENODEV;\n\tspin_lock(&release_agent_path_lock);\n\tstrlcpy(cgrp->root->release_agent_path, strstrip(buf),\n\t\tsizeof(cgrp->root->release_agent_path));\n\tspin_unlock(&release_agent_path_lock);\n\tcgroup_kn_unlock(of->kn);\n\treturn nbytes;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215103,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "random cursor.\n        return std::pair{",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215122,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (vcol == MAXCOL)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215142,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "setup_secureChannel(void) {\n    TestingPolicy(&dummyPolicy, dummyCertificate, &fCalled, &keySizes);\n    UA_SecureChannel_init(&testChannel, &UA_ConnectionConfig_default);\n    UA_SecureChannel_setSecurityPolicy(&testChannel, &dummyPolicy, &dummyCertificate);\n\n    testingConnection = createDummyConnection(65535, &sentData);\n    UA_Connection_attachSecureChannel(&testingConnection, &testChannel);\n    testChannel.connection = &testingConnection;\n\n    testChannel.state = UA_SECURECHANNELSTATE_OPEN;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215162,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "|| dp->df_lnum[idx]",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215188,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void mobi_buffer_move(MOBIBuffer *buf, const int offset, const size_t len) {\n    size_t aoffset = (size_t) abs(offset);\n    unsigned char *source = buf->data + buf->offset;\n    if (offset >= 0) {\n        if (buf->offset + aoffset + len > buf->maxlen) {\n            debug_print(\"%s\", \"End of buffer\\n\");\n            buf->error = MOBI_BUFFER_END;\n            return;\n        }\n        source += aoffset;\n    } else {\n        if (buf->offset < aoffset) {\n            debug_print(\"%s\", \"End of buffer\\n\");\n            buf->error = MOBI_BUFFER_END;\n            return;\n        }\n        source -= aoffset;\n    }\n    memmove(buf->data + buf->offset, source, len);\n    buf->offset += len;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nExplanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215216,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ize > 0)\n                    { return(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215262,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "buffer(s, desc) != p) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215264,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "open = next = first_non_open->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215312,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "If the user wants to disable it, we don",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215342,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_page_offset(pte);\n\t\t\t\tpages",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215374,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ";\n\n\tif (copy_from_user(authkey, optval, optlen)) {\n\t\tret = -EFAULT;\n\t\tgoto out;\n\t}\n\n\tif (authkey->sca_keylength > optlen) {\n\t\tret = -EINVAL;\n\t\tgoto out;\n\t}\n\n\tasoc = sctp_id2assoc(sk, authkey->sca_assoc_id);\n\tif (!asoc && authkey->sca_assoc_id && sctp_style(sk, UDP)) {\n\t\tret = -EINVAL;\n\t\tgoto out;\n\t}\n\n\tret = sctp_auth_set_key(sctp_sk(sk)->ep, asoc, authkey);\nout:\n\tkfree(authkey);\n\treturn ret;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215391,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "static sctp_disposition_t sctp_sf_violation_paramlen(\n\t\t\t\t     const struct sctp_endpoint *ep,\n\t\t\t\t     const struct sctp_association *asoc,\n\t\t\t\t     const sctp_subtype_t type,\n\t\t\t\t     void *arg,\n\t\t\t\t     sctp_cmd_seq_t *commands) {\n\tstatic const char err_str[] = \"The following parameter had invalid length:\";\n\n\treturn sctp_sf_abort_violation(ep, asoc, arg, commands, err_str,\n\t\t\t\t\tsizeof(err_str));\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215399,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "cnid,\n\t\t     struct hfs_find_data *fd)\n{\n\thfsplus_cat_entry tmp;\n\tint err;\n\tu16 type;\n\n\thfsplus_cat_build_key(sb, fd->search_key, cnid, NULL);\n\terr = hfs_brec_read(fd, &tmp, sizeof(hfsplus_cat_entry));\n\tif (err)\n\t\treturn err;\n\n\ttype = be16_to_cpu(tmp.type);\n\tif (type != HFSPLUS_FOLDER_THREAD && type != HFSPLUS_FILE_THREAD) {\n\t\tprintk(KERN_ERR \"hfs: found bad thread record in catalog\\n\");\n\t\treturn -EIO;\n\t}\n\n\thfsplus_cat_build_key_uni(fd->search_key, be32_to_cpu(tmp.thread.parentID),\n\t\t\t\t &tmp.thread.nodeName);\n\treturn hfs_brec_find(fd);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215400,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ">>= 1, i++) {\n\t\t\t\t\tif",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215549,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0);\n    maxmaxcode = ((",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215921,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n                    d = d1[U(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215948,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0xffffffff;\n      t += cnd_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215976,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "icon ? \"-3\" : \"-1\"));",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215992,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "fp, 0L, SEEK_SET)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216027,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "stat_info->sparse_map_size,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216126,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (krb5context)    krb5",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216202,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n    return 0;\n  }",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216515,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*\n     * 1. The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216637,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "{path}.  If @var{mode} is omitted\\n\"\n\t    \"then the permissions of the directory file are set using the current\\n\"\n\t    \"umask.  Otherwise they are set to the decimal value specified with\\n\"\n\t    \"@var{mode}.  The return value is unspecified.\")\n#define FUNC_NAME s_scm_mkdir\n{\n  int rv;\n  mode_t mask;\n\n  if (SCM_UNBNDP (mode))\n    {\n      mask = umask (0);\n      umask (mask);\n      STRING_SYSCALL (path, c_path, rv = mkdir (c_path, 0777 ^ mask));\n    }\n  else\n    {\n      STRING_SYSCALL (path, c_path, rv = mkdir (c_path, scm_to_uint (mode)));\n    }\n  if (rv != 0)\n    SCM_SYSERROR;\n  return SCM_UNSPECIFIED;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216654,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_request->mech_password,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216701,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_BIGTIFF)\n\t\t\t\toffset = (uint",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216726,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ")\n            return 0;\n        act",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216767,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "mp = p;\n\twhile (mp",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216800,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "rpa_read_buffer(pool_t pool, const unsigned char **data,\n\t\tconst unsigned char *end, unsigned char **buffer)\n{\n\tconst unsigned char *p = *data;\n\tunsigned int len;\n\n\tif (p > end)\n\t\treturn 0;\n\n\tlen = *p++;\n\tif (p + len > end)\n\t\treturn 0;\n\n\t*buffer = p_malloc(pool, len);\n\tmemcpy(*buffer, p, len);\n\n\t*data += 1 + len;\n\n\treturn len;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to buffer overflow.\nQuestion:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216812,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "int setup_tests(void)\n{\n    ADD_ALL_TESTS(call_run_cert, OSSL_NELEM(name_fns));\n    return 1;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216861,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n        field_bits = 2;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216903,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*/\n          }\n          if (inner_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216905,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ";\n   }\n  Item **array= static_cast<Item**>(arena->alloc(sizeof(Item*) * n_elems));\n  if (array != NULL)\n    ref_pointer_array= Ref_ptr_array(array, n_elems);\n\n  return array == NULL;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216906,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "void ha_maria::drop_table(const char *name)\n{\n  DBUG_ASSERT(file->s->temporary);\n  (void) ha_close();\n  (void) maria_delete_table_files(name, 1, MY_WME);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216938,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "strlen(table_list->alias.str);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216945,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "clone,\n                                         left_item_clone",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216946,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "static void fix_dl_name(MEM_ROOT *root, LEX_STRING *dl)\n{\n  const size_t so_ext_len= sizeof(SO_EXT) - 1;\n  if (my_strcasecmp(&my_charset_latin1, dl->str + dl->length - so_ext_len,\n                    SO_EXT))\n  {\n    char *s= (char*)alloc_root(root, dl->length + so_ext_len + 1);\n    memcpy(s, dl->str, dl->length);\n    strcpy(s + dl->length, SO_EXT);\n    dl->str= s;\n    dl->length+= so_ext_len;\n  }\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is vulnerable to a buffer overflow attack.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216949,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "_field)->not_fixed= TRUE;\n    new_field->vcol_info= 0;\n    new_field->cond_selectivity= 1.0;\n    new_field->next_equal_field= NULL;\n    new_field->option_list= NULL;\n    new_field->option_struct= NULL;\n  }\n  return new_field;\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Why?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216965,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "query.\n    */\n    if (table",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216973,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ": Is this code safe or vulnerable?\nAnswer: It is vulnerable to a race condition.\nQuestion",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217176,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "STRERROR);\n                }\n        } else {\n                StringBuffer_append(res->outputbuffer,\n                                    \"<b>Cannot view logfile:</b><br>\");\n                if (! (Run.flags & Run_Log))\n                        StringBuffer_append(res->outputbuffer, \"Monit was started without logging\");\n                else\n                        StringBuffer_append(res->outputbuffer, \"Monit uses syslog\");\n        }\n        do_foot(res);\n}\nQuestion: Is this code safe or vulnerable?\nAnswer: It is safe.\nQuestion: Is this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217459,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Time (zei->entry.fileTime);",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217547,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(strstr(msh->FilNam, \".sol",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217551,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "EM_386:\n                tmp =",
+    "sample_type": "vul"
+  }
+]

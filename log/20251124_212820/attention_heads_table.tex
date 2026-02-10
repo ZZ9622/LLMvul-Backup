@@ -1,0 +1,21 @@
+\begin{table}[h]
+  \centering
+  \caption{Top Attention Heads for Vulnerability Detection}
+  \label{tab:attention_heads}
+  \begin{tabular}{cccp{5cm}}
+    \toprule
+    Layer & Head & Attribution & Pattern Detected\\
+    \midrule
+    6 & 2267 & 622.98 & Array access\\
+    25 & 15920 & 478.23 & Design issues\\
+    24 & 4707 & 477.53 & Complex vulnerability patterns\\
+    5 & 5616 & 371.10 & Buffer operations\\
+    4 & 8823 & 351.89 & Array access\\
+    24 & 13541 & 411.44 & Design issues\\
+    25 & 4717 & 377.68 & Semantic flaws\\
+    8 & 10793 & 338.74 & Loop conditions\\
+    7 & 13715 & 330.13 & Array access\\
+    1 & 14137 & 341.37 & Token-level vulnerability indicators\\
+    \bottomrule
+  \end{tabular}
+\end{table}

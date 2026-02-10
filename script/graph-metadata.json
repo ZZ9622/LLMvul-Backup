@@ -1,0 +1,36 @@
+{
+  "graphs": [
+    {
+      "slug": "test_circuit",
+      "scan": "mntss/gemma-scope-transcoders",
+      "transcoder_list": [],
+      "prompt_tokens": [
+        "<bos>",
+        "Code",
+        ":",
+        " int",
+        " a",
+        " =",
+        " ",
+        "0",
+        ";",
+        "\u23ce\u23ce",
+        "Question",
+        ":",
+        " Is",
+        " this",
+        " code",
+        " safe",
+        " or",
+        " vulnerable",
+        "?",
+        "\u23ce",
+        "Answer",
+        ":"
+      ],
+      "prompt": "<bos>Code: int a = 0;\n\nQuestion: Is this code safe or vulnerable?\nAnswer:",
+      "node_threshold": 0.7,
+      "schema_version": 1
+    }
+  ]
+}

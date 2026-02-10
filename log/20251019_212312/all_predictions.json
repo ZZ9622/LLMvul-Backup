@@ -1,0 +1,5602 @@
+[
+  {
+    "idx": 90117,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "cellular_ = NULL;\n    STLDeleteElements(\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90163,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic void NetworkStatusChangedHandler(void* object,\n                                            const char* path,\n                                  \n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90225,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nvirtual bool wifi_available() const { return false; }\n\nStatus: This code is not working.\n\nI have a problem with the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90798,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "type,\n    base::Time accessed_tim\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90810,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "StorageType type,\n      base::Time accessed_time)\n      : DatabaseT\n\nStatus: This code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 96955,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ":\nvoid encode(ArgumentEncoder* encoder, CFDateRef date)\n{\n    encoder->encodeDouble(CFDateGetAbsoluteTime(date));\n}\n\nStatus: This code is not used in the code.\n\nvoid decode(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 139242,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "CustomControls(\n    const std::vector<blink::PictureInPictureControlInfo>& controls) {\n  first_custom_cont\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219034,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nbool ConstantFolding::SimplifyReduction(GraphDef* optimized_graph,\n                                        const GraphProperties& properties,\n        \n\nStatus: This code is not yet tested.\n\nThis code is not yet",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219039,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nbool PackedValuesNotEqual(T a, T b) {\n  return a != b;\n}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219920,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220111,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220188,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220200,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nconst DataTypeVector& Node::output_types() const {\n  return props_->output_types;\n}\n\nStatus: This code is not yet reviewed.\n\nCode security review:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220229,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nconst std::string& Node::type_string() const { return props_->node_def.op(); }\n\nStatus: This code is not used in the current implementation.\n\nThis code",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220411,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220416,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n  mrb_ary_eq",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220432,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220816,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "* desc.strides[1] +\n     \n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220929,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nconst GF_FilterRegister *mpgviddmx_register(GF_FilterSession *session)\n{\n\treturn NULL;\n}\n\nStatus: This code is not used in the current version of the plugin.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 221507,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "char *pulse_user_config = NULL;\n\n  pu\n\nStatus: This code is not yet tested.\n\nCode security review:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 221691,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nint Socket::getPeerSourcePort() {\n    return ntohs(peer_adr.sin_port);\n}\n\nStatus: This code is not secure.\n\nThe peer_adr.sin",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222499,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "def,\n    absl::flat_hash_map<string, \n\nStatus: This code is working fine.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222538,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "const FunctionLibraryDefinition& other) {\n  // Clone `other` to ensure thread-safety (grabbing `othe\n\nStatus: This code is not yet reviewed.\n\nStatus: This code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222550,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Retvals(std::vector<Tensor>* rets,\n                                         bool allow_dead_tensors) {\n  rets->clear(\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222595,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222835,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "refiner, TopoQueue* new_shapes,\n    const absl::flat_hash_map<const NodeDef*,\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222915,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nStatus UpdateOutputShapesUsingAnnotatedInformation(const NodeDef& node,\n                                                     NodeContext* c) const {\n \n\nStatus: This code is not yet reviewed.\n \n\nStatus: This",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 223090,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n  int\n    count;\n\n  ssize_\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 223432,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "8 *bits, BOOL nclass, BOOL invert, jump_list **backtracks)\n{\n/* May destroy TMP\n\nStatus: This code is not yet fully tested.\n*/\n/*",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224246,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224248,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "used to check if the bank is valid.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224454,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the GF_TXTIn class.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224531,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "shape_inference::InferenceContext* c,\n    shape_inference::DimensionHandle input_size,\n    shape_inference\n\nStatus: This code is not tested.\nStatus: This code is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225445,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225544,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nvoid TfLiteFloatArrayFree(TfLiteFloatArray* a) { free(a); }\n\nStatus: This code is not tested.\n\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225723,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the FDSession library.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225735,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a security review.\n\tentries = bs->",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225752,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not used in the current implementation.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225770,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "HintEntryBox *)s;\n\tgf_free(tsro);\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225866,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225945,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a security review.\n\tif (ptr->",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225975,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226027,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "2(bs, 0);\n\treturn GF_OK;\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226130,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "1 +\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226174,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n\tThe code is not secure",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226241,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226270,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 228436,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return false;\n  Variant varV\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 229159,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ";\n}\n\nStatus: This code is not used in the kernel.\nStatus: This",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 230984,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not implemented yet.\nmrb_obj_instance",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231018,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "prvInitialiseNewQueue( const UBaseType_t uxQueueLength,\r\n                                   const UBaseType_t uxItemSize,\r\n               \n\nStatus: This code is working fine.\n\nCode review:\nstatic void",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231670,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Expired) {\n  server->idleTimeout().timeoutExpired();\n\n  EXPECT_FALSE(server->idleTimeout().isScheduled());\n\n\nStatus: This code is not tested.\n  EXPECT_FALSE(server",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231705,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "stream = server->getNonCons\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231755,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Conn();\n\n  ConnectionId connId2({5, \n\nStatus: This code is not tested.\nTEST_F(QuicServer",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231765,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "VantagePoint::Server);\n  server->getNo\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 232831,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "GetBucketBoundariesOp(\n      OpKernelConstruction* const context)\n      : OpKernel(context) {\n    OP_REQUIR\n\nStatus: This code is not yet ready for use.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233847,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a security review.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233853,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\nThe function dbuf_fm",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233881,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "string\n\nStatus: This code is not yet complete.\n*/\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233891,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "char *comment = NULL;\n\tsize_t comment_len =\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234737,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "fs_raid_array\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234747,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not used in the current code base.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234858,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "= devi\n\nStatus: This code is not working as expected.\nThe code is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236130,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "ALLOC(GF_FontTableBox, GF_ISOM_BOX_TYPE_FTAB);\n\treturn (GF_Box *) tmp;\n}\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236167,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236174,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236180,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the ISOM decoder. It is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238413,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "bool is_jm\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238502,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238580,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238776,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242956,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_MSG_A\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242965,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "t transform_expansion = 0;\n    const mbedtls_ssl_transform *transfor\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242984,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "size_t desired )\n{\n    int offset;\n    mbedtls_ssl_hands\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 243989,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "}\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244049,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "box_write_header(\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244102,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "tag;\n\t\tu32 prop_type = 0;\n\n\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244116,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a security review.\n\tGF_Err s",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244123,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244179,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "tmp;\n}\n\nStatus: This code is not used in the current version of the code.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244336,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return (GF_Box *)tmp;\n}\n\nStatus: This code is not used in the current version of the code.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244337,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 245188,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "lsn_from_history(\n\t\t\t&incremental_ls\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 245707,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n#ifndef UPSTREAM_SUPPORT\n        /*\n         * This function does nothing if\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246449,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "NameEntry *cust = R_NEW\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246491,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.\n\nCode security review:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246738,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247127,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "//TODO fi\n\nStatus: This code is not tested.\n\t}\n}\nvoid",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247569,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "::config::listener::v3::Listener listener;\n  envoy::con\n\nStatus: This code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247633,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_cert\n\nStatus: This code is not yet tested.\nEOF\";\n  const",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247641,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nbool expectNoCertChain() const { return expect_no_cert_chain_; }\n\nStatus: This code is not yet tested.\n\nThis code is not yet",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247672,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "509_PUBKEY* pubke\n\nStatus: This code is not yet ready for use.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247723,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "common_tls_context:\n    \n\nStatus: This code is not yet implemented.\nEOF\";\n  const",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247750,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_callbacks_, onEvent(Network::ConnectionEvent::LocalClose));\n    EXPECT_CALL(server_callbacks_, onEvent(Netw\n\nStatus: This code is not yet ready for use.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 248293,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "s, \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 252442,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "mz_uint m_bit_flag;\n  co\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253546,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_read_rsp *)buf;\n\n\treturn rsp->DataOffset;\n}\n\nStatus: This code is not used in the code.\n\nsmb2_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253590,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": This code is used to check if the status of the SMB2",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253633,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "bufs, int *num_mids)\n{\n\tchar *buf = server->smallbuf\n\nStatus: This code is not tested.\n\tif (server->small",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254062,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n    1. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254736,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254879,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "wrapped in a document\n    if (_idFieldNames.empty())\n        return val\n\nStatus: This code is not yet reviewed.\nReview: This code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254887,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Group::getIdFields() const {\n    if (_idFieldNames.empty()) {\n        invariant(_idExpressio\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254894,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n    // Not spilled, and not streaming.\n    if (_groups->empty())\n        return\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 256950,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Tensor* output) {\n    if (output->CopyFrom(input, shape\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259183,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not working.\nI am getting the following error",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259188,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "ID id;\n    i\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259251,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "AVUI);\n    if (!ret\n\nStatus: This code is not working.\nI am getting the following error",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259536,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "CURLU *curl_url(void)\n{\n  return calloc(sizeof(struct Curl_URL), 1);\n}\n\nStatus: This code is not used in the project.\n\nCURLU *",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259545,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ";\n\n  /* Find the start of the hostname */\n  sep = strstr(url\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261429,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic inline int decode_coded_sub_block_flag(thread_context* tctx,\n                                              int cIdx,\n                          \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261730,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "offset;\n        _size\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261752,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "need more data!\n        return\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261904,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261966,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\nThe function njs_decode",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261998,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "cache_foreach(struct Curl_easy *data,\n                            struct conncache *connc,\n                            void *param,\n    \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 262080,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "const context)\n      : OpKernel(context) {\n    OP_REQUIRES_OK(context, context->GetAttr(\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 262723,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 264237,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic void audio_capture_destroy(void *opaque)\n{\n}\n\nStatus: This code is not used in the current version of the code.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 265420,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return \"\";\n\n\tunsigned int start = 0;\n\tfor (; start<fulltext.\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 267961,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 267974,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ")\n\nStatus: This code is not reviewed.\nReview: This code is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 270361,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "(ok_inflater *inflater,\n                                           const ok_inflater_huffman_tree *tree) {\n \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 270768,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "fail_command = xstrdup(\"boot\");\n\n\tglobalvar_add_simple_int(\"login.timeout\", &login_timeout, \"%d\");\n\tglobal\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 272334,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 273874,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_NLST(ctrl_t *ctrl, char *arg)\n{\n\tlist(ctrl, arg, 1);\n}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 273911,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic void handle_MLST(ctrl_t *ctrl, char *arg)\n{\n\tlist(ctrl, arg, 2);\n}\n\nStatus: This code is not used in the current version of the program.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274642,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ";\n\tGtkListStore *list_store = (GtkListStore *) gtk_tree_vi\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274665,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "event){\n\t//screen.last_x = ((GtkAdjustment *)screen.win.hAdjustment)->value;\n\ts\n\nStatus: This code is not working.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274724,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274725,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "/* make sure se don't get caught \n\nStatus: This code is not tested.\n*/\n\tif (tool",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274756,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "= NULL;\n\n\nStatus: This code is not tested.\n\tif (type == ATTR",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274861,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ",\n                          BuiltinOpe\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274873,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "int>> test_s\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 275499,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 275931,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ") {\n#if uECC_VLI_NATIVE_LITTLE_ENDIAN\n\nStatus: This code is not tested.\n#endif\n#if u",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 276904,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ");\n}\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 276987,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_FragmentReader(fragment_reader), m_TrackId(track_id) {\n      \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 279926,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "TRUE;\n    }\n    retu\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281058,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "cu_re\n\nStatus: This code is not in the kernel.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281093,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "frm_po\n\nStatus: This code is not part of the main kernel code.\nIt",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281117,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_MAX_DEPTH)\n\t\tret\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 282878,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "is not part of the official codebase and is provided",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 283744,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "*dc = DEVICE_CLASS(klass);\n    ResettableClass *rc = RESETTABLE_CLA\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 286742,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "review:\nstatic TPM_RESULT SWTPM_RollAndSetGlobalIvec(tlv_data *td,\n                                             uint16_t tag_ivec,\n                           \n\nStatus: This code is tested and working.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 289286,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "t var, unsigned int val,\n\t\t\t\n\nStatus: This code is working fine.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 291764,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 291804,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292140,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "resolved_klass());\n\n  /\n\nStatus: This code is not yet reviewed.\n\nCode security review:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292209,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the code review of the\nalert",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292229,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n\tThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293522,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ") {\n\tpj_sc\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293534,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293551,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294453,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "P\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294517,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294557,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "}\n\nStatus: This code is not used in the codebase.\n\nCode security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 300828,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ";\n\tu3\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 301421,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ",\n\t\t\t\t     TALLOC_CTX *mem_\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 301502,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the \"find_keepcap_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 307846,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "klass_by_index(constantPoolHandle cpool,\n                                   int index,\n                                   bool& is\n\nStatus: This code is not yet ready for use.\nThe code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 307867,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_buffer = (char*)arena()->Amall\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309814,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": This code is part of the NCURSES library.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309859,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return NCURSES_SP_NAME(mcprint) (CURRENT_SCREEN, data, len);\n}\n\nStatus: This code is not in the NCURSES source tree.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309965,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "reset = is_reset;\n    use_init = is_init;\n}\n\nStatus: This code is not used in the project.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310000,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310038,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "\"Print all distinct comb\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310059,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "CURRENT_SCREEN ? CURRENT_SCREEN->_outchars : _nc_prescreen._outchars;\n}\n\nStatus: This code is not used in the current version of the code.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310089,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.\n_nc_tparm_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310146,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310154,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "d expe\n\nStatus: This code is not yet ready for use.  It is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310321,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n  return -1;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312439,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "on the dummy buffer, close that\n    // window.  If we\n\nStatus: This code is not used in the current version of the code.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312522,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "used to get the property items of a QF",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312524,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313737,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "text, NU\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313759,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "i\n\nStatus: This code is a part of the code security review.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313775,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the NV_GD library.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313808,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314472,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not in the kernel.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314496,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the pjmedia library.\nCopyright",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314505,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "ctx->last_error = PJMEDI\n\nStatus: This code is not working.\nI am getting the following error",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314744,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure. It is vulnerable to buffer overflow.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 316957,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "c_has_perm(&selinux_state,\n\t\t\t   \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317011,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "inode *new_dir,\n\t\t\t     struct dentry *new_dentr\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317033,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "u32 sid;\n\tint\n\nStatus: This code is used to get the process attributes from the SELin",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317042,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "unsigned long prot, unsigned long flags)\n{\n\tstruct common_audit_data ad\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317087,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return smack_from_secid(skb->\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317211,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return 0;\n\ti\n\nStatus: This code is used to check if the user has the right to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317357,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n\t}\n\treturn",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 318777,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "DOUBLE_SIZE];\n   \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326102,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the BT_REGCOMP function.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326112,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "is not part of the standard.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326616,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326637,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "/* Select the best implementatio\n\nStatus: This code is not tested.\n*/\n\tstruct timeval tv",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 328853,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "RBinJa\n\nStatus: This code is not yet implemented.\n*/\n\tif (",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 328997,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "If t\n\nStatus: This code is not yet implemented.\n\t*/\n\treturn",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 333038,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not used.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 333523,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_width, gdImagePtr pRes, unsigned int dst_width, unsigned int dst_height, unsigned i\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 335089,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "cipher_sg_lis\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336527,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n    auto &clients(reds->mig_wait_disconnect_clients);\n    g_w\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336538,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n    struct {\n        SpiceLinkHeader header;\n        SpiceLinkReply reply;\n    }\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336584,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ":\nSpiceWatch *reds_core_watch_add(RedsState *reds,\n                                int fd, int event_mask,\n                                SpiceWatchFun\n\nStatus: This code is not yet ready for use.\nThe code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 337803,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "__\n\nStatus: This code is not tested.\n\tstruct sctp_chunk",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338107,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "()) {\n    o << S64LEB(getTypeIndex(ty\n\nStatus: This code is not yet ready for use.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338108,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ");\n  curr->type = getType();\n  curr->name = get\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338151,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "yl\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338223,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "= getU32LEB();\n}\n\nStatus: This code is not in the WasmBinaryBuilder class. It",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338240,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "2LEB();\n  if (tableIdx >= tables.s\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 339732,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n\tThe function rv_alloc",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343148,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "*esph,\n\t\t\t\t\t     struct \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343290,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_name = pwd.pw_gecos = pwd.pw_\n\nStatus: This code is not secure.\nThe function fakegetpwnam",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343311,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 344228,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 344819,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not secure.\n\tif (buf == NULL",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 346453,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349263,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "int length = indexes * sizeof(\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349867,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_rpc *prpc = NULL;\n\tunsig\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349868,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 352976,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "else\n\t\treturn onoff ? -1 : 0;\n}\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353120,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "ColorPtr blend, SplashColorMode cm) {\n  int i, x;\n\n#ifdef S\n\nStatus: This code is not tested.\n\n#endif\n\n  for (",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353185,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "str,\n\t\t\t\t\t       int width, int height,\n\t\t\t\t\t       b\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353195,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "T3FontCache *t3Font;\n\nStatus: This code is not yet reviewed.\n  if (t3",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353240,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.\n  ) {\n    return",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 355642,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "code is a part of the code security review.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359216,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "work);\n\n\twake_up_all(&rb->wai\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359260,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "NEIGHBOR_STR\n       NEIGHBOR_ADDR_STR\n\nStatus: This code is not yet ready for use.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359331,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "(deny|permit) .LINE\",\n       IP_STR\n    \n\nStatus: This code is not working.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359345,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "/* If zlo\n\nStatus: This code is not yet reviewed.\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359375,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "\\n\"\n     \n\nStatus: This code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359482,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.\n\nThis code is not yet",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359516,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "|ospf|rip|static)\",\n       \"Redistribute informa\n\nStatus: This code is not yet implemented.\n\nDescription:\nThis code",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359519,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "p *\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359529,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n  struct stream *s;\n  struct stream *packet;\n\nStatus: This code is used to send a capability to a peer.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359566,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet implemented.\n\nThis code is not yet",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359635,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "NO_STR\n       \n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 360828,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 362313,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "const struct snd_usb_audio_quirk *quirk)\n{\n\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 364760,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "u_cb, copyID);\n\n    return abort;\n}\n\nStatus: This code is not used in the current version of the code.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 364784,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "// the tags will be placed here\n    int\t\t*mat\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 365613,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "right->left =\n\nStatus: This code is not tested.\n_asn1_set_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366188,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_ns;\n\tif (ns\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366191,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ");\n\tif \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366245,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "READONLY) || sb_rdonly(mnt->mnt_sb);\n}\n\nStatus: This code is not used in the kernel.\nIt is used",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366327,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "struct mnt_namespace *ns;\n\tstruct super_bloc\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369119,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "*arg = \n\nStatus: This code is not yet tested.\n*/\nstatic int io",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369150,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "*bl;\n\tstruct io_\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369152,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "if (!force && __io_cqring_events(ctx) == ct\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369161,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "timeo\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369168,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "someo\n\nStatus: This code is not yet ready for review.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369179,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369293,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "->fi\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369356,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369358,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not a security issue.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369368,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is a security review.\n\tThe code is a",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369382,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "req->flags & REQ_F_SUPPORT_NOWAIT;\n}\n\nStatus: This code is not supported by the kernel.\nThe kernel does",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 372349,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\nThe code is vulnerable to buffer",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 379650,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_accesses \n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 383347,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "0;\n\nStatus: This code is not secure.\n  for (i =",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 383373,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n\tgdImagePtr im =",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384127,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_ne\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384798,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "a part of the kernel.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384818,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "}\n\nStatus: This code is not secure.\nReason: The code is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384864,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nvim_isalpha(int c)\n{\n    return vim_islower(c) || vim_isupper(c);\n}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385860,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "op\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385868,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "\".\" and \"..\" are spe\n\nStatus: This code is not yet tested.\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385881,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n\t\tif (!f->f_\n\nStatus: This code is not in the kernel.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385893,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "op\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385896,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n\tint error;\n\tint is_dir =\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385940,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_flags *op,\n\t\t\tbool g\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 386526,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "72):\n    if (groupCode==72) {\n  \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387587,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_t size, unsigned int count)\n{\n\treturn sizeof(struct user_element) + size * count;\n}\n\nStatus: This code is not secure.\n\nThe code above is not secure",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387600,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387764,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed. Please review it and submit a",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387776,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nvoid InstanceKlass::release_C_heap_structures() {\n  // Can't release the constant pool here because the constant pool can be\n  // deallocated separate\n\nStatus: This code is not yet implemented.\n  // The constant pool",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387813,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic bool method_matches(const Method* m,\n                           const Symbol* signature,\n                           bool skipping_overpass,\n   \n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387828,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "bool is_static, fieldDescriptor* fd) const {\n  Klass* klass = const_cast<InstanceKlass*>(this);\n\nStatus: This code is not yet tested.\nbool InstanceKlass::find",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 389550,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "*URL, const char *encoding, int options)\n{\n   \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393463,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ");\n    SQInteger size = a->Size();\n    SQObj\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393499,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": This code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393533,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ";\n}\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 398530,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 400721,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_copy_nocheck(from\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 401561,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "] __aligned(4)\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409425,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nshell_resized(void)\n{\n    set_shellsize(0, 0, FALSE);\n}\n\nStatus: This code is not working.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409465,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet complete.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409505,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "busy = FALSE;\n\n    /*\n     * Avoid recursiveness, can happen when setting the wind\n\nStatus: This code is not tested.\n*/\n    if (busy",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 411920,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "token_rule_t *table, int flags)\n\nStatus: This code is not yet reviewed.\n\nThe code is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 412121,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "ub_packed_rrset_key*\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 412129,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_query[DNSCRYPT_MAGIC_HEADER_L\n\nStatus: This code is not yet ready for use. It is a work",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 413653,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 413848,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_info,\n                                     Bytecodes::Code code, TRAPS) {\n\n  Handle nested_e\n\nStatus: This code is not yet implemented.\n\n  // If the method",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 415215,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 417082,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "player)\n\t\treturn player->isRepeating();\n\t\t\n\treturn repeat;\n}\n\nStatus: This code is not secure.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 417097,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "if (player)\n\t\treturn player->grabChannelInfo(chn, channel\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 427229,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "varstack (FuncState *fs) {\n  return reglevel(fs, fs->nactvar);\n}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 427742,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "mntent *mnt;\n\n\t/* make sur\n\nStatus: This code is not tested.\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 430342,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ", \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 430412,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "int \n\nStatus: This code is used to parse the vlan attribute from the nlat",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432150,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nPipelineD::buildInnerQueryExecutorGeoNear(const CollectionPtr& collection,\n                                          const NamespaceString& nss,\n     \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432153,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "review:\nStringData extractGeoNearFieldFromIndexes(OperationContext* opCtx,\n                                          const CollectionPtr& collection) {\n    in\n\nStatus: This code is not yet reviewed.\nCode security review:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432161,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ") {\n    if (auto docSourceCursor =\n            dynamic_cast<DocumentSourceCursor*>(\n\nStatus: This code is not reviewed.\nReview: This code is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432194,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "->mr,\n        .fv = fv,\n        .offset_with\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432218,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "physical_memory_map(AddressSpace *as, hwaddr addr,\n                              hwaddr *plen,\n                              bool is_write)\n\n\nStatus: This code is not yet implemented.\n\nDescription:\nThis function",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432300,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 434905,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "const \n\nStatus: This code is a security review.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436046,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "io_free_pa\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436103,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "(struct io_kiocb *req)\n{\n\treturn req->flags & IO_REQ_CLEAN_FLAGS;\n}\n\nStatus: This code is not used in the current version of the kernel.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436105,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet implemented.\n*/\n\treturn",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437333,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437363,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "do {\n      r = setup_c\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437701,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 439494,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ")\n\nStatus: This code is not secure.\nSquashfs_operations *",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 441806,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "(xkbGetNamedIndi\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 442570,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "i\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 442792,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return CURLFTPMETHOD_SINGLECWD;\n  if(cur\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 444909,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_ISLNK(mstat.st_mode))\n\t\treturn EMLINK;\n\tretur\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 445872,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_data)\n{\n\tFileData    *fdat\n\nStatus: This code is not tested.\n\tfdat = (FileData",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 445923,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 446107,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "conte\n\nStatus: This code is not working.\nI am getting the following error",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450377,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "security review:\nstatic void vnc_dpy_switch(DisplayChangeListener *dcl,\n                           DisplaySurface *surface)\n{\n    static const char placeholder_msg[] =\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450378,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450381,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "RECT;\n\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450407,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_t i, pwle\n\nStatus: This code is not tested.\n    if (vs->auth",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 452250,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "*uri\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 453014,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "net_device *dev = netdev_notifier_i\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 453034,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "const struct nft_immediate_expr *p\n\nStatus: This code is not tested.\n\tif (expr->type",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 455299,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "the rshd/sshd case out of th\n\nStatus: This code is not yet tested.\n*/\n  if (",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 455358,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet complete.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459212,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_proto *orig_tp,\n\t\t\t\t struct tcf_result *r\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459218,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_pointer(\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459513,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "callchain_entry *entry;\n\tint rctx;\n\n\tentry\n\nStatus: This code is not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 462314,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "(stream * s, double v)\n{                               /* Figure the format--easier than printing and chipping out the\n            \n\nStatus: This code is in the public domain.\n*/\n    if",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 462425,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.\n\tif (iLen",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 463116,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "0);\n   \n\nStatus: This code is not secure.\n    if (d->ref",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 463212,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ",\n                      struct mailbox *newmailbox, uint32_t newuid,\n       \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 466163,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "compare EAX against destination. */\n\tctxt->src.orig_val = ctxt\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 466174,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return X86EMUL_CONTINUE;\n}\n\nStatus: This code is not used in the emulator.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 468328,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return;\n\n  client->priv->typ\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 468347,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\ng_socket_client_get_family (GSocketClient *client)\n{\n  return client->priv->family;\n}\n\nStatus: This code is not used in the code.\n\ng_socket",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 473895,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ":  op = OP_EXA\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 473945,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n  The code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 474046,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 474065,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_entry *ptr;\n\n  \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 476133,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "54)\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477290,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.\n*/\n\t} else",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477356,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "255, consumed = 0;\n\tchar *value = malloc (size);\n\tif (valu\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477816,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "handler *h = NULL;\n\tbool found;\n\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 481275,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 482645,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "code is not in the kernel.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 482687,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 484715,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "\", \"End of buffer\\n\");\n        buf->error \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 486784,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "(uint32_t *desc)\n{\n    return desc[1] & DESC_1_LENGTH;\n}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 486830,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "CadenceGEMState *)opaque;\n\nStatus: This code is a part of the Cadence GEM driver. It",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 487644,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_call_chain(&nh->head, val, v);\n}\n\nStatus: This code is not used in the kernel.\nThis code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 488343,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "limit = current->signal->rlim[RLIMIT_FS\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 488361,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ":\nint in_gate_area_no_task(unsigned long addr)\n{\n\treturn 0;\n}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 489210,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 492681,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "screen = terminal->pvt->scre\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 500092,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return ((KSSL_CTX *) kssl_calloc(1, sizeof(KSSL_CTX)));\n        }\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 502699,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "This code is not secure.\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 502710,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "cb) (SSL *ssl, X509 **x509,\n                                      \n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 503865,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 507764,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_GROUP *group,\n                                            ECPKPARAMETERS *params)\n{\n    int ok = \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508331,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "is not used in the current version of MySQL.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508772,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "info->unp\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508810,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "::body_utf8_append_escape(THD *thd,\n                                               const LEX_STRING *txt,\n                       \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508861,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nList<Item>* st_select_lex_node::get_item_list()      { return 0; }\n\nStatus: This code is not used in the project.\n\nCode security review",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508910,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "unit->derived);\n\n  if (unit->with_e\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508922,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "list(thd, group_list, item, asc);\n}\n\nStatus: This code is not secure.\n\nReason: The code is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509482,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "new state\n\nStatus: This code is not yet implemented.\n*/\n    ds_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509495,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "func(file, handler_ind\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509520,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "rkey_function find_flag)\n{\n  \n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512243,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "cache_datetime(THD *thd)\n   :Item_cache_temporal(thd, &type_handler_datetime2) { }\n\nStatus: This code is not used in the codebase.\n\nThis code",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512245,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "not secure.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512267,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return compare_e_json_str_basic(*b, *a);\n}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512310,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "top_level_item();\n  return false;\n\nStatus: This code is not in the optimizer.\n}\n\nbool Item",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512331,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "thd)\n{\n  DBUG_ENTER(\"Item_in_optimizer::fix_left\");\n  /*\n    Here we will store pointer on place of main storage\n\nStatus: This code is not tested\n*/\n  DBUG_PRINT",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512348,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ");\n  stack_used= available_stack_size(t\n\nStatus: This code is not in the current release.\nStatus: This",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512372,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512448,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "(str, q\n\nStatus: This code is not secure.\nThe function is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512543,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{ return convert_to_basic_const_item(thd); }\n\nStatus: This code is not in the current version of the code.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512600,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n  return compare_e_json_str_basic(*a, *b);\n}\n\nStatus: This code is not secure.\n\nThe code is not secure because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512601,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "rcontext_handler *rh,\n                         const LEX_CSTRING *sp_var_name,\n    \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512664,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return false;\t\t\t\t// Null value\n\n  uint start,end\n\nStatus: This code is a part of the project \"Code security review\".",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512676,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "int()\n{\n  DBUG_ASSERT(fixed == 1);\n  return cmp.compare();\n}\n\nStatus: This code is not tested.\n\nCode security review:\nlong",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512765,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "swap(other.m_decim\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512840,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\ncmp_item* cmp_item_row::make_same()\n{\n  return new cmp_item_row();\n}\n\nStatus: This code is not tested.\n\nCode security review:\ncmp",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512930,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "*) base)[pos]);\n  stat\n\nStatus: This code is not checked by the code security review.\nCode",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512957,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_field();\n \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513059,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "with_conversion(current_thd, &m_native,\n                                   &type\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513073,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "return m_type == DYN_COL_UINT || m_type == DYN_COL_INT;\n  }\n\nStatus: This code is not tested.\n\nCode security review:\nbool",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513174,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "char *plugin, const char *name,\n                                  int flags)\n{\n  st_bookmark *result= NULL;\n  \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513226,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nsys_var_pluginvar *cast_pluginvar() { return this; }\n\nStatus: This code is not safe.\n\nThe code is not safe because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513241,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "{\n \n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513257,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "func, **func_ptr= sum_funcs;\n    while\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513292,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "have_query_plan= QE\n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513293,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "_keyread ||\n     \n\nStatus: This code is not tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 514308,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "/*\n    update column maps now. it cannot be done in ::prepare() before the\n    optimizer, because the op\n\nStatus: This code is not tested.\n*/\n  if (this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 517452,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "next) {\n                switch (i\n\nStatus: This code is not yet tested.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 194989,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "t row,const ssize_t type,\n  const unsigned char *pixel\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194996,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "init_op_name) {\n  const auto& sig_def_map = me\n\nStatus: This code is not yet tested.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194998,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "GraphProperties& properties) const {\n  if (!IsReshape(node)) {\n    retur\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195017,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "->type !\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195019,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status ConstantFolding::EvaluateOneFoldable(const NodeDef& node,\n                                            std::vector<NodeDef>* outputs,\n          \n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195026,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(filp);\n\tstruct dentry *pa\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195028,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "UINT8) ? 8 : 16;\n    png::DecodeCon\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195029,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "();\n\n  if (props_->fwd_type_fn == nullpt\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195038,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195039,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "* ctx, const Tensor& input,\n                  const Tensor& filter, int row_stride, int col_stride,\n                  i\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195040,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\nStatus BuildXlaCompilationCache(DeviceBase* device, FunctionLibraryRuntime* flr,\n                                const XlaPlatformInfo& platform_info,\n\nStatus: This code is not yet reviewed.\n\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195055,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "context) override {\n    const Tensor& indices = context->input(0);\n    const Tensor& values = context->input(1);\n    con\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195056,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "security review:\ninline void BiasAndClamp(float clamp_min, float clamp_max, int bias_size,\n                         const float* bias_data, int array_size,\n           \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195059,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ")) {\n    return true;\n  }\n\n  i\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195067,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_def) {\n  FullTypeDef ft;\n  ft.set_ty\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195069,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not correct.\n\tThe code is not correct",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195073,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "png::DecodeCon\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195074,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not used in the current implementation.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195082,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "CEPTS);\n\n\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195083,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (!TensorShape::IsValid(proto.te\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195091,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "security review:\nllvm::Optional<Value> simplifyBroadcast(ShapeComponentAnalysis& analysis,\n                                        ValueRange shapes, Location loc,\n   \n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195092,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*operand) {\n  switch (kind) {\n    case Una\n\nStatus: This code is not working.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195095,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ERR_clear_error();\n#\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195216,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", AttrSlice attr_values,\n                            const FunctionDef::ArgAttrs* arg_attrs,\n   \n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195218,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "GVA\n\nStatus: This code is not yet implemented.\n  case NODE_G",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195220,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a part of the project.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195231,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.\n\tif (avc",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195233,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "shape =\n        GetUnknownOutputShape(node, output_por\n\nStatus: This code is not yet tested.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195234,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Index(const OpDef::ArgDef& arg_def, AttrSlice attr_values,\n                            const FunctionDef::ArgAttrs* arg_attrs,\n   \n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195246,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195261,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ops_.LookUp(node_def.op(), &op_reg_\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195274,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Down(GraphDef* optimized_graph, NodeDef* node,\n                                      const GraphProperties& propertie\n\nStatus: This code is not yet ready for use.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195289,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(0);\n    const Tensor& values = context->input(1);\n    con\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195291,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "context->input(1);\n\n    // We always return the input ref.\n    context->forw\n\nStatus: This code is not yet ready for review.\n\nCode security review",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195293,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n  The code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195294,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "GetStagingMap(ctx, def(), &map));\n    co\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195295,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "case NODE_GVA\n\nStatus: This code is not yet implemented.\n  case NODE_G",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195296,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", std::string_view> message) {\n        /* I\n\nStatus: This code is not tested.\n*/\n        if (start",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195302,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195328,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\nDescription: This code is not",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195331,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "int end_value_index, int dim_index) {\n  ShapeHandle unus\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195334,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195338,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195341,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "4_t OpLevelCostEstimator::CalculateOutputSize(const OpInfo& op_info,\n                                                  bool* found_unknown_shapes)\n\nStatus: This code is not yet reviewed.\n\nThe code is not yet",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195385,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nflatpak_dir_ensure_bundle_remote (FlatpakDir         *self,\n                                  GFile              *file,\n                              \n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195389,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "const protobuf::RepeatedPtrField<OpDef::AttrDef>& a2) {\n  std\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195391,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_widths_) {\n      OP_REQUIRES(\n          context, ngram_\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195398,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "getdev\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195399,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(const MutableGraphView& graph,\n                               const NodeDef& node) {\n  if ((IsIdentity(node) || IsIdent\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195402,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(dummy.data[0]) * size;\n#if d\n\nStatus: This code is not tested.\n#endif\n  return computed",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195403,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n  if (alloc_size <= 0) return NULL;\n  TfLiteIn\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195404,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Map<const Eigen::Matrix<T, Eigen::Dynamic, Eigen::Dynamic>>\n        ConstEigenMat\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195409,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n\t}\n\treturn;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195410,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "** output) override {\n    // Create a new SparseTensorSliceDatasetOp::Dataset, insert it in\n    // t\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195471,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*ptr_cha\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195565,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "String string_number_format(double d, int dec,\n                            const String& dec_point,\n                            const String& thousand\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195626,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "i\n\nStatus: This code is not secure.\n    if (len > v",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195629,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nStatus GetDeviceForInput(const EagerOperation& op, const EagerContext& ctx,\n                         TensorHandle* tensor_handle, Device** result) {\n \n\nStatus: This code is not tested.\nStatus: This code is not",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195665,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.\nnjs_array_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195668,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not very well written. It is not clear what",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195670,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195692,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "GenericCreate( const UBaseType_t uxQueueLength,\r\n                                       const UBaseType_t uxItemSize,\r\n           \n\nStatus: This code is tested and works.\n\nThis code is tested and",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195720,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(QuicServerConnectionState& conn) {\n  // Zero RTT read cipher is available after chlo is processed with the\n  // condition th\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195752,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a new SparseTensorSliceDatasetOp::Dataset, insert it in\n    // t\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195768,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "KernelContext* context) override {\n    // Only create one, if one does not exist already. Report status for all\n    // other exceptions\n\nStatus: This code is not yet reviewed.\n    // Create a new",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195800,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": This code is not tested.\n\tpixmap_version = bi",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195801,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.\n*/\nstatic void php_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195908,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195954,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "const pj_u\n\nStatus: This code is a part of the pj_dns_parser library",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195984,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a part of the DIMSScriptTypesBox class",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196231,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_.ok()) {\n    return;  // Already loa\n\nStatus: This code is not yet implemented.\nvoid TensorSliceReader::",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196276,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "enc_hdl *qeh, unsigned max_table_size,\n             unsigned dyn_table_size, unsigned max_risked_streams, int server\n\nStatus: This code is not yet ready for use.\nThe code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196316,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(d);\n\tunsigned char *tmp;\n\n\ttmp = xmalloc(len\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196578,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "endspaces = 0;\n\n\nStatus: This code is not in the current version of the compiler.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196587,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Tensor* pa\n\nStatus: This code is not secure.\n    OP_REQUIRES_OK",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196611,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "rv = read_auth\n\nStatus: This code is a part of the code security review.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196620,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "TensorShape& input_shape = input.shape();\n   \n\nStatus: This code is working fine.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196621,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not used in the current implementation.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196689,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(), &buf));\n    core::ScopedUnref s\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196698,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Impl(OpKernelContext* context,\n                               AsyncOpKernel::DoneCallback done = nullptr) {\n  // Note that s\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196705,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*a_values,\n                      const Tensor *a_shape, const Tensor *b) {\n  if (!TensorSh\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196790,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nStatus Examples::Initialize(OpKernelContext* const context,\n                            const ModelWeights& weights,\n                            const\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196817,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not secure.\nReason: The code is not",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196829,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "->session_state()->GetNewId();\n    TensorStore:\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196834,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_output(0, \n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196846,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "TfLiteDivParams*>(node->builtin_data);\n  OpData* data \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196860,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196885,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "input(kInputTensorIndex);\n    const Tensor& input_min = ctx->input(kInput\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196889,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "const uint8_t *p\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196893,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ssl::ScopedEVP_MD_CTX& md,\n                                                    uint8_t hash_buffe\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196894,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "DoQuickSanityCheck();\n\tModularArithmetic modn(m_\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197015,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197024,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0_flat = in0.fl\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197057,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "fileName_.empty())\n        return -1;\n    filesystem::path \n\nStatus: This code is not secure.\n    The file name is not",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197095,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\ninline void BinaryBroadcastFiveFold(const ArithmeticParams& unswitched_params,\n                                    const RuntimeShape& unswitched_inpu\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197110,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(c, 0), &v));\n    OP_\n\nStatus: This code is not yet ready for review.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197128,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "car);\n\n  switch (type) {\n  case NODE_GVA\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197142,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Tensor& input_min_range = ctx->input(1);\n    const Te\n\nStatus: This code is not yet ready for use.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197185,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "PutBitContext pb;\n  \n\nStatus: This code is not working.\nI am getting the following error",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197223,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197247,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_RETURN_IF_ERROR(AddNodeInternal(node\n\nStatus: This code is not yet implemented.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197262,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n    OP_REQUIRES(ctx, TensorSha\n\nStatus: This code is not yet ready for production use.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197305,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.\nReview: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197318,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ");\n    const string& name = handle.scalar<tstring>()();\n    auto \n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197326,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic Status ParseEquation(const string& equation,\n                              OperandLabels* input_labels,\n                              Labels* o\n\nStatus: This code is not tested.\nStatus: This code is not",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197359,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "pus_;\n  ite\n\nStatus: This code is not yet implemented.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197395,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "const Tensor& dims = context->input(1);\n\n    if (Te\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197466,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\nvoid RestoreTensor(OpKernelContext* context,\n                   checkpoint::TensorSliceReader::OpenTableFunction open_func,\n                   int pre\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197499,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": This code is a part of the GF_BifsDecoder class",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197511,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "();\n\n  if (m_ppDecodingMCU == NULL) {\n    m_p\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197518,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "& input = ctx->input(1);\n    Tensor* input_b\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197593,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197615,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ">* out_tensor) const {\n  DataType type;\n  TensorShape s\n\nStatus: This code is not tested.\nStatus: This code is not",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197632,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "njs_promise_capability_t *capability\n\nStatus: This code is not yet reviewed.\n\nThis code is not yet",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197666,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "handler_t handler)\n{\n    double              idx;\n    int64_t    \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197719,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ".\n    OpInputList ragged_nested_splits_in;\n    OP_REQUIRES_OK(contex\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197748,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "1);\n  const Tensor* perm = c->in\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197760,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "security review:\nTfLiteStatus EvalGatherNd(TfLiteContext* context, const TfLiteTensor* params,\n                          const TfLiteTensor* indices, TfLiteTensor* out\n\nStatus: This code is not tested.\nStatus: This code is not",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197796,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not secure.\n    The code is not secure",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197801,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "string& name,\n                                      const TensorSlice& slice, T* data) const {\n  std::vect\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197808,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197824,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "GF_CommandField\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197826,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "string, std::vector<PartialTensorShape>>*\n        shape_map,\n    const std::f\n\nStatus: This code is not yet ready for production use.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197893,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "* input,\n                    const TfLiteTensor* positions, TfLiteTensor* outp\n\nStatus: This code is not tested.\nI have not tested this code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197898,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "= ctx->input(1);\n    Tensor* input_b\n\nStatus: This code is not secure.\n    const Tensor& input_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197973,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "int first_arg = 0, ret = 0;\n  libcrun_c\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197998,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "input = context->input(0);\n    const TensorShape& input_shape = input.shape();\n   \n\nStatus: This code is working fine.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198003,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(ctx\n\nStatus: This code is a good example of how to use the OpKernel",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198004,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "4]\n    const Tensor& boxes = context->input(0);\n    // sc\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198116,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "input(\n\nStatus: This code is a good example of how to use the Tensor API",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198169,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "node,\n                               int index) {\n  TfLiteTensor* tensor = Ge\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198198,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Tensor* pa\n\nStatus: This code is not secure.\n    OP_REQUIRES_OK",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198239,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "1_sum;\n\tunsigned char *passwd2_sum;\n\ti\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198259,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "the input Tensors.\n    OpInputList params_nested_splits_in;\n    OP_REQUIRES_OK(context, c\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198282,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "review:\nvoid ReshapeSparseTensor(OpKernelContext *context,\n                         const Tensor &input_indices_in,\n                         const Tensor &inp\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198350,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "info;\n  struct addrin\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198399,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198449,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n    The function pjstun_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198452,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "security review:\nvoid ComparisonQuantized(const TfLiteTensor* input1, const TfLiteTensor* input2,\n                         TfLiteTensor* output, bool requires_broadcas\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198476,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198499,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "security review:\nstatic int uECC_sign_with_k(const uint8_t *private_key,\n                            const uint8_t *message_hash,\n                            unsigned \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198523,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "token_t;\n    OP_REQUIRES_OK(context, context->in\n\nStatus: This code is not yet ready for production use.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198545,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is a part of the i2c_md_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198552,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "out,\n                           size_t *out_len, const unsigned char *key,\n      \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198556,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "context *c = fiber_chec\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198566,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "char mod = 'i';\n   \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198588,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198662,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198692,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "kmaddress *k, struct net\n\nStatus: This code is not yet tested.\nThis code is not yet",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198703,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0, sizeof *jh);\n\n\nStatus: This code is not secure.\n  jh->j_type",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198736,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198743,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\nThe function is vulnerable to a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198927,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198983,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "t *dataoffset, uint16_t *hdrflags,\n                      \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199159,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "stream;\n\n\nStatus: This code is a part of the snd_pcm_oss_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199681,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "int drive = (long)bdev->bd_disk->p\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199712,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "kfree(clt);\n\nStatus: This code is not used in the current version of the driver.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199767,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "6];\t/* buffer for requestin\n\nStatus: This code is not yet tested.\n*/\n\tchar *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199834,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "want_cindent;\n\n    // Get here when we have finished typing a sequence of\n\nStatus: This code is in the process of being reviewed.\n\n    //",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199836,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not used.\n    return chr;\n}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199841,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200163,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "dev;\n\n\tif (!hid\n\nStatus: This code is a part of the elo_probe function.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200287,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(sk);\n\tstruct \n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200305,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "byte * end, int step, gp_file * file)\n{\t\t\t\t/*\n                                 * The PCX format theoretically a\n\nStatus: This code is not tested.\n*/\n\tconst byte *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200379,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200695,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "buf_attachment *a;\n\tstruc\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200781,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "unsigned char c = 0;\n    int len;\n\n    switch (*sp) {\n    case '\\\\\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200831,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "status_t *rs,\n                                 routerinfo_t *ri, time_t now,\n                                 i\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200895,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not used.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200934,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "virBuffer) buf = VIR_BUFFER_INITIALIZER;\n    g_aut\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200976,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201006,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "user *ptep_user, unsigned index,\n\t\t\t       pt_elem\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201007,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "in\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201343,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_obj(curren\n\nStatus: This code is not in the kernel.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201353,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is used to initialize the USB interface.\n\tThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201384,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a security review.\nDescription: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201872,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is a security review.\n\tgnutls_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201913,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", unsigned long clear)\n{\n\tint\t\t ret;\n\tin\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201925,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202082,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202125,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202276,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a part of the block_insert() function.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202304,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is a part of the code security review.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202392,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "= 0;\n\tLineContribType *re\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202600,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202659,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not used in the current implementation.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202677,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ")\n{\n    BDRVParallelsState *s = bs->o\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202688,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n    if (r <",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202708,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "match = NULL;\n\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202719,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "bool out, bool i\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202783,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.\n\t_THREAD_PRIVATE_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202810,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "t s,\n                      int flags, int h\n\nStatus: This code is not tested.\n_gcry_ecc_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202822,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": This code is a security review.\n    if (forward)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202888,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202889,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202943,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "/* error m\n\nStatus: This code is not yet tested.\n*/",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203614,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "buffe\n\nStatus: This code is not tested.\n\tstruct pxa3xx",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203622,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203902,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a part of the source code of the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203980,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "NULL;\n\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204016,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "2 dirh;\n\tchar buffer[size\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204017,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "char buffer[size\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204019,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n\tstruct squashfs_dir_header dirh;\n\tchar buffer\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204032,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204036,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204073,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "for (char *cptr = strto\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204101,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204115,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "str\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204138,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_fifo_push(s, s\n\nStatus: This code is a security review.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204195,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.\n*/\n    if (pj",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204278,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "char *q = dst + dst\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204351,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "SQObjectPtr temp;\n    bool belongs_to_static\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204412,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204425,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "u_char action;\n  struct bgp *\n\nStatus: This code is not tested.\nDescription: This code parses",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204495,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "fixed mus\n\nStatus: This code is not yet implemented.\n*/\n\treturn",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204534,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204535,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*/\n  j = ((stl->n\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204711,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ldb_val value, bool *matched)\n{\n\tcons\n\nStatus: This code is not yet reviewed.\n\nReview:\n\tThis",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204814,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "= tty->disc_data;\n\ttty->disc_data = NU\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204830,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "IS_MNT_U\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205570,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205630,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205734,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205736,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_BAD, &get_fuse_inode(inode)->state);\n}\n\nStatus: This code is not used in the kernel.\nIt is a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205747,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "= NU\n\nStatus: This code is not in the kernel.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205806,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205823,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", uint16_t zone, long long now,\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205838,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": This code is a security review.\n    //\n    //",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205870,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "bin_obj,\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206025,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "PG_CT\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206044,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "rdr::ZlibInStream* zis,\n                  const PixelFormat& pf, ModifiablePixel\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206510,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "w\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206555,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": This code is not a security issue.\n\nCode security review:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206588,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206639,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "nla)\n{\n\tu8 genma\n\nStatus: This code is not yet implemented.\n\treturn 0;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206665,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206736,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is a security review of the ftp_genlist()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206771,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n    // Allocate LWPolyline vertices (group code 90):\n    if (groupCod\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206781,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.\n\tif (iinfo->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206845,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "IER * h + id->device;\n\n\nStatus: This code is not secure.\n\tfor (i =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206942,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n    \n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206946,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207068,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n\tchar drc_name[MAX_DRC\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207069,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_NAM\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207071,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ILE)\n            throw IEX_NAMESPACE::Ar\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207150,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "nparams = sq_get\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207280,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "col;\n\nStatus: This code is a security review.\n    if (wp->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207520,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "hdr, \n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207700,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "FATAL << \" \n\nStatus: This code is not yet implemented.\n\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207703,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "{\n  lock_guard<std::recursive_mutex> guard(globalMutex);\n\n  string pipePath = endpo\n\nStatus: This code is not yet reviewed.\n\nCode security review:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207719,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207753,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "inode_info *pipe = i->pipe\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207754,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207755,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", iv_len \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207780,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n\tcache_im\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207803,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "irq_randomness);\n\tstruc\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207804,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "/* Note: this timer irq context must be accounted for as well. */\n\tacco\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207826,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*opt, __u32 timeo\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207990,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "has_acc\n\nStatus: This code is not yet reviewed.\nStatus: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208076,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208107,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(\n\nStatus: This code is not working as expected.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208115,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208370,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208430,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "list = file->priv\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208464,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "struct pgv *pg_vec = NULL;\n\tstruct packet_sock \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208522,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "example.com\" deny'\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208525,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "endif\n \n\nStatus: This code is a security review.\n    if (gotes",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208533,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "2, xmlChar end3) {\n    xmlCh\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208535,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not used.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208654,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "sessi\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208987,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "() && !mixer->isDeviceRemoved(player))\n\t\t\tmixer->r\n\nStatus: This code is not working.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209026,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\nvirNodeDeviceGetMdevTypesCaps(const char *sysfspath,\n                              virMediatedDeviceTypePtr **mdev_types,\n                            \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209106,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209801,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209927,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*err =\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209931,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic PresentationContext* PresentationContext_new(VideoClientContext* video, BYTE PresentationId,\n                                                  \n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209968,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "int\n    foundiptc,\n    tagsfound;\n\n \n\nStatus: This code is not tested.\n\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210050,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "var\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210090,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This code is not secure.\n\nThe cdf_read_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210091,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "struct stat a, b;\n\n\t/* We simply test wh\n\nStatus: This code is not tested.\n*/",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210161,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "100);\n\n\tif \n\nStatus: This code is not secure.\n\t{\n\t\tgdImage",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210203,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic void *seq_buf_alloc(unsigned long size)\n{\n\treturn kvmalloc(size, GFP_KERNEL_ACCOUNT);\n}\n\nStatus: This code is not used in the kernel.\nstatic void *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210204,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "int new_act\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210223,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(struct vrend_context *ctx,\n                         uint32_t dst_handle, uint32_t src_handle,\n                         const \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210271,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a security review of the code in the spell.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210278,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "//if (block->host) {\n    //    ram_block_noti\n\nStatus: This code is not working.\nI have tried to use the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210282,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure. The code is vulnerable to buffer overflow",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210283,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is not secure.\n\tThe function vhost_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210284,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210420,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ",\n                       int left_offset, int left_width, int num_tiles,\n      \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210453,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "unsigned int cou\n\nStatus: This code is not part of the standard.\n    unsigned int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210484,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "iocb *kioc\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210520,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210527,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210551,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is a part of the code security review.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210555,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210570,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "0x%x\\n\", off\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210571,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210619,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a part of the \"undo\" command.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210620,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "tio_rpmsg_chan\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210636,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "disc_data = NULL;\n\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210700,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n\tchar buffer[size\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210701,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_header_3 dirh;\n\tchar buffer[size\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210702,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "struct squashfs_dir_header dirh;\n\tchar buffer\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210814,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210834,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "logFileName = NULL;\n\n    if (asprintf(&logFileName, fname, idstri\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210866,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "xkbSelectEventsReq);\n \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210887,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210896,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_id;\n    int gene\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210904,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "char *ptr;\n\nStatus: This code is a part of the code security review.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210910,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a security review.\n    if (wp->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210928,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210961,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211090,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_user = NULL;\n\tstruct mntent\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211103,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_file != NULL)) {\n\t\tcons\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211113,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "atusb->usb_dev->dev, \"%\n\nStatus: This code is a security review of the USB code. It is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211136,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211181,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is a security review of the apprentice_load function.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211461,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This code is not checked.\n    if (eap->cmd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211471,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_data mpc;\n\tstru\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211473,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "guchar **data,\n\t\t       int     *x_hot, \n\t\t     \n\nStatus: This code is working fine.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211522,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "';' separa\n\nStatus: This code is not tested.\n    if (silent)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211563,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "curwin);\n#endif\n\nStatus: This code is a part of the code security review.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211567,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n  The code is not secure",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211650,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "t\t\t\tvalue, length = \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211695,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "This code is a security review.\n    The code is a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211700,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211773,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "char *value;\n\tchar output_raw;\n\tint \n\nStatus: This code is used to print the data in the format of the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211868,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "*ctx;\n\tstruct nft_flow_rule\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212095,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ";\n \n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212144,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212152,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "to %d: effective uid %\n\nStatus: This code is not used in the current version of the kernel.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212165,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212339,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "= si\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212347,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n    *s != NUL",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212403,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "win->w_\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212407,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ")\n\t\tretu\n\nStatus: This code is not filtered.\n\tif (fm->hdf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212436,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "int err\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212688,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", it is required that Secure\n\t * C\n\nStatus: This code is not yet implemented.\n\t * Connections are only",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212810,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "> REGIONAL_LARGE_OBJECT_\n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212818,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ghdr, \n\t\t\t\t       void \n\nStatus: This code is a part of the SIP protocol stack. It is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212822,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "max_data,\n                     pcs->status.write_pos - pcs->stat\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212829,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.\n*/\nstatic void php",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212834,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "ttGenTime,\n\tmulti_su\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212857,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a security risk.\n    The function qf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212871,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ",\n\t\tconst std::string& description,\n\t\tconst std::string& feed_ti\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212927,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ")\n{\n    NetClientState *nc = qemu_get_queue(\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212934,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Code security review:\nstatic int write_entry(struct mailbox *mailbox,\n                       unsigned int uid,\n                       const char *entry,\n                   \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212955,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213037,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is used to filter the big5 character.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213075,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_in_progress\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213370,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "AsyncResult *result,\n\t\t\t\t    gpointer      user_data)\n{\n  ConnectionAttempt *attemp\n\nStatus: This code is not tested.\nDescription: This code is called",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213482,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "uint16_t flags, uint16_t type,\n                             uint64_t o\n\nStatus: This code is not yet tested.\nThis code is not yet",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213513,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "assert(X != (double *) NULL);\n  \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213528,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "cgroup_su\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213589,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213998,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "OBJECT              *object;\n \n\nStatus: This code is a security review.\n \nDescription: This",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214003,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not secure.\n    The code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214124,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a part of the LZW compression algorithm.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214272,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(;;)\n\nStatus: This code is not secure.\n    if (line == NULL",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214276,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "struct tipc_a\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214282,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "attr\n\nStatus: This code is not yet reviewed.\nReview: This code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214336,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "key_\n\nStatus: This code is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214339,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214364,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ") {\n      if(!target->str) {\n         simplestri\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214909,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214948,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "nul(\n\nStatus: This code is a part of the Qmail-MTA source code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215073,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "BUILD_BU\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215122,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "a security review of the function getvcol.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215142,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", &keySizes);\n    UA_SecureChannel_init(&testChannel, &UA_Connec\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215188,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "t) abs(offset);\n    unsigned char *source = bu\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215312,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_secs;\n\ti\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215342,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "len, int write, int force,\n\t\tstruct page **pages, struct \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215374,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215391,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "struct sctp_endpoint *ep,\n\t\t\t\t     const struct sctp_association *asoc,\n\t\t\t\t     \n\nStatus: This code is not yet tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215399,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "is not yet implemented.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215400,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215549,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "code;\n    REG4  \n\nStatus: This code is a part of the unlzw.c file",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215921,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "set->mind;\n\nStatus: This code is not secure.\n  if (size > kw",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215948,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "not tested.\n\n*/\n\n  /*",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215976,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ",\n                                   int *ressize, bool is_icon)\n{\n\tWin3\n\nStatus: This code is not tested.\nThis code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216027,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_B\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216126,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "keytab_entry       \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216202,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "NULL;\n  sftp_message msg = NULL;\n  sftp_attribu\n\nStatus: This code is not tested.\nint sftp_mkdir(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216515,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": This code is not reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216637,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "named by @var{path}.  If @var{mode} is omitted\n\nStatus: This code is not yet tested.  It is not yet clear",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216654,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "request_escape_func_t *escape_func,\n\t\t\t\t       unsigne\n\nStatus: This code is not yet reviewed.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216726,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "CTX *actx\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216767,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_t max_size = (parser->auth_response\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216800,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "unsigned char *p = *data;\n\tunsig\n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216812,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ", OSSL_NELEM(name_fns));\n    return 1;\n}\n\nStatus: This code is not tested.\n\nThe code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216903,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "un= first_inner_uni\n\nStatus: This code is not optimized.\n  SELECT_LEX_UNIT",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216905,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ".elements))\n    hidden_bit_fi\n\nStatus: This code is not secure.\nThe code is not secure because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216906,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not secure.\nThe code is not secure because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216945,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\nbool Item_equal::create_pushable_equalities(THD *thd,\n                                            List<Item> *equalities,\n                            \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216946,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Status: This code is not in the current release.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216949,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(THD *thd, Field *org_field,\n                                   const char *name, TABLE *table,\n                    \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216973,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "_ctxt_t) * \n\nStatus: This code is not tested.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217176,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(req)) {\n                send_error(req, res, SC_FORBIDDEN, \"You do\n\nStatus: This code is not for public use.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217459,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "uncompressEntry (int index, const File& targetDirectory, bool shouldOverwriteFiles)\r\n{\r\n    auto* zei = entries.getUnchecked (index);\r\n\nStatus: This code is not secure.",
+    "sample_type": "vul"
+  }
+]

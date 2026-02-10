@@ -1,0 +1,45 @@
+================================================================================
+CWE-Based Circuit Visualization Analysis
+================================================================================
+Target CWEs: ['CWE-787', 'CWE-476', 'CWE-125', 'CWE-416', 'CWE-119', 'CWE-190']
+Output Directory: /home/chun7871/lu2025-17-14/chun7871/plots/cwe_circuits_20251207_190308
+================================================================================
+
+[INFO] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:13,  1.89it/s]Fetching 26 files:  50%|█████     | 13/26 [00:00<00:00, 26.69it/s]Fetching 26 files:  77%|███████▋  | 20/26 [00:00<00:00, 30.02it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 30.18it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:15,  7.66s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:20<00:10, 10.54s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  6.25s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  7.12s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] Model Loaded Successfully.
+
+[PHASE 1] Loading and organizing samples by CWE...
+
+[INFO] Found samples for 6 target CWEs:
+  - CWE-787 (Buffer Overflow (Out-of-bounds Write)): 36 samples
+  - CWE-476 (NULL Pointer Dereference): 20 samples
+  - CWE-125 (Out-of-bounds Read): 17 samples
+  - CWE-416 (Use After Free): 18 samples
+  - CWE-119 (Memory Buffer Operations): 13 samples
+  - CWE-190 (Integer Overflow): 9 samples
+
+[PHASE 2] Selecting representative samples...
+  ✓ CWE-787: Sample 214272 (length=401)
+  ✓ CWE-476: Sample 210278 (length=402)
+  ✓ CWE-125: Sample 206845 (length=352)
+  ✓ CWE-416: Sample 216946 (length=402)
+  ✓ CWE-119: Sample 206555 (length=400)
+  ✓ CWE-190: Sample 195402 (length=312)
+
+[INFO] Selected 6 samples for visualization
+
+[PHASE 3] Generating circuit visualizations...
+
+[1/6] Processing CWE-787...
+
+================================================================================
+Processing CWE: CWE-787
+Description: Buffer Overflow (Out-of-bounds Write)
+Sample ID: 214272
+Code Length: 401 characters
+================================================================================
+[STEP 1/3] Running model prediction...
+  0%|          | 0/50 [00:00<?, ?it/s]  2%|▏         | 1/50 [00:00<00:34,  1.41it/s]  4%|▍         | 2/50 [00:00<00:20,  2.33it/s] 10%|█         | 5/50 [00:01<00:06,  6.47it/s] 16%|█▌        | 8/50 [00:01<00:04, 10.06it/s] 18%|█▊        | 9/50 [00:01<00:05,  6.89it/s]

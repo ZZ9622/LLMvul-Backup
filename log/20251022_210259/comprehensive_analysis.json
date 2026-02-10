@@ -1,0 +1,97 @@
+{
+  "output_metrics": {
+    "energy": {
+      "metric": "energy",
+      "vul_stats": {
+        "mean": -22.0321875,
+        "std": 2.191158570004976,
+        "median": -22.1171875,
+        "min": -26.359375,
+        "max": -16.609375
+      },
+      "nonvul_stats": {
+        "mean": -22.12474609375,
+        "std": 2.1370263924403683,
+        "median": -22.09375,
+        "min": -26.109375,
+        "max": -15.9765625
+      },
+      "ks_test": {
+        "statistic": 0.0475,
+        "pvalue": 0.7582774273046589
+      },
+      "mann_whitney": {
+        "statistic": 81766.0,
+        "pvalue": 0.5890331628728882
+      },
+      "auroc": 0.5110375,
+      "effect_size": 0.042713328882565
+    },
+    "entropy": {
+      "metric": "entropy",
+      "vul_stats": {
+        "mean": 3.10653564453125,
+        "std": 0.5365659084167377,
+        "median": 3.06640625,
+        "min": 1.9228515625,
+        "max": 4.4140625
+      },
+      "nonvul_stats": {
+        "mean": 3.139306640625,
+        "std": 0.5610842223329167,
+        "median": 3.134765625,
+        "min": 1.61328125,
+        "max": 4.49609375
+      },
+      "ks_test": {
+        "statistic": 0.065,
+        "pvalue": 0.3670864569817871
+      },
+      "mann_whitney": {
+        "statistic": 76932.0,
+        "pvalue": 0.347914614892901
+      },
+      "auroc": 0.48082500000000006,
+      "effect_size": -0.05962162915630461
+    },
+    "margin": {
+      "metric": "margin",
+      "vul_stats": {
+        "mean": 1.0979449462890625,
+        "std": 0.3807556706951271,
+        "median": 1.080078125,
+        "min": 0.363037109375,
+        "max": 2.578125
+      },
+      "nonvul_stats": {
+        "mean": 1.1083087158203124,
+        "std": 0.41951482569788406,
+        "median": 1.05224609375,
+        "min": 0.266845703125,
+        "max": 2.677734375
+      },
+      "ks_test": {
+        "statistic": 0.055,
+        "pvalue": 0.5812138636684575
+      },
+      "mann_whitney": {
+        "statistic": 80385.5,
+        "pvalue": 0.9062196086024528
+      },
+      "auroc": 0.502409375,
+      "effect_size": -0.025837983684443407
+    }
+  },
+  "attribution_metrics": {},
+  "residual_metrics": {},
+  "representation_metrics": {
+    "separation": {
+      "inter_class_distance": 0.0,
+      "intra_vul_distance": 0.0,
+      "intra_nonvul_distance": 0.0,
+      "separation_ratio": 0.0
+    },
+    "average_cka": 0.0,
+    "average_cosine": 0.0
+  }
+}

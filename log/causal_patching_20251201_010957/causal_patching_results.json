@@ -1,0 +1,64 @@
+{
+  "experiment": "causal_patching",
+  "timestamp": "20251201_010957",
+  "config": {
+    "num_safe_samples": 50,
+    "num_vul_samples": 37,
+    "n_layers": 26,
+    "d_model": 2304
+  },
+  "flip_rates": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0,
+    "18": 0.0,
+    "19": 0.0,
+    "20": 0.0,
+    "21": 0.0,
+    "22": 0.0,
+    "23": 0.0,
+    "24": 0.0,
+    "25": 0.0
+  },
+  "key_layer": 0,
+  "max_flip_rate": 0.0,
+  "stage_statistics": {
+    "early_layers": {
+      "range": [
+        0,
+        8
+      ],
+      "avg_flip_rate": 0.0
+    },
+    "middle_layers": {
+      "range": [
+        8,
+        17
+      ],
+      "avg_flip_rate": 0.0
+    },
+    "late_layers": {
+      "range": [
+        17,
+        26
+      ],
+      "avg_flip_rate": 0.0
+    }
+  },
+  "detailed_results": {}
+}

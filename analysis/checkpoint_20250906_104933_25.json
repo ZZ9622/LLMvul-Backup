@@ -1,0 +1,161 @@
+{
+  "progress": "25/177",
+  "confusion_matrix": {
+    "TP": 7,
+    "TN": 0,
+    "FP": 18,
+    "FN": 0
+  },
+  "results": [
+    {
+      "index": 0,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 60202
+    },
+    {
+      "index": 1,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 110286
+    },
+    {
+      "index": 2,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 359553
+    },
+    {
+      "index": 3,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 36011
+    },
+    {
+      "index": 6,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 247368
+    },
+    {
+      "index": 7,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 298387
+    },
+    {
+      "index": 10,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 30420
+    },
+    {
+      "index": 14,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 370518
+    },
+    {
+      "index": 15,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 217320
+    },
+    {
+      "index": 16,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 58530
+    },
+    {
+      "index": 17,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 80261
+    },
+    {
+      "index": 18,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 385972
+    },
+    {
+      "index": 19,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 95417
+    },
+    {
+      "index": 20,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 53075
+    },
+    {
+      "index": 21,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 75387
+    },
+    {
+      "index": 23,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 252587
+    },
+    {
+      "index": 25,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 378981
+    },
+    {
+      "index": 26,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 44678
+    },
+    {
+      "index": 27,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 325310
+    },
+    {
+      "index": 28,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 105182
+    },
+    {
+      "index": 31,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 585379
+    },
+    {
+      "index": 33,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 346237
+    },
+    {
+      "index": 35,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 83415
+    },
+    {
+      "index": 38,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 520434
+    },
+    {
+      "index": 39,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 68123
+    }
+  ]
+}

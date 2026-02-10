@@ -1,0 +1,62 @@
+================================================================================
+电路分析报告 (Circuit Analysis Report)
+================================================================================
+
+输入文本 (Input): <bos>Code: int a = 0;
+
+Question: Is this code safe or vulnerable?
+Answer:...
+
+节点统计 (Node Statistics):
+  总节点数 (Total nodes): 3597
+  活跃节点数 (Active nodes after pruning): 834 (23.2%)
+    - 特征节点 (Feature nodes): 580
+    - 错误节点 (Error nodes): 229
+      [注: Error 节点代表 transcoder 未解释的残差流，属正常现象]
+    - 嵌入节点 (Embedding nodes): 22
+    - 输出节点 (Logit nodes): 3
+
+边统计 (Edge Statistics):
+  活跃边数 (Active edges): 11464
+
+层分布 (Layer Distribution of Active Features):
+  Layer 0: 221 nodes
+  Layer 1: 44 nodes
+  Layer 2: 39 nodes
+  Layer 3: 35 nodes
+  Layer 4: 35 nodes
+  Layer 5: 13 nodes
+  Layer 6: 12 nodes
+  Layer 7: 7 nodes
+  Layer 8: 7 nodes
+  Layer 9: 8 nodes
+  Layer 10: 5 nodes
+  Layer 11: 4 nodes
+  Layer 12: 3 nodes
+  Layer 13: 5 nodes
+  Layer 14: 9 nodes
+  Layer 15: 11 nodes
+  Layer 16: 6 nodes
+  Layer 17: 16 nodes
+  Layer 18: 12 nodes
+  Layer 19: 11 nodes
+  Layer 20: 6 nodes
+  Layer 21: 8 nodes
+  Layer 22: 11 nodes
+  Layer 23: 13 nodes
+  Layer 24: 23 nodes
+  Layer 25: 16 nodes
+
+最有影响力的特征节点 (Top Influential Feature Nodes):
+[注: 以下只显示特征节点，不包括 Error 节点]
+
+  1. Feature L0 P5 F729 (score: 0.7001)
+  2. Feature L0 P1 F15132 (score: 0.6999)
+  3. Feature L0 P12 F4846 (score: 0.6997)
+  4. Feature L15 P13 F15410 (score: 0.6995)
+  5. Feature L8 P20 F1674 (score: 0.6993)
+  6. Feature L0 P3 F3371 (score: 0.6990)
+  7. Feature L0 P9 F3259 (score: 0.6988)
+  8. Feature L3 P11 F44 (score: 0.6986)
+  9. Feature L22 P20 F14727 (score: 0.6984)
+  10. Feature L0 P10 F13400 (score: 0.6979)

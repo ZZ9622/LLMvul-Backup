@@ -1,0 +1,66 @@
+================================================================================
+电路分析报告 (Circuit Analysis Report)
+================================================================================
+
+输入文本 (Input): <bos>Code: void qemu_ram_free(struct uc_struct *uc, RAMBlock *block)
+{
+    if (!block) {
+        return;
+    }
+
+    //if (block->host) {
+    //    ram_block_notify_remove(block->host, block->max_lengt...
+
+节点统计 (Node Statistics):
+  总节点数 (Total nodes): 9350
+  活跃节点数 (Active nodes after pruning): 1644 (17.6%)
+    - 特征节点 (Feature nodes): 1168
+    - 错误节点 (Error nodes): 312
+      [注: Error 节点代表 transcoder 未解释的残差流，属正常现象]
+    - 嵌入节点 (Embedding nodes): 161
+    - 输出节点 (Logit nodes): 3
+
+边统计 (Edge Statistics):
+  活跃边数 (Active edges): 36006
+
+层分布 (Layer Distribution of Active Features):
+  Layer 0: 437 nodes
+  Layer 1: 136 nodes
+  Layer 2: 90 nodes
+  Layer 3: 77 nodes
+  Layer 4: 83 nodes
+  Layer 5: 37 nodes
+  Layer 6: 44 nodes
+  Layer 7: 16 nodes
+  Layer 8: 20 nodes
+  Layer 9: 16 nodes
+  Layer 10: 12 nodes
+  Layer 11: 6 nodes
+  Layer 12: 11 nodes
+  Layer 13: 7 nodes
+  Layer 14: 16 nodes
+  Layer 15: 11 nodes
+  Layer 16: 15 nodes
+  Layer 17: 16 nodes
+  Layer 18: 15 nodes
+  Layer 19: 12 nodes
+  Layer 20: 10 nodes
+  Layer 21: 9 nodes
+  Layer 22: 12 nodes
+  Layer 23: 19 nodes
+  Layer 24: 17 nodes
+  Layer 25: 24 nodes
+
+最有影响力的特征节点 (Top Influential Feature Nodes):
+[注: 以下只显示特征节点，不包括 Error 节点]
+
+  1. Feature L25 P160 F4419 (score: 0.7000)
+  2. Feature L0 P27 F5227 (score: 0.6998)
+  3. Feature L8 P160 F6647 (score: 0.6997)
+  4. Feature L0 P7 F1018 (score: 0.6996)
+  5. Feature L5 P147 F11963 (score: 0.6995)
+  6. Feature L0 P149 F11177 (score: 0.6992)
+  7. Feature L8 P160 F13100 (score: 0.6991)
+  8. Feature L0 P149 F7380 (score: 0.6990)
+  9. Feature L0 P149 F4262 (score: 0.6989)
+  10. Feature L1 P147 F6691 (score: 0.6988)

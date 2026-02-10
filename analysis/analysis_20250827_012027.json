@@ -1,0 +1,141 @@
+{
+  "timestamp": "20250827_012027",
+  "prompt": "France's capital city is called",
+  "l0_avg_per_layer": [
+    {
+      "layer": 0,
+      "avg_L0_per_pos": 85.14285714285714,
+      "total_L0": 596
+    },
+    {
+      "layer": 1,
+      "avg_L0_per_pos": 53.285714285714285,
+      "total_L0": 373
+    },
+    {
+      "layer": 2,
+      "avg_L0_per_pos": 46.285714285714285,
+      "total_L0": 324
+    },
+    {
+      "layer": 3,
+      "avg_L0_per_pos": 48.714285714285715,
+      "total_L0": 341
+    },
+    {
+      "layer": 4,
+      "avg_L0_per_pos": 80.71428571428571,
+      "total_L0": 565
+    },
+    {
+      "layer": 5,
+      "avg_L0_per_pos": 86.71428571428571,
+      "total_L0": 607
+    },
+    {
+      "layer": 6,
+      "avg_L0_per_pos": 108.14285714285714,
+      "total_L0": 757
+    },
+    {
+      "layer": 7,
+      "avg_L0_per_pos": 76.71428571428571,
+      "total_L0": 537
+    },
+    {
+      "layer": 8,
+      "avg_L0_per_pos": 44.714285714285715,
+      "total_L0": 313
+    },
+    {
+      "layer": 9,
+      "avg_L0_per_pos": 55.57142857142857,
+      "total_L0": 389
+    },
+    {
+      "layer": 10,
+      "avg_L0_per_pos": 64.57142857142857,
+      "total_L0": 452
+    },
+    {
+      "layer": 11,
+      "avg_L0_per_pos": 6.428571428571429,
+      "total_L0": 45
+    },
+    {
+      "layer": 12,
+      "avg_L0_per_pos": 4.857142857142857,
+      "total_L0": 34
+    },
+    {
+      "layer": 13,
+      "avg_L0_per_pos": 6.285714285714286,
+      "total_L0": 44
+    },
+    {
+      "layer": 14,
+      "avg_L0_per_pos": 7.714285714285714,
+      "total_L0": 54
+    },
+    {
+      "layer": 15,
+      "avg_L0_per_pos": 8.428571428571429,
+      "total_L0": 59
+    },
+    {
+      "layer": 16,
+      "avg_L0_per_pos": 11.857142857142858,
+      "total_L0": 83
+    },
+    {
+      "layer": 17,
+      "avg_L0_per_pos": 11.285714285714286,
+      "total_L0": 79
+    },
+    {
+      "layer": 18,
+      "avg_L0_per_pos": 12.285714285714286,
+      "total_L0": 86
+    },
+    {
+      "layer": 19,
+      "avg_L0_per_pos": 13.142857142857142,
+      "total_L0": 92
+    },
+    {
+      "layer": 20,
+      "avg_L0_per_pos": 10.428571428571429,
+      "total_L0": 73
+    },
+    {
+      "layer": 21,
+      "avg_L0_per_pos": 10.857142857142858,
+      "total_L0": 76
+    },
+    {
+      "layer": 22,
+      "avg_L0_per_pos": 15.0,
+      "total_L0": 105
+    },
+    {
+      "layer": 23,
+      "avg_L0_per_pos": 21.714285714285715,
+      "total_L0": 152
+    },
+    {
+      "layer": 24,
+      "avg_L0_per_pos": 29.285714285714285,
+      "total_L0": 205
+    },
+    {
+      "layer": 25,
+      "avg_L0_per_pos": 36.285714285714285,
+      "total_L0": 254
+    }
+  ],
+  "paths": {
+    "log_file": "/home/chun7871/lu2025-17-14/chun7871/log/run_20250827_012027.log",
+    "json_report": "/home/chun7871/lu2025-17-14/chun7871/analysis/analysis_20250827_012027.json",
+    "l0_plot": "/home/chun7871/lu2025-17-14/chun7871/analysis/l0_per_layer_20250827_012027.png"
+  }
+}

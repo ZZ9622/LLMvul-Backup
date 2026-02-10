@@ -1,0 +1,35 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:12,  2.03it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 18.59it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 31.44it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 40.94it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 30.11it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:01<00:03,  1.81s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:05<00:02,  2.82s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:05<00:00,  1.68s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:05<00:00,  1.88s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 236 VUL samples (optimized GPU utilization)
+Exception in thread Thread-3 (producer):
+Traceback (most recent call last):
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/chun7871/lu2025-17-14/chun7871/script/prime2.py", line 677, in producer
+    batch_results = run_prediction_batch(batch)
+  File "/home/chun7871/lu2025-17-14/chun7871/script/prime2.py", line 486, in run_prediction_batch
+    enc = {k: (v.pin_memory() if isinstance(v, torch.Tensor) else v) for k, v in enc.items()}
+  File "/home/chun7871/lu2025-17-14/chun7871/script/prime2.py", line 486, in <dictcomp>
+    enc = {k: (v.pin_memory() if isinstance(v, torch.Tensor) else v) for k, v in enc.items()}
+RuntimeError: Found no NVIDIA driver on your system. Please check that you have an NVIDIA GPU and installed a driver from http://www.nvidia.com/Download/index.aspx
+Traceback (most recent call last):
+  File "/lunarc/nobackup/projects/lu2024-17-13/chun7871/script/test_neuron_tracking.py", line 22, in <module>
+    import prime2
+  File "/home/chun7871/lu2025-17-14/chun7871/script/prime2.py", line 1706, in <module>
+    vul_results, vul_predictions = process_samples_with_attr_pool(vul_prompts, tag="VUL")
+  File "/home/chun7871/lu2025-17-14/chun7871/script/prime2.py", line 726, in process_samples_with_attr_pool
+    tok = q.get(timeout=0.1)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/queue.py", line 180, in get
+    self.not_empty.wait(remaining)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/threading.py", line 324, in wait
+    gotit = waiter.acquire(True, timeout)
+KeyboardInterrupt

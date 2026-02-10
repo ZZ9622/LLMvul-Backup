@@ -1,0 +1,63 @@
+================================================================================
+Circuit Analysis Report
+================================================================================
+
+Input: <bos>Code: static void fix_dl_name(MEM_ROOT *root, LEX_STRING *dl)
+{
+  const size_t so_ext_len= sizeof(SO_EXT) - 1;
+  if (my_strcasecmp(&my_charset_latin1, dl->str + dl->length - so_ext_len,
+         ...
+
+Node Statistics:
+  Total nodes: 9863
+  Active nodes after pruning: 1564 (15.9%)
+    - Feature nodes: 1090
+    - Error nodes: 291
+      [Note: Error nodes represent unexplained residual stream]
+    - Embedding nodes: 180
+    - Logit nodes: 3
+
+Edge Statistics:
+  Active edges: 28139
+
+Layer Distribution of Active Features:
+  Layer 0: 440 nodes
+  Layer 1: 102 nodes
+  Layer 2: 87 nodes
+  Layer 3: 72 nodes
+  Layer 4: 79 nodes
+  Layer 5: 34 nodes
+  Layer 6: 38 nodes
+  Layer 7: 14 nodes
+  Layer 8: 22 nodes
+  Layer 9: 18 nodes
+  Layer 10: 13 nodes
+  Layer 11: 5 nodes
+  Layer 12: 7 nodes
+  Layer 13: 6 nodes
+  Layer 14: 13 nodes
+  Layer 15: 10 nodes
+  Layer 16: 12 nodes
+  Layer 17: 13 nodes
+  Layer 18: 15 nodes
+  Layer 19: 14 nodes
+  Layer 20: 10 nodes
+  Layer 21: 6 nodes
+  Layer 22: 12 nodes
+  Layer 23: 16 nodes
+  Layer 24: 16 nodes
+  Layer 25: 16 nodes
+
+Top Influential Feature Nodes:
+[Note: Showing feature nodes only, excluding Error nodes]
+
+  1. Feature L0 P5 F3991 (score: 0.7000)
+  2. Feature L0 P4 F8469 (score: 0.6999)
+  3. Feature L0 P1 F16170 (score: 0.6997)
+  4. Feature L6 P166 F11469 (score: 0.6996)
+  5. Feature L22 P179 F9620 (score: 0.6993)
+  6. Feature L10 P173 F6524 (score: 0.6992)
+  7. Feature L2 P4 F5926 (score: 0.6991)
+  8. Feature L0 P36 F9890 (score: 0.6990)
+  9. Feature L0 P166 F13940 (score: 0.6989)
+  10. Feature L0 P168 F12446 (score: 0.6988)

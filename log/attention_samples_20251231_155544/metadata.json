@@ -1,0 +1,17 @@
+{
+  "timestamp": "20251231_155544",
+  "model": "Gemma-2-2B",
+  "n_layers": 26,
+  "n_heads": 8,
+  "total_heads": 208,
+  "cwe_categories": {
+    "CWE-119": 6,
+    "CWE-125": 8,
+    "CWE-362": 5,
+    "CWE-416": 6,
+    "CWE-703": 7,
+    "CWE-787": 18
+  },
+  "total_samples": 50,
+  "data_file": "/home/chun7871/lu2025-17-14/chun7871/log/attention_samples_20251231_155544/sample_level_attention_data.json"
+}

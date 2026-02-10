@@ -1,0 +1,545 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+config.yaml: 0.00B [00:00, ?B/s]config.yaml: 2.59kB [00:00, 641kB/s]
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]
+layer_3/width_16k/average_l0_54/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A
+
+layer_6/width_16k/average_l0_95/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A
+
+
+layer_0/width_16k/average_l0_76/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A
+
+
+
+layer_4/width_16k/average_l0_88/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A
+
+
+
+
+layer_7/width_16k/average_l0_70/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A
+
+
+
+
+
+layer_1/width_16k/average_l0_65/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A[A
+
+
+
+
+
+
+layer_2/width_16k/average_l0_49/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A[A[A
+
+
+
+
+
+
+
+layer_5/width_16k/average_l0_87/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+layer_5/width_16k/average_l0_87/params.n(…):   6%|5         | 16.8M/302M [00:01<00:21, 13.5MB/s][A[A[A[A[A[A[A[A
+
+
+
+
+layer_7/width_16k/average_l0_70/params.n(…):   6%|5         | 16.9M/302M [00:01<00:21, 13.2MB/s][A[A[A[A[A
+
+
+layer_0/width_16k/average_l0_76/params.n(…):   6%|5         | 16.8M/302M [00:01<00:22, 12.5MB/s][A[A[A
+
+
+
+
+layer_7/width_16k/average_l0_70/params.n(…):  11%|#1        | 33.9M/302M [00:01<00:09, 28.2MB/s][A[A[A[A[A
+layer_3/width_16k/average_l0_54/params.n(…):  11%|#1        | 33.6M/302M [00:01<00:11, 23.7MB/s][A
+
+
+
+layer_4/width_16k/average_l0_88/params.n(…):  11%|#1        | 33.8M/302M [00:01<00:11, 23.7MB/s][A[A[A[A
+layer_3/width_16k/average_l0_54/params.n(…):  39%|###8      | 117M/302M [00:01<00:02, 92.2MB/s] [A
+
+
+
+
+
+layer_1/width_16k/average_l0_65/params.n(…):  22%|##2       | 67.1M/302M [00:01<00:06, 38.2MB/s][A[A[A[A[A[A
+
+
+
+
+
+
+
+layer_5/width_16k/average_l0_87/params.n(…):  20%|#9        | 59.0M/302M [00:01<00:06, 38.2MB/s][A[A[A[A[A[A[A[A
+
+
+layer_0/width_16k/average_l0_76/params.n(…):  11%|#1        | 33.9M/302M [00:01<00:14, 18.9MB/s][A[A[A
+layer_3/width_16k/average_l0_54/params.n(…):  78%|#######7  | 235M/302M [00:01<00:00, 167MB/s] [A
+
+
+
+
+
+layer_1/width_16k/average_l0_65/params.n(…):  28%|##7       | 83.9M/302M [00:01<00:04, 45.2MB/s][A[A[A[A[A[A
+
+
+
+layer_4/width_16k/average_l0_88/params.n(…):  33%|###3      | 101M/302M [00:01<00:03, 59.5MB/s] [A[A[A[A
+
+layer_6/width_16k/average_l0_95/params.n(…):  22%|##2       | 67.0M/302M [00:02<00:07, 33.3MB/s][A[A
+
+
+layer_0/width_16k/average_l0_76/params.n(…):  56%|#####5    | 168M/302M [00:02<00:01, 132MB/s]  [A[A[A
+layer_3/width_16k/average_l0_54/params.n(…): 100%|##########| 302M/302M [00:02<00:00, 217MB/s][Alayer_3/width_16k/average_l0_54/params.n(…): 100%|##########| 302M/302M [00:02<00:00, 147MB/s]
+
+
+
+
+layer_4/width_16k/average_l0_88/params.n(…):  78%|#######7  | 235M/302M [00:02<00:00, 169MB/s] [A[A[A[A
+
+
+
+
+
+
+
+layer_5/width_16k/average_l0_87/params.n(…):  42%|####1     | 126M/302M [00:02<00:02, 80.7MB/s] [A[A[A[A[A[A[A[A
+
+
+
+
+layer_7/width_16k/average_l0_70/params.n(…):  33%|###3      | 101M/302M [00:02<00:03, 61.9MB/s] [A[A[A[A[A
+
+layer_6/width_16k/average_l0_95/params.n(…):  44%|####4     | 134M/302M [00:02<00:02, 74.4MB/s] [A[A
+
+
+
+
+
+layer_1/width_16k/average_l0_65/params.n(…):  56%|#####5    | 168M/302M [00:02<00:01, 104MB/s]  [A[A[A[A[A[A
+layer_8/width_16k/average_l0_52/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A
+
+layer_6/width_16k/average_l0_95/params.n(…):  81%|########  | 243M/302M [00:02<00:00, 123MB/s] [A[A
+
+layer_6/width_16k/average_l0_95/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 108MB/s][A[Alayer_6/width_16k/average_l0_95/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 91.6MB/s]
+
+
+layer_9/width_16k/average_l0_72/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A
+
+
+
+
+
+
+
+layer_5/width_16k/average_l0_87/params.n(…):  56%|#####5    | 168M/302M [00:03<00:02, 47.6MB/s][A[A[A[A[A[A[A[A
+layer_8/width_16k/average_l0_52/params.n(…):  22%|##2       | 67.0M/302M [00:01<00:05, 45.4MB/s][A
+
+
+
+
+
+
+
+layer_5/width_16k/average_l0_87/params.n(…):  78%|#######7  | 235M/302M [00:03<00:00, 79.6MB/s][A[A[A[A[A[A[A[Alayer_5/width_16k/average_l0_87/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 78.9MB/s]
+
+
+
+
+
+layer_7/width_16k/average_l0_70/params.n(…):  56%|#####5    | 168M/302M [00:03<00:02, 46.3MB/s][A[A[A[A[A
+
+
+layer_0/width_16k/average_l0_76/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 89.4MB/s][A[A[Alayer_0/width_16k/average_l0_76/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 77.0MB/s]
+Fetching 26 files:   4%|3         | 1/26 [00:04<01:47,  4.29s/it]
+
+
+
+
+
+layer_1/width_16k/average_l0_65/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 85.6MB/s][A[A[A[A[A[Alayer_1/width_16k/average_l0_65/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 76.7MB/s]
+
+
+
+
+layer_4/width_16k/average_l0_88/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 74.9MB/s][A[A[A[Alayer_4/width_16k/average_l0_88/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 75.9MB/s]
+
+layer_8/width_16k/average_l0_52/params.n(…):  44%|####4     | 134M/302M [00:01<00:01, 86.8MB/s] [A
+
+
+layer_10/width_16k/average_l0_88/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A
+
+
+
+layer_11/width_16k/average_l0_5/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A
+
+
+
+
+
+layer_12/width_16k/average_l0_6/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A[A
+
+
+
+
+layer_7/width_16k/average_l0_70/params.n(…):  78%|#######7  | 235M/302M [00:04<00:00, 69.1MB/s][A[A[A[A[A
+
+
+
+
+
+
+
+layer_13/width_16k/average_l0_8/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A[A[A[Alayer_7/width_16k/average_l0_70/params.n(…): 100%|##########| 302M/302M [00:04<00:00, 70.3MB/s]
+
+
+
+
+
+layer_14/width_16k/average_l0_8/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A
+
+layer_9/width_16k/average_l0_72/params.n(…):  11%|#1        | 33.7M/302M [00:01<00:10, 25.4MB/s][A[A
+
+layer_9/width_16k/average_l0_72/params.n(…):  33%|###3      | 101M/302M [00:01<00:02, 80.6MB/s] [A[A
+layer_8/width_16k/average_l0_52/params.n(…):  78%|#######7  | 235M/302M [00:02<00:00, 88.7MB/s][A
+
+
+layer_10/width_16k/average_l0_88/params.(…):  22%|##2       | 67.1M/302M [00:01<00:04, 48.8MB/s][A[A[A
+
+
+
+layer_11/width_16k/average_l0_5/params.n(…):  11%|#1        | 33.9M/302M [00:01<00:10, 24.6MB/s][A[A[A[A
+
+
+layer_10/width_16k/average_l0_88/params.(…):  44%|####4     | 134M/302M [00:01<00:01, 97.3MB/s] [A[A[A
+
+
+
+
+
+
+
+layer_13/width_16k/average_l0_8/params.n(…):  22%|##2       | 67.1M/302M [00:01<00:05, 44.3MB/s][A[A[A[A[A[A[A[A
+
+
+
+layer_11/width_16k/average_l0_5/params.n(…):  33%|###3      | 101M/302M [00:01<00:02, 74.1MB/s] [A[A[A[A
+
+
+
+
+
+layer_12/width_16k/average_l0_6/params.n(…):  22%|##2       | 67.1M/302M [00:01<00:05, 41.4MB/s][A[A[A[A[A[A
+
+
+
+
+
+
+
+layer_13/width_16k/average_l0_8/params.n(…):  44%|####4     | 134M/302M [00:01<00:01, 94.7MB/s] [A[A[A[A[A[A[A[A
+
+
+
+
+layer_14/width_16k/average_l0_8/params.n(…):  11%|#1        | 33.7M/302M [00:01<00:10, 24.8MB/s][A[A[A[A[A
+layer_8/width_16k/average_l0_52/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 87.4MB/s][Alayer_8/width_16k/average_l0_52/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 82.5MB/s]
+
+
+layer_9/width_16k/average_l0_72/params.n(…):  61%|######1   | 184M/302M [00:02<00:01, 84.6MB/s][A[A
+layer_15/width_16k/average_l0_8/params.n(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A
+
+
+
+
+layer_14/width_16k/average_l0_8/params.n(…):  33%|###3      | 101M/302M [00:01<00:02, 70.9MB/s] [A[A[A[A[A
+
+
+
+
+
+
+layer_2/width_16k/average_l0_49/params.n(…):  11%|#1        | 33.8M/302M [00:06<00:50, 5.28MB/s][A[A[A[A[A[A[A
+
+
+
+
+
+
+layer_2/width_16k/average_l0_49/params.n(…):  33%|###3      | 101M/302M [00:06<00:10, 19.4MB/s] [A[A[A[A[A[A[A
+
+
+
+
+
+
+layer_2/width_16k/average_l0_49/params.n(…):  56%|#####5    | 168M/302M [00:06<00:03, 38.5MB/s][A[A[A[A[A[A[A
+
+layer_9/width_16k/average_l0_72/params.n(…):  78%|#######7  | 235M/302M [00:03<00:00, 76.7MB/s][A[A
+
+
+layer_10/width_16k/average_l0_88/params.(…):  78%|#######7  | 235M/302M [00:02<00:00, 85.8MB/s][A[A[A
+
+
+
+
+
+layer_12/width_16k/average_l0_6/params.n(…):  56%|#####5    | 168M/302M [00:02<00:02, 63.0MB/s] [A[A[A[A[A[A
+
+
+
+
+
+
+
+layer_13/width_16k/average_l0_8/params.n(…):  56%|#####5    | 168M/302M [00:02<00:02, 54.8MB/s][A[A[A[A[A[A[A[A
+
+layer_9/width_16k/average_l0_72/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 95.5MB/s][A[Alayer_9/width_16k/average_l0_72/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 82.0MB/s]
+
+
+layer_16/width_16k/average_l0_10/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A
+
+
+layer_10/width_16k/average_l0_88/params.(…): 100%|##########| 302M/302M [00:03<00:00, 90.0MB/s][A[A[Alayer_10/width_16k/average_l0_88/params.(…): 100%|##########| 302M/302M [00:03<00:00, 85.2MB/s]
+
+
+
+
+
+
+layer_12/width_16k/average_l0_6/params.n(…):  78%|#######7  | 235M/302M [00:03<00:00, 70.7MB/s][A[A[A[A[A[A
+layer_15/width_16k/average_l0_8/params.n(…):  22%|##2       | 67.0M/302M [00:01<00:05, 41.9MB/s][A
+
+
+layer_17/width_16k/average_l0_12/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A
+
+
+
+
+
+layer_12/width_16k/average_l0_6/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 103MB/s] [A[A[A[A[A[Alayer_12/width_16k/average_l0_6/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 81.1MB/s]
+
+
+
+
+
+
+
+
+layer_13/width_16k/average_l0_8/params.n(…):  78%|#######7  | 235M/302M [00:03<00:01, 64.6MB/s][A[A[A[A[A[A[A[A
+layer_15/width_16k/average_l0_8/params.n(…):  78%|#######7  | 235M/302M [00:01<00:00, 175MB/s]  [Alayer_13/width_16k/average_l0_8/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 80.9MB/s]
+
+
+
+
+layer_11/width_16k/average_l0_5/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 85.7MB/s][A[A[A[Alayer_11/width_16k/average_l0_5/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 78.1MB/s]
+
+
+
+
+layer_18/width_16k/average_l0_13/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A
+
+
+
+
+
+layer_19/width_16k/average_l0_12/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A[A
+
+
+
+
+layer_14/width_16k/average_l0_8/params.n(…):  78%|#######7  | 235M/302M [00:03<00:00, 69.5MB/s][A[A[A[A[A
+
+
+
+
+
+
+
+layer_20/width_16k/average_l0_11/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A[A[A[A
+
+
+
+
+
+
+layer_2/width_16k/average_l0_49/params.n(…):  78%|#######7  | 235M/302M [00:08<00:01, 40.3MB/s][A[A[A[A[A[A[A
+
+
+
+
+layer_14/width_16k/average_l0_8/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 97.9MB/s][A[A[A[A[Alayer_14/width_16k/average_l0_8/params.n(…): 100%|##########| 302M/302M [00:03<00:00, 80.7MB/s]
+
+
+
+
+
+layer_21/width_16k/average_l0_13/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A
+
+
+
+
+
+
+layer_2/width_16k/average_l0_49/params.n(…): 100%|##########| 302M/302M [00:08<00:00, 57.4MB/s][A[A[A[A[A[A[Alayer_2/width_16k/average_l0_49/params.n(…): 100%|##########| 302M/302M [00:08<00:00, 35.0MB/s]
+Fetching 26 files:  12%|#1        | 3/26 [00:09<01:05,  2.86s/it]
+
+
+
+
+
+
+layer_22/width_16k/average_l0_15/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A[A[A[A
+
+layer_16/width_16k/average_l0_10/params.(…):  11%|#1        | 33.8M/302M [00:01<00:11, 24.3MB/s][A[A
+
+layer_16/width_16k/average_l0_10/params.(…):  33%|###3      | 101M/302M [00:01<00:02, 82.8MB/s] [A[Alayer_16/width_16k/average_l0_10/params.(…): 100%|##########| 302M/302M [00:01<00:00, 188MB/s] 
+
+
+
+layer_17/width_16k/average_l0_12/params.(…):  11%|#1        | 33.9M/302M [00:01<00:11, 24.3MB/s][A[A[A
+
+layer_23/width_16k/average_l0_25/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A
+
+
+layer_17/width_16k/average_l0_12/params.(…): 100%|##########| 302M/302M [00:01<00:00, 251MB/s]  [A[A[Alayer_17/width_16k/average_l0_12/params.(…): 100%|##########| 302M/302M [00:01<00:00, 191MB/s]
+
+
+
+
+
+
+
+
+layer_20/width_16k/average_l0_11/params.(…):  11%|#1        | 33.9M/302M [00:01<00:09, 27.0MB/s][A[A[A[A[A[A[A[A
+
+
+
+layer_18/width_16k/average_l0_13/params.(…):  11%|#1        | 33.9M/302M [00:01<00:11, 23.3MB/s][A[A[A[A
+
+
+layer_24/width_16k/average_l0_37/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A
+
+
+
+layer_18/width_16k/average_l0_13/params.(…):  33%|###3      | 101M/302M [00:01<00:02, 80.7MB/s] [A[A[A[A
+
+
+
+
+
+layer_19/width_16k/average_l0_12/params.(…):  11%|#1        | 34.0M/302M [00:01<00:12, 22.2MB/s][A[A[A[A[A[A
+
+
+
+layer_18/width_16k/average_l0_13/params.(…): 100%|##########| 302M/302M [00:01<00:00, 286MB/s] [A[A[A[Alayer_18/width_16k/average_l0_13/params.(…): 100%|##########| 302M/302M [00:01<00:00, 177MB/s]
+
+
+
+
+
+
+layer_19/width_16k/average_l0_12/params.(…):  33%|###3      | 101M/302M [00:01<00:02, 71.8MB/s] [A[A[A[A[A[A
+
+
+
+
+
+
+
+layer_20/width_16k/average_l0_11/params.(…):  33%|###3      | 101M/302M [00:01<00:03, 65.9MB/s] [A[A[A[A[A[A[A[A
+
+
+
+
+
+layer_19/width_16k/average_l0_12/params.(…):  56%|#####5    | 168M/302M [00:01<00:01, 130MB/s] [A[A[A[A[A[A
+
+
+
+layer_25/width_16k/average_l0_41/params.(…):   0%|          | 0.00/302M [00:00<?, ?B/s][A[A[A[A
+
+
+
+
+
+
+
+layer_20/width_16k/average_l0_11/params.(…):  78%|#######7  | 235M/302M [00:01<00:00, 185MB/s] [A[A[A[A[A[A[A[A
+
+
+
+
+layer_21/width_16k/average_l0_13/params.(…):  11%|#1        | 33.9M/302M [00:01<00:12, 21.9MB/s][A[A[A[A[A
+
+
+
+
+layer_21/width_16k/average_l0_13/params.(…):  56%|#####5    | 168M/302M [00:01<00:01, 131MB/s]  [A[A[A[A[A
+
+
+
+
+
+
+
+layer_20/width_16k/average_l0_11/params.(…): 100%|##########| 302M/302M [00:02<00:00, 228MB/s][A[A[A[A[A[A[A[Alayer_20/width_16k/average_l0_11/params.(…): 100%|##########| 302M/302M [00:02<00:00, 150MB/s]
+layer_15/width_16k/average_l0_8/params.n(…):  78%|#######7  | 235M/302M [00:04<00:01, 54.6MB/s]
+Fetching 26 files:  58%|#####7    | 15/26 [00:10<00:07,  1.38it/s]
+layer_22/width_16k/average_l0_15/params.(…):   0%|          | 0.00/302M [00:01<?, ?B/s]
+layer_23/width_16k/average_l0_25/params.(…):   0%|          | 0.00/302M [00:01<?, ?B/s]
+layer_24/width_16k/average_l0_37/params.(…):   0%|          | 0.00/302M [00:01<?, ?B/s]
+layer_25/width_16k/average_l0_41/params.(…):   0%|          | 0.00/302M [00:01<?, ?B/s]
+layer_19/width_16k/average_l0_12/params.(…):  56%|#####5    | 168M/302M [00:03<00:02, 46.1MB/s]
+layer_21/width_16k/average_l0_13/params.(…):  56%|#####5    | 168M/302M [00:03<00:02, 45.9MB/s]
+Traceback (most recent call last):
+  File "/lunarc/nobackup/projects/lu2024-17-13/chun7871/script/prime.py", line 149, in <module>
+    rm = ReplacementModel.from_pretrained(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/circuit_tracer/replacement_model.py", line 136, in from_pretrained
+    transcoders, _ = load_transcoder_from_hub(transcoder_set, device=device, dtype=dtype)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/circuit_tracer/utils/hf_utils.py", line 69, in load_transcoder_from_hub
+    return load_transcoders(config, device, dtype, lazy_encoder, lazy_decoder), config
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/circuit_tracer/utils/hf_utils.py", line 85, in load_transcoders
+    transcoder_paths = resolve_transcoder_paths(config)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/circuit_tracer/utils/hf_utils.py", line 125, in resolve_transcoder_paths
+    local_map = download_hf_uris(hf_paths)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/circuit_tracer/utils/hf_utils.py", line 224, in download_hf_uris
+    results = thread_map(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/tqdm/contrib/concurrent.py", line 69, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/tqdm/contrib/concurrent.py", line 51, in _executor_map
+    return list(tqdm_class(ex.map(fn, *iterables, chunksize=chunksize), **kwargs))
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/tqdm/std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/circuit_tracer/utils/hf_utils.py", line 208, in _download
+    return hf_hub_download(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1010, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1171, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1723, in _download_to_tmp_and_move
+    xet_get(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 629, in xet_get
+    download_files(
+RuntimeError: Data processing error: CAS service error : IO Error: Disk quota exceeded (os error 122)

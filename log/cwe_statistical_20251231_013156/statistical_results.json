@@ -1,0 +1,11 @@
+{
+  "kruskal_wallis": {
+    "n_significant_heads": 0,
+    "total_heads_tested": 208,
+    "significant_heads": []
+  },
+  "chi_square": {
+    "chi2": 11.875,
+    "p_value": 0.6884649218390358,
+    "dof": 15,
+    "significant": 

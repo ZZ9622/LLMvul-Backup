@@ -1,0 +1,76 @@
+{
+  "timestamp": "20250906_193435",
+  "test_run": true,
+  "total_processed": 8,
+  "errors": 2,
+  "confusion_matrix": {
+    "TP": 5,
+    "TN": 0,
+    "FP": 3,
+    "FN": 0
+  },
+  "metrics": {
+    "precision": 0.625,
+    "recall": 1.0,
+    "f1_score": 0.7692307692307693,
+    "accuracy": 0.625
+  },
+  "results": [
+    {
+      "index": 0,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 182194,
+      "prompt_length": 691
+    },
+    {
+      "index": 1,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 81781,
+      "prompt_length": 260
+    },
+    {
+      "index": 2,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 262411,
+      "prompt_length": 699
+    },
+    {
+      "index": 4,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 362773,
+      "prompt_length": 877
+    },
+    {
+      "index": 5,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 29388,
+      "prompt_length": 85
+    },
+    {
+      "index": 6,
+      "label": 0,
+      "pred": 1,
+      "total_l0": 32307,
+      "prompt_length": 100
+    },
+    {
+      "index": 7,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 359524,
+      "prompt_length": 1232
+    },
+    {
+      "index": 9,
+      "label": 1,
+      "pred": 1,
+      "total_l0": 300552,
+      "prompt_length": 965
+    }
+  ]
+}

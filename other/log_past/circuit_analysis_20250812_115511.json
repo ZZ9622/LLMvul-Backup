@@ -1,0 +1,3056 @@
+[
+  {
+    "prompt": "France's capital city is called",
+    "input_string": "<bos>France's capital city is called",
+    "num_tokens": 8,
+    "num_features": 6695,
+    "tokens": [
+      "<bos>",
+      "France",
+      "'",
+      "s",
+      " capital",
+      " city",
+      " is",
+      " called"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " Paris",
+        "probability": 0.7509765625
+      },
+      {
+        "rank": 2,
+        "token": " \"",
+        "probability": 0.03857421875
+      },
+      {
+        "rank": 3,
+        "token": " ",
+        "probability": 0.037994384765625
+      },
+      {
+        "rank": 4,
+        "token": " the",
+        "probability": 0.032989501953125
+      },
+      {
+        "rank": 5,
+        "token": " a",
+        "probability": 0.01739501953125
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          355
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          424
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          778
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          996
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          1150
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1165
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1266
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          1494
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          1620
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2073
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2115
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          2186
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          2210
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          2405
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          2407
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          2483
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          2514
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Germany's capital is",
+    "input_string": "<bos>Germany's capital is",
+    "num_tokens": 6,
+    "num_features": 4258,
+    "tokens": [
+      "<bos>",
+      "Germany",
+      "'",
+      "s",
+      " capital",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " a",
+        "probability": 0.1959228515625
+      },
+      {
+        "rank": 2,
+        "token": " the",
+        "probability": 0.093994140625
+      },
+      {
+        "rank": 3,
+        "token": " one",
+        "probability": 0.092529296875
+      },
+      {
+        "rank": 4,
+        "token": " home",
+        "probability": 0.08294677734375
+      },
+      {
+        "rank": 5,
+        "token": " known",
+        "probability": 0.04302978515625
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          355
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          437
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          778
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          996
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          1595
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1749
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          1966
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          2115
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          2186
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2405
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2407
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          2586
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          2987
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          3123
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          3202
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          3242
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          3256
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          3422
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Japan's capital is",
+    "input_string": "<bos>Japan's capital is",
+    "num_tokens": 6,
+    "num_features": 4280,
+    "tokens": [
+      "<bos>",
+      "Japan",
+      "'",
+      "s",
+      " capital",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " a",
+        "probability": 0.1785888671875
+      },
+      {
+        "rank": 2,
+        "token": " the",
+        "probability": 0.09124755859375
+      },
+      {
+        "rank": 3,
+        "token": " one",
+        "probability": 0.08306884765625
+      },
+      {
+        "rank": 4,
+        "token": " home",
+        "probability": 0.08306884765625
+      },
+      {
+        "rank": 5,
+        "token": " known",
+        "probability": 0.045166015625
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          170
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          355
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          437
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          492
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          758
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          778
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          979
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          1291
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          1595
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          1794
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2073
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2115
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          2154
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          2186
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          2405
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          2407
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          2514
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          2586
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "China's capital city is",
+    "input_string": "<bos>China's capital city is",
+    "num_tokens": 7,
+    "num_features": 5867,
+    "tokens": [
+      "<bos>",
+      "China",
+      "'",
+      "s",
+      " capital",
+      " city",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " set",
+        "probability": 0.0704345703125
+      },
+      {
+        "rank": 2,
+        "token": " the",
+        "probability": 0.059326171875
+      },
+      {
+        "rank": 3,
+        "token": " a",
+        "probability": 0.056610107421875
+      },
+      {
+        "rank": 4,
+        "token": " home",
+        "probability": 0.045501708984375
+      },
+      {
+        "rank": 5,
+        "token": " preparing",
+        "probability": 0.038909912109375
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          355
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          437
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          778
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          1266
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          1698
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          2073
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          2115
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          2186
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2405
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2407
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          2586
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          2621
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          3242
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          3283
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          3304
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          4747
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          4823
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Water's chemical formula is",
+    "input_string": "<bos>Water's chemical formula is",
+    "num_tokens": 7,
+    "num_features": 5750,
+    "tokens": [
+      "<bos>",
+      "Water",
+      "'",
+      "s",
+      " chemical",
+      " formula",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " $\\",
+        "probability": 0.390625
+      },
+      {
+        "rank": 2,
+        "token": " H",
+        "probability": 0.361083984375
+      },
+      {
+        "rank": 3,
+        "token": " $",
+        "probability": 0.0927734375
+      },
+      {
+        "rank": 4,
+        "token": "\n\n",
+        "probability": 0.03106689453125
+      },
+      {
+        "rank": 5,
+        "token": " HO",
+        "probability": 0.011077880859375
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          355
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          437
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          478
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          594
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          629
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          658
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1116
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          1165
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          1219
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          1440
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          1840
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          2051
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          2115
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          2405
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          2407
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          2455
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          2478
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "The largest planet is",
+    "input_string": "<bos>The largest planet is",
+    "num_tokens": 5,
+    "num_features": 3374,
+    "tokens": [
+      "<bos>",
+      "The",
+      " largest",
+      " planet",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " Jupiter",
+        "probability": 0.1502685546875
+      },
+      {
+        "rank": 2,
+        "token": " the",
+        "probability": 0.1304931640625
+      },
+      {
+        "rank": 3,
+        "token": " also",
+        "probability": 0.07440185546875
+      },
+      {
+        "rank": 4,
+        "token": " a",
+        "probability": 0.05792236328125
+      },
+      {
+        "rank": 5,
+        "token": " ",
+        "probability": 0.054412841796875
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          41
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          96
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          253
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          354
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          478
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1131
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          2146
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          2344
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          2364
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          2455
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2514
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2586
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          3436
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          3523
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          4823
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          5074
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          5203
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          5297
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          5940
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Gold's chemical symbol is",
+    "input_string": "<bos>Gold's chemical symbol is",
+    "num_tokens": 7,
+    "num_features": 5718,
+    "tokens": [
+      "<bos>",
+      "Gold",
+      "'",
+      "s",
+      " chemical",
+      " symbol",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " Au",
+        "probability": 0.59130859375
+      },
+      {
+        "rank": 2,
+        "token": " $\\",
+        "probability": 0.055023193359375
+      },
+      {
+        "rank": 3,
+        "token": " $",
+        "probability": 0.02899169921875
+      },
+      {
+        "rank": 4,
+        "token": "\n\n",
+        "probability": 0.028106689453125
+      },
+      {
+        "rank": 5,
+        "token": " \"",
+        "probability": 0.0205535888671875
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          33
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          253
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          295
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          355
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          478
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          644
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1148
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          1165
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          1458
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          1908
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2051
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          2115
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          2321
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          2368
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          2405
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          2407
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          2514
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Oxygen's atomic number is",
+    "input_string": "<bos>Oxygen's atomic number is",
+    "num_tokens": 7,
+    "num_features": 5792,
+    "tokens": [
+      "<bos>",
+      "Oxygen",
+      "'",
+      "s",
+      " atomic",
+      " number",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " ",
+        "probability": 0.77734375
+      },
+      {
+        "rank": 2,
+        "token": " $",
+        "probability": 0.12109375
+      },
+      {
+        "rank": 3,
+        "token": " six",
+        "probability": 0.023468017578125
+      },
+      {
+        "rank": 4,
+        "token": "\n\n",
+        "probability": 0.0207061767578125
+      },
+      {
+        "rank": 5,
+        "token": ":",
+        "probability": 0.0078582763671875
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          36
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          127
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          353
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          424
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          437
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          538
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          800
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          996
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          1094
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          1165
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          1219
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          1494
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          1547
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          1646
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          1733
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          1764
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          1781
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          1795
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "2 + 2 equals",
+    "input_string": "<bos>2 + 2 equals",
+    "num_tokens": 6,
+    "num_features": 4254,
+    "tokens": [
+      "<bos>",
+      "2",
+      " +",
+      " ",
+      "2",
+      " equals"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " ",
+        "probability": 0.58447265625
+      },
+      {
+        "rank": 2,
+        "token": " to",
+        "probability": 0.05609130859375
+      },
+      {
+        "rank": 3,
+        "token": " four",
+        "probability": 0.05108642578125
+      },
+      {
+        "rank": 4,
+        "token": " what",
+        "probability": 0.043701171875
+      },
+      {
+        "rank": 5,
+        "token": "\n\n",
+        "probability": 0.034027099609375
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          41
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          253
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          355
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          478
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          1165
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1426
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          2364
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          2441
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          2455
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          3335
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          3818
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          4823
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          5297
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          5319
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          5482
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          5701
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          6051
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          6133
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "The square root of 16 is",
+    "input_string": "<bos>The square root of 16 is",
+    "num_tokens": 9,
+    "num_features": 7603,
+    "tokens": [
+      "<bos>",
+      "The",
+      " square",
+      " root",
+      " of",
+      " ",
+      "1",
+      "6",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " ",
+        "probability": 0.55615234375
+      },
+      {
+        "rank": 2,
+        "token": " equal",
+        "probability": 0.0384521484375
+      },
+      {
+        "rank": 3,
+        "token": " a",
+        "probability": 0.0384521484375
+      },
+      {
+        "rank": 4,
+        "token": "\n\n",
+        "probability": 0.035552978515625
+      },
+      {
+        "rank": 5,
+        "token": " the",
+        "probability": 0.032379150390625
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          41
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          96
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          253
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          354
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          478
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1131
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          2146
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          2344
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          2364
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          2455
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2514
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2586
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          3436
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          3523
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          4823
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          5074
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          5203
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          5297
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          5940
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "5 multiplied by 3 is",
+    "input_string": "<bos>5 multiplied by 3 is",
+    "num_tokens": 7,
+    "num_features": 5580,
+    "tokens": [
+      "<bos>",
+      "5",
+      " multiplied",
+      " by",
+      " ",
+      "3",
+      " is"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " ",
+        "probability": 0.5390625
+      },
+      {
+        "rank": 2,
+        "token": " equal",
+        "probability": 0.1669921875
+      },
+      {
+        "rank": 3,
+        "token": " what",
+        "probability": 0.039642333984375
+      },
+      {
+        "rank": 4,
+        "token": "\n\n",
+        "probability": 0.0260009765625
+      },
+      {
+        "rank": 5,
+        "token": " the",
+        "probability": 0.02056884765625
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          41
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          253
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          478
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          1165
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          1256
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          2455
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          3335
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          4137
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          4270
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          4410
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          4823
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          5297
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          5319
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          5482
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          6051
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          6133
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          6306
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          6421
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "The first president of USA was",
+    "input_string": "<bos>The first president of USA was",
+    "num_tokens": 7,
+    "num_features": 5388,
+    "tokens": [
+      "<bos>",
+      "The",
+      " first",
+      " president",
+      " of",
+      " USA",
+      " was"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " George",
+        "probability": 0.262939453125
+      },
+      {
+        "rank": 2,
+        "token": " ",
+        "probability": 0.0718994140625
+      },
+      {
+        "rank": 3,
+        "token": "\n\n",
+        "probability": 0.049407958984375
+      },
+      {
+        "rank": 4,
+        "token": ":",
+        "probability": 0.04034423828125
+      },
+      {
+        "rank": 5,
+        "token": "\n",
+        "probability": 0.0350341796875
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          41
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          96
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          253
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          354
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          478
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1131
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          2146
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          2344
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          2364
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          2455
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2514
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2586
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          3436
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          3523
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          4823
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          5074
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          5203
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          5297
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          5940
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Machine learning is a type of",
+    "input_string": "<bos>Machine learning is a type of",
+    "num_tokens": 7,
+    "num_features": 5855,
+    "tokens": [
+      "<bos>",
+      "Machine",
+      " learning",
+      " is",
+      " a",
+      " type",
+      " of"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " artificial",
+        "probability": 0.6962890625
+      },
+      {
+        "rank": 2,
+        "token": " AI",
+        "probability": 0.08319091796875
+      },
+      {
+        "rank": 3,
+        "token": " Artificial",
+        "probability": 0.0438232421875
+      },
+      {
+        "rank": 4,
+        "token": " data",
+        "probability": 0.0374755859375
+      },
+      {
+        "rank": 5,
+        "token": " computer",
+        "probability": 0.0287322998046875
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          353
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          355
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          437
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          547
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          699
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          711
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          843
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          1148
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          1219
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          1682
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          1766
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          1896
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          2051
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          2115
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          2162
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          2368
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          2405
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "The sun is a",
+    "input_string": "<bos>The sun is a",
+    "num_tokens": 5,
+    "num_features": 3244,
+    "tokens": [
+      "<bos>",
+      "The",
+      " sun",
+      " is",
+      " a"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " star",
+        "probability": 0.1978759765625
+      },
+      {
+        "rank": 2,
+        "token": " huge",
+        "probability": 0.070556640625
+      },
+      {
+        "rank": 3,
+        "token": " big",
+        "probability": 0.0540771484375
+      },
+      {
+        "rank": 4,
+        "token": " massive",
+        "probability": 0.0455322265625
+      },
+      {
+        "rank": 5,
+        "token": " very",
+        "probability": 0.04083251953125
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          41
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          96
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          253
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          354
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          478
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1131
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          2146
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          2344
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          2364
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          2455
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2514
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2586
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          3436
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          3523
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          4823
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          5074
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          5203
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          5297
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          5940
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Apple is a technology",
+    "input_string": "<bos>Apple is a technology",
+    "num_tokens": 5,
+    "num_features": 3596,
+    "tokens": [
+      "<bos>",
+      "Apple",
+      " is",
+      " a",
+      " technology"
+    ],
+    "predictions": [
+      {
+        "rank": 1,
+        "token": " company",
+        "probability": 0.5517578125
+      },
+      {
+        "rank": 2,
+        "token": " giant",
+        "probability": 0.1907958984375
+      },
+      {
+        "rank": 3,
+        "token": " leader",
+        "probability": 0.040618896484375
+      },
+      {
+        "rank": 4,
+        "token": " and",
+        "probability": 0.0311431884765625
+      },
+      {
+        "rank": 5,
+        "token": " powerhouse",
+        "probability": 0.020111083984375
+      }
+    ],
+    "top_features": [
+      {
+        "rank": 1,
+        "coords": [
+          0,
+          1,
+          22
+        ]
+      },
+      {
+        "rank": 2,
+        "coords": [
+          0,
+          1,
+          295
+        ]
+      },
+      {
+        "rank": 3,
+        "coords": [
+          0,
+          1,
+          1759
+        ]
+      },
+      {
+        "rank": 4,
+        "coords": [
+          0,
+          1,
+          1810
+        ]
+      },
+      {
+        "rank": 5,
+        "coords": [
+          0,
+          1,
+          1847
+        ]
+      },
+      {
+        "rank": 6,
+        "coords": [
+          0,
+          1,
+          1903
+        ]
+      },
+      {
+        "rank": 7,
+        "coords": [
+          0,
+          1,
+          2115
+        ]
+      },
+      {
+        "rank": 8,
+        "coords": [
+          0,
+          1,
+          2189
+        ]
+      },
+      {
+        "rank": 9,
+        "coords": [
+          0,
+          1,
+          2244
+        ]
+      },
+      {
+        "rank": 10,
+        "coords": [
+          0,
+          1,
+          2405
+        ]
+      },
+      {
+        "rank": 11,
+        "coords": [
+          0,
+          1,
+          2407
+        ]
+      },
+      {
+        "rank": 12,
+        "coords": [
+          0,
+          1,
+          2586
+        ]
+      },
+      {
+        "rank": 13,
+        "coords": [
+          0,
+          1,
+          2740
+        ]
+      },
+      {
+        "rank": 14,
+        "coords": [
+          0,
+          1,
+          3202
+        ]
+      },
+      {
+        "rank": 15,
+        "coords": [
+          0,
+          1,
+          3242
+        ]
+      },
+      {
+        "rank": 16,
+        "coords": [
+          0,
+          1,
+          3474
+        ]
+      },
+      {
+        "rank": 17,
+        "coords": [
+          0,
+          1,
+          3512
+        ]
+      },
+      {
+        "rank": 18,
+        "coords": [
+          0,
+          1,
+          3590
+        ]
+      },
+      {
+        "rank": 19,
+        "coords": [
+          0,
+          1,
+          3636
+        ]
+      },
+      {
+        "rank": 20,
+        "coords": [
+          0,
+          1,
+          4823
+        ]
+      }
+    ]
+  }
+]

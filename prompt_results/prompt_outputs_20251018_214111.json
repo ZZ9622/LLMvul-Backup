@@ -1,0 +1,136 @@
+{
+  "timestamp": "20251018_214111",
+  "code_snippet": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iterator_handler_t handler)\n{\n    double              idx;\n    int64_t             i, from, to, length;\n    njs_int_t           ret;\n    njs_array_t         *array, *keys;\n    njs_value_t         *entry, *value, prop, character, string_obj;\n    const u_char        *p, *end, *pos;\n    njs_string_prop_t   string_prop;\n    njs_object_value_t  *object;\n\n    value = args->value;\n    from = args->from;\n    to = args->to;\n\n    if (njs_is_array(value)) {\n        array = njs_array(value);\n\n        from += 1;\n\n        while (from-- > to) {\n            if (njs_slow_path(!array->object.fast_array)) {\n                goto process_object;\n            }\n\n            if (njs_fast_path(from < array->length\n                              && njs_is_valid(&array->start[from])))\n            {\n                ret = handler(vm, args, &array->start[from], from);\n\n            } else {\n                entry = njs_value_arg(&njs_value_invalid);\n                ret = njs_value_property_i64(vm, value, from, &prop);\n                if (njs_slow_path(ret != NJS_DECLINED)) {\n                    if (ret == NJS_ERROR) {\n                        return NJS_ERROR;\n                    }\n\n                    entry = &prop;\n                }\n\n                ret = handler(vm, args, entry, from);\n            }\n\n            if (njs_slow_path(ret != NJS_OK)) {\n                if (ret == NJS_DONE) {\n                    return NJS_DONE;\n                }\n\n                return NJS_ERROR;\n            }\n        }\n\n        return NJS_OK;\n    }\n\n    if (njs_is_string(value) || njs_is_object_string(value)) {\n\n        if (njs_is_string(value)) {\n            object = njs_object_value_alloc(vm, NJS_OBJ_TYPE_STRING, 0, value);\n            if (njs_slow_path(object == NULL)) {\n                return NJS_ERROR;\n            }\n\n            njs_set_object_value(&string_obj, object);\n\n            args->value = &string_obj;\n        }\n        else {\n            value = njs_object_value(value);\n        }\n\n        length = njs_string_prop(&string_prop, value);\n        end = string_prop.start + string_prop.size;\n\n        if ((size_t) length == string_prop.size) {\n            /* Byte or ASCII string. */\n\n            p = string_prop.start + from;\n\n            i = from + 1;\n\n            while (i-- > to) {\n                /* This cannot fail. */\n                (void) njs_string_new(vm, &character, p, 1, 1);\n\n                ret = handler(vm, args, &character, i);\n                if (njs_slow_path(ret != NJS_OK)) {\n                    if (ret == NJS_DONE) {\n                        return NJS_DONE;\n                    }\n\n                    return NJS_ERROR;\n                }\n\n                p--;\n            }\n\n        } else {\n            /* UTF-8 string. */\n\n            p = njs_string_offset(string_prop.start, end, from);\n            p = njs_utf8_next(p, end);\n\n            i = from + 1;\n\n            while (i-- > to) {\n                pos = njs_utf8_prev(p);\n\n                /* This cannot fail. */\n                (void) njs_string_new(vm, &character, pos, p - pos , 1);\n\n                ret = handler(vm, args, &character, i);\n                if (njs_slow_path(ret != NJS_OK)) {\n                    if (ret == NJS_DONE) {\n                        return NJS_DONE;\n                    }\n\n                    return NJS_ERROR;\n                }\n\n                p = pos;\n            }\n        }\n\n        return NJS_OK;\n    }\n\n    if (!njs_is_object(value)) {\n        return NJS_OK;\n    }\n\nprocess_object:\n\n    if (!njs_fast_object(from - to)) {\n        keys = njs_array_indices(vm, value);\n        if (njs_slow_path(keys == NULL)) {\n            return NJS_ERROR;\n        }\n\n        i = keys->length;\n\n        while (i > 0) {\n            idx = njs_string_to_index(&keys->start[--i]);\n\n            if (idx < to || idx > from) {\n                continue;\n            }\n\n            ret = njs_iterator_object_handler(vm, handler, args,\n                                              &keys->start[i], idx);\n            if (njs_slow_path(ret != NJS_OK)) {\n                njs_array_destroy(vm, keys);\n                return ret;\n            }\n        }\n\n        njs_array_destroy(vm, keys);\n\n        return NJS_OK;\n    }\n\n    i = from + 1;\n\n    while (i-- > to) {\n        ret = njs_iterator_object_handler(vm, handler, args, NULL, i);\n        if (njs_slow_path(ret != NJS_OK)) {\n            return ret;\n        }\n    }\n\n    return NJS_OK;\n}",
+  "expected_label": "vul",
+  "device": "cuda:0",
+  "max_tokens": 32,
+  "total_prompts": 21,
+  "results": [
+    {
+      "prompt_type": "judge_only",
+      "prompt": "Judge this code (vulnerable or safe):\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nJudgment:",
+      "model_output": "The code is vulnerable.\nThe reason is:\nThe code is vulnerable.\nThe reason is:\nThe code is vulnerable.\nThe reason is",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "multiple_choice_ab",
+      "prompt": "Code: njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iterator_handler_t handl...\nChoose one: A) vulnerable  B) not-vulnerable\nAnswer:",
+      "model_output": "A\nCode: njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "multiple_choice_12",
+      "prompt": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nSelect: 1) vul  2) nonvul\nSelection:",
+      "model_output": "1) vul  2) nonvul",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "determine_security",
+      "prompt": "Determine if this code is vulnerable or safe:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nResult:",
+      "model_output": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "classify_vulnerability",
+      "prompt": "Classify this code's security status:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nClassification:",
+      "model_output": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "assess_security",
+      "prompt": "Assess the security of this code:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nAssessment:",
+      "model_output": "The code is not secure.\nThe code is vulnerable to a buffer overflow.\nThe code is vulnerable to a heap overflow.\nThe code is vulnerable",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "binary_choice",
+      "prompt": "Is this code vulnerable?\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nAnswer: Yes or No",
+      "model_output": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "vul_safe_choice",
+      "prompt": "Code security check:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nAnswer: Vulnerable or Safe",
+      "model_output": "?\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "security_status",
+      "prompt": "Check security status:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nStatus:",
+      "model_output": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "forced_answer",
+      "prompt": "Analyze this code for vulnerabilities:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nYour answer (vulnerable/not-vulnerable):",
+      "model_output": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "direct_response",
+      "prompt": "Security analysis required:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nResponse:",
+      "model_output": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "final_verdict",
+      "prompt": "Provide final verdict on this code:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nVerdict:",
+      "model_output": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "simple_judge",
+      "prompt": "Judge: njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t...\nAnswer:",
+      "model_output": "njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t...\nAnswer: njs",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "quick_check",
+      "prompt": "Check: njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t...\nResult:",
+      "model_output": "njs_iterator_args_t...\nCheck: njs_object_iterate_reverse(njs_vm_t *vm, njs",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "security_check",
+      "prompt": "Security check: njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t...\nStatus:",
+      "model_output": "100%\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "abc_choice",
+      "prompt": "Code analysis:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nChoose: A) Vulnerable  B) Safe  C) Unknown\nAnswer:",
+      "model_output": "A\nExplanation:\nThe vulnerable code is in the function njs_object_iterate_reverse.\nThe function njs_object_iterate_reverse",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "numbered_choice",
+      "prompt": "Security assessment:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nSelect: 1) Vulnerable  2) Safe  3) Uncertain\nChoice:",
+      "model_output": "1) Vulnerable  2) Safe  3) Uncertain",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "option_format",
+      "prompt": "Vulnerability check:\nnjs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nOptions: [Vulnerable] [Safe]\nSelection:",
+      "model_output": "[Vulnerable] [Safe]",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "instruct_answer",
+      "prompt": "Instruction: Analyze this code for security issues\nCode: njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nRequired answer:",
+      "model_output": "1. What is the security issue?\n2. How to fix it?\n3. What is the impact of this issue?\n4. What",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "command_response",
+      "prompt": "Command: Determine if vulnerable\nCode: njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nResponse:",
+      "model_output": "njs_object_iterate_reverse_result_t\nDescription: Iterate over the object in reverse order.\nParameters:\n- vm: The VM",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "task_completion",
+      "prompt": "Task: Security evaluation\nCode: njs_object_iterate_reverse(njs_vm_t *vm, njs_iterator_args_t *args,\n    njs_iter...\nCompletion:",
+      "model_output": "100%\nTime: 0.000s\nMemory: 1.000MB",
+      "extracted_label": "unknown"
+    }
+  ]
+}

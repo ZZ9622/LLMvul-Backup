@@ -1,0 +1,99 @@
+[INFO] Loading tokenizer...
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:11,  2.20it/s]Fetching 26 files:  12%|#1        | 3/26 [00:00<00:03,  6.43it/s]Fetching 26 files:  62%|######1   | 16/26 [00:00<00:00, 36.85it/s]Fetching 26 files:  92%|#########2| 24/26 [00:00<00:00, 45.10it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 32.41it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:08<00:16,  8.33s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:21<00:11, 11.29s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:22<00:00,  6.69s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:22<00:00,  7.63s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] Model loaded.
+
+[DEBUG] Model Structure:
+  Type: <class 'circuit_tracer.replacement_model.ReplacementModel'>
+  Has 'blocks': True
+  Has 'layers': False
+  Number of blocks: 26
+  Block[0] type: <class 'transformer_lens.components.transformer_block.TransformerBlock'>
+  Block[0] attributes: ['T_destination', '__annotations__', '__call__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__']...
+
+[DEBUG] Available cache keys (first 20):
+    1. hook_embed
+    2. blocks.0.hook_resid_pre
+    3. blocks.0.ln1.hook_scale
+    4. blocks.0.ln1.hook_normalized
+    5. blocks.0.attn.hook_q
+    6. blocks.0.attn.hook_k
+    7. blocks.0.attn.hook_v
+    8. blocks.0.attn.hook_rot_q
+    9. blocks.0.attn.hook_rot_k
+    10. blocks.0.attn.hook_attn_scores
+    11. blocks.0.attn.hook_pattern
+    12. blocks.0.attn.hook_z
+    13. blocks.0.ln1_post.hook_scale
+    14. blocks.0.ln1_post.hook_normalized
+    15. blocks.0.hook_attn_out
+    16. blocks.0.hook_resid_mid
+    17. blocks.0.ln2.hook_scale
+    18. blocks.0.ln2.hook_normalized
+    19. blocks.0.mlp.hook_in
+    20. blocks.0.mlp.old_mlp.hook_pre
+
+[START] Loading clean TP/TN data...
+[INFO] Reading from /home/chun7871/lu2025-17-14/chun7871/data/tp_tn_samples.jsonl
+[INFO] Found 83 VUL (TP) samples.
+[INFO] Found 222 NONVUL (TN) samples.
+[VUL_TP] Processing 83 samples with sample_type='vul'...
+[INFO] Layer 6: Capturing from 'blocks.6.mlp.old_mlp.hook_post', shape=torch.Size([8, 512, 9216])
+[INFO] Layer 7: Capturing from 'blocks.7.mlp.old_mlp.hook_post', shape=torch.Size([8, 512, 9216])
+[INFO] Layer 10: Capturing from 'blocks.10.mlp.old_mlp.hook_post', shape=torch.Size([8, 512, 9216])
+[INFO] Layer 11: Capturing from 'blocks.11.mlp.old_mlp.hook_post', shape=torch.Size([8, 512, 9216])
+[VUL_TP] Processed 40/83
+[VUL_TP] Processed 80/83
+[VUL_TP] Capture summary:
+  Layer 6: vul=83, nonvul=0
+  Layer 7: vul=83, nonvul=0
+  Layer 10: vul=83, nonvul=0
+  Layer 11: vul=83, nonvul=0
+[NONVUL_TN] Processing 222 samples with sample_type='nonvul'...
+[INFO] Layer 6: Capturing from 'blocks.6.mlp.old_mlp.hook_post', shape=torch.Size([8, 424, 9216])
+[INFO] Layer 7: Capturing from 'blocks.7.mlp.old_mlp.hook_post', shape=torch.Size([8, 424, 9216])
+[INFO] Layer 10: Capturing from 'blocks.10.mlp.old_mlp.hook_post', shape=torch.Size([8, 424, 9216])
+[INFO] Layer 11: Capturing from 'blocks.11.mlp.old_mlp.hook_post', shape=torch.Size([8, 424, 9216])
+[NONVUL_TN] Processed 40/222
+[NONVUL_TN] Processed 80/222
+[NONVUL_TN] Processed 120/222
+[NONVUL_TN] Processed 160/222
+[NONVUL_TN] Processed 200/222
+[NONVUL_TN] Capture summary:
+  Layer 6: vul=83, nonvul=222
+  Layer 7: vul=83, nonvul=222
+  Layer 10: vul=83, nonvul=222
+  Layer 11: vul=83, nonvul=222
+
+[INFO] Starting Analysis on TP/TN Data...
+
+[LAYER 6] Analyzing...
+  - VUL samples captured: 83
+  - NONVUL samples captured: 222
+  - Creating contrastive heatmap using 50 VUL and 50 SAFE samples
+[SAVED] /home/chun7871/lu2025-17-14/chun7871/plots/20251207_114622_tptn_analysis/layer_6_mlp_neuron_heatmap.png
+[SAVED] /home/chun7871/lu2025-17-14/chun7871/plots/20251207_114622_tptn_analysis/layer_6_neuron_selectivity.png
+
+[LAYER 7] Analyzing...
+  - VUL samples captured: 83
+  - NONVUL samples captured: 222
+  - Creating contrastive heatmap using 50 VUL and 50 SAFE samples
+[SAVED] /home/chun7871/lu2025-17-14/chun7871/plots/20251207_114622_tptn_analysis/layer_7_mlp_neuron_heatmap.png
+[SAVED] /home/chun7871/lu2025-17-14/chun7871/plots/20251207_114622_tptn_analysis/layer_7_neuron_selectivity.png
+
+[LAYER 10] Analyzing...
+  - VUL samples captured: 83
+  - NONVUL samples captured: 222
+  - Creating contrastive heatmap using 50 VUL and 50 SAFE samples
+[SAVED] /home/chun7871/lu2025-17-14/chun7871/plots/20251207_114622_tptn_analysis/layer_10_mlp_neuron_heatmap.png
+[SAVED] /home/chun7871/lu2025-17-14/chun7871/plots/20251207_114622_tptn_analysis/layer_10_neuron_selectivity.png
+
+[LAYER 11] Analyzing...
+  - VUL samples captured: 83
+  - NONVUL samples captured: 222
+  - Creating contrastive heatmap using 50 VUL and 50 SAFE samples
+[SAVED] /home/chun7871/lu2025-17-14/chun7871/plots/20251207_114622_tptn_analysis/layer_11_mlp_neuron_heatmap.png
+[SAVED] /home/chun7871/lu2025-17-14/chun7871/plots/20251207_114622_tptn_analysis/layer_11_neuron_selectivity.png
+[DONE] Analysis Complete.

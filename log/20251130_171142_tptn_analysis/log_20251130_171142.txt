@@ -1,0 +1,77 @@
+[INFO] Loading tokenizer...
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:10,  2.42it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 22.19it/s]Fetching 26 files:  62%|######1   | 16/26 [00:00<00:00, 34.37it/s]Fetching 26 files:  85%|########4 | 22/26 [00:00<00:00, 40.20it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 34.36it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:05<00:10,  5.38s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:13<00:07,  7.20s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:14<00:00,  4.18s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:14<00:00,  4.81s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] Model loaded.
+
+[DEBUG] Model Structure:
+  Type: <class 'circuit_tracer.replacement_model.ReplacementModel'>
+  Has 'blocks': True
+  Has 'layers': False
+  Number of blocks: 26
+  Block[0] type: <class 'transformer_lens.components.transformer_block.TransformerBlock'>
+  Block[0] attributes: ['T_destination', '__annotations__', '__call__', '__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__']...
+
+[DEBUG] Available cache keys (first 20):
+    1. hook_embed
+    2. blocks.0.hook_resid_pre
+    3. blocks.0.ln1.hook_scale
+    4. blocks.0.ln1.hook_normalized
+    5. blocks.0.attn.hook_q
+    6. blocks.0.attn.hook_k
+    7. blocks.0.attn.hook_v
+    8. blocks.0.attn.hook_rot_q
+    9. blocks.0.attn.hook_rot_k
+    10. blocks.0.attn.hook_attn_scores
+    11. blocks.0.attn.hook_pattern
+    12. blocks.0.attn.hook_z
+    13. blocks.0.ln1_post.hook_scale
+    14. blocks.0.ln1_post.hook_normalized
+    15. blocks.0.hook_attn_out
+    16. blocks.0.hook_resid_mid
+    17. blocks.0.ln2.hook_scale
+    18. blocks.0.ln2.hook_normalized
+    19. blocks.0.mlp.hook_in
+    20. blocks.0.mlp.old_mlp.hook_pre
+
+[START] Loading clean TP/TN data...
+[INFO] Reading from /home/chun7871/lu2025-17-14/chun7871/data/tp_tn_samples.jsonl
+[INFO] Found 83 VUL (TP) samples.
+[INFO] Found 222 NONVUL (TN) samples.
+[VUL_TP] Processing 83 samples...
+[INFO] Layer 6: Capturing from 'blocks.6.mlp.old_mlp.hook_post', shape=torch.Size([8, 512, 9216])
+[INFO] Layer 7: Capturing from 'blocks.7.mlp.old_mlp.hook_post', shape=torch.Size([8, 512, 9216])
+[INFO] Layer 10: Capturing from 'blocks.10.mlp.old_mlp.hook_post', shape=torch.Size([8, 512, 9216])
+[INFO] Layer 11: Capturing from 'blocks.11.mlp.old_mlp.hook_post', shape=torch.Size([8, 512, 9216])
+[VUL_TP] Processed 40/83
+[VUL_TP] Processed 80/83
+[NONVUL_TN] Processing 222 samples...
+[NONVUL_TN] Processed 40/222
+[NONVUL_TN] Processed 80/222
+[NONVUL_TN] Processed 120/222
+[NONVUL_TN] Processed 160/222
+[NONVUL_TN] Processed 200/222
+
+[INFO] Starting Analysis on TP/TN Data...
+
+[LAYER 6] Analyzing...
+  - VUL samples captured: 305
+  - NONVUL samples captured: 0
+[WARN] No NONVUL data for Layer 6
+
+[LAYER 7] Analyzing...
+  - VUL samples captured: 305
+  - NONVUL samples captured: 0
+[WARN] No NONVUL data for Layer 7
+
+[LAYER 10] Analyzing...
+  - VUL samples captured: 305
+  - NONVUL samples captured: 0
+[WARN] No NONVUL data for Layer 10
+
+[LAYER 11] Analyzing...
+  - VUL samples captured: 305
+  - NONVUL samples captured: 0
+[WARN] No NONVUL data for Layer 11
+[DONE] Analysis Complete.

@@ -1,0 +1,26 @@
+================================================================================
+电路分析报告 (Circuit Analysis Report)
+================================================================================
+
+输入文本 (Input): <bos>Code: void QuotaManagerProxy::NotifyStorageAccessed(
+    QuotaClient::ID client_id,
+    const GURL& origin,
+    StorageType type) {
+  if (!io_thread_->BelongsToCurrentThread()) {
+    io_thread_->...
+
+节点统计 (Node Statistics):
+  总节点数 (Total nodes): 8675
+  活跃节点数 (Active nodes after pruning): 139 (1.6%)
+    - 特征节点 (Feature nodes): 0
+    - 错误节点 (Error nodes): 0
+      [注: Error 节点代表 transcoder 未解释的残差流，属正常现象]
+    - 嵌入节点 (Embedding nodes): 136
+    - 输出节点 (Logit nodes): 3
+
+边统计 (Edge Statistics):
+  活跃边数 (Active edges): 1
+
+最有影响力的特征节点 (Top Influential Feature Nodes):
+[注: 以下只显示特征节点，不包括 Error 节点]
+

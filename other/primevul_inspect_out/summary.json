@@ -1,0 +1,54 @@
+{
+  "num_records": 24788,
+  "detected_label_field": "target",
+  "label_unique_values_normalized": [
+    0,
+    1
+  ],
+  "label_counts_normalized": {
+    "0": 24239,
+    "1": 549
+  },
+  "label_counts_raw": {
+    "0": 24239,
+    "1": 549
+  },
+  "prompt_candidates": [
+    {
+      "field": "func",
+      "present": 2000,
+      "avg_len": 2382.43
+    },
+    {
+      "field": "commit_message",
+      "present": 2000,
+      "avg_len": 175.005
+    }
+  ],
+  "top_prompt_field": "func",
+  "prompt_histogram_path": "./primevul_inspect_out/func_length_hist.png",
+  "top_keys": [
+    "idx",
+    "project",
+    "commit_id",
+    "project_url",
+    "commit_url",
+    "commit_message",
+    "target",
+    "func",
+    "func_hash",
+    "file_name",
+    "file_hash",
+    "cwe",
+    "cve",
+    "cve_desc",
+    "nvd_url"
+  ],
+  "outputs": {
+    "keys_frequency_csv": "keys_frequency.csv",
+    "preview_csv": "preview.csv",
+    "samples_csv": "samples.csv",
+    "label_counts_csv": "label_counts.csv",
+    "label_raw_counts_csv": "label_raw_counts.csv"
+  }
+}

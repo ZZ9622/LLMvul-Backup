@@ -1,0 +1,106 @@
+{
+  "timestamp": "20251017_213750",
+  "code_snippet": "int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}",
+  "expected_label": "vul",
+  "device": "cuda:0",
+  "max_tokens": 32,
+  "total_prompts": 16,
+  "results": [
+    {
+      "prompt_type": "gemma_short",
+      "prompt": "Security check: int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nvul or nonvul?",
+      "model_output": "Security check: int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nvul or nonvul?",
+      "extracted_label": "nonvul"
+    },
+    {
+      "prompt_type": "gemma_direct",
+      "prompt": "int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nVulnerable? vul/nonvul",
+      "model_output": "(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "gemma_simple",
+      "prompt": "Check: int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nAnswer: vul or nonvul",
+      "model_output": "Explanation:\nThe function process_packet() is called with a packet of data.\nThe function returns the result of parsing the packet.\nThe function",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "gemma_binary",
+      "prompt": "int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nIs vulnerable? vul or nonvul",
+      "model_output": "?",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "gemma_pattern",
+      "prompt": "Security: int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nResult: vul or nonvul",
+      "model_output": "Security: int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nResult: vul or nonvul",
+      "extracted_label": "nonvul"
+    },
+    {
+      "prompt_type": "gemma_focused",
+      "prompt": "Analyze: int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nStatus: vul or nonvul",
+      "model_output": "Analyze: int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nStatus: vul or nonvul",
+      "extracted_label": "nonvul"
+    },
+    {
+      "prompt_type": "gemma_explicit",
+      "prompt": "int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nClassification: vul or nonvul",
+      "model_output": "int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nClassification: vul or nonvul",
+      "extracted_label": "nonvul"
+    },
+    {
+      "prompt_type": "gemma_minimal",
+      "prompt": "int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nvul/nonvul?",
+      "model_output": "int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nvul/nonvul?",
+      "extracted_label": "nonvul"
+    },
+    {
+      "prompt_type": "cwe_focused",
+      "prompt": "Analyze this C/C++ function for security vulnerabilities. Look for:\n- Buffer overflows (memcpy, strcpy, gets without bounds checking)\n- NULL pointer dereferences (missing null checks)\n- Use-after-free, double-free\n- Integer overflows/underflows\n- Format string vulnerabilities\n- Missing input validation\n\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nVulnerability assessment: vul or nonvul\n",
+      "model_output": "The function process_packet() is vulnerable to buffer overflows. The function is vulnerable to buffer overflows because it does not check the length of the data passed to",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "pattern_detection",
+      "prompt": "Security analysis: Check for dangerous patterns like:\n- Unchecked buffer operations\n- Missing null pointer validation  \n- Unsafe memory management\n- Input validation gaps\n\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nResult: vul or nonvul\n",
+      "model_output": "Security analysis: Check for dangerous patterns like:\n- Unchecked buffer operations\n- Missing null pointer validation  \n- Unsafe memory management\n- Input validation gaps\n\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nResult: vul or nonvul",
+      "extracted_label": "nonvul"
+    },
+    {
+      "prompt_type": "binary_classification",
+      "prompt": "Classify this code as vulnerable or safe:\n\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nClassification: vul or nonvul\n",
+      "model_output": "The code is vulnerable to buffer overflow.\n\nThe code is vulnerable to buffer overflow.\n\nThe code is vulnerable to buffer overflow.\n\nThe code is vulnerable",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "explicit_format",
+      "prompt": "Does this code contain security vulnerabilities?\n\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nAnswer format: vul or nonvul\n",
+      "model_output": "I think it is nonvul.\n\nI think it is nonvul.\n\nI think it is nonvul.\n\nI think it is nonvul.",
+      "extracted_label": "nonvul"
+    },
+    {
+      "prompt_type": "detailed_check",
+      "prompt": "Examine this function for security issues:\n- Buffer overflows\n- NULL pointer dereferences  \n- Memory corruption\n- Input validation failures\n\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nSecurity status: vul or nonvul\n",
+      "model_output": "The function process_packet() is vulnerable to buffer overflows. The function is vulnerable to buffer overflows because it does not check the length of the data passed to",
+      "extracted_label": "vul"
+    },
+    {
+      "prompt_type": "simple_pattern",
+      "prompt": "Check for security bugs: unchecked memcpy/strcpy/gets, missing bounds checks, missing null checks.\n\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nIs this code vulnerable? Answer 'vul' or 'nonvul' on first line.\n",
+      "model_output": "int process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0)",
+      "extracted_label": "unknown"
+    },
+    {
+      "prompt_type": "ultra_short",
+      "prompt": "Does this code have security vulnerabilities?\n\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nAnswer: vul or nonvul\n",
+      "model_output": "I think it is nonvul.\n\nI think it is vul.\n\nI think it is vul.\n\nI think it is vul.\n\nI think",
+      "extracted_label": "nonvul"
+    },
+    {
+      "prompt_type": "first_word",
+      "prompt": "Code:\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nFirst word of your answer must be 'vul' or 'nonvul'. Then explain why.\n",
+      "model_output": "Code:\nint process_packet(char* data, int len) {\n    char buffer[256];\n    if (len > 0) {\n        memcpy(buffer, data, len);  \n        return parse(buffer);\n    }\n    return -1;\n}\n\nFirst word of your answer must be 'vul' or 'nonvul'. Then explain why.",
+      "extracted_label": "nonvul"
+    }
+  ]
+}

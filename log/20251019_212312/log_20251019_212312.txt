@@ -1,0 +1,2653 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:03,  6.80it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 38.98it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 49.87it/s]Fetching 26 files:  88%|########8 | 23/26 [00:00<00:00, 41.26it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 44.80it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:15,  7.73s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:19<00:10, 10.13s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:20<00:00,  6.01s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:20<00:00,  6.88s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=75]
+[VUL] Sample 10/400 [len=81]
+→ Sample 1/400 | True: vul | Pred: unknown | Output: Code security review:
+Status GetDeviceForInput(const EagerOperation& op, const E...
+→ Sample 2/400 | True: vul | Pred: unknown | Output: security review:
+inline void BiasAndClamp(float clamp_min, float clamp_max, int ...
+→ Sample 3/400 | True: vul | Pred: unknown | Output: not tested.
+
+*/
+
+  /*
+→ Sample 4/400 | True: vul | Pred: unknown | Output: security review:
+static int uECC_sign_with_k(const uint8_t *private_key,
+       ...
+→ Sample 5/400 | True: vul | Pred: unknown | Output: int first_arg = 0, ret = 0;
+  libcrun_c
+
+Status: This code is not tested.
+→ Sample 6/400 | True: vul | Pred: unknown | Output: handler_t handler)
+{
+    double              idx;
+    int64_t    
+
+Status: This ...
+[VUL] Sample 20/400 [len=75]
+→ Sample 7/400 | True: vul | Pred: unknown | Output: enc_hdl *qeh, unsigned max_table_size,
+             unsigned dyn_table_size, uns...
+→ Sample 8/400 | True: vul | Pred: unknown | Output: char *value;
+	char output_raw;
+	int 
+
+Status: This code is used to print the dat...
+→ Sample 9/400 | True: vul | Pred: unknown | Output: code;
+    REG4  
+
+Status: This code is a part of the unlzw.c file
+→ Sample 10/400 | True: vul | Pred: unknown | Output: not secure.
+	}
+	return;
+→ Sample 11/400 | True: vul | Pred: unknown | Output: )
+{
+    NetClientState *nc = qemu_get_queue(
+
+Status: This code is not tested.
+→ Sample 12/400 | True: vul | Pred: unknown | Output: (THD *thd, Field *org_field,
+                                   const char *name...
+→ Sample 13/400 | True: vul | Pred: unknown | Output: struct stat a, b;
+
+	/* We simply test wh
+
+Status: This code is not tested.
+*/
+→ Sample 14/400 | True: vul | Pred: unknown | Output: Code security review:
+flatpak_dir_ensure_bundle_remote (FlatpakDir         *self...
+→ Sample 15/400 | True: vul | Pred: unknown | Output: _header_3 dirh;
+	char buffer[size
+
+Status: This code is not tested.
+→ Sample 16/400 | True: vul | Pred: unknown | Output: */
+  j = ((stl->n
+
+Status: This code is not tested.
+[VUL] Sample 30/400 [len=66]
+→ Sample 17/400 | True: vul | Pred: unknown | Output: png::DecodeCon
+
+Status: This code is not tested.
+→ Sample 18/400 | True: vul | Pred: unknown | Output: not correct.
+	The code is not correct
+→ Sample 19/400 | True: vul | Pred: unknown | Output: getdev
+
+Status: This code is not tested.
+→ Sample 20/400 | True: vul | Pred: unknown | Output: is not yet reviewed.
+→ Sample 21/400 | True: vul | Pred: unknown | Output: string& name,
+                                      const TensorSlice& slice, T*...
+→ Sample 22/400 | True: vul | Pred: unknown | Output: has_acc
+
+Status: This code is not yet reviewed.
+Status: This code is
+→ Sample 23/400 | True: vul | Pred: unknown | Output: _id;
+    int gene
+
+Status: This code is not tested.
+→ Sample 24/400 | True: vul | Pred: unknown | Output: )) {
+    return true;
+  }
+
+  i
+
+Status: This code is not yet reviewed.
+→ Sample 25/400 | True: vul | Pred: unknown | Output: is not secure.
+	The function vhost_
+→ Sample 26/400 | True: vul | Pred: unknown | Output: );
+    OP_REQUIRES(ctx, TensorSha
+
+Status: This code is not yet ready for produc...
+[VUL] Sample 40/400 [len=69]
+→ Sample 27/400 | True: vul | Pred: unknown | Output: nul(
+
+Status: This code is a part of the Qmail-MTA source code
+→ Sample 28/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 29/400 | True: vul | Pred: unknown | Output: (;;)
+
+Status: This code is not secure.
+    if (line == NULL
+→ Sample 30/400 | True: vul | Pred: unknown | Output: CTX *actx
+
+Status: This code is not tested.
+→ Sample 31/400 | True: vul | Pred: unknown | Output: fixed mus
+
+Status: This code is not yet implemented.
+*/
+	return
+→ Sample 32/400 | True: vul | Pred: unknown | Output: >* out_tensor) const {
+  DataType type;
+  TensorShape s
+
+Status: This code is no...
+→ Sample 33/400 | True: vul | Pred: unknown | Output: PG_CT
+
+Status: This code is not tested.
+→ Sample 34/400 | True: vul | Pred: unknown | Output: ;
+	char buffer[size
+
+Status: This code is not tested.
+→ Sample 35/400 | True: vul | Pred: unknown | Output: is a part of the i2c_md_
+→ Sample 36/400 | True: vul | Pred: unknown | Output: ->type !
+
+Status: This code is not tested.
+[VUL] Sample 50/400 [len=68]
+→ Sample 37/400 | True: vul | Pred: unknown | Output: Code security review:
+Status Examples::Initialize(OpKernelContext* const context...
+→ Sample 38/400 | True: vul | Pred: unknown | Output: not secure.
+    The code is vulnerable to
+→ Sample 39/400 | True: vul | Pred: unknown | Output: : This code is not reviewed.
+→ Sample 40/400 | True: vul | Pred: unknown | Output: Status: This code is used to initialize the USB interface.
+	The
+→ Sample 41/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 42/400 | True: vul | Pred: unknown | Output: Impl(OpKernelContext* context,
+                               AsyncOpKernel::Don...
+→ Sample 43/400 | True: vul | Pred: unknown | Output: & input = ctx->input(1);
+    Tensor* input_b
+
+Status: This code is not yet revie...
+→ Sample 44/400 | True: vul | Pred: unknown | Output: in
+
+Status: This code is not tested.
+→ Sample 45/400 | True: vul | Pred: unknown | Output: , OSSL_NELEM(name_fns));
+    return 1;
+}
+
+Status: This code is not tested.
+
+The ...
+→ Sample 46/400 | True: vul | Pred: unknown | Output: _B
+
+Status: This code is not yet reviewed.
+[VUL] Sample 60/400 [len=74]
+→ Sample 47/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 48/400 | True: vul | Pred: unknown | Output: (dummy.data[0]) * size;
+#if d
+
+Status: This code is not tested.
+#endif
+  return ...
+→ Sample 49/400 | True: vul | Pred: unknown | Output: = 0;
+	LineContribType *re
+
+Status: This code is not tested.
+→ Sample 50/400 | True: vul | Pred: unknown | Output: Status: This code is a security review.
+	gnutls_
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: unknown | Output: char *ptr;
+
+Status: This code is a part of the code security review.
+→ Sample 52/400 | True: vul | Pred: unknown | Output: info;
+  struct addrin
+
+Status: This code is not tested.
+This code is not tested.
+→ Sample 53/400 | True: vul | Pred: unknown | Output: ERR_clear_error();
+#
+
+Status: This code is not secure.
+The code is not secure be...
+→ Sample 54/400 | True: vul | Pred: unknown | Output: not yet implemented.
+→ Sample 55/400 | True: vul | Pred: unknown | Output: *err =
+
+Status: This code is not tested.
+→ Sample 56/400 | True: vul | Pred: unknown | Output: a new SparseTensorSliceDatasetOp::Dataset, insert it in
+    // t
+
+Status: This c...
+[VUL] Sample 70/400 [len=78]
+→ Sample 57/400 | True: vul | Pred: unknown | Output: code is not yet implemented.
+→ Sample 58/400 | True: vul | Pred: unknown | Output: int end_value_index, int dim_index) {
+  ShapeHandle unus
+
+Status: This code is n...
+→ Sample 59/400 | True: vul | Pred: unknown | Output: int new_act
+
+Status: This code is not tested.
+→ Sample 60/400 | True: vul | Pred: unknown | Output: code is not tested.
+→ Sample 61/400 | True: vul | Pred: unknown | Output: ';' separa
+
+Status: This code is not tested.
+    if (silent)
+→ Sample 62/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 63/400 | True: vul | Pred: unknown | Output: Status: This code is not used in the current implementation.
+→ Sample 64/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 65/400 | True: vul | Pred: unknown | Output: PutBitContext pb;
+  
+
+Status: This code is not working.
+I am getting the followi...
+→ Sample 66/400 | True: vul | Pred: unknown | Output: GetStagingMap(ctx, def(), &map));
+    co
+
+Status: This code is not yet implement...
+[VUL] Sample 80/400 [len=41]
+→ Sample 67/400 | True: vul | Pred: unknown | Output: , AttrSlice attr_values,
+                            const FunctionDef::ArgAttrs...
+→ Sample 68/400 | True: vul | Pred: unknown | Output: 1);
+  const Tensor* perm = c->in
+
+Status: This code is not yet reviewed.
+Status:...
+→ Sample 69/400 | True: vul | Pred: unknown | Output: kmaddress *k, struct net
+
+Status: This code is not yet tested.
+This code is not ...
+→ Sample 70/400 | True: vul | Pred: unknown | Output: not yet implemented.
+*/
+static void php
+→ Sample 71/400 | True: vul | Pred: unknown | Output: _t max_size = (parser->auth_response
+
+Status: This code is not tested.
+→ Sample 72/400 | True: vul | Pred: unknown | Output: Map<const Eigen::Matrix<T, Eigen::Dynamic, Eigen::Dynamic>>
+        ConstEigenMa...
+→ Sample 73/400 | True: vul | Pred: unknown | Output: assert(X != (double *) NULL);
+  
+
+Status: This code is not tested.
+→ Sample 74/400 | True: vul | Pred: unknown | Output: _secs;
+	i
+
+Status: This code is not tested.
+→ Sample 75/400 | True: vul | Pred: unknown | Output: : This code is not a security issue.
+
+Code security review:
+→ Sample 76/400 | True: vul | Pred: unknown | Output: )
+{
+    BDRVParallelsState *s = bs->o
+
+Status: This code is not tested.
+[VUL] Sample 90/400 [len=46]
+→ Sample 77/400 | True: vul | Pred: unknown | Output: ->session_state()->GetNewId();
+    TensorStore:
+
+Status: This code is not yet im...
+→ Sample 78/400 | True: vul | Pred: unknown | Output: bool out, bool i
+
+Status: This code is not tested.
+→ Sample 79/400 | True: vul | Pred: unknown | Output: a part of the block_insert() function.
+→ Sample 80/400 | True: vul | Pred: unknown | Output: :
+void RestoreTensor(OpKernelContext* context,
+                   checkpoint::Te...
+→ Sample 81/400 | True: vul | Pred: unknown | Output: Status: This code is not secure.
+→ Sample 82/400 | True: vul | Pred: unknown | Output: case NODE_GVA
+
+Status: This code is not yet implemented.
+  case NODE_G
+→ Sample 83/400 | True: vul | Pred: unknown | Output: Status: This code is not yet implemented.
+→ Sample 84/400 | True: vul | Pred: unknown | Output: input(kInputTensorIndex);
+    const Tensor& input_min = ctx->input(kInput
+
+Statu...
+→ Sample 85/400 | True: vul | Pred: unknown | Output: Status: This code is not yet tested.
+→ Sample 86/400 | True: vul | Pred: unknown | Output: :
+bool Item_equal::create_pushable_equalities(THD *thd,
+                        ...
+[VUL] Sample 100/400 [len=52]
+→ Sample 87/400 | True: vul | Pred: unknown | Output: not secure.
+  The code is not secure
+→ Sample 88/400 | True: vul | Pred: unknown | Output: Status: This code is a security review of the ftp_genlist()
+→ Sample 89/400 | True: vul | Pred: unknown | Output: uncompressEntry (int index, const File& targetDirectory, bool shouldOverwriteFil...
+→ Sample 90/400 | True: vul | Pred: unknown | Output: security review:
+void ComparisonQuantized(const TfLiteTensor* input1, const TfLi...
+→ Sample 91/400 | True: vul | Pred: unknown | Output: //if (block->host) {
+    //    ram_block_noti
+
+Status: This code is not working....
+→ Sample 92/400 | True: vul | Pred: unknown | Output: a security review of the function getvcol.
+→ Sample 93/400 | True: vul | Pred: unknown | Output: unsigned char c = 0;
+    int len;
+
+    switch (*sp) {
+    case '\\
+
+Status: This...
+→ Sample 94/400 | True: vul | Pred: unknown | Output: Index(const OpDef::ArgDef& arg_def, AttrSlice attr_values,
+                     ...
+→ Sample 95/400 | True: vul | Pred: unknown | Output: security review:
+TfLiteStatus EvalGatherNd(TfLiteContext* context, const TfLiteT...
+→ Sample 96/400 | True: vul | Pred: unknown | Output: NULL;
+  sftp_message msg = NULL;
+  sftp_attribu
+
+Status: This code is not tested...
+[VUL] Sample 110/400 [len=66]
+→ Sample 97/400 | True: vul | Pred: unknown | Output: dev;
+
+	if (!hid
+
+Status: This code is a part of the elo_probe function.
+→ Sample 98/400 | True: vul | Pred: unknown | Output: for (char *cptr = strto
+
+Status: This code is not tested.
+→ Sample 99/400 | True: vul | Pred: unknown | Output: not secure.
+    The function pjstun_
+→ Sample 100/400 | True: vul | Pred: unknown | Output: context->input(1);
+
+    // We always return the input ref.
+    context->forw
+
+St...
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: unknown | Output: : This code is a part of the GF_BifsDecoder class
+→ Sample 102/400 | True: vul | Pred: unknown | Output: unsigned int cou
+
+Status: This code is not part of the standard.
+    unsigned in...
+→ Sample 103/400 | True: vul | Pred: unknown | Output: struct squashfs_dir_header dirh;
+	char buffer
+
+Status: This code is not tested.
+→ Sample 104/400 | True: vul | Pred: unknown | Output: tio_rpmsg_chan
+
+Status: This code is not tested.
+→ Sample 105/400 | True: vul | Pred: unknown | Output: irq_randomness);
+	struc
+
+Status: This code is not yet tested.
+→ Sample 106/400 | True: vul | Pred: unknown | Output: {
+	struct squashfs_dir_header dirh;
+	char buffer
+
+Status: This code is not teste...
+[VUL] Sample 120/400 [len=72]
+→ Sample 107/400 | True: vul | Pred: unknown | Output: nla)
+{
+	u8 genma
+
+Status: This code is not yet implemented.
+	return 0;
+→ Sample 108/400 | True: vul | Pred: unknown | Output: endspaces = 0;
+
+
+Status: This code is not in the current version of the compiler...
+→ Sample 109/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 110/400 | True: vul | Pred: unknown | Output: .elements))
+    hidden_bit_fi
+
+Status: This code is not secure.
+The code is not ...
+→ Sample 111/400 | True: vul | Pred: unknown | Output: input = context->input(0);
+    const TensorShape& input_shape = input.shape();
+ ...
+→ Sample 112/400 | True: vul | Pred: unknown | Output: is not yet implemented.
+→ Sample 113/400 | True: vul | Pred: unknown | Output: Code security review:
+static PresentationContext* PresentationContext_new(VideoC...
+→ Sample 114/400 | True: vul | Pred: unknown | Output: review:
+void ReshapeSparseTensor(OpKernelContext *context,
+                     ...
+→ Sample 115/400 | True: vul | Pred: unknown | Output: IS_MNT_U
+
+Status: This code is not tested.
+→ Sample 116/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+[VUL] Sample 130/400 [len=75]
+→ Sample 117/400 | True: vul | Pred: unknown | Output: int err
+
+Status: This code is not yet reviewed.
+→ Sample 118/400 | True: vul | Pred: unknown | Output: un= first_inner_uni
+
+Status: This code is not optimized.
+  SELECT_LEX_UNIT
+→ Sample 119/400 | True: vul | Pred: unknown | Output: _.ok()) {
+    return;  // Already loa
+
+Status: This code is not yet implemented....
+→ Sample 120/400 | True: vul | Pred: unknown | Output: (
+
+Status: This code is not working as expected.
+→ Sample 121/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 122/400 | True: vul | Pred: unknown | Output: _widths_) {
+      OP_REQUIRES(
+          context, ngram_
+
+Status: This code is n...
+→ Sample 123/400 | True: vul | Pred: unknown | Output: GVA
+
+Status: This code is not yet implemented.
+  case NODE_G
+→ Sample 124/400 | True: vul | Pred: unknown | Output: i
+
+Status: This code is not secure.
+    if (len > v
+→ Sample 125/400 | True: vul | Pred: unknown | Output: (), &buf));
+    core::ScopedUnref s
+
+Status: This code is not yet implemented.
+→ Sample 126/400 | True: vul | Pred: unknown | Output: not yet implemented.
+[VUL] Sample 140/400 [len=51]
+→ Sample 127/400 | True: vul | Pred: unknown | Output: attr
+
+Status: This code is not yet reviewed.
+Review: This code is
+→ Sample 128/400 | True: vul | Pred: unknown | Output: (0);
+    const Tensor& values = context->input(1);
+    con
+
+Status: This code is...
+→ Sample 129/400 | True: vul | Pred: unknown | Output: not yet implemented.
+→ Sample 130/400 | True: vul | Pred: unknown | Output: /* error m
+
+Status: This code is not yet tested.
+*/
+→ Sample 131/400 | True: vul | Pred: unknown | Output: IER * h + id->device;
+
+
+Status: This code is not secure.
+	for (i =
+→ Sample 132/400 | True: vul | Pred: unknown | Output: 4]
+    const Tensor& boxes = context->input(0);
+    // sc
+
+Status: This code is ...
+→ Sample 133/400 | True: vul | Pred: unknown | Output: (filp);
+	struct dentry *pa
+
+Status: This code is not tested.
+→ Sample 134/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+njs_array_
+→ Sample 135/400 | True: vul | Pred: unknown | Output: _data mpc;
+	stru
+
+Status: This code is not tested.
+→ Sample 136/400 | True: vul | Pred: unknown | Output: struct tipc_a
+
+Status: This code is not tested.
+[VUL] Sample 150/400 [len=71]
+→ Sample 137/400 | True: vul | Pred: unknown | Output: (req)) {
+                send_error(req, res, SC_FORBIDDEN, "You do
+
+Status: Thi...
+→ Sample 138/400 | True: vul | Pred: unknown | Output: ghdr, 
+				       void 
+
+Status: This code is a part of the SIP protocol stack. ...
+→ Sample 139/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 140/400 | True: vul | Pred: unknown | Output: *a_values,
+                      const Tensor *a_shape, const Tensor *b) {
+  if ...
+→ Sample 141/400 | True: vul | Pred: unknown | Output: This code is a security review.
+    The code is a
+→ Sample 142/400 | True: vul | Pred: unknown | Output: init_op_name) {
+  const auto& sig_def_map = me
+
+Status: This code is not yet tes...
+→ Sample 143/400 | True: vul | Pred: unknown | Output: not secure. The code is vulnerable to buffer overflow
+→ Sample 144/400 | True: vul | Pred: unknown | Output: /* Note: this timer irq context must be accounted for as well. */
+	acco
+
+Status:...
+→ Sample 145/400 | True: vul | Pred: unknown | Output: is not yet reviewed.
+→ Sample 146/400 | True: vul | Pred: unknown | Output: input(
+
+Status: This code is a good example of how to use the Tensor API
+[VUL] Sample 160/400 [len=79]
+→ Sample 147/400 | True: vul | Pred: unknown | Output: Status: This code is not secure.
+→ Sample 148/400 | True: vul | Pred: unknown | Output: shape =
+        GetUnknownOutputShape(node, output_por
+
+Status: This code is not...
+→ Sample 149/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 150/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: unknown | Output: TensorShape& input_shape = input.shape();
+   
+
+Status: This code is working fine...
+→ Sample 152/400 | True: vul | Pred: unknown | Output: code is not yet reviewed.
+→ Sample 153/400 | True: vul | Pred: unknown | Output: byte * end, int step, gp_file * file)
+{				/*
+                                 *...
+→ Sample 154/400 | True: vul | Pred: unknown | Output: ;
+	cache_im
+
+Status: This code is not yet reviewed.
+→ Sample 155/400 | True: vul | Pred: unknown | Output: int drive = (long)bdev->bd_disk->p
+
+Status: This code is not yet implemented.
+→ Sample 156/400 | True: vul | Pred: unknown | Output: );
+  if (alloc_size <= 0) return NULL;
+  TfLiteIn
+
+Status: This code is not test...
+[VUL] Sample 170/400 [len=41]
+→ Sample 157/400 | True: vul | Pred: unknown | Output: not secure.
+Description: This code is not
+→ Sample 158/400 | True: vul | Pred: unknown | Output: (c, 0), &v));
+    OP_
+
+Status: This code is not yet ready for review.
+→ Sample 159/400 | True: vul | Pred: unknown | Output: () && !mixer->isDeviceRemoved(player))
+			mixer->r
+
+Status: This code is not wor...
+→ Sample 160/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 161/400 | True: vul | Pred: unknown | Output: a security review.
+    if (wp->
+→ Sample 162/400 | True: vul | Pred: unknown | Output: NULL;
+
+
+Status: This code is not tested.
+→ Sample 163/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 164/400 | True: vul | Pred: unknown | Output: iocb *kioc
+
+Status: This code is not tested.
+→ Sample 165/400 | True: vul | Pred: unknown | Output: unsigned char *p = *data;
+	unsig
+
+Status: This code is not tested.
+→ Sample 166/400 | True: vul | Pred: unknown | Output: t row,const ssize_t type,
+  const unsigned char *pixel
+
+Status: This code is not...
+[VUL] Sample 180/400 [len=61]
+→ Sample 167/400 | True: vul | Pred: unknown | Output: t *dataoffset, uint16_t *hdrflags,
+                      
+
+Status: This code is ...
+→ Sample 168/400 | True: vul | Pred: unknown | Output: code is not secure.
+Reason: The code is not
+→ Sample 169/400 | True: vul | Pred: unknown | Output: _file != NULL)) {
+		cons
+
+Status: This code is not yet reviewed.
+→ Sample 170/400 | True: vul | Pred: unknown | Output: Status ConstantFolding::EvaluateOneFoldable(const NodeDef& node,
+               ...
+→ Sample 171/400 | True: vul | Pred: unknown | Output: xkbSelectEventsReq);
+ 
+
+Status: This code is not tested.
+→ Sample 172/400 | True: vul | Pred: unknown | Output: 0_flat = in0.fl
+
+Status: This code is not yet reviewed.
+→ Sample 173/400 | True: vul | Pred: unknown | Output: = NU
+
+Status: This code is not in the kernel.
+→ Sample 174/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 175/400 | True: vul | Pred: unknown | Output: not yet implemented.
+→ Sample 176/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+[VUL] Sample 190/400 [len=82]
+→ Sample 177/400 | True: vul | Pred: unknown | Output: GenericCreate( const UBaseType_t uxQueueLength,
+                               ...
+→ Sample 178/400 | True: vul | Pred: unknown | Output: _def) {
+  FullTypeDef ft;
+  ft.set_ty
+
+Status: This code is not yet reviewed.
+St...
+→ Sample 179/400 | True: vul | Pred: unknown | Output: _BAD, &get_fuse_inode(inode)->state);
+}
+
+Status: This code is not used in the ke...
+→ Sample 180/400 | True: vul | Pred: unknown | Output: char mod = 'i';
+   
+
+Status: This code is not tested.
+→ Sample 181/400 | True: vul | Pred: unknown | Output: security review:
+llvm::Optional<Value> simplifyBroadcast(ShapeComponentAnalysis&...
+→ Sample 182/400 | True: vul | Pred: unknown | Output: *operand) {
+  switch (kind) {
+    case Una
+
+Status: This code is not working.
+→ Sample 183/400 | True: vul | Pred: unknown | Output: not secure.
+    if (r <
+→ Sample 184/400 | True: vul | Pred: unknown | Output: = ctx->input(1);
+    Tensor* input_b
+
+Status: This code is not secure.
+    const...
+→ Sample 185/400 | True: vul | Pred: unknown | Output: _fifo_push(s, s
+
+Status: This code is a security review.
+→ Sample 186/400 | True: vul | Pred: unknown | Output: code is not used in the current implementation.
+[VUL] Sample 200/400 [len=70]
+→ Sample 187/400 | True: vul | Pred: unknown | Output: Status: This code is a security review of the apprentice_load function.
+→ Sample 188/400 | True: vul | Pred: unknown | Output: example.com" deny'
+
+Status: This code is not yet reviewed.
+→ Sample 189/400 | True: vul | Pred: unknown | Output: buffe
+
+Status: This code is not tested.
+	struct pxa3xx
+→ Sample 190/400 | True: vul | Pred: unknown | Output: code is not yet reviewed.
+→ Sample 191/400 | True: vul | Pred: unknown | Output: char *q = dst + dst
+
+Status: This code is not secure.
+The code is not secure bec...
+→ Sample 192/400 | True: vul | Pred: unknown | Output: not used.
+→ Sample 193/400 | True: vul | Pred: unknown | Output: GF_CommandField
+
+Status: This code is not yet reviewed.
+→ Sample 194/400 | True: vul | Pred: unknown | Output: Status: This code is not in the current release.
+→ Sample 195/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 196/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+[VUL] Sample 210/400 [len=78]
+→ Sample 197/400 | True: vul | Pred: unknown | Output: {
+    // Allocate LWPolyline vertices (group code 90):
+    if (groupCod
+
+Status:...
+→ Sample 198/400 | True: vul | Pred: unknown | Output: nparams = sq_get
+
+Status: This code is not tested.
+→ Sample 199/400 | True: vul | Pred: unknown | Output: 0x%x\n", off
+
+Status: This code is not yet reviewed.
+→ Sample 200/400 | True: vul | Pred: unknown | Output: *ptr_cha
+
+Status: This code is not yet reviewed.
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: unknown | Output: sessi
+
+Status: This code is not tested.
+→ Sample 202/400 | True: vul | Pred: unknown | Output: ttGenTime,
+	multi_su
+
+Status: This code is not yet reviewed.
+→ Sample 203/400 | True: vul | Pred: unknown | Output: t			value, length = 
+
+Status: This code is not tested.
+→ Sample 204/400 | True: vul | Pred: unknown | Output: _in_progress
+
+Status: This code is not tested.
+→ Sample 205/400 | True: vul | Pred: unknown | Output: *ctx;
+	struct nft_flow_rule
+
+Status: This code is not yet tested.
+→ Sample 206/400 | True: vul | Pred: unknown | Output: Status: This code is a part of the code security review.
+[VUL] Sample 220/400 [len=60]
+→ Sample 207/400 | True: vul | Pred: unknown | Output: a part of the LZW compression algorithm.
+→ Sample 208/400 | True: vul | Pred: unknown | Output: This code is not yet reviewed.
+Review: This code is
+→ Sample 209/400 | True: vul | Pred: unknown | Output: user *ptep_user, unsigned index,
+			       pt_elem
+
+Status: This code is not yet...
+→ Sample 210/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 211/400 | True: vul | Pred: unknown | Output: {
+	char drc_name[MAX_DRC
+
+Status: This code is not yet tested.
+→ Sample 212/400 | True: vul | Pred: unknown | Output: max_data,
+                     pcs->status.write_pos - pcs->stat
+
+Status: This c...
+→ Sample 213/400 | True: vul | Pred: unknown | Output: 1_sum;
+	unsigned char *passwd2_sum;
+	i
+
+Status: This code is not secure.
+The cod...
+→ Sample 214/400 | True: vul | Pred: unknown | Output: .
+    OpInputList ragged_nested_splits_in;
+    OP_REQUIRES_OK(contex
+
+Status: Th...
+→ Sample 215/400 | True: vul | Pred: unknown | Output: ops_.LookUp(node_def.op(), &op_reg_
+
+Status: This code is not yet tested.
+→ Sample 216/400 | True: vul | Pred: unknown | Output: a security risk.
+    The function qf
+[VUL] Sample 230/400 [len=62]
+→ Sample 217/400 | True: vul | Pred: unknown | Output: list = file->priv
+
+Status: This code is not tested.
+→ Sample 218/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 219/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 220/400 | True: vul | Pred: unknown | Output: 2, xmlChar end3) {
+    xmlCh
+
+Status: This code is not tested.
+→ Sample 221/400 | True: vul | Pred: unknown | Output: not yet implemented.
+→ Sample 222/400 | True: vul | Pred: unknown | Output: token_t;
+    OP_REQUIRES_OK(context, context->in
+
+Status: This code is not yet r...
+→ Sample 223/400 | True: vul | Pred: unknown | Output: endif
+ 
+
+Status: This code is a security review.
+    if (gotes
+→ Sample 224/400 | True: vul | Pred: unknown | Output: is not yet reviewed.
+→ Sample 225/400 | True: vul | Pred: unknown | Output: int
+    foundiptc,
+    tagsfound;
+
+ 
+
+Status: This code is not tested.
+
+This cod...
+→ Sample 226/400 | True: vul | Pred: unknown | Output: set->mind;
+
+Status: This code is not secure.
+  if (size > kw
+[VUL] Sample 240/400 [len=73]
+→ Sample 227/400 | True: vul | Pred: unknown | Output: CEPTS);
+
+
+
+Status: This code is not tested.
+→ Sample 228/400 | True: vul | Pred: unknown | Output: not yet implemented.
+→ Sample 229/400 | True: vul | Pred: unknown | Output: keytab_entry       
+
+Status: This code is not tested.
+→ Sample 230/400 | True: vul | Pred: unknown | Output: , unsigned long clear)
+{
+	int		 ret;
+	in
+
+Status: This code is not yet tested.
+→ Sample 231/400 | True: vul | Pred: unknown | Output: , &keySizes);
+    UA_SecureChannel_init(&testChannel, &UA_Connec
+
+Status: This c...
+→ Sample 232/400 | True: vul | Pred: unknown | Output: : This code is not yet reviewed.
+→ Sample 233/400 | True: vul | Pred: unknown | Output: _output(0, 
+
+Status: This code is not yet reviewed.
+Status: This code is
+→ Sample 234/400 | True: vul | Pred: unknown | Output: _obj(curren
+
+Status: This code is not in the kernel.
+→ Sample 235/400 | True: vul | Pred: unknown | Output: Tensor* pa
+
+Status: This code is not secure.
+    OP_REQUIRES_OK
+→ Sample 236/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+[VUL] Sample 250/400 [len=73]
+→ Sample 237/400 | True: vul | Pred: unknown | Output: a part of the "undo" command.
+→ Sample 238/400 | True: vul | Pred: unknown | Output: atusb->usb_dev->dev, "%
+
+Status: This code is a security review of the USB code....
+→ Sample 239/400 | True: vul | Pred: unknown | Output: 2 dirh;
+	char buffer[size
+
+Status: This code is not tested.
+→ Sample 240/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+	if (iinfo->
+→ Sample 241/400 | True: vul | Pred: unknown | Output: disc_data = NULL;
+
+
+Status: This code is not tested.
+→ Sample 242/400 | True: vul | Pred: unknown | Output: : This code is not yet reviewed.
+→ Sample 243/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 244/400 | True: vul | Pred: unknown | Output: str
+
+Status: This code is not yet reviewed.
+→ Sample 245/400 | True: vul | Pred: unknown | Output: (QuicServerConnectionState& conn) {
+  // Zero RTT read cipher is available after...
+→ Sample 246/400 | True: vul | Pred: unknown | Output: kfree(clt);
+
+Status: This code is not used in the current version of the driver.
+[VUL] Sample 260/400 [len=68]
+→ Sample 247/400 | True: vul | Pred: unknown | Output: Code security review:
+static Status ParseEquation(const string& equation,
+      ...
+→ Sample 248/400 | True: vul | Pred: unknown | Output: (const MutableGraphView& graph,
+                               const NodeDef& no...
+→ Sample 249/400 | True: vul | Pred: unknown | Output: var
+
+Status: This code is not yet reviewed.
+→ Sample 250/400 | True: vul | Pred: unknown | Output: not secure.
+The function is vulnerable to a
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: unknown | Output: key_
+
+Status: This code is not yet implemented.
+→ Sample 252/400 | True: vul | Pred: unknown | Output: DoQuickSanityCheck();
+	ModularArithmetic modn(m_
+
+Status: This code is not secur...
+→ Sample 253/400 | True: vul | Pred: unknown | Output: char buffer[size
+
+Status: This code is not tested.
+→ Sample 254/400 | True: vul | Pred: unknown | Output: pus_;
+  ite
+
+Status: This code is not yet implemented.
+Status: This code is
+→ Sample 255/400 | True: vul | Pred: unknown | Output: ;
+ 
+
+Status: This code is not yet tested.
+→ Sample 256/400 | True: vul | Pred: unknown | Output: code is not yet reviewed.
+[VUL] Sample 270/400 [len=74]
+→ Sample 257/400 | True: vul | Pred: unknown | Output: a part of the project.
+→ Sample 258/400 | True: vul | Pred: unknown | Output: t s,
+                      int flags, int h
+
+Status: This code is not tested.
+_g...
+→ Sample 259/400 | True: vul | Pred: unknown | Output: );
+    const string& name = handle.scalar<tstring>()();
+    auto 
+
+Status: This ...
+→ Sample 260/400 | True: vul | Pred: unknown | Output: > REGIONAL_LARGE_OBJECT_
+
+Status: This code is not yet tested.
+→ Sample 261/400 | True: vul | Pred: unknown | Output: t) abs(offset);
+    unsigned char *source = bu
+
+Status: This code is not tested.
+→ Sample 262/400 | True: vul | Pred: unknown | Output: Status: This code is not secure.
+→ Sample 263/400 | True: vul | Pred: unknown | Output: uint16_t flags, uint16_t type,
+                             uint64_t o
+
+Status: ...
+→ Sample 264/400 | True: vul | Pred: unknown | Output: code is not yet reviewed.
+→ Sample 265/400 | True: vul | Pred: unknown | Output: Status: This code is not secure.
+The code is not secure because
+→ Sample 266/400 | True: vul | Pred: unknown | Output: not secure.
+    *s != NUL
+[VUL] Sample 280/400 [len=70]
+→ Sample 267/400 | True: vul | Pred: unknown | Output: 6];	/* buffer for requestin
+
+Status: This code is not yet tested.
+*/
+	char *
+→ Sample 268/400 | True: vul | Pred: unknown | Output: This code is not secure.
+
+The cdf_read_
+→ Sample 269/400 | True: vul | Pred: unknown | Output: hdr, 
+
+Status: This code is not yet tested.
+→ Sample 270/400 | True: vul | Pred: unknown | Output: code is not secure.
+    The code is not secure
+→ Sample 271/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 272/400 | True: vul | Pred: unknown | Output: if (!TensorShape::IsValid(proto.te
+
+Status: This code is not yet implemented.
+→ Sample 273/400 | True: vul | Pred: unknown | Output: njs_promise_capability_t *capability
+
+Status: This code is not yet reviewed.
+
+Th...
+→ Sample 274/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 275/400 | True: vul | Pred: unknown | Output: 0, sizeof *jh);
+
+
+Status: This code is not secure.
+  jh->j_type
+→ Sample 276/400 | True: vul | Pred: unknown | Output: ();
+
+  if (m_ppDecodingMCU == NULL) {
+    m_p
+
+Status: This code is not yet impl...
+[VUL] Sample 290/400 [len=75]
+→ Sample 277/400 | True: vul | Pred: unknown | Output: Code security review:
+static void *seq_buf_alloc(unsigned long size)
+{
+	return k...
+→ Sample 278/400 | True: vul | Pred: unknown | Output: _ctxt_t) * 
+
+Status: This code is not tested.
+→ Sample 279/400 | True: vul | Pred: unknown | Output: UINT8) ? 8 : 16;
+    png::DecodeCon
+
+Status: This code is not tested.
+→ Sample 280/400 | True: vul | Pred: unknown | Output: _user = NULL;
+	struct mntent
+
+Status: This code is not tested.
+→ Sample 281/400 | True: vul | Pred: unknown | Output: a part of the DIMSScriptTypesBox class
+→ Sample 282/400 | True: vul | Pred: unknown | Output: guchar **data,
+		       int     *x_hot, 
+		     
+
+Status: This code is working f...
+→ Sample 283/400 | True: vul | Pred: unknown | Output: struct pgv *pg_vec = NULL;
+	struct packet_sock 
+
+Status: This code is not tested...
+→ Sample 284/400 | True: vul | Pred: unknown | Output: context) override {
+    const Tensor& indices = context->input(0);
+    const Ten...
+→ Sample 285/400 | True: vul | Pred: unknown | Output: car);
+
+  switch (type) {
+  case NODE_GVA
+
+Status: This code is not yet tested.
+→ Sample 286/400 | True: vul | Pred: unknown | Output: the input Tensors.
+    OpInputList params_nested_splits_in;
+    OP_REQUIRES_OK(c...
+[VUL] Sample 300/400 [len=55]
+→ Sample 287/400 | True: vul | Pred: unknown | Output: (struct vrend_context *ctx,
+                         uint32_t dst_handle, uint32...
+→ Sample 288/400 | True: vul | Pred: unknown | Output: = tty->disc_data;
+	tty->disc_data = NU
+
+Status: This code is not tested.
+→ Sample 289/400 | True: vul | Pred: unknown | Output: Status: This code is not yet tested.
+→ Sample 290/400 | True: vul | Pred: unknown | Output: Status: This code is a part of the code security review.
+The
+→ Sample 291/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 292/400 | True: vul | Pred: unknown | Output: code is not yet implemented.
+→ Sample 293/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 294/400 | True: vul | Pred: unknown | Output: ();
+
+  if (props_->fwd_type_fn == nullpt
+
+Status: This code is not yet implement...
+→ Sample 295/400 | True: vul | Pred: unknown | Output: match = NULL;
+
+
+Status: This code is not tested.
+→ Sample 296/400 | True: vul | Pred: unknown | Output: , uint16_t zone, long long now,
+
+Status: This code is not yet tested.
+[VUL] Sample 310/400 [len=79]
+→ Sample 297/400 | True: vul | Pred: unknown | Output: This code is not tested.
+→ Sample 298/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 299/400 | True: vul | Pred: unknown | Output: not used.
+    return chr;
+}
+→ Sample 300/400 | True: vul | Pred: unknown | Output: _RETURN_IF_ERROR(AddNodeInternal(node
+
+Status: This code is not yet implemented....
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 302/400 | True: vul | Pred: unknown | Output: This code is not checked.
+    if (eap->cmd
+→ Sample 303/400 | True: vul | Pred: unknown | Output: OBJECT              *object;
+ 
+
+Status: This code is a security review.
+ 
+Descri...
+→ Sample 304/400 | True: vul | Pred: unknown | Output: ssl::ScopedEVP_MD_CTX& md,
+                                                    u...
+→ Sample 305/400 | True: vul | Pred: unknown | Output: fileName_.empty())
+        return -1;
+    filesystem::path 
+
+Status: This code i...
+→ Sample 306/400 | True: vul | Pred: unknown | Output: buf_attachment *a;
+	struc
+
+Status: This code is not tested.
+[VUL] Sample 320/400 [len=70]
+→ Sample 307/400 | True: vul | Pred: unknown | Output: status_t *rs,
+                                 routerinfo_t *ri, time_t now,
+   ...
+→ Sample 308/400 | True: vul | Pred: unknown | Output: )
+		retu
+
+Status: This code is not filtered.
+	if (fm->hdf
+→ Sample 309/400 | True: vul | Pred: unknown | Output: w
+
+Status: This code is not tested.
+→ Sample 310/400 | True: vul | Pred: unknown | Output: not used.
+→ Sample 311/400 | True: vul | Pred: unknown | Output: SQObjectPtr temp;
+    bool belongs_to_static
+
+Status: This code is not yet revie...
+→ Sample 312/400 | True: vul | Pred: unknown | Output: , std::string_view> message) {
+        /* I
+
+Status: This code is not tested.
+*/...
+→ Sample 313/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 314/400 | True: vul | Pred: unknown | Output: const Tensor& dims = context->input(1);
+
+    if (Te
+
+Status: This code is not ye...
+→ Sample 315/400 | True: vul | Pred: unknown | Output: Tensor* pa
+
+Status: This code is not secure.
+    OP_REQUIRES_OK
+→ Sample 316/400 | True: vul | Pred: unknown | Output: This code is not yet reviewed.
+[VUL] Sample 330/400 [len=61]
+→ Sample 317/400 | True: vul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 318/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 319/400 | True: vul | Pred: unknown | Output: not yet implemented.
+→ Sample 320/400 | True: vul | Pred: unknown | Output: stream;
+
+
+Status: This code is a part of the snd_pcm_oss_
+→ Sample 321/400 | True: vul | Pred: unknown | Output: TfLiteDivParams*>(node->builtin_data);
+  OpData* data 
+
+Status: This code is not...
+→ Sample 322/400 | True: vul | Pred: unknown | Output: (sk);
+	struct 
+
+Status: This code is not yet implemented.
+→ Sample 323/400 | True: vul | Pred: unknown | Output: KernelContext* context) override {
+    // Only create one, if one does not exist...
+→ Sample 324/400 | True: vul | Pred: unknown | Output: a security review of the code in the spell.
+→ Sample 325/400 | True: vul | Pred: unknown | Output: is used to filter the big5 character.
+→ Sample 326/400 | True: vul | Pred: unknown | Output: ,
+		const std::string& description,
+		const std::string& feed_ti
+
+Status: This c...
+[VUL] Sample 340/400 [len=72]
+→ Sample 327/400 | True: vul | Pred: unknown | Output: : This code is not tested.
+	pixmap_version = bi
+→ Sample 328/400 | True: vul | Pred: unknown | Output: :
+Status BuildXlaCompilationCache(DeviceBase* device, FunctionLibraryRuntime* fl...
+→ Sample 329/400 | True: vul | Pred: unknown | Output: = si
+
+Status: This code is not secure.
+The code is not secure because
+→ Sample 330/400 | True: vul | Pred: unknown | Output: FATAL << " 
+
+Status: This code is not yet implemented.
+
+Status: This code is
+→ Sample 331/400 | True: vul | Pred: unknown | Output: * input,
+                    const TfLiteTensor* positions, TfLiteTensor* outp
+
+...
+→ Sample 332/400 | True: vul | Pred: unknown | Output: (ctx
+
+Status: This code is a good example of how to use the OpKernel
+→ Sample 333/400 | True: vul | Pred: unknown | Output: node,
+                               int index) {
+  TfLiteTensor* tensor = Ge
+
+S...
+→ Sample 334/400 | True: vul | Pred: unknown | Output: not tested.
+→ Sample 335/400 | True: vul | Pred: unknown | Output: Down(GraphDef* optimized_graph, NodeDef* node,
+                                 ...
+→ Sample 336/400 | True: vul | Pred: unknown | Output: Status: This code is not yet implemented.
+[VUL] Sample 350/400 [len=84]
+→ Sample 337/400 | True: vul | Pred: unknown | Output: (d);
+	unsigned char *tmp;
+
+	tmp = xmalloc(len
+
+Status: This code is not tested.
+→ Sample 338/400 | True: vul | Pred: unknown | Output: not yet implemented.
+	if (avc
+→ Sample 339/400 | True: vul | Pred: unknown | Output: named by @var{path}.  If @var{mode} is omitted
+
+Status: This code is not yet tes...
+→ Sample 340/400 | True: vul | Pred: unknown | Output: const uint8_t *p
+
+Status: This code is not tested.
+→ Sample 341/400 | True: vul | Pred: unknown | Output: win->w_
+
+Status: This code is not yet implemented.
+→ Sample 342/400 | True: vul | Pred: unknown | Output: struct sctp_endpoint *ep,
+				     const struct sctp_association *asoc,
+				    ...
+→ Sample 343/400 | True: vul | Pred: unknown | Output: rv = read_auth
+
+Status: This code is a part of the code security review.
+→ Sample 344/400 | True: vul | Pred: unknown | Output: u_char action;
+  struct bgp *
+
+Status: This code is not tested.
+Description: Thi...
+→ Sample 345/400 | True: vul | Pred: unknown | Output: context *c = fiber_chec
+
+Status: This code is not yet tested.
+→ Sample 346/400 | True: vul | Pred: unknown | Output: : This code is a security review.
+    //
+    //
+[VUL] Sample 360/400 [len=58]
+→ Sample 347/400 | True: vul | Pred: unknown | Output: const protobuf::RepeatedPtrField<OpDef::AttrDef>& a2) {
+  std
+
+Status: This code...
+→ Sample 348/400 | True: vul | Pred: unknown | Output: AsyncResult *result,
+				    gpointer      user_data)
+{
+  ConnectionAttempt *att...
+→ Sample 349/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+*/
+static void php_
+→ Sample 350/400 | True: vul | Pred: unknown | Output: a security review.
+Description: This code is
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: unknown | Output: out,
+                           size_t *out_len, const unsigned char *key,
+     ...
+→ Sample 352/400 | True: vul | Pred: unknown | Output: curwin);
+#endif
+
+Status: This code is a part of the code security review.
+→ Sample 353/400 | True: vul | Pred: unknown | Output: Tensor& input_min_range = ctx->input(1);
+    const Te
+
+Status: This code is not ...
+→ Sample 354/400 | True: vul | Pred: unknown | Output: ;
+    
+
+Status: This code is not yet reviewed.
+→ Sample 355/400 | True: vul | Pred: unknown | Output: to %d: effective uid %
+
+Status: This code is not used in the current version of ...
+→ Sample 356/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+[VUL] Sample 370/400 [len=80]
+→ Sample 357/400 | True: vul | Pred: unknown | Output: ,
+                                   int *ressize, bool is_icon)
+{
+	Win3
+
+Status...
+→ Sample 358/400 | True: vul | Pred: unknown | Output: rdr::ZlibInStream* zis,
+                  const PixelFormat& pf, ModifiablePixel...
+→ Sample 359/400 | True: vul | Pred: unknown | Output: ,
+                       int left_offset, int left_width, int num_tiles,
+      
+...
+→ Sample 360/400 | True: vul | Pred: unknown | Output: request_escape_func_t *escape_func,
+				       unsigne
+
+Status: This code is not...
+→ Sample 361/400 | True: vul | Pred: unknown | Output: _NAM
+
+Status: This code is not yet reviewed.
+→ Sample 362/400 | True: vul | Pred: unknown | Output: not very well written. It is not clear what
+→ Sample 363/400 | True: vul | Pred: unknown | Output: 100);
+
+	if 
+
+Status: This code is not secure.
+	{
+		gdImage
+→ Sample 364/400 | True: vul | Pred: unknown | Output: cgroup_su
+
+Status: This code is not yet reviewed.
+→ Sample 365/400 | True: vul | Pred: unknown | Output: not secure.
+  The code is vulnerable to
+→ Sample 366/400 | True: vul | Pred: unknown | Output: String string_number_format(double d, int dec,
+                            const...
+[VUL] Sample 380/400 [len=43]
+→ Sample 367/400 | True: vul | Pred: unknown | Output: Status: This code is not tested.
+*/
+    if (pj
+→ Sample 368/400 | True: vul | Pred: unknown | Output: ILE)
+            throw IEX_NAMESPACE::Ar
+
+Status: This code is not tested.
+→ Sample 369/400 | True: vul | Pred: unknown | Output: , iv_len 
+
+Status: This code is not tested.
+→ Sample 370/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 371/400 | True: vul | Pred: unknown | Output: len, int write, int force,
+		struct page **pages, struct 
+
+Status: This code is ...
+→ Sample 372/400 | True: vul | Pred: unknown | Output: BUILD_BU
+
+Status: This code is not yet reviewed.
+→ Sample 373/400 | True: vul | Pred: unknown | Output: GraphProperties& properties) const {
+  if (!IsReshape(node)) {
+    retur
+
+Status...
+→ Sample 374/400 | True: vul | Pred: unknown | Output: a part of the source code of the
+→ Sample 375/400 | True: vul | Pred: unknown | Output: const pj_u
+
+Status: This code is a part of the pj_dns_parser library
+→ Sample 376/400 | True: vul | Pred: unknown | Output: * ctx, const Tensor& input,
+                  const Tensor& filter, int row_stri...
+[VUL] Sample 390/400 [len=77]
+→ Sample 377/400 | True: vul | Pred: unknown | Output: not used in the current implementation.
+→ Sample 378/400 | True: vul | Pred: unknown | Output: inode_info *pipe = i->pipe
+
+Status: This code is not tested.
+This code is not te...
+→ Sample 379/400 | True: vul | Pred: unknown | Output: virBuffer) buf = VIR_BUFFER_INITIALIZER;
+    g_aut
+
+Status: This code is not yet...
+→ Sample 380/400 | True: vul | Pred: unknown | Output: :
+virNodeDeviceGetMdevTypesCaps(const char *sysfspath,
+                         ...
+→ Sample 381/400 | True: vul | Pred: unknown | Output: ** output) override {
+    // Create a new SparseTensorSliceDatasetOp::Dataset, i...
+→ Sample 382/400 | True: vul | Pred: unknown | Output: This code is not yet reviewed.
+→ Sample 383/400 | True: vul | Pred: unknown | Output: ldb_val value, bool *matched)
+{
+	cons
+
+Status: This code is not yet reviewed.
+
+R...
+→ Sample 384/400 | True: vul | Pred: unknown | Output: 4_t OpLevelCostEstimator::CalculateOutputSize(const OpInfo& op_info,
+           ...
+→ Sample 385/400 | True: vul | Pred: unknown | Output: ) {
+      if(!target->str) {
+         simplestri
+
+Status: This code is not teste...
+→ Sample 386/400 | True: vul | Pred: unknown | Output: Code security review:
+static int write_entry(struct mailbox *mailbox,
+          ...
+[VUL] Sample 400/400 [len=54]
+→ Sample 387/400 | True: vul | Pred: unknown | Output: , it is required that Secure
+	 * C
+
+Status: This code is not yet implemented.
+	 ...
+→ Sample 388/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 389/400 | True: vul | Pred: unknown | Output: logFileName = NULL;
+
+    if (asprintf(&logFileName, fname, idstri
+
+Status: This ...
+→ Sample 390/400 | True: vul | Pred: unknown | Output: : This code is a security review.
+    if (forward)
+→ Sample 391/400 | True: vul | Pred: unknown | Output: This code is not yet reviewed.
+→ Sample 392/400 | True: vul | Pred: unknown | Output: *opt, __u32 timeo
+
+Status: This code is not tested.
+→ Sample 393/400 | True: vul | Pred: unknown | Output: string, std::vector<PartialTensorShape>>*
+        shape_map,
+    const std::f
+
+S...
+→ Sample 394/400 | True: vul | Pred: unknown | Output: Status: This code is not secure.
+	_THREAD_PRIVATE_
+→ Sample 395/400 | True: vul | Pred: unknown | Output: bin_obj,
+
+Status: This code is not tested.
+→ Sample 396/400 | True: vul | Pred: unknown | Output: col;
+
+Status: This code is a security review.
+    if (wp->
+→ Sample 397/400 | True: vul | Pred: unknown | Output: not yet reviewed.
+→ Sample 398/400 | True: vul | Pred: unknown | Output: want_cindent;
+
+    // Get here when we have finished typing a sequence of
+
+Statu...
+→ Sample 399/400 | True: vul | Pred: unknown | Output: Code security review:
+inline void BinaryBroadcastFiveFold(const ArithmeticParams...
+→ Sample 400/400 | True: vul | Pred: unknown | Output: {
+  lock_guard<std::recursive_mutex> guard(globalMutex);
+
+  string pipePath = en...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=78]
+[NONVUL] Sample 10/400 [len=74]
+→ Sample 1/400 | True: nonvul | Pred: unknown | Output: a part of the GF_TXTIn class.
+→ Sample 2/400 | True: nonvul | Pred: unknown | Output: return false;
+  Variant varV
+
+Status: This code is not yet reviewed.
+→ Sample 3/400 | True: nonvul | Pred: unknown | Output: CadenceGEMState *)opaque;
+
+Status: This code is a part of the Cadence GEM driver...
+→ Sample 4/400 | True: nonvul | Pred: unknown | Output: NO_STR
+       
+
+Status: This code is not yet tested.
+→ Sample 5/400 | True: nonvul | Pred: unknown | Output: a part of the code review of the
+alert
+→ Sample 6/400 | True: nonvul | Pred: unknown | Output: Code security review:
+Status UpdateOutputShapesUsingAnnotatedInformation(const N...
+[NONVUL] Sample 20/400 [len=84]
+→ Sample 7/400 | True: nonvul | Pred: unknown | Output: Code security review:
+virtual bool wifi_available() const { return false; }
+
+Sta...
+→ Sample 8/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 9/400 | True: nonvul | Pred: unknown | Output: c_has_perm(&selinux_state,
+			   
+
+Status: This code is not tested.
+→ Sample 10/400 | True: nonvul | Pred: unknown | Output: bool is_jm
+
+Status: This code is not tested.
+This code is not tested.
+→ Sample 11/400 | True: nonvul | Pred: unknown | Output: limit = current->signal->rlim[RLIMIT_FS
+
+Status: This code is not tested.
+→ Sample 12/400 | True: nonvul | Pred: unknown | Output: _MAX_DEPTH)
+		ret
+
+Status: This code is not tested.
+→ Sample 13/400 | True: nonvul | Pred: unknown | Output: lsn_from_history(
+			&incremental_ls
+
+Status: This code is not tested.
+→ Sample 14/400 | True: nonvul | Pred: unknown | Output: Status: This code is not a security issue.
+→ Sample 15/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 16/400 | True: nonvul | Pred: unknown | Output: u_cb, copyID);
+
+    return abort;
+}
+
+Status: This code is not used in the curren...
+[NONVUL] Sample 30/400 [len=86]
+→ Sample 17/400 | True: nonvul | Pred: unknown | Output: return CURLFTPMETHOD_SINGLECWD;
+  if(cur
+
+Status: This code is not tested.
+→ Sample 18/400 | True: nonvul | Pred: unknown | Output: :
+void encode(ArgumentEncoder* encoder, CFDateRef date)
+{
+    encoder->encodeDou...
+→ Sample 19/400 | True: nonvul | Pred: unknown | Output: GetBucketBoundariesOp(
+      OpKernelConstruction* const context)
+      : OpKern...
+→ Sample 20/400 | True: nonvul | Pred: unknown | Output: a security review.
+	if (ptr->
+→ Sample 21/400 | True: nonvul | Pred: unknown | Output: return m_type == DYN_COL_UINT || m_type == DYN_COL_INT;
+  }
+
+Status: This code i...
+→ Sample 22/400 | True: nonvul | Pred: unknown | Output: }
+
+Status: This code is not secure.
+The code is not secure because
+→ Sample 23/400 | True: nonvul | Pred: unknown | Output: const 
+
+Status: This code is a security review.
+→ Sample 24/400 | True: nonvul | Pred: unknown | Output: char *pulse_user_config = NULL;
+
+  pu
+
+Status: This code is not yet tested.
+
+Cod...
+→ Sample 25/400 | True: nonvul | Pred: unknown | Output: {
+    struct {
+        SpiceLinkHeader header;
+        SpiceLinkReply reply;
+   ...
+→ Sample 26/400 | True: nonvul | Pred: unknown | Output: the rshd/sshd case out of th
+
+Status: This code is not yet tested.
+*/
+  if (
+[NONVUL] Sample 40/400 [len=43]
+→ Sample 27/400 | True: nonvul | Pred: unknown | Output: do {
+      r = setup_c
+
+Status: This code is not yet reviewed.
+→ Sample 28/400 | True: nonvul | Pred: unknown | Output: size_t desired )
+{
+    int offset;
+    mbedtls_ssl_hands
+
+Status: This code is n...
+→ Sample 29/400 | True: nonvul | Pred: unknown | Output: _ns;
+	if (ns
+
+Status: This code is not tested.
+→ Sample 30/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 31/400 | True: nonvul | Pred: unknown | Output: refiner, TopoQueue* new_shapes,
+    const absl::flat_hash_map<const NodeDef*,
+
+S...
+→ Sample 32/400 | True: nonvul | Pred: unknown | Output: reset = is_reset;
+    use_init = is_init;
+}
+
+Status: This code is not used in th...
+→ Sample 33/400 | True: nonvul | Pred: unknown | Output: cipher_sg_lis
+
+Status: This code is not tested.
+→ Sample 34/400 | True: nonvul | Pred: unknown | Output: const FunctionLibraryDefinition& other) {
+  // Clone `other` to ensure thread-sa...
+→ Sample 35/400 | True: nonvul | Pred: unknown | Output: If t
+
+Status: This code is not yet implemented.
+	*/
+	return
+→ Sample 36/400 | True: nonvul | Pred: unknown | Output: Status: This code is not working.
+I am getting the following error
+[NONVUL] Sample 50/400 [len=35]
+→ Sample 37/400 | True: nonvul | Pred: unknown | Output: swap(other.m_decim
+
+Status: This code is not yet reviewed.
+→ Sample 38/400 | True: nonvul | Pred: unknown | Output: int>> test_s
+
+Status: This code is not tested.
+→ Sample 39/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 40/400 | True: nonvul | Pred: unknown | Output: prvInitialiseNewQueue( const UBaseType_t uxQueueLength,
+                       ...
+→ Sample 41/400 | True: nonvul | Pred: unknown | Output: RBinJa
+
+Status: This code is not yet implemented.
+*/
+	if (
+→ Sample 42/400 | True: nonvul | Pred: unknown | Output: i
+
+Status: This code is not tested.
+→ Sample 43/400 | True: nonvul | Pred: unknown | Output: T3FontCache *t3Font;
+
+Status: This code is not yet reviewed.
+  if (t3
+→ Sample 44/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+*/
+	} else
+→ Sample 45/400 | True: nonvul | Pred: unknown | Output: tmp;
+}
+
+Status: This code is not used in the current version of the code.
+→ Sample 46/400 | True: nonvul | Pred: unknown | Output: (ok_inflater *inflater,
+                                           const ok_infl...
+[NONVUL] Sample 60/400 [len=58]
+→ Sample 47/400 | True: nonvul | Pred: unknown | Output: {
+#ifndef UPSTREAM_SUPPORT
+        /*
+         * This function does nothing if
+
+...
+→ Sample 48/400 | True: nonvul | Pred: unknown | Output: 509_PUBKEY* pubke
+
+Status: This code is not yet ready for use.
+→ Sample 49/400 | True: nonvul | Pred: unknown | Output: NEIGHBOR_STR
+       NEIGHBOR_ADDR_STR
+
+Status: This code is not yet ready for us...
+→ Sample 50/400 | True: nonvul | Pred: unknown | Output: Code security review:
+const DataTypeVector& Node::output_types() const {
+  retur...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: unknown | Output: _callbacks_, onEvent(Network::ConnectionEvent::LocalClose));
+    EXPECT_CALL(ser...
+→ Sample 52/400 | True: nonvul | Pred: unknown | Output: not secure. It is vulnerable to buffer overflow.
+→ Sample 53/400 | True: nonvul | Pred: unknown | Output: work);
+
+	wake_up_all(&rb->wai
+
+Status: This code is not tested.
+→ Sample 54/400 | True: nonvul | Pred: unknown | Output: );
+  stack_used= available_stack_size(t
+
+Status: This code is not in the current...
+→ Sample 55/400 | True: nonvul | Pred: unknown | Output: = NULL;
+
+
+Status: This code is not tested.
+	if (type == ATTR
+→ Sample 56/400 | True: nonvul | Pred: unknown | Output: *dc = DEVICE_CLASS(klass);
+    ResettableClass *rc = RESETTABLE_CLA
+
+Status: Thi...
+[NONVUL] Sample 70/400 [len=73]
+→ Sample 57/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+The code is not secure because
+→ Sample 58/400 | True: nonvul | Pred: unknown | Output: next) {
+                switch (i
+
+Status: This code is not yet tested.
+→ Sample 59/400 | True: nonvul | Pred: unknown | Output: Conn();
+
+  ConnectionId connId2({5, 
+
+Status: This code is not tested.
+TEST_F(Qu...
+→ Sample 60/400 | True: nonvul | Pred: unknown | Output: = getU32LEB();
+}
+
+Status: This code is not in the WasmBinaryBuilder class. It
+→ Sample 61/400 | True: nonvul | Pred: unknown | Output: def,
+    absl::flat_hash_map<string, 
+
+Status: This code is working fine.
+→ Sample 62/400 | True: nonvul | Pred: unknown | Output: code is not tested.
+→ Sample 63/400 | True: nonvul | Pred: unknown | Output: not secure.
+The function njs_decode
+→ Sample 64/400 | True: nonvul | Pred: unknown | Output: {
+    // Not spilled, and not streaming.
+    if (_groups->empty())
+        retur...
+→ Sample 65/400 | True: nonvul | Pred: unknown | Output: }
+
+Status: This code is not secure.
+Reason: The code is not
+→ Sample 66/400 | True: nonvul | Pred: unknown | Output: a part of the BT_REGCOMP function.
+[NONVUL] Sample 80/400 [len=56]
+→ Sample 67/400 | True: nonvul | Pred: unknown | Output: return NCURSES_SP_NAME(mcprint) (CURRENT_SCREEN, data, len);
+}
+
+Status: This cod...
+→ Sample 68/400 | True: nonvul | Pred: unknown | Output: Code security review:
+static void audio_capture_destroy(void *opaque)
+{
+}
+
+Statu...
+→ Sample 69/400 | True: nonvul | Pred: unknown | Output: cache_foreach(struct Curl_easy *data,
+                            struct conncac...
+→ Sample 70/400 | True: nonvul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 71/400 | True: nonvul | Pred: unknown | Output: ::body_utf8_append_escape(THD *thd,
+                                            ...
+→ Sample 72/400 | True: nonvul | Pred: unknown | Output: : This code is used to check if the status of the SMB2
+→ Sample 73/400 | True: nonvul | Pred: unknown | Output: int length = indexes * sizeof(
+
+Status: This code is not yet tested.
+→ Sample 74/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 75/400 | True: nonvul | Pred: unknown | Output: code is not yet implemented.
+→ Sample 76/400 | True: nonvul | Pred: unknown | Output: Status: This code is not used in the current implementation.
+[NONVUL] Sample 90/400 [len=74]
+→ Sample 77/400 | True: nonvul | Pred: unknown | Output: is not yet implemented.
+→ Sample 78/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet tested.
+→ Sample 79/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 80/400 | True: nonvul | Pred: unknown | Output: token_rule_t *table, int flags)
+
+Status: This code is not yet reviewed.
+
+The cod...
+→ Sample 81/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 82/400 | True: nonvul | Pred: unknown | Output: int()
+{
+  DBUG_ASSERT(fixed == 1);
+  return cmp.compare();
+}
+
+Status: This code ...
+→ Sample 83/400 | True: nonvul | Pred: unknown | Output: int 
+
+Status: This code is used to parse the vlan attribute from the nlat
+→ Sample 84/400 | True: nonvul | Pred: unknown | Output: ctx->last_error = PJMEDI
+
+Status: This code is not working.
+I am getting the fol...
+→ Sample 85/400 | True: nonvul | Pred: unknown | Output: code is not yet reviewed.
+→ Sample 86/400 | True: nonvul | Pred: unknown | Output: string
+
+Status: This code is not yet complete.
+*/
+}
+[NONVUL] Sample 100/400 [len=59]
+→ Sample 87/400 | True: nonvul | Pred: unknown | Output: frm_po
+
+Status: This code is not part of the main kernel code.
+It
+→ Sample 88/400 | True: nonvul | Pred: unknown | Output: common_tls_context:
+    
+
+Status: This code is not yet implemented.
+EOF";
+  cons...
+→ Sample 89/400 | True: nonvul | Pred: unknown | Output: const struct nft_immediate_expr *p
+
+Status: This code is not tested.
+	if (expr->...
+→ Sample 90/400 | True: nonvul | Pred: unknown | Output: is not part of the official codebase and is provided
+→ Sample 91/400 | True: nonvul | Pred: unknown | Output: Code security review:
+int Socket::getPeerSourcePort() {
+    return ntohs(peer_ad...
+→ Sample 92/400 | True: nonvul | Pred: unknown | Output: VantagePoint::Server);
+  server->getNo
+
+Status: This code is not yet tested.
+→ Sample 93/400 | True: nonvul | Pred: unknown | Output: This code is not yet reviewed.
+	if (iLen
+→ Sample 94/400 | True: nonvul | Pred: unknown | Output: *arg = 
+
+Status: This code is not yet tested.
+*/
+static int io
+→ Sample 95/400 | True: nonvul | Pred: unknown | Output: not secure.
+	}
+	return
+→ Sample 96/400 | True: nonvul | Pred: unknown | Output: This code is not yet reviewed.
+[NONVUL] Sample 110/400 [len=61]
+→ Sample 97/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 98/400 | True: nonvul | Pred: unknown | Output: return X86EMUL_CONTINUE;
+}
+
+Status: This code is not used in the emulator.
+→ Sample 99/400 | True: nonvul | Pred: unknown | Output: _query[DNSCRYPT_MAGIC_HEADER_L
+
+Status: This code is not yet ready for use. It i...
+→ Sample 100/400 | True: nonvul | Pred: unknown | Output: char *comment = NULL;
+	size_t comment_len =
+
+Status: This code is not yet tested...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: unknown | Output: *esph,
+					     struct 
+
+Status: This code is not tested.
+→ Sample 102/400 | True: nonvul | Pred: unknown | Output: _t i, pwle
+
+Status: This code is not tested.
+    if (vs->auth
+→ Sample 103/400 | True: nonvul | Pred: unknown | Output: mz_uint m_bit_flag;
+  co
+
+Status: This code is not tested.
+→ Sample 104/400 | True: nonvul | Pred: unknown | Output: );
+}
+
+Status: This code is not secure.
+The code is not secure because
+→ Sample 105/400 | True: nonvul | Pred: unknown | Output: {
+  int
+    count;
+
+  ssize_
+
+Status: This code is not tested.
+→ Sample 106/400 | True: nonvul | Pred: unknown | Output: someo
+
+Status: This code is not yet ready for review.
+[NONVUL] Sample 120/400 [len=62]
+→ Sample 107/400 | True: nonvul | Pred: unknown | Output: Code security review:
+static void NetworkStatusChangedHandler(void* object,
+    ...
+→ Sample 108/400 | True: nonvul | Pred: unknown | Output: is not yet implemented.
+→ Sample 109/400 | True: nonvul | Pred: unknown | Output: ) {
+    if (auto docSourceCursor =
+            dynamic_cast<DocumentSourceCursor...
+→ Sample 110/400 | True: nonvul | Pred: unknown | Output: *) base)[pos]);
+  stat
+
+Status: This code is not checked by the code security re...
+→ Sample 111/400 | True: nonvul | Pred: unknown | Output: code is not yet reviewed.
+→ Sample 112/400 | True: nonvul | Pred: unknown | Output: not secure.
+    1. The code is
+→ Sample 113/400 | True: nonvul | Pred: unknown | Output: _width, gdImagePtr pRes, unsigned int dst_width, unsigned int dst_height, unsign...
+→ Sample 114/400 | True: nonvul | Pred: unknown | Output: READONLY) || sb_rdonly(mnt->mnt_sb);
+}
+
+Status: This code is not used in the ker...
+→ Sample 115/400 | True: nonvul | Pred: unknown | Output: HintEntryBox *)s;
+	gf_free(tsro);
+
+Status: This code is not tested.
+→ Sample 116/400 | True: nonvul | Pred: unknown | Output: func(file, handler_ind
+
+Status: This code is not yet tested.
+[NONVUL] Sample 130/400 [len=74]
+→ Sample 117/400 | True: nonvul | Pred: unknown | Output: Status: This code is not in the kernel.
+→ Sample 118/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 119/400 | True: nonvul | Pred: unknown | Output: d expe
+
+Status: This code is not yet ready for use.  It is not
+→ Sample 120/400 | True: nonvul | Pred: unknown | Output: list(thd, group_list, item, asc);
+}
+
+Status: This code is not secure.
+
+Reason: T...
+→ Sample 121/400 | True: nonvul | Pred: unknown | Output: = devi
+
+Status: This code is not working as expected.
+The code is not
+→ Sample 122/400 | True: nonvul | Pred: unknown | Output: a part of the "find_keepcap_
+→ Sample 123/400 | True: nonvul | Pred: unknown | Output: busy = FALSE;
+
+    /*
+     * Avoid recursiveness, can happen when setting the wi...
+→ Sample 124/400 | True: nonvul | Pred: unknown | Output: is not yet implemented.
+→ Sample 125/400 | True: nonvul | Pred: unknown | Output: cache_datetime(THD *thd)
+   :Item_cache_temporal(thd, &type_handler_datetime2) {...
+→ Sample 126/400 | True: nonvul | Pred: unknown | Output: code is a part of the code security review.
+[NONVUL] Sample 140/400 [len=67]
+→ Sample 127/400 | True: nonvul | Pred: unknown | Output: text, NU
+
+Status: This code is not tested.
+→ Sample 128/400 | True: nonvul | Pred: unknown | Output: else
+		return onoff ? -1 : 0;
+}
+
+Status: This code is not secure.
+The code is no...
+→ Sample 129/400 | True: nonvul | Pred: unknown | Output: _keyread ||
+     
+
+Status: This code is not tested.
+→ Sample 130/400 | True: nonvul | Pred: unknown | Output: ;
+	u3
+
+Status: This code is not tested.
+→ Sample 131/400 | True: nonvul | Pred: unknown | Output: This code is not tested.
+→ Sample 132/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 133/400 | True: nonvul | Pred: unknown | Output: _read_rsp *)buf;
+
+	return rsp->DataOffset;
+}
+
+Status: This code is not used in t...
+→ Sample 134/400 | True: nonvul | Pred: unknown | Output: {
+  struct stream *s;
+  struct stream *packet;
+
+Status: This code is used to sen...
+→ Sample 135/400 | True: nonvul | Pred: unknown | Output: rkey_function find_flag)
+{
+  
+
+Status: This code is not yet reviewed.
+→ Sample 136/400 | True: nonvul | Pred: unknown | Output: );
+  curr->type = getType();
+  curr->name = get
+
+Status: This code is not yet re...
+[NONVUL] Sample 150/400 [len=63]
+→ Sample 137/400 | True: nonvul | Pred: unknown | Output: {
+  return compare_e_json_str_basic(*a, *b);
+}
+
+Status: This code is not secure....
+→ Sample 138/400 | True: nonvul | Pred: unknown | Output: ::config::listener::v3::Listener listener;
+  envoy::con
+
+Status: This code is no...
+→ Sample 139/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 140/400 | True: nonvul | Pred: unknown | Output: conte
+
+Status: This code is not working.
+I am getting the following error
+→ Sample 141/400 | True: nonvul | Pred: unknown | Output: klass_by_index(constantPoolHandle cpool,
+                                   int ...
+→ Sample 142/400 | True: nonvul | Pred: unknown | Output: str,
+					       int width, int height,
+					       b
+
+Status: This code is not ...
+→ Sample 143/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet implemented.
+*/
+	return
+→ Sample 144/400 | True: nonvul | Pred: unknown | Output: cellular_ = NULL;
+    STLDeleteElements(
+
+Status: This code is not tested.
+→ Sample 145/400 | True: nonvul | Pred: unknown | Output: : This code is part of the NCURSES library.
+→ Sample 146/400 | True: nonvul | Pred: unknown | Output: }
+
+Status: This code is not used in the codebase.
+
+Code security
+[NONVUL] Sample 160/400 [len=64]
+→ Sample 147/400 | True: nonvul | Pred: unknown | Output: ID id;
+    i
+
+Status: This code is not tested.
+→ Sample 148/400 | True: nonvul | Pred: unknown | Output: );
+	if 
+
+Status: This code is not tested.
+→ Sample 149/400 | True: nonvul | Pred: unknown | Output: net_device *dev = netdev_notifier_i
+
+Status: This code is not tested.
+→ Sample 150/400 | True: nonvul | Pred: unknown | Output: return;
+
+  client->priv->typ
+
+Status: This code is not tested.
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: unknown | Output: _GROUP *group,
+                                            ECPKPARAMETERS *param...
+→ Sample 152/400 | True: nonvul | Pred: unknown | Output: used to get the property items of a QF
+→ Sample 153/400 | True: nonvul | Pred: unknown | Output: op
+
+Status: This code is not yet reviewed.
+→ Sample 154/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 155/400 | True: nonvul | Pred: unknown | Output: This code is a security review.
+	The code is a
+→ Sample 156/400 | True: nonvul | Pred: unknown | Output: { return convert_to_basic_const_item(thd); }
+
+Status: This code is not in the cu...
+[NONVUL] Sample 170/400 [len=70]
+→ Sample 157/400 | True: nonvul | Pred: unknown | Output: CURLU *curl_url(void)
+{
+  return calloc(sizeof(struct Curl_URL), 1);
+}
+
+Status: ...
+→ Sample 158/400 | True: nonvul | Pred: unknown | Output: ub_packed_rrset_key*
+
+Status: This code is not yet tested.
+→ Sample 159/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet reviewed. Please review it and submit a
+→ Sample 160/400 | True: nonvul | Pred: unknown | Output: //TODO fi
+
+Status: This code is not tested.
+	}
+}
+void
+→ Sample 161/400 | True: nonvul | Pred: unknown | Output: info->unp
+
+Status: This code is not tested.
+→ Sample 162/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 163/400 | True: nonvul | Pred: unknown | Output: P
+
+Status: This code is not yet tested.
+→ Sample 164/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet implemented.
+→ Sample 165/400 | True: nonvul | Pred: unknown | Output: new state
+
+Status: This code is not yet implemented.
+*/
+    ds_
+→ Sample 166/400 | True: nonvul | Pred: unknown | Output: (uint32_t *desc)
+{
+    return desc[1] & DESC_1_LENGTH;
+}
+
+Status: This code is n...
+[NONVUL] Sample 180/400 [len=73]
+→ Sample 167/400 | True: nonvul | Pred: unknown | Output: 54)
+
+Status: This code is not tested.
+→ Sample 168/400 | True: nonvul | Pred: unknown | Output: inode *new_dir,
+			     struct dentry *new_dentr
+
+Status: This code is not teste...
+→ Sample 169/400 | True: nonvul | Pred: unknown | Output: ;
+}
+
+Status: This code is not used in the kernel.
+Status: This
+→ Sample 170/400 | True: nonvul | Pred: unknown | Output: )
+
+Status: This code is not reviewed.
+Review: This code is not
+→ Sample 171/400 | True: nonvul | Pred: unknown | Output: (str, q
+
+Status: This code is not secure.
+The function is not secure because
+→ Sample 172/400 | True: nonvul | Pred: unknown | Output: "Print all distinct comb
+
+Status: This code is not yet tested.
+→ Sample 173/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 174/400 | True: nonvul | Pred: unknown | Output: wrapped in a document
+    if (_idFieldNames.empty())
+        return val
+
+Status:...
+→ Sample 175/400 | True: nonvul | Pred: unknown | Output: _MSG_A
+
+Status: This code is not tested.
+→ Sample 176/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet reviewed.
+[NONVUL] Sample 190/400 [len=72]
+→ Sample 177/400 | True: nonvul | Pred: unknown | Output: 8 *bits, BOOL nclass, BOOL invert, jump_list **backtracks)
+{
+/* May destroy TMP
+...
+→ Sample 178/400 | True: nonvul | Pred: unknown | Output: ;
+	GtkListStore *list_store = (GtkListStore *) gtk_tree_vi
+
+Status: This code is...
+→ Sample 179/400 | True: nonvul | Pred: unknown | Output: bool is_static, fieldDescriptor* fd) const {
+  Klass* klass = const_cast<Instanc...
+→ Sample 180/400 | True: nonvul | Pred: unknown | Output: :  op = OP_EXA
+
+Status: This code is not tested.
+→ Sample 181/400 | True: nonvul | Pred: unknown | Output: code is not yet reviewed.
+→ Sample 182/400 | True: nonvul | Pred: unknown | Output: not secure.
+	gdImagePtr im =
+→ Sample 183/400 | True: nonvul | Pred: unknown | Output: (deny|permit) .LINE",
+       IP_STR
+    
+
+Status: This code is not working.
+→ Sample 184/400 | True: nonvul | Pred: unknown | Output: ", "End of buffer\n");
+        buf->error 
+
+Status: This code is not tested.
+→ Sample 185/400 | True: nonvul | Pred: unknown | Output: security review:
+static void vnc_dpy_switch(DisplayChangeListener *dcl,
+        ...
+→ Sample 186/400 | True: nonvul | Pred: unknown | Output: bufs, int *num_mids)
+{
+	char *buf = server->smallbuf
+
+Status: This code is not t...
+[NONVUL] Sample 200/400 [len=58]
+→ Sample 187/400 | True: nonvul | Pred: unknown | Output: func, **func_ptr= sum_funcs;
+    while
+
+Status: This code is not yet tested.
+→ Sample 188/400 | True: nonvul | Pred: unknown | Output: not secure.
+	The function rv_alloc
+→ Sample 189/400 | True: nonvul | Pred: unknown | Output: ] __aligned(4)
+
+Status: This code is not tested.
+→ Sample 190/400 | True: nonvul | Pred: unknown | Output: _rpc *prpc = NULL;
+	unsig
+
+Status: This code is not tested.
+→ Sample 191/400 | True: nonvul | Pred: unknown | Output: Code security review:
+static void handle_MLST(ctrl_t *ctrl, char *arg)
+{
+	list(c...
+→ Sample 192/400 | True: nonvul | Pred: unknown | Output: t transform_expansion = 0;
+    const mbedtls_ssl_transform *transfor
+
+Status: Th...
+→ Sample 193/400 | True: nonvul | Pred: unknown | Output: is not used in the current version of MySQL.
+→ Sample 194/400 | True: nonvul | Pred: unknown | Output: _field();
+ 
+
+Status: This code is not tested.
+→ Sample 195/400 | True: nonvul | Pred: unknown | Output: type,
+    base::Time accessed_tim
+
+Status: This code is not yet reviewed.
+→ Sample 196/400 | True: nonvul | Pred: unknown | Output: stream = server->getNonCons
+
+Status: This code is not yet tested.
+[NONVUL] Sample 210/400 [len=47]
+→ Sample 197/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 198/400 | True: nonvul | Pred: unknown | Output: offset;
+        _size
+
+Status: This code is not secure.
+The code is not secure b...
+→ Sample 199/400 | True: nonvul | Pred: unknown | Output: _cert
+
+Status: This code is not yet tested.
+EOF";
+  const
+→ Sample 200/400 | True: nonvul | Pred: unknown | Output: {
+ 
+
+Status: This code is not yet tested.
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: unknown | Output: _info,
+                                     Bytecodes::Code code, TRAPS) {
+
+  Ha...
+→ Sample 202/400 | True: nonvul | Pred: unknown | Output: op
+
+Status: This code is not secure.
+The code is not secure because
+→ Sample 203/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 204/400 | True: nonvul | Pred: unknown | Output: )
+
+Status: This code is not secure.
+Squashfs_operations *
+→ Sample 205/400 | True: nonvul | Pred: unknown | Output: ,
+                          BuiltinOpe
+
+Status: This code is not yet reviewed.
+→ Sample 206/400 | True: nonvul | Pred: unknown | Output: Status: This code is not used in the current code base.
+[NONVUL] Sample 220/400 [len=84]
+→ Sample 207/400 | True: nonvul | Pred: unknown | Output: _ne
+
+Status: This code is not yet reviewed.
+→ Sample 208/400 | True: nonvul | Pred: unknown | Output: This code is not yet reviewed.
+→ Sample 209/400 | True: nonvul | Pred: unknown | Output: "." and ".." are spe
+
+Status: This code is not yet tested.
+*/
+→ Sample 210/400 | True: nonvul | Pred: unknown | Output: return compare_e_json_str_basic(*b, *a);
+}
+
+Status: This code is not secure.
+
+Th...
+→ Sample 211/400 | True: nonvul | Pred: unknown | Output: varstack (FuncState *fs) {
+  return reglevel(fs, fs->nactvar);
+}
+
+Status: This c...
+→ Sample 212/400 | True: nonvul | Pred: unknown | Output: (xkbGetNamedIndi
+
+Status: This code is not yet tested.
+→ Sample 213/400 | True: nonvul | Pred: unknown | Output: (stream * s, double v)
+{                               /* Figure the format--eas...
+→ Sample 214/400 | True: nonvul | Pred: unknown | Output: not secure.
+  return -1;
+→ Sample 215/400 | True: nonvul | Pred: unknown | Output: req->flags & REQ_F_SUPPORT_NOWAIT;
+}
+
+Status: This code is not supported by the ...
+→ Sample 216/400 | True: nonvul | Pred: unknown | Output: not secure.
+  The code is vulnerable to
+[NONVUL] Sample 230/400 [len=68]
+→ Sample 217/400 | True: nonvul | Pred: unknown | Output: Code security review:
+shell_resized(void)
+{
+    set_shellsize(0, 0, FALSE);
+}
+
+S...
+→ Sample 218/400 | True: nonvul | Pred: unknown | Output: const struct snd_usb_audio_quirk *quirk)
+{
+
+
+Status: This code is not tested.
+Th...
+→ Sample 219/400 | True: nonvul | Pred: unknown | Output: (struct io_kiocb *req)
+{
+	return req->flags & IO_REQ_CLEAN_FLAGS;
+}
+
+Status: Thi...
+→ Sample 220/400 | True: nonvul | Pred: unknown | Output: not secure.
+The code is vulnerable to buffer
+→ Sample 221/400 | True: nonvul | Pred: unknown | Output: return (GF_Box *)tmp;
+}
+
+Status: This code is not used in the current version of...
+→ Sample 222/400 | True: nonvul | Pred: unknown | Output: Code security review:
+static bool method_matches(const Method* m,
+              ...
+→ Sample 223/400 | True: nonvul | Pred: unknown | Output: _accesses 
+
+Status: This code is not yet reviewed.
+→ Sample 224/400 | True: nonvul | Pred: unknown | Output: TRUE;
+    }
+    retu
+
+Status: This code is not tested.
+→ Sample 225/400 | True: nonvul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 226/400 | True: nonvul | Pred: unknown | Output: :
+int in_gate_area_no_task(unsigned long addr)
+{
+	return 0;
+}
+
+Status: This code...
+[NONVUL] Sample 240/400 [len=45]
+→ Sample 227/400 | True: nonvul | Pred: unknown | Output: not secure.
+	The code is vulnerable to
+→ Sample 228/400 | True: nonvul | Pred: unknown | Output: player)
+		return player->isRepeating();
+		
+	return repeat;
+}
+
+Status: This code ...
+→ Sample 229/400 | True: nonvul | Pred: unknown | Output: : This code is not yet implemented.
+→ Sample 230/400 | True: nonvul | Pred: unknown | Output: code is not in the kernel.
+→ Sample 231/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet implemented.
+→ Sample 232/400 | True: nonvul | Pred: unknown | Output: resolved_klass());
+
+  /
+
+Status: This code is not yet reviewed.
+
+Code security r...
+→ Sample 233/400 | True: nonvul | Pred: unknown | Output: ->fi
+
+Status: This code is not tested.
+→ Sample 234/400 | True: nonvul | Pred: unknown | Output: 2(bs, 0);
+	return GF_OK;
+
+Status: This code is not tested.
+→ Sample 235/400 | True: nonvul | Pred: unknown | Output: }
+
+Status: This code is not secure.
+
+The code is not secure because
+→ Sample 236/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet reviewed.
+[NONVUL] Sample 250/400 [len=62]
+→ Sample 237/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 238/400 | True: nonvul | Pred: unknown | Output: u32 sid;
+	int
+
+Status: This code is used to get the process attributes from the ...
+→ Sample 239/400 | True: nonvul | Pred: unknown | Output: on the dummy buffer, close that
+    // window.  If we
+
+Status: This code is not ...
+→ Sample 240/400 | True: nonvul | Pred: unknown | Output: physical_memory_map(AddressSpace *as, hwaddr addr,
+                             ...
+→ Sample 241/400 | True: nonvul | Pred: unknown | Output: 1 +
+
+Status: This code is not yet reviewed.
+→ Sample 242/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 243/400 | True: nonvul | Pred: unknown | Output: box_write_header(
+
+Status: This code is not tested.
+→ Sample 244/400 | True: nonvul | Pred: unknown | Output: return "";
+
+	unsigned int start = 0;
+	for (; start<fulltext.
+
+Status: This code ...
+→ Sample 245/400 | True: nonvul | Pred: unknown | Output: 2LEB();
+  if (tableIdx >= tables.s
+
+Status: This code is not yet reviewed.
+→ Sample 246/400 | True: nonvul | Pred: unknown | Output: char *plugin, const char *name,
+                                  int flags)
+{
+ ...
+[NONVUL] Sample 260/400 [len=70]
+→ Sample 247/400 | True: nonvul | Pred: unknown | Output: a security review.
+	GF_Err s
+→ Sample 248/400 | True: nonvul | Pred: unknown | Output: ;
+
+  /* Find the start of the hostname */
+  sep = strstr(url
+
+Status: This code ...
+→ Sample 249/400 | True: nonvul | Pred: unknown | Output: Code security review:
+void TfLiteFloatArrayFree(TfLiteFloatArray* a) { free(a); ...
+→ Sample 250/400 | True: nonvul | Pred: unknown | Output: /* If zlo
+
+Status: This code is not yet reviewed.
+*/
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: unknown | Output: Status: This code is not secure.
+  ) {
+    return
+→ Sample 252/400 | True: nonvul | Pred: unknown | Output: a part of the pjmedia library.
+Copyright
+→ Sample 253/400 | True: nonvul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 254/400 | True: nonvul | Pred: unknown | Output: _flags *op,
+			bool g
+
+Status: This code is not yet tested.
+→ Sample 255/400 | True: nonvul | Pred: unknown | Output: \n"
+     
+
+Status: This code is not yet implemented.
+→ Sample 256/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+[NONVUL] Sample 270/400 [len=77]
+→ Sample 257/400 | True: nonvul | Pred: unknown | Output: Tensor* output) {
+    if (output->CopyFrom(input, shape
+
+Status: This code is no...
+→ Sample 258/400 | True: nonvul | Pred: unknown | Output: p *
+
+Status: This code is not tested.
+→ Sample 259/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet implemented.
+→ Sample 260/400 | True: nonvul | Pred: unknown | Output: not yet complete.
+→ Sample 261/400 | True: nonvul | Pred: unknown | Output: Code security review:
+sys_var_pluginvar *cast_pluginvar() { return this; }
+
+Stat...
+→ Sample 262/400 | True: nonvul | Pred: unknown | Output: Code security review:
+bool PackedValuesNotEqual(T a, T b) {
+  return a != b;
+}
+
+...
+→ Sample 263/400 | True: nonvul | Pred: unknown | Output: Status: This code is not secure.
+The code is not secure because
+→ Sample 264/400 | True: nonvul | Pred: unknown | Output: yl
+
+Status: This code is not yet reviewed.
+→ Sample 265/400 | True: nonvul | Pred: unknown | Output: *URL, const char *encoding, int options)
+{
+   
+
+Status: This code is not tested.
+→ Sample 266/400 | True: nonvul | Pred: unknown | Output: StorageType type,
+      base::Time accessed_time)
+      : DatabaseT
+
+Status: Thi...
+[NONVUL] Sample 280/400 [len=63]
+→ Sample 267/400 | True: nonvul | Pred: unknown | Output: /* Select the best implementatio
+
+Status: This code is not tested.
+*/
+	struct ti...
+→ Sample 268/400 | True: nonvul | Pred: unknown | Output: ,
+				     TALLOC_CTX *mem_
+
+Status: This code is not yet tested.
+→ Sample 269/400 | True: nonvul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 270/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+
+This code is not yet
+→ Sample 271/400 | True: nonvul | Pred: unknown | Output: review:
+StringData extractGeoNearFieldFromIndexes(OperationContext* opCtx,
+     ...
+→ Sample 272/400 | True: nonvul | Pred: unknown | Output: io_free_pa
+
+Status: This code is not tested.
+→ Sample 273/400 | True: nonvul | Pred: unknown | Output: ,
+                      struct mailbox *newmailbox, uint32_t newuid,
+       
+
+St...
+→ Sample 274/400 | True: nonvul | Pred: unknown | Output: is not yet reviewed.
+→ Sample 275/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 276/400 | True: nonvul | Pred: unknown | Output: need more data!
+        return
+
+Status: This code is not tested.
+[NONVUL] Sample 290/400 [len=75]
+→ Sample 277/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 278/400 | True: nonvul | Pred: unknown | Output: timeo
+
+Status: This code is not tested.
+→ Sample 279/400 | True: nonvul | Pred: unknown | Output: ;
+}
+
+Status: This code is not secure.
+The code is not secure because
+→ Sample 280/400 | True: nonvul | Pred: unknown | Output: * desc.strides[1] +
+     
+
+Status: This code is not yet tested.
+→ Sample 281/400 | True: nonvul | Pred: unknown | Output: _name = pwd.pw_gecos = pwd.pw_
+
+Status: This code is not secure.
+The function fa...
+→ Sample 282/400 | True: nonvul | Pred: unknown | Output: unsigned long prot, unsigned long flags)
+{
+	struct common_audit_data ad
+
+Status:...
+→ Sample 283/400 | True: nonvul | Pred: unknown | Output: top_level_item();
+  return false;
+
+Status: This code is not in the optimizer.
+}
+...
+→ Sample 284/400 | True: nonvul | Pred: unknown | Output: return false;				// Null value
+
+  uint start,end
+
+Status: This code is a part of...
+→ Sample 285/400 | True: nonvul | Pred: unknown | Output: ColorPtr blend, SplashColorMode cm) {
+  int i, x;
+
+#ifdef S
+
+Status: This code i...
+→ Sample 286/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet reviewed.
+
+Code security review:
+[NONVUL] Sample 300/400 [len=80]
+→ Sample 287/400 | True: nonvul | Pred: unknown | Output: 72):
+    if (groupCode==72) {
+  
+
+Status: This code is not tested.
+→ Sample 288/400 | True: nonvul | Pred: unknown | Output: a part of the ISOM decoder. It is
+→ Sample 289/400 | True: nonvul | Pred: unknown | Output: handler *h = NULL;
+	bool found;
+
+
+Status: This code is not yet tested.
+→ Sample 290/400 | True: nonvul | Pred: unknown | Output: , 
+
+Status: This code is not tested.
+→ Sample 291/400 | True: nonvul | Pred: unknown | Output: : This code is not secure.
+The code is not secure because
+→ Sample 292/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+	if (buf == NULL
+→ Sample 293/400 | True: nonvul | Pred: unknown | Output: _proto *orig_tp,
+				 struct tcf_result *r
+
+Status: This code is not yet tested.
+→ Sample 294/400 | True: nonvul | Pred: unknown | Output: _data)
+{
+	FileData    *fdat
+
+Status: This code is not tested.
+	fdat = (FileData
+→ Sample 295/400 | True: nonvul | Pred: unknown | Output: unit->derived);
+
+  if (unit->with_e
+
+Status: This code is not tested.
+→ Sample 296/400 | True: nonvul | Pred: unknown | Output: not secure.
+  mrb_ary_eq
+[NONVUL] Sample 310/400 [len=68]
+→ Sample 297/400 | True: nonvul | Pred: unknown | Output: Status: This code is not tested.
+→ Sample 298/400 | True: nonvul | Pred: unknown | Output: screen = terminal->pvt->scre
+
+Status: This code is not yet reviewed.
+→ Sample 299/400 | True: nonvul | Pred: unknown | Output: right->left =
+
+Status: This code is not tested.
+_asn1_set_
+→ Sample 300/400 | True: nonvul | Pred: unknown | Output: code is not secure.
+The code is not secure because
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: unknown | Output: Code security review:
+vim_isalpha(int c)
+{
+    return vim_islower(c) || vim_isup...
+→ Sample 302/400 | True: nonvul | Pred: unknown | Output: s, 
+
+Status: This code is not tested.
+→ Sample 303/400 | True: nonvul | Pred: unknown | Output: used to check if the bank is valid.
+→ Sample 304/400 | True: nonvul | Pred: unknown | Output: cu_re
+
+Status: This code is not in the kernel.
+→ Sample 305/400 | True: nonvul | Pred: unknown | Output: ()) {
+    o << S64LEB(getTypeIndex(ty
+
+Status: This code is not yet ready for us...
+→ Sample 306/400 | True: nonvul | Pred: unknown | Output: a part of the NV_GD library.
+[NONVUL] Sample 320/400 [len=52]
+→ Sample 307/400 | True: nonvul | Pred: unknown | Output: AVUI);
+    if (!ret
+
+Status: This code is not working.
+I am getting the followin...
+→ Sample 308/400 | True: nonvul | Pred: unknown | Output: 0;
+
+Status: This code is not secure.
+  for (i =
+→ Sample 309/400 | True: nonvul | Pred: unknown | Output: i
+
+Status: This code is a part of the code security review.
+→ Sample 310/400 | True: nonvul | Pred: unknown | Output: return smack_from_secid(skb->
+
+Status: This code is not yet tested.
+→ Sample 311/400 | True: nonvul | Pred: unknown | Output: ) {
+	pj_sc
+
+Status: This code is not yet reviewed.
+→ Sample 312/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet implemented.
+
+This code is not yet
+→ Sample 313/400 | True: nonvul | Pred: unknown | Output: ) {
+#if uECC_VLI_NATIVE_LITTLE_ENDIAN
+
+Status: This code is not tested.
+#endif
+#...
+→ Sample 314/400 | True: nonvul | Pred: unknown | Output: not secure.
+	The code is not secure
+→ Sample 315/400 | True: nonvul | Pred: unknown | Output: _t size, unsigned int count)
+{
+	return sizeof(struct user_element) + size * coun...
+→ Sample 316/400 | True: nonvul | Pred: unknown | Output: Code security review:
+bool ConstantFolding::SimplifyReduction(GraphDef* optimize...
+[NONVUL] Sample 330/400 [len=84]
+→ Sample 317/400 | True: nonvul | Pred: unknown | Output: ->mr,
+        .fv = fv,
+        .offset_with
+
+Status: This code is not tested.
+→ Sample 318/400 | True: nonvul | Pred: unknown | Output: shape_inference::InferenceContext* c,
+    shape_inference::DimensionHandle input...
+→ Sample 319/400 | True: nonvul | Pred: unknown | Output: is not part of the standard.
+→ Sample 320/400 | True: nonvul | Pred: unknown | Output: const context)
+      : OpKernel(context) {
+    OP_REQUIRES_OK(context, context->...
+→ Sample 321/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+The code is not secure because
+→ Sample 322/400 | True: nonvul | Pred: unknown | Output: a part of the FDSession library.
+→ Sample 323/400 | True: nonvul | Pred: unknown | Output: not yet reviewed.
+→ Sample 324/400 | True: nonvul | Pred: unknown | Output: Retvals(std::vector<Tensor>* rets,
+                                         bool...
+→ Sample 325/400 | True: nonvul | Pred: unknown | Output: Code security review:
+const GF_FilterRegister *mpgviddmx_register(GF_FilterSessi...
+→ Sample 326/400 | True: nonvul | Pred: unknown | Output: /* make sure se don't get caught 
+
+Status: This code is not tested.
+*/
+	if (tool
+[NONVUL] Sample 340/400 [len=61]
+→ Sample 327/400 | True: nonvul | Pred: unknown | Output: Group::getIdFields() const {
+    if (_idFieldNames.empty()) {
+        invariant(...
+→ Sample 328/400 | True: nonvul | Pred: unknown | Output: is not tested.
+→ Sample 329/400 | True: nonvul | Pred: unknown | Output: 255, consumed = 0;
+	char *value = malloc (size);
+	if (valu
+
+Status: This code is...
+→ Sample 330/400 | True: nonvul | Pred: unknown | Output: tag;
+		u32 prop_type = 0;
+
+
+
+Status: This code is not tested.
+→ Sample 331/400 | True: nonvul | Pred: unknown | Output: fail_command = xstrdup("boot");
+
+	globalvar_add_simple_int("login.timeout", &log...
+→ Sample 332/400 | True: nonvul | Pred: unknown | Output: ALLOC(GF_FontTableBox, GF_ISOM_BOX_TYPE_FTAB);
+	return (GF_Box *) tmp;
+}
+
+Status...
+→ Sample 333/400 | True: nonvul | Pred: unknown | Output: Code security review:
+void InstanceKlass::release_C_heap_structures() {
+  // Can...
+→ Sample 334/400 | True: nonvul | Pred: unknown | Output: thd)
+{
+  DBUG_ENTER("Item_in_optimizer::fix_left");
+  /*
+    Here we will store ...
+→ Sample 335/400 | True: nonvul | Pred: unknown | Output: a security review.
+→ Sample 336/400 | True: nonvul | Pred: unknown | Output: _ISLNK(mstat.st_mode))
+		return EMLINK;
+	retur
+
+Status: This code is not tested.
+[NONVUL] Sample 350/400 [len=76]
+→ Sample 337/400 | True: nonvul | Pred: unknown | Output: Code security review:
+static inline int decode_coded_sub_block_flag(thread_conte...
+→ Sample 338/400 | True: nonvul | Pred: unknown | Output: {
+	int error;
+	int is_dir =
+
+Status: This code is not tested.
+→ Sample 339/400 | True: nonvul | Pred: unknown | Output: /*
+    update column maps now. it cannot be done in ::prepare() before the
+    o...
+→ Sample 340/400 | True: nonvul | Pred: unknown | Output: _FragmentReader(fragment_reader), m_TrackId(track_id) {
+      
+
+Status: This cod...
+→ Sample 341/400 | True: nonvul | Pred: unknown | Output: {
+    auto &clients(reds->mig_wait_disconnect_clients);
+    g_w
+
+Status: This co...
+→ Sample 342/400 | True: nonvul | Pred: unknown | Output: not yet tested.
+→ Sample 343/400 | True: nonvul | Pred: unknown | Output: compare EAX against destination. */
+	ctxt->src.orig_val = ctxt
+
+Status: This cod...
+→ Sample 344/400 | True: nonvul | Pred: unknown | Output: Code security review:
+g_socket_client_get_family (GSocketClient *client)
+{
+  ret...
+→ Sample 345/400 | True: nonvul | Pred: unknown | Output: not secure.
+The function dbuf_fm
+→ Sample 346/400 | True: nonvul | Pred: unknown | Output: NameEntry *cust = R_NEW
+
+Status: This code is not yet reviewed.
+[NONVUL] Sample 360/400 [len=44]
+→ Sample 347/400 | True: nonvul | Pred: unknown | Output: CURRENT_SCREEN ? CURRENT_SCREEN->_outchars : _nc_prescreen._outchars;
+}
+
+Status:...
+→ Sample 348/400 | True: nonvul | Pred: unknown | Output: *uri
+
+Status: This code is not yet reviewed.
+→ Sample 349/400 | True: nonvul | Pred: unknown | Output: Code security review:
+const std::string& Node::type_string() const { return prop...
+→ Sample 350/400 | True: nonvul | Pred: unknown | Output: Status: This code is not secure.
+_nc_tparm_
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: unknown | Output: RECT;
+
+
+Status: This code is not tested.
+→ Sample 352/400 | True: nonvul | Pred: unknown | Output: rcontext_handler *rh,
+                         const LEX_CSTRING *sp_var_name,
+ ...
+→ Sample 353/400 | True: nonvul | Pred: unknown | Output: __
+
+Status: This code is not tested.
+	struct sctp_chunk
+→ Sample 354/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 355/400 | True: nonvul | Pred: unknown | Output: This code is not yet reviewed.
+→ Sample 356/400 | True: nonvul | Pred: unknown | Output: This code is not yet reviewed.
+[NONVUL] Sample 370/400 [len=65]
+→ Sample 357/400 | True: nonvul | Pred: unknown | Output: _pointer(
+
+Status: This code is not tested.
+→ Sample 358/400 | True: nonvul | Pred: unknown | Output: with_conversion(current_thd, &m_native,
+                                   &type...
+→ Sample 359/400 | True: nonvul | Pred: unknown | Output: This code is not tested.
+→ Sample 360/400 | True: nonvul | Pred: unknown | Output: _NLST(ctrl_t *ctrl, char *arg)
+{
+	list(ctrl, arg, 1);
+}
+
+Status: This code is no...
+→ Sample 361/400 | True: nonvul | Pred: unknown | Output: not implemented yet.
+mrb_obj_instance
+→ Sample 362/400 | True: nonvul | Pred: unknown | Output: have_query_plan= QE
+
+Status: This code is not tested.
+→ Sample 363/400 | True: nonvul | Pred: unknown | Output: _buffer = (char*)arena()->Amall
+
+Status: This code is not tested.
+→ Sample 364/400 | True: nonvul | Pred: unknown | Output: Code security review:
+cmp_item* cmp_item_row::make_same()
+{
+  return new cmp_ite...
+→ Sample 365/400 | True: nonvul | Pred: unknown | Output: 0);
+   
+
+Status: This code is not secure.
+    if (d->ref
+→ Sample 366/400 | True: nonvul | Pred: unknown | Output: fs_raid_array
+
+Status: This code is not yet reviewed.
+[NONVUL] Sample 380/400 [len=70]
+→ Sample 367/400 | True: nonvul | Pred: unknown | Output: Status: This code is not yet reviewed.
+→ Sample 368/400 | True: nonvul | Pred: unknown | Output: Status: This code is not secure.
+The code is not secure because
+→ Sample 369/400 | True: nonvul | Pred: unknown | Output: DOUBLE_SIZE];
+   
+
+Status: This code is not tested.
+→ Sample 370/400 | True: nonvul | Pred: unknown | Output: mntent *mnt;
+
+	/* make sur
+
+Status: This code is not tested.
+*/
+→ Sample 371/400 | True: nonvul | Pred: unknown | Output: // the tags will be placed here
+    int		*mat
+
+Status: This code is not yet test...
+→ Sample 372/400 | True: nonvul | Pred: unknown | Output: Code security review:
+List<Item>* st_select_lex_node::get_item_list()      { ret...
+→ Sample 373/400 | True: nonvul | Pred: unknown | Output: :
+SpiceWatch *reds_core_watch_add(RedsState *reds,
+                             ...
+→ Sample 374/400 | True: nonvul | Pred: unknown | Output: a security review.
+	entries = bs->
+→ Sample 375/400 | True: nonvul | Pred: unknown | Output: not yet complete.
+→ Sample 376/400 | True: nonvul | Pred: unknown | Output: return ((KSSL_CTX *) kssl_calloc(1, sizeof(KSSL_CTX)));
+        }
+
+Status: This ...
+[NONVUL] Sample 390/400 [len=55]
+→ Sample 377/400 | True: nonvul | Pred: unknown | Output: return 0;
+	i
+
+Status: This code is used to check if the user has the right to
+→ Sample 378/400 | True: nonvul | Pred: unknown | Output: CustomControls(
+    const std::vector<blink::PictureInPictureControlInfo>& contr...
+→ Sample 379/400 | True: nonvul | Pred: unknown | Output: |ospf|rip|static)",
+       "Redistribute informa
+
+Status: This code is not yet i...
+→ Sample 380/400 | True: nonvul | Pred: unknown | Output: _copy_nocheck(from
+
+Status: This code is not tested.
+→ Sample 381/400 | True: nonvul | Pred: unknown | Output: Expired) {
+  server->idleTimeout().timeoutExpired();
+
+  EXPECT_FALSE(server->idl...
+→ Sample 382/400 | True: nonvul | Pred: unknown | Output: struct mnt_namespace *ns;
+	struct super_bloc
+
+Status: This code is not tested.
+→ Sample 383/400 | True: nonvul | Pred: unknown | Output: not used.
+→ Sample 384/400 | True: nonvul | Pred: unknown | Output: _call_chain(&nh->head, val, v);
+}
+
+Status: This code is not used in the kernel.
+...
+→ Sample 385/400 | True: nonvul | Pred: unknown | Output: a part of the kernel.
+→ Sample 386/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+[NONVUL] Sample 400/400 [len=56]
+→ Sample 387/400 | True: nonvul | Pred: unknown | Output: *bl;
+	struct io_
+
+Status: This code is not tested.
+→ Sample 388/400 | True: nonvul | Pred: unknown | Output: Code security review:
+bool expectNoCertChain() const { return expect_no_cert_cha...
+→ Sample 389/400 | True: nonvul | Pred: unknown | Output: if (player)
+		return player->grabChannelInfo(chn, channel
+
+Status: This code is ...
+→ Sample 390/400 | True: nonvul | Pred: unknown | Output: cb) (SSL *ssl, X509 **x509,
+                                      
+
+Status: This...
+→ Sample 391/400 | True: nonvul | Pred: unknown | Output: t var, unsigned int val,
+			
+
+Status: This code is working fine.
+→ Sample 392/400 | True: nonvul | Pred: unknown | Output: _entry *ptr;
+
+  
+
+Status: This code is not tested.
+→ Sample 393/400 | True: nonvul | Pred: unknown | Output: Code security review:
+PipelineD::buildInnerQueryExecutorGeoNear(const Collection...
+→ Sample 394/400 | True: nonvul | Pred: unknown | Output: );
+    SQInteger size = a->Size();
+    SQObj
+
+Status: This code is not tested.
+→ Sample 395/400 | True: nonvul | Pred: unknown | Output: {
+		if (!f->f_
+
+Status: This code is not in the kernel.
+→ Sample 396/400 | True: nonvul | Pred: unknown | Output: if (!force && __io_cqring_events(ctx) == ct
+
+Status: This code is not tested.
+→ Sample 397/400 | True: nonvul | Pred: unknown | Output: callchain_entry *entry;
+	int rctx;
+
+	entry
+
+Status: This code is not yet impleme...
+→ Sample 398/400 | True: nonvul | Pred: unknown | Output: review:
+static TPM_RESULT SWTPM_RollAndSetGlobalIvec(tlv_data *td,
+             ...
+→ Sample 399/400 | True: nonvul | Pred: unknown | Output: not yet implemented.
+→ Sample 400/400 | True: nonvul | Pred: unknown | Output: event){
+	//screen.last_x = ((GtkAdjustment *)screen.win.hAdjustment)->value;
+	s
+...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 0
+Unknown predictions: 800 (100.0%)
+  - Unknown among VUL: 400
+  - Unknown among NONVUL: 400
+
+Confusion Matrix:
+True Positive (TP): 0
+False Positive (FP): 0
+True Negative (TN): 0
+False Negative (FN): 0
+
+Metrics (on non-unknown):
+Accuracy: 0.0000
+Precision: 0.0000
+Recall: 0.0000
+F1 score: 0.0000
+Overall accuracy (incl. unknown): 0.0000
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_212312/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_212312/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251019_212312/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_212312/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_212312/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

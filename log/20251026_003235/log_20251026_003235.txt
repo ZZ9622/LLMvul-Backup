@@ -1,0 +1,1506 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:03,  6.88it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 38.96it/s]Fetching 26 files:  54%|#####3    | 14/26 [00:00<00:00, 30.70it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 49.15it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:08<00:16,  8.32s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:22<00:11, 11.64s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:24<00:00,  7.25s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:24<00:00,  8.11s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 230 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/230 [len=422]
+→ Sample 1/230 | True: vul | Pred: nonvul | Output: Code: u32 GetHintFormat(GF_TrackBox *trak)
+{
+	GF_HintMediaHeaderBox *hmhd = (GF_...
+[VUL] Sample 10/230 [len=435]
+→ Sample 2/230 | True: vul | Pred: nonvul | Output: if (total_inputs_size == 0) {
+    return Status(error::INVALID_ARGUMENT,
+       ...
+→ Sample 3/230 | True: vul | Pred: nonvul | Output: ::InvalidArgument(
+            "SparseTensorsMap requires rank > 1, but got rank...
+→ Sample 4/230 | True: vul | Pred: vul | Output: }
+    } else {
+      input_types.emplace_back(no_type);
+    }
+  }
+
+  // TODO(b/1...
+→ Sample 5/230 | True: vul | Pred: nonvul | Output: OP_REQUIRES(context, input_indices->NumElements() == new_num_elements,
+         ...
+→ Sample 6/230 | True: vul | Pred: nonvul | Output: 0);
+  }
+  else {
+    mrb_value *ptr = ARY_PTR(a);
+    mrb_int size = len-n;
+
+   ...
+[VUL] Sample 20/230 [len=267]
+→ Sample 7/230 | True: vul | Pred: nonvul | Output: auto& consumer : node_map_->GetOutputs(node.name())) {
+    if (node.input_size()...
+→ Sample 8/230 | True: vul | Pred: nonvul | Output: value_size() != 1) {
+      return errors::FailedPrecondition(
+          strings:...
+→ Sample 9/230 | True: vul | Pred: nonvul | Output: )
+				ctx->dts = ts;
+		}
+	}
+
+	//check if we have a valid duration
+	if (ctx->dura...
+→ Sample 10/230 | True: vul | Pred: nonvul | Output: ; i++)
+		c->intercepts[i] |= g->intercepts[i];
+
+	/* If SMI is not intercepted, i...
+→ Sample 11/230 | True: vul | Pred: nonvul | Output: shape;
+  set_dtype(proto.dtype());
+  UnrefIfNonNull(buf_);
+  buf_ = p;
+  // TODO...
+→ Sample 12/230 | True: vul | Pred: vul | Output: error();
+    if (!SSL_CTX_set_verify(ctx, SSL_VERIFY_PEER, NULL)) {
+#ifdef NETDE...
+→ Sample 13/230 | True: vul | Pred: nonvul | Output: Failed to create work directory");
+
+	if (tmate_settings->bind_addr) {
+		if (bind...
+→ Sample 14/230 | True: vul | Pred: nonvul | Output: Code: Status SetUnknownShape(const NodeDef* node, int output_port) {
+    shape_i...
+→ Sample 15/230 | True: vul | Pred: nonvul | Output: >(
+                                &op_reg_data->op_def, std::move(node_def),
+  ...
+→ Sample 16/230 | True: vul | Pred: nonvul | Output: : It is safe.
+[VUL] Sample 30/230 [len=306]
+→ Sample 17/230 | True: vul | Pred: nonvul | Output: input("key", &key_tensor));
+    OP_REQUIRES_OK(ctx, ctx->input("indices", &indic...
+→ Sample 18/230 | True: vul | Pred: nonvul | Output: DT_INT64) {
+    concat_dim = concat_dim_t->scalar<int64>()();
+  } else {
+    ret...
+→ Sample 19/230 | True: vul | Pred: nonvul | Output: int64_t total_output_size = 0;
+  // Use float as default for calculations.
+  for...
+→ Sample 20/230 | True: vul | Pred: nonvul | Output: Def>& a1,
+    const protobuf::RepeatedPtrField<OpDef::AttrDef>& a2) {
+  std::uno...
+→ Sample 21/230 | True: vul | Pred: nonvul | Output: Code: bool IsIdentityConsumingSwitch(const MutableGraphView& graph,
+            ...
+→ Sample 22/230 | True: vul | Pred: nonvul | Output: Code: int TfLiteIntArrayGetSizeInBytes(int size) {
+  static TfLiteIntArray dummy...
+→ Sample 23/230 | True: vul | Pred: nonvul | Output: Code: TfLiteIntArray* TfLiteIntArrayCreate(int size) {
+  int alloc_size = TfLite...
+→ Sample 24/230 | True: vul | Pred: nonvul | Output: =DefaultResolution;
+  if (image_info->density != (const char *) NULL)
+    {
+    ...
+→ Sample 25/230 | True: vul | Pred: nonvul | Output: Code: void gitn_box_del(GF_Box *s)
+{
+	u32 i;
+	GroupIdToNameBox *ptr = (GroupIdTo...
+→ Sample 26/230 | True: vul | Pred: nonvul | Output: i = 0; i < num_indices; ++i) {
+      int64_t batch_index = indices->flat<int64_t...
+[VUL] Sample 40/230 [len=379]
+→ Sample 27/230 | True: vul | Pred: vul | Output: Code: static size_t send_control_msg(VirtIOSerial *vser, void *buf, size_t len)
+...
+→ Sample 28/230 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer: It is safe.
+→ Sample 29/230 | True: vul | Pred: nonvul | Output: current_top_box_start + mov->bytes_removed) > mov->movieFileMap->bs->size) {
+			...
+→ Sample 30/230 | True: vul | Pred: nonvul | Output: _t));
+    float epsilon = epsilon_t->scalar<float>()();
+    OP_REQUIRES(
+       ...
+→ Sample 31/230 | True: vul | Pred: vul | Output: _memcpy(&q->type, p, 2);
+    q->type = pj_ntohs(q->type);
+    p += 2;
+
+    /* Ge...
+→ Sample 32/230 | True: vul | Pred: nonvul | Output: Code: GF_Err diST_box_read(GF_Box *s, GF_BitStream *bs)
+{
+	u32 i;
+	char str[1024...
+→ Sample 33/230 | True: vul | Pred: nonvul | Output: , ssm.type(), fname,
+                                    ss_slice, &tensors_);
+ ...
+→ Sample 34/230 | True: vul | Pred: nonvul | Output: It is safe.
+→ Sample 35/230 | True: vul | Pred: vul | Output: Code: int digest_generic_verify(struct digest *d, const unsigned char *md)
+{
+	in...
+→ Sample 36/230 | True: vul | Pred: nonvul | Output: if (exclude_trailing_space)
+    {
+	int s = bd->textlen + bd->endspaces;
+
+	while ...
+[VUL] Sample 50/230 [len=255]
+→ Sample 37/230 | True: vul | Pred: nonvul | Output: file, sizeof(cl.lockfile)-1,
+				"%s/%s.pid", BOOTH_RUN_DIR, booth_conf->name);
+...
+→ Sample 38/230 | True: vul | Pred: nonvul | Output: Code: mrb_remove_method(mrb_state *mrb, struct RClass *c, mrb_sym mid)
+{
+  mt_tb...
+→ Sample 39/230 | True: vul | Pred: nonvul | Output: Code: void Compute(OpKernelContext* ctx) override {
+    Buffer* buf = nullptr;
+ ...
+→ Sample 40/230 | True: vul | Pred: nonvul | Output: flat(i) != b->dim_size(i)) {
+      return errors::InvalidArgument(
+          "Di...
+→ Sample 41/230 | True: vul | Pred: nonvul | Output: ()) {
+    return errors::InvalidArgument(
+        "Example weights must be less ...
+→ Sample 42/230 | True: vul | Pred: nonvul | Output: js_object_prop_t  *prop;
+
+    njs_set_array(&value, array);
+    array->object.fa...
+→ Sample 43/230 | True: vul | Pred: nonvul | Output: = ctx->input(0);
+    int64 id = ctx->session_state()->GetNewId();
+    TensorStor...
+→ Sample 44/230 | True: vul | Pred: nonvul | Output: Code: Status SparseCountSparseOutputShapeFn(InferenceContext *c) {
+  auto rank =...
+→ Sample 45/230 | True: vul | Pred: vul | Output: } else {
+      ImGui::TableSetBgColor(ImGuiTableBgTarget_RowBg0,ImGui::GetColorU...
+→ Sample 46/230 | True: vul | Pred: nonvul | Output: } else if (output->type == kTfLiteUInt8) {
+    TF_LITE_ENSURE_OK(
+        contex...
+[VUL] Sample 60/230 [len=471]
+→ Sample 47/230 | True: vul | Pred: vul | Output: {
+	    if (pkttype && pkt.tag != pkttype) {
+		break;
+	    } else {
+		digp = pgpD...
+→ Sample 48/230 | True: vul | Pred: nonvul | Output: sizeof(std::remove_reference<decltype(hash)>::type::value_type));
+    RELEASE_AS...
+→ Sample 49/230 | True: vul | Pred: nonvul | Output: y = modn.Multiply(y, rInv);				// unblind
+	y = STDMIN(y, m_n-y);
+	if (ApplyFunct...
+→ Sample 50/230 | True: vul | Pred: nonvul | Output: Code: void Compute(OpKernelContext* ctx) override {
+    const Tensor& in0 = ctx-...
+[VUL] Progress: 50/230 completed, 50 with L0 data (100.0% success)
+→ Sample 51/230 | True: vul | Pred: nonvul | Output: return -1;
+    filesystem::path fsPath(utils::toNativePath(path));
+    if (!fsPa...
+→ Sample 52/230 | True: vul | Pred: nonvul | Output: (*err) += ss.str();
+      }
+      return TINYEXR_ERROR_INVALID_DATA;
+    }
+  }
+
+...
+→ Sample 53/230 | True: vul | Pred: vul | Output: info->file.start = (u_char *) &info->path[0];
+    info->file.length = njs_strlen...
+→ Sample 54/230 | True: vul | Pred: nonvul | Output: index) {
+      return errors::Internal(
+          "Function instantiation includ...
+→ Sample 55/230 | True: vul | Pred: nonvul | Output: = (pj_uint8_t*)hdr + sizeof(*hdr);
+    padlen = *p++;
+    rpsi->pt = (*p++ & 0x7...
+→ Sample 56/230 | True: vul | Pred: nonvul | Output: Code: void Compute(OpKernelContext* ctx) override {
+    const Tensor& handle = c...
+[VUL] Sample 70/230 [len=491]
+→ Sample 57/230 | True: vul | Pred: nonvul | Output: HANDLE_REVERSE(5);
+        HANDLE_REVERSE(6);
+        HANDLE_REVERSE(7);
+       ...
+→ Sample 58/230 | True: vul | Pred: nonvul | Output: > 1) {
+        m_ppUpsampler[i] = UpsamplerBase::CreateUpsampler(m_pEnviron,sx,s...
+→ Sample 59/230 | True: vul | Pred: nonvul | Output: set_undefined(p);
+        }
+
+        *local++ = p++;
+    }
+
+    return NJS_OK;
+}...
+→ Sample 60/230 | True: vul | Pred: nonvul | Output: in checkpoint file");
+  }
+  std::swap(*out_tensor, t);
+
+  return Status::OK();
+}...
+→ Sample 61/230 | True: vul | Pred: nonvul | Output: 8_t, IndicesT>(params, indices, output);
+    case kTfLiteInt16:
+      return Gat...
+→ Sample 62/230 | True: vul | Pred: nonvul | Output: Answer: It is safe.
+→ Sample 63/230 | True: vul | Pred: nonvul | Output: command_field_new(com);
+	inf->new_node = node;
+	inf->field_ptr = &inf->new_node;...
+→ Sample 64/230 | True: vul | Pred: nonvul | Output: Code: TfLiteStatus Gather(const TfLiteGatherParams& params, const TfLiteTensor* ...
+→ Sample 65/230 | True: vul | Pred: nonvul | Output: _segment_id(i) >= 0)),
+          errors::InvalidArgument("Invalid segment_id ", ...
+→ Sample 66/230 | True: vul | Pred: nonvul | Output: Tensor y = x;  // This creates an alias intentionally.
+    // Skip processing if...
+[VUL] Sample 80/230 [len=77]
+→ Sample 67/230 | True: vul | Pred: nonvul | Output: MATLAB_HDR.Version) != 2)
+    ThrowReaderException(CorruptImageError,"ImproperIm...
+→ Sample 68/230 | True: vul | Pred: nonvul | Output: Code: TfLiteTensor* GetVariableInput(TfLiteContext* context, const TfLiteNode* n...
+→ Sample 69/230 | True: vul | Pred: nonvul | Output: TF_LITE_ENSURE_OK(context,
+                          GetInputSafe(context, node,...
+→ Sample 70/230 | True: vul | Pred: nonvul | Output: _values, context));
+  }
+
+Question: Is this code safe or vulnerable?
+Answer: It i...
+→ Sample 71/230 | True: vul | Pred: nonvul | Output: OP_REQUIRES(ctx, h_prev_tensor->dim_size(0) == batch_size,
+                error...
+→ Sample 72/230 | True: vul | Pred: vul | Output: "Invalid address '%s' given to PORT command", addr);
+		send_msg(ctrl->sd, "500 I...
+→ Sample 73/230 | True: vul | Pred: nonvul | Output: len) {
+	    PJ_LOG(4,(THIS_FILE, "Error: invalid attr length %d (expecting %d)",...
+→ Sample 74/230 | True: vul | Pred: nonvul | Output: std::unique_ptr<BoostedTreesEnsembleResource> result(
+        new BoostedTreesEn...
+→ Sample 75/230 | True: vul | Pred: nonvul | Output: meral = 0;
+        if (EVP_PKEY_verify(sec_key, key, key_len) <= 0) {
+          ...
+→ Sample 76/230 | True: vul | Pred: vul | Output: + l > decoded + INDX_INFLBUF_SIZEMAX) {
+                    debug_print("Out of ...
+[VUL] Sample 90/230 [len=492]
+→ Sample 77/230 | True: vul | Pred: nonvul | Output: bytes = 0;
+
+	skb = dev_alloc_skb(MAX_MGMT_PKT_SIZE);
+	if (!skb)
+		return -ENOMEM...
+→ Sample 78/230 | True: vul | Pred: nonvul | Output: length);
+        return TPM_BAD_PARAMETER;
+    }
+
+    if (bh->min_version > BLOB...
+→ Sample 79/230 | True: vul | Pred: vul | Output: _silence(format,
+						   runtime->oss.period + runtime->oss.period_ptr,
+						 ...
+→ Sample 80/230 | True: vul | Pred: vul | Output: Code: static void rtrs_clt_dev_release(struct device *dev)
+{
+	struct rtrs_clt_se...
+→ Sample 81/230 | True: vul | Pred: vul | Output: Code: PJ_DEF(int) pj_scan_get_char( pj_scanner *scanner )
+{
+    int chr = *scann...
+→ Sample 82/230 | True: vul | Pred: nonvul | Output: file = Ufopen(filename, "rb");
+  #endif  /* if neither defined */
+
+  /* If the f...
+→ Sample 83/230 | True: vul | Pred: nonvul | Output: hw_start(hdev, HID_CONNECT_DEFAULT);
+	if (ret) {
+		hid_err(hdev, "hw start faile...
+→ Sample 84/230 | True: vul | Pred: nonvul | Output: ) && (*from == data))
+                from += step;
+            /* Now (from - s...
+→ Sample 85/230 | True: vul | Pred: vul | Output: return_data = talloc(ctx, *out_len);
+		if (return_data == NULL) {
+			return STAT...
+→ Sample 86/230 | True: vul | Pred: nonvul | Output: Sz : 64000;
+		bs->bits = R_SYS_BITS_16;
+		bs->is_data = se->flags & IS_DATA;
+		b...
+[VUL] Sample 100/230 [len=512]
+→ Sample 87/230 | True: vul | Pred: nonvul | Output: buf,
+				  struct dma_buf_attachment *attachment)
+{
+	struct fastrpc_dma_buf_atta...
+→ Sample 88/230 | True: vul | Pred: nonvul | Output: }
+
+    if (STRNEQ(xml, data->expect)) {
+        fprintf(stderr, "\n backing stor...
+→ Sample 89/230 | True: vul | Pred: nonvul | Output: if (has_mbyte && *lenp > 0)
+	    // Correct the length to include all bytes of t...
+→ Sample 90/230 | True: vul | Pred: vul | Output: != orig_pte);
+}
+
+Question: Is this code safe or vulnerable?
+Answer: It is vulner...
+→ Sample 91/230 | True: vul | Pred: vul | Output: Code: static int selinux_ptrace_traceme(struct task_struct *parent)
+{
+	return av...
+→ Sample 92/230 | True: vul | Pred: nonvul | Output: *)"\\[");
+	    ga_concat_esc(gap, p, clen);
+	    ga_concat(gap, (char_u *)" occu...
+→ Sample 93/230 | True: vul | Pred: nonvul | Output: FS_IOC_GETFLAGS
+#else
+	    EXT2_IOC_GETFLAGS
+#endif
+	    , &oldflags) < 0) {
+		r...
+→ Sample 94/230 | True: vul | Pred: nonvul | Output: attr->info.bootstrap_methods_attr.bootstrap_methods, (void *) bsm);
+			} else {
+...
+→ Sample 95/230 | True: vul | Pred: vul | Output: (overflow2(windows_size, sizeof(double))) {
+			overflow_error = 1;
+		} else {
+		...
+→ Sample 96/230 | True: vul | Pred: vul | Output: Code: append_command(char_u *cmd)
+{
+    char_u *s = cmd;
+    char_u *d;
+
+    STR...
+[VUL] Sample 110/230 [len=512]
+→ Sample 97/230 | True: vul | Pred: nonvul | Output: return 0;
+
+fail:
+    g_free(s->catalog_bitmap);
+    return ret;
+}
+
+Question: Is ...
+→ Sample 98/230 | True: vul | Pred: vul | Output: Code: lprn_is_black(gx_device_printer * pdev, int r, int h, int bx)
+{
+    gx_dev...
+→ Sample 99/230 | True: vul | Pred: nonvul | Output: Code: fname_match(
+    regmatch_T	*rmp,
+    char_u	*name,
+    int		ignore_case) ...
+→ Sample 100/230 | True: vul | Pred: nonvul | Output: Yes, it is safe.
+[VUL] Progress: 100/230 completed, 100 with L0 data (100.0% success)
+→ Sample 101/230 | True: vul | Pred: vul | Output: Code: static Bigint * Balloc(int k)
+{
+	int x;
+	Bigint *rv;
+
+	_THREAD_PRIVATE_MUT...
+→ Sample 102/230 | True: vul | Pred: vul | Output: ->value.bytes = ptr + size;
+    r_set_size(op1, count + (!forward ? (size - 1) :...
+→ Sample 103/230 | True: vul | Pred: vul | Output: Code: l_noret luaG_runerror (lua_State *L, const char *fmt, ...) {
+  CallInfo *c...
+→ Sample 104/230 | True: vul | Pred: vul | Output: if (!p2) {
+		p2 = p1[n] = kmalloc_array(64, sizeof(u16), GFP_KERNEL);
+		if (!p2)...
+→ Sample 105/230 | True: vul | Pred: nonvul | Output: *ax;
+
+	write_lock_irq(&disc_data_lock);
+	ax = tty->disc_data;
+	tty->disc_data = ...
+→ Sample 106/230 | True: vul | Pred: nonvul | Output: } else {
+			res = read_directory_data(&dirh, &start, &offset, sizeof(dirh));
+			...
+[VUL] Sample 120/230 [len=512]
+→ Sample 107/230 | True: vul | Pred: nonvul | Output: dirh);
+		} else {
+			res = read_directory_data(&dirh, &start, &offset, sizeof(di...
+→ Sample 108/230 | True: vul | Pred: vul | Output: Code: static void virtbt_rx_handle(struct virtio_bluetooth *vbt, struct sk_buff ...
+→ Sample 109/230 | True: vul | Pred: vul | Output: }
+
+		*rpc = &self->rpc;
+	}
+
+err_exit:
+	return err;
+}
+
+Question: Is this code saf...
+→ Sample 110/230 | True: vul | Pred: nonvul | Output: // don't replicate the quickfix buffer.
+		if (bt_quickfix(curbuf))
+		    goto ne...
+→ Sample 111/230 | True: vul | Pred: vul | Output: ptr = strtok(NULL, delim)) {
+    char **tmp = realloc (result, sizeof *result * ...
+→ Sample 112/230 | True: vul | Pred: nonvul | Output: Code: R_API RBinJavaAttrInfo *r_bin_java_constant_value_attr_new(RBinJavaObj *bi...
+→ Sample 113/230 | True: vul | Pred: nonvul | Output: we allow the issuer to be a
+			 * quoted string.  This is not a valid GSER forma...
+→ Sample 114/230 | True: vul | Pred: nonvul | Output: memory_write) {
+            s->dma_memory_write(s->dma_opaque,
+                 ...
+→ Sample 115/230 | True: vul | Pred: vul | Output: Code: static void parse_rtcp_bye(pjmedia_rtcp_session *sess,
+			   const void *p...
+→ Sample 116/230 | True: vul | Pred: vul | Output: = '\0';
+			if (stat(src, &s) == 0 && S_ISDIR(s.st_mode)) {
+				// Null-terminate...
+[VUL] Sample 130/230 [len=185]
+→ Sample 117/230 | True: vul | Pred: vul | Output: pos, new_prod_pos);
+
+	spin_unlock_irqrestore(&rb->spinlock, flags);
+
+	return (vo...
+→ Sample 118/230 | True: vul | Pred: nonvul | Output: arg2=InterpretImageProperties(_image_info,_images,arg2n,_exception);
+      if (a...
+→ Sample 119/230 | True: vul | Pred: vul | Output: io_sync_cancel(struct io_uring_task *tctx,
+			    struct io_cancel_data *cd, int...
+→ Sample 120/230 | True: vul | Pred: unknown | Output: ->neighbors_start[facet].neighbor[edge1] = neighbor2;
+    stl->neighbors_start[f...
+→ Sample 121/230 | True: vul | Pred: nonvul | Output: remove_1(stl_file *stl, int facet_num) {
+  int j;
+
+  if (stl->error) return;
+  /...
+→ Sample 122/230 | True: vul | Pred: nonvul | Output: if (!refcount_dec_and_test(&sp->refcnt))
+		wait_for_completion(&sp->dead);
+
+	/* ...
+→ Sample 123/230 | True: vul | Pred: vul | Output: Code: struct vfsmount *clone_private_mount(const struct path *path)
+{
+	struct mo...
+→ Sample 124/230 | True: vul | Pred: nonvul | Output: It's safe.
+→ Sample 125/230 | True: vul | Pred: vul | Output: Code: static inline void fuse_make_bad(struct inode *inode)
+{
+	set_bit(FUSE_I_BA...
+→ Sample 126/230 | True: vul | Pred: nonvul | Output: that nobody can start using ap from now on, but
+	 * we have to wait for all exis...
+[VUL] Sample 140/230 [len=512]
+→ Sample 127/230 | True: vul | Pred: nonvul | Output: ipf_is_valid_v6_frag(ipf, pkt)))) {
+
+            ovs_mutex_lock(&ipf->ipf_lock);...
+→ Sample 128/230 | True: vul | Pred: nonvul | Output: element, sym);
+			if (s) {
+				r_list_append (res, s);
+			}
+		}
+	}
+	ht_uu_free (...
+→ Sample 129/230 | True: vul | Pred: vul | Output: Code: gpg_ctx_add_recipient (struct _GpgCtx *gpg,
+                       const g...
+→ Sample 130/230 | True: vul | Pred: vul | Output: Code: static int dynamicGetbuf (gdIOCtxPtr ctx, void *buf, int len)
+{
+	int rlen,...
+→ Sample 131/230 | True: vul | Pred: unknown | Output: OPT_EXPORT_NAME) {
+      nbdkit_error ("client lacks fixed newstyle support, but...
+→ Sample 132/230 | True: vul | Pred: nonvul | Output: LINE|VALID_BOTLINE_AP;
+	curwin->w_scbind_pos = 1;
+	return;
+    }
+
+    /*
+     * ...
+→ Sample 133/230 | True: vul | Pred: vul | Output: Index<maxVertices) {
+                vertices[4*vertexIndex + (groupCode/10-1)] ...
+→ Sample 134/230 | True: vul | Pred: vul | Output: Code: static unsigned long get_ctl_id_hash(const struct snd_ctl_elem_id *id)
+{
+	...
+→ Sample 135/230 | True: vul | Pred: vul | Output: {CMDOPT_DEBUG, "debug", 0},
+		{CMDOPT_CMPTNO, "cmptno", 0},
+		{CMDOPT_SRGB, "srg...
+→ Sample 136/230 | True: vul | Pred: vul | Output: Code: static ssize_t remove_slot_store(struct kobject *kobj,
+				 struct kobj_at...
+[VUL] Sample 150/230 [len=512]
+→ Sample 137/230 | True: vul | Pred: vul | Output: Code: static ssize_t add_slot_store(struct kobject *kobj, struct kobj_attribute ...
+→ Sample 138/230 | True: vul | Pred: vul | Output: Code: static SQInteger thread_call(HSQUIRRELVM v)
+{
+    SQObjectPtr o = stack_ge...
+→ Sample 139/230 | True: vul | Pred: nonvul | Output: LOG("%s is not a valid BMP file", filename);
+		  at_exception_fatal(&exp, "bmp: ...
+→ Sample 140/230 | True: vul | Pred: vul | Output: free(name);
+			}
+		}
+	}
+
+	return buf;
+}
+
+Code: static const ut8 *parse_attr_valu...
+→ Sample 141/230 | True: vul | Pred: nonvul | Output: Code: TerminalUserInfo UserTerminalRouter::getInfoForId(const string &id) {
+  au...
+→ Sample 142/230 | True: vul | Pred: vul | Output: .end()) {
+    throw runtime_error("Tried to listen twice on the same path");
+  }...
+→ Sample 143/230 | True: vul | Pred: nonvul | Output: Code: display_dollar(colnr_T col)
+{
+    colnr_T save_col;
+
+    if (!redrawing())...
+→ Sample 144/230 | True: vul | Pred: vul | Output: (page);
+	buf->page = page;
+	buf->offset = offset;
+	buf->len = bytes;
+
+	pipe->hea...
+→ Sample 145/230 | True: vul | Pred: vul | Output: ->len;
+		iter_head++;
+		pipe->head = iter_head;
+
+		if (left == 0)
+			return size...
+→ Sample 146/230 | True: vul | Pred: unknown | Output: OPT_EXPORT_NAME) {
+      nbdkit_error ("client lacks fixed newstyle support, but...
+[VUL] Sample 160/230 [len=458]
+→ Sample 147/230 | True: vul | Pred: nonvul | Output: Code: void update_process_times(int user_tick)
+{
+	struct task_struct *p = curren...
+→ Sample 148/230 | True: vul | Pred: vul | Output: Code: inline int nci_request(struct nci_dev *ndev,
+		       void (*req)(struct n...
+→ Sample 149/230 | True: vul | Pred: vul | Output: (pols[i]->action != XFRM_POLICY_ALLOW) {
+			*num_xfrms = -1;
+			break;
+		}
+	}
+
+	...
+→ Sample 150/230 | True: vul | Pred: vul | Output: _to_user(buffer + ret, &list->hid_debug_buf[list->head], len)) {
+				ret = -EFAU...
+[VUL] Progress: 150/230 completed, 150 with L0 data (100.0% success)
+→ Sample 151/230 | True: vul | Pred: nonvul | Output: 0) {
+      log_warn(LD_DIR, "Invalid flavor name in network-status header");
+   ...
+→ Sample 152/230 | True: vul | Pred: nonvul | Output: {
+	    if (nbchars + 1 > buffer_size) {
+		growBuffer(buffer, buffer_size);
+	    ...
+→ Sample 153/230 | True: vul | Pred: nonvul | Output: Code: static RzList *relocs(RzBinFile *bf) {
+	rz_return_val_if_fail(bf && bf->o,...
+→ Sample 154/230 | True: vul | Pred: nonvul | Output: Code: PlayerGeneric::~PlayerGeneric()
+{
+	if (mixer)
+		delete mixer;
+
+	if (player...
+→ Sample 155/230 | True: vul | Pred: nonvul | Output: Code: virNodeDeviceGetMdevTypesCaps(const char *sysfspath,
+                     ...
+→ Sample 156/230 | True: vul | Pred: nonvul | Output: Code: void jsP_dumpsyntax(js_State *J, js_Ast *prog, int dominify)
+{
+	minify = d...
+[VUL] Sample 170/230 [len=271]
+→ Sample 157/230 | True: vul | Pred: nonvul | Output: lnum = qf_get_cur_idx(eap);
+#endif
+			break;
+		    case ADDR_QUICKFIX_VALID_RELA...
+→ Sample 158/230 | True: vul | Pred: vul | Output: Code: static void singlevar (LexState *ls, expdesc *var) {
+  TString *varname = ...
+→ Sample 159/230 | True: vul | Pred: nonvul | Output: e)
+		goto out;
+	for (i = 0; i < sh.sh_properties; i++) {
+		inp->pi_name = CAST(c...
+→ Sample 160/230 | True: vul | Pred: nonvul | Output: 1] = '\0';
+
+	/* zero-out the static buffer */
+	memset(tmp_pass, 0, strlen(tmp_pa...
+→ Sample 161/230 | True: vul | Pred: nonvul | Output: return gdImageRotateBicubicFixed(src, angle, bgcolor);
+			break;
+
+		default:
+			...
+→ Sample 162/230 | True: vul | Pred: vul | Output: Code: static void *seq_buf_alloc(unsigned long size)
+{
+	return kvmalloc(size, GF...
+→ Sample 163/230 | True: vul | Pred: nonvul | Output: fa)->actions_len;
+	acts->orig_len = (*sfa)->orig_len;
+	kfree(*sfa);
+	*sfa = acts...
+→ Sample 164/230 | True: vul | Pred: nonvul | Output: Code: void qemu_ram_free(struct uc_struct *uc, RAMBlock *block)
+{
+    if (!block...
+→ Sample 165/230 | True: vul | Pred: vul | Output: Code: static int i2c_ddc_rx(I2CSlave *i2c)
+{
+    I2CDDCState *s = I2CDDC(i2c);
+
+...
+→ Sample 166/230 | True: vul | Pred: nonvul | Output: number of attributes
+     * and the attribute values.
+     */
+    for (i = 0; i ...
+[VUL] Sample 180/230 [len=512]
+→ Sample 167/230 | True: vul | Pred: vul | Output: int right_width)
+{
+    byte *ptr_out_temp = dest_strip;
+    int ii;
+
+    /* Left...
+→ Sample 168/230 | True: vul | Pred: nonvul | Output: Code: vhost_backend_cleanup(struct virtio_net *dev)
+{
+	if (dev->mem) {
+		free_me...
+→ Sample 169/230 | True: vul | Pred: nonvul | Output: rp */
+	vch->vrp = vrp;
+
+	/* Assign public information to the rpmsg_device */
+	rp...
+→ Sample 170/230 | True: vul | Pred: nonvul | Output: _lock_irq(&disc_data_lock);
+	ax = tty->disc_data;
+	tty->disc_data = NULL;
+	write...
+→ Sample 171/230 | True: vul | Pred: nonvul | Output: */
+    if (magick[0] != 'B' && magick[0] != 'b')
+      ThrowReaderException(Corr...
+→ Sample 172/230 | True: vul | Pred: nonvul | Output: */
+    if (magick[0] != 'B' && magick[0] != 'b')
+      ThrowReaderException(Corr...
+→ Sample 173/230 | True: vul | Pred: vul | Output: (asprintf(&oldLog, "%s%s", logFileName, suffix) == -1)) {
+                FatalE...
+→ Sample 174/230 | True: vul | Pred: vul | Output: Code: e1000_send_packet(E1000State *s, const uint8_t *buf, int size)
+{
+    stati...
+→ Sample 175/230 | True: vul | Pred: nonvul | Output: return NULL;
+    }
+
+    h_virt = __get_clean_virt(info, addr);
+    h_virt += slo...
+→ Sample 176/230 | True: vul | Pred: vul | Output: _start(ap, fmt);
+    va_start(ap, fmt);
+    len = vsnprintf(print_buffer, sizeof...
+[VUL] Sample 190/230 [len=512]
+→ Sample 177/230 | True: vul | Pred: vul | Output: ji->anon_inode_list));
+
+	spin_lock_irq(&ji->ag_lock);
+	if (ji->active_ag != -1) ...
+→ Sample 178/230 | True: vul | Pred: vul | Output: Code: static int nft_set_desc_concat_parse(const struct nlattr *attr,
+				     s...
+→ Sample 179/230 | True: vul | Pred: nonvul | Output: Code: static void atusb_disconnect(struct usb_interface *interface)
+{
+	struct at...
+→ Sample 180/230 | True: vul | Pred: nonvul | Output: = value;
+			}
+		}
+	}
+
+	/* error cleanup and return macro */
+#define	RETURN(code)...
+→ Sample 181/230 | True: vul | Pred: nonvul | Output: lnum = curwin->w_cursor.lnum;
+    }
+}
+
+Question: Is this code safe or vulnerable...
+→ Sample 182/230 | True: vul | Pred: vul | Output: Code: static char *getsistring(FILE *f, uint32_t ptr, uint32_t len) {
+  char *na...
+→ Sample 183/230 | True: vul | Pred: nonvul | Output: is_valid_config(dev->hs_config, total) ||
+				total > length - USB_DT_DEVICE_SIZ...
+→ Sample 184/230 | True: vul | Pred: vul | Output: = 1;
+	mctvalid = false;
+
+	if (optstr) {
+		if (jas_tvparser_parse(optstr, &tvp)) ...
+→ Sample 185/230 | True: vul | Pred: vul | Output: \0"))
+                    break;
+            }
+            if (k == 64)
+        ...
+→ Sample 186/230 | True: vul | Pred: nonvul | Output: if (image_info == (ImageInfo *) NULL)
+    ThrowReaderException(UndefinedExceptio...
+[VUL] Sample 200/230 [len=281]
+→ Sample 187/230 | True: vul | Pred: nonvul | Output: kfree(ctx);
+	nft_flow_rule_destroy(flow);
+
+	return ERR_PTR(err);
+}
+
+Question: Is...
+→ Sample 188/230 | True: vul | Pred: nonvul | Output: .0 */
+  if (uri == NULL) {
+    len = 0;
+  } else {
+    len = (int)strlen(uri);
+ ...
+→ Sample 189/230 | True: vul | Pred: nonvul | Output: type box\n");
+		goto error;
+	}
+	if (box->data.ftyp.magic != JP2_FTYP_MAGIC) {
+		...
+→ Sample 190/230 | True: vul | Pred: vul | Output: if (group_cnt == 0 || !groups) {
+            debug_print("%s\n", "Invalid entry ...
+→ Sample 191/230 | True: vul | Pred: vul | Output: /* allocate memory for symbols data in each CDIC record */
+    huffcdic->symbols...
+→ Sample 192/230 | True: vul | Pred: nonvul | Output: Code: disable_priv_mode ()
+{
+  int e;
+
+  if (setuid (current_user.uid) < 0)
+    ...
+→ Sample 193/230 | True: vul | Pred: nonvul | Output: irq.level = 1;
+
+	ret = kvm_irq_delivery_to_apic(vcpu->kvm, vcpu->arch.apic, &irq...
+→ Sample 194/230 | True: vul | Pred: nonvul | Output: Yes, it is safe.
+→ Sample 195/230 | True: vul | Pred: vul | Output: xc2 && s[1] == 0xa0) : *s == 0xa0)
+	{
+	    s += enc_utf8 ? 2 : 1;
+	    STRCPY(d,...
+→ Sample 196/230 | True: vul | Pred: nonvul | Output: && (pos = ind_find_start_CORS(NULL)) == NULL) // XXX
+	    break;
+	if (pos != NUL...
+[VUL] Sample 210/230 [len=360]
+→ Sample 197/230 | True: vul | Pred: vul | Output: Code: http_isfiltered(const struct http *fm, unsigned u, unsigned how)
+{
+	const ...
+→ Sample 198/230 | True: vul | Pred: vul | Output: ,
+					 smap->map.numa_node);
+	if (!smap->elems)
+		return -ENOMEM;
+
+	err = pcpu_...
+→ Sample 199/230 | True: vul | Pred: vul | Output: {
+		if (!hci_conn_sc_enabled(conn) ||
+		    !test_bit(HCI_CONN_AES_CCM, &conn->f...
+→ Sample 200/230 | True: vul | Pred: vul | Output: ->next = (char*)s;
+		r->data = (char*)s + ALIGNMENT;
+		r->available = REGIONAL_C...
+[VUL] Progress: 200/230 completed, 200 with L0 data (100.0% success)
+→ Sample 201/230 | True: vul | Pred: nonvul | Output: *buf,
+				       const pj_stun_msg_hdr *msghdr, 
+				       void **p_attr)
+{
+   ...
+→ Sample 202/230 | True: vul | Pred: vul | Output: Code: pcl_status_read(byte * data, uint max_data, pcl_state_t * pcs)
+{
+    uint ...
+→ Sample 203/230 | True: vul | Pred: nonvul | Output: if (qftf_li != NULL)
+	    {
+		qftf_str = qftf_li->lv_data;
+		qftf_li = qftf_li->...
+→ Sample 204/230 | True: vul | Pred: nonvul | Output: *>(cmdline.c_str());
+			my_argv[3] = nullptr;
+			return utils::run_program(my_ar...
+→ Sample 205/230 | True: vul | Pred: vul | Output: Code: static void sungem_send_packet(SunGEMState *s, const uint8_t *buf,
+       ...
+→ Sample 206/230 | True: vul | Pred: nonvul | Output: Code: void nfcmrvl_nci_unregister_dev(struct nfcmrvl_private *priv)
+{
+	struct nc...
+[VUL] Sample 220/230 [len=145]
+→ Sample 207/230 | True: vul | Pred: nonvul | Output: L/(u+13.0*L*(4.0*D65X/(D65X+15.0*D65Y+3.0*D65Z))))-1.0)/
+    3.0)-(-1.0/3.0));
+ ...
+→ Sample 208/230 | True: vul | Pred: nonvul | Output: >"); */
+    Strcat(tmp, Sprintf("<input_alt hseq=\"%d\" fid=\"%d\" type=\"%s\" "...
+→ Sample 209/230 | True: vul | Pred: nonvul | Output: Code: FindEmptyObjectSlot(
+		    TPMI_DH_OBJECT  *handle         // OUT: (option...
+→ Sample 210/230 | True: vul | Pred: nonvul | Output: It is safe.
+→ Sample 211/230 | True: vul | Pred: vul | Output: _quote(
+    char_u	*line,
+    int		col,
+    int		quotechar,
+    char_u	*escape)	...
+→ Sample 212/230 | True: vul | Pred: vul | Output: CAST_REGISTERED, sk,
+			sock_net(sk));
+	return 0;
+}
+
+Question: Is this code safe...
+→ Sample 213/230 | True: vul | Pred: vul | Output: ->str) {
+         if(add_len) {
+            memcpy(target->str + target->len, so...
+→ Sample 214/230 | True: vul | Pred: vul | Output: doesn't have any help yet.", buf);
+	}
+
+	return 0;
+}
+
+Question: Is this code safe...
+→ Sample 215/230 | True: vul | Pred: vul | Output: root->release_agent_path) < PATH_MAX);
+
+	cgrp = cgroup_kn_lock_live(of->kn, fals...
+→ Sample 216/230 | True: vul | Pred: vul | Output: Code: setup_secureChannel(void) {
+    TestingPolicy(&dummyPolicy, dummyCertifica...
+[VUL] Sample 230/230 [len=399]
+→ Sample 217/230 | True: vul | Pred: vul | Output: Code: void mobi_buffer_move(MOBIBuffer *buf, const int offset, const size_t len)...
+→ Sample 218/230 | True: vul | Pred: nonvul | Output: get_buffer(s, desc) != p) {
+                DB_PRINT("Invalid TX descriptor @ 0x...
+→ Sample 219/230 | True: vul | Pred: vul | Output: if (copy_from_user(authkey, optval, optlen)) {
+		ret = -EFAULT;
+		goto out;
+	}
+
+...
+→ Sample 220/230 | True: vul | Pred: nonvul | Output: Code: static sctp_disposition_t sctp_sf_violation_paramlen(
+				     const struc...
+→ Sample 221/230 | True: vul | Pred: nonvul | Output: ,
+		     struct hfs_find_data *fd)
+{
+	hfsplus_cat_entry tmp;
+	int err;
+	u16 type...
+→ Sample 222/230 | True: vul | Pred: nonvul | Output: }.  If @var{mode} is omitted\n"
+	    "then the permissions of the directory file...
+→ Sample 223/230 | True: vul | Pred: vul | Output: Code: rpa_read_buffer(pool_t pool, const unsigned char **data,
+		const unsigned ...
+→ Sample 224/230 | True: vul | Pred: nonvul | Output: Code: int setup_tests(void)
+{
+    ADD_ALL_TESTS(call_run_cert, OSSL_NELEM(name_f...
+→ Sample 225/230 | True: vul | Pred: nonvul | Output: _cast<Item**>(arena->alloc(sizeof(Item*) * n_elems));
+  if (array != NULL)
+    r...
+→ Sample 226/230 | True: vul | Pred: vul | Output: Code: void ha_maria::drop_table(const char *name)
+{
+  DBUG_ASSERT(file->s->tempo...
+→ Sample 227/230 | True: vul | Pred: vul | Output: Code: static void fix_dl_name(MEM_ROOT *root, LEX_STRING *dl)
+{
+  const size_t s...
+→ Sample 228/230 | True: vul | Pred: nonvul | Output: new_field->vcol_info= 0;
+    new_field->cond_selectivity= 1.0;
+    new_field->ne...
+→ Sample 229/230 | True: vul | Pred: vul | Output: It is vulnerable to a race condition.
+→ Sample 230/230 | True: vul | Pred: nonvul | Output: StringBuffer_append(res->outputbuffer,
+                                    "<b>C...
+[INFO] Processing 230 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/230 [len=61]
+→ Sample 1/230 | True: nonvul | Pred: nonvul | Output: Code: virtual void AddNetworkManagerObserver(NetworkManagerObserver* observer) {...
+[NONVUL] Sample 10/230 [len=96]
+→ Sample 2/230 | True: nonvul | Pred: nonvul | Output: wifi->set_cert_path(certpath);
+        wifi->set_connecting(true);
+        wifi_...
+→ Sample 3/230 | True: nonvul | Pred: nonvul | Output: Code: virtual void ConnectToWifiNetwork(const WifiNetwork* network,
+            ...
+→ Sample 4/230 | True: nonvul | Pred: nonvul | Output: void EnableNetworkDeviceType(ConnectionType device, bool enable) {
+    if (!Ensu...
+→ Sample 5/230 | True: nonvul | Pred: nonvul | Output: _path) {
+    if (!EnsureCrosLoaded())
+      return;
+    if (DeleteRememberedServ...
+→ Sample 6/230 | True: nonvul | Pred: nonvul | Output: ());
+      }
+    }
+    return ipconfig_vector;
+  }
+
+Question: Is this code safe ...
+[NONVUL] Sample 20/230 [len=55]
+→ Sample 7/230 | True: nonvul | Pred: nonvul | Output: EOS_NETWORK_ROAMING_STATE_HOME);
+      break;
+    case ROAMING_STATE_ROAMING:
+  ...
+→ Sample 8/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 9/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+
+Code: bool WifiNetwork::IsCertificateLoaded() const {
+  static cons...
+→ Sample 10/230 | True: nonvul | Pred: nonvul | Output: void* object,
+                                            const char* path,
+    ...
+→ Sample 11/230 | True: nonvul | Pred: vul | Output: It is not safe. The code is vulnerable to a buffer overflow attack.
+
+Explanation...
+→ Sample 12/230 | True: nonvul | Pred: nonvul | Output: network_observers_.erase(map_iter++);
+      }
+    }
+  }
+
+Question: Is this code ...
+→ Sample 13/230 | True: nonvul | Pred: nonvul | Output: Code: bool CellularNetwork::StartActivation() const {
+  if (!EnsureCrosLoaded())...
+→ Sample 14/230 | True: nonvul | Pred: nonvul | Output: PropertyChangeMonitor(network_manager_monitor_);
+    data_plan_observers_.Clear(...
+→ Sample 15/230 | True: nonvul | Pred: nonvul | Output: Code: DeleteOriginInfo(
+      QuotaManager* manager,
+      const GURL& origin,
+ ...
+→ Sample 16/230 | True: nonvul | Pred: vul | Output: Code: void DidDeleteOriginData(QuotaStatusCode status) {
+    DCHECK_GT(remaining...
+[NONVUL] Sample 30/230 [len=142]
+→ Sample 17/230 | True: nonvul | Pred: nonvul | Output: Code: void QuotaManager::DidGetAvailableSpaceForEviction(
+    QuotaStatusCode st...
+→ Sample 18/230 | True: nonvul | Pred: nonvul | Output: Code: void DidGetHostQuota(QuotaStatusCode status,
+                       const ...
+→ Sample 19/230 | True: nonvul | Pred: nonvul | Output: Code: void QuotaManager::DumpOriginInfoTable(
+    DumpOriginInfoTableCallback* c...
+→ Sample 20/230 | True: nonvul | Pred: nonvul | Output: Code: void QuotaManager::DumpQuotaTable(DumpQuotaTableCallback* callback) {
+  ma...
+→ Sample 21/230 | True: nonvul | Pred: nonvul | Output: Code: DumpQuotaTableTask(
+      QuotaManager* manager,
+      Callback* callback)...
+→ Sample 22/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 23/230 | True: nonvul | Pred: nonvul | Output: ictor_.get()) {
+    std::map<std::string, int64> stats;
+    temporary_storage_ev...
+→ Sample 24/230 | True: nonvul | Pred: nonvul | Output: Code: void QuotaManager::GetTemporaryGlobalQuota(QuotaCallback* callback) {
+  La...
+→ Sample 25/230 | True: nonvul | Pred: nonvul | Output: {
+  switch (type) {
+    case kStorageTypeTemporary:
+      return temporary_usage...
+→ Sample 26/230 | True: nonvul | Pred: nonvul | Output: Code: InitializeTemporaryOriginsInfoTask(
+      QuotaManager* manager,
+      Usa...
+[NONVUL] Sample 40/230 [len=76]
+→ Sample 27/230 | True: nonvul | Pred: nonvul | Output: Code: QuotaCallback* NewWaitableGlobalQuotaCallback() {
+    ++waiting_callbacks_...
+→ Sample 28/230 | True: nonvul | Pred: nonvul | Output: Code: GlobalUsageCallback* NewWaitableGlobalUsageCallback() {
+    ++waiting_call...
+→ Sample 29/230 | True: nonvul | Pred: nonvul | Output: (const GURL& origin) {
+  DCHECK(io_thread_->BelongsToCurrentThread());
+  DCHECK(...
+→ Sample 30/230 | True: nonvul | Pred: nonvul | Output: UpdateAccessTimeTask(
+      this, origin, type, accessed_time))->Start();
+}
+
+Que...
+→ Sample 31/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+
+Code: void QuotaManager::SetTemporaryGlobalQuota(int64 new_quota) {...
+→ Sample 32/230 | True: nonvul | Pred: nonvul | Output: Code: UpdateModifiedTimeTask(
+      QuotaManager* manager,
+      const GURL& ori...
+→ Sample 33/230 | True: nonvul | Pred: nonvul | Output: Code: QuotaManager* QuotaManagerProxy::quota_manager() const {
+  DCHECK(!io_thre...
+→ Sample 34/230 | True: nonvul | Pred: nonvul | Output: _factory_.NewCallback(
+            &QuotaManagerTest::StatusCallback));
+  }
+
+Que...
+→ Sample 35/230 | True: nonvul | Pred: nonvul | Output: (
+        callback_factory_.NewCallback(
+            &QuotaManagerTest::DidGetAv...
+→ Sample 36/230 | True: nonvul | Pred: nonvul | Output: manager_->GetLRUOrigin(type,
+        callback_factory_.NewCallback(&QuotaManager...
+[NONVUL] Sample 50/230 [len=170]
+→ Sample 37/230 | True: nonvul | Pred: nonvul | Output: }
+
+Question: Is this code safe or vulnerable?
+Answer: It is safe.
+→ Sample 38/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 39/230 | True: nonvul | Pred: nonvul | Output: quota_manager_->NotifyStorageAccessedInternal(
+        client->id(), origin, typ...
+→ Sample 40/230 | True: nonvul | Pred: nonvul | Output: ,
+        callback_factory_.NewCallback(
+            &QuotaManagerTest::DidGetUs...
+→ Sample 41/230 | True: nonvul | Pred: nonvul | Output: ::string& host, int64 new_quota) {
+    quota_status_ = kQuotaStatusUnknown;
+    ...
+→ Sample 42/230 | True: nonvul | Pred: nonvul | Output: /* is_incognito */,
+        data_dir_.path(),
+        MessageLoopProxy::current(...
+→ Sample 43/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 44/230 | True: nonvul | Pred: nonvul | Output: Code: void ClientUsageTracker::GatherHostUsageComplete(const std::string& host) ...
+→ Sample 45/230 | True: nonvul | Pred: nonvul | Output: vulnerable?
+Answer: It is safe.
+→ Sample 46/230 | True: nonvul | Pred: nonvul | Output: Code: ClientUsageTracker* UsageTracker::GetClientTracker(QuotaClient::ID client_...
+[NONVUL] Sample 60/230 [len=105]
+→ Sample 47/230 | True: nonvul | Pred: nonvul | Output: Question: Is this code safe or vulnerable?
+Answer: It is safe.
+→ Sample 48/230 | True: nonvul | Pred: nonvul | Output: Code: void ClientUsageTracker::OnSpecialStoragePolicyChanged() {
+  DCHECK(Called...
+→ Sample 49/230 | True: nonvul | Pred: nonvul | Output: Yes, it is safe.
+→ Sample 50/230 | True: nonvul | Pred: nonvul | Output: Code: void AddProductSpecificWorkItems(const InstallationState& original_state,
+...
+[NONVUL] Progress: 50/230 completed, 50 with L0 data (100.0% success)
+→ Sample 51/230 | True: nonvul | Pred: nonvul | Output: FilePath dll_path = dll_folder.Append(*dll_iter);
+      WorkItem* work_item = wo...
+→ Sample 52/230 | True: nonvul | Pred: nonvul | Output: SetRegValueWorkItem(root, version_key,
+                               google_upd...
+→ Sample 53/230 | True: nonvul | Pred: nonvul | Output: _state.is_msi()) {
+    uninstall_cmd->AppendSwitch(installer::switches::kMsi);
+ ...
+→ Sample 54/230 | True: nonvul | Pred: nonvul | Output: Code: bool decode(ArgumentDecoder* decoder, RetainPtr<CFNumberRef>& result)
+{
+  ...
+→ Sample 55/230 | True: nonvul | Pred: nonvul | Output: ID == SecKeychainItemGetTypeID())
+        return SecKeychainItem;
+#endif
+
+    AS...
+→ Sample 56/230 | True: nonvul | Pred: nonvul | Output: ()).fileSystemPath() == path)
+            return true;
+    }
+
+    WTFLogAlways("...
+[NONVUL] Sample 70/230 [len=48]
+→ Sample 57/230 | True: nonvul | Pred: nonvul | Output: Code: void WebProcessProxy::didGetSitesWithPluginData(const Vector<String>& site...
+→ Sample 58/230 | True: nonvul | Pred: nonvul | Output: MESSAGE_CHECK(frame->page() == page);
+    
+    m_context->historyClient().didNav...
+→ Sample 59/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 60/230 | True: nonvul | Pred: nonvul | Output: OnConnectionWorkQueue(CoreIPC::Connection* connection, CoreIPC::MessageID messag...
+→ Sample 61/230 | True: nonvul | Pred: nonvul | Output: <uint64_t, RefPtr<WebFrameProxy> >::const_iterator iter = m_frameMap.begin(); it...
+→ Sample 62/230 | True: nonvul | Pred: vul | Output: return;
+
+    pluginPath = plugin.path;
+}
+
+Question: Is this code safe or vulnera...
+→ Sample 63/230 | True: nonvul | Pred: nonvul | Output: WebProcessProxy::getPluginProcessConnection(const String& pluginPath, uint32_t p...
+→ Sample 64/230 | True: nonvul | Pred: nonvul | Output: (MAC)
+    if (pageIsProcessSuppressible(page))
+        m_processSuppressiblePage...
+→ Sample 65/230 | True: nonvul | Pred: nonvul | Output: send(Messages::WebProcess::DidGetPlugins(requestID, *plugins), 0);
+}
+
+Question: ...
+→ Sample 66/230 | True: nonvul | Pred: nonvul | Output: Code: v8::Handle<v8::Value> V8ThrowException::createSyntaxError(v8::Isolate* iso...
+[NONVUL] Sample 80/230 [len=411]
+→ Sample 67/230 | True: nonvul | Pred: nonvul | Output: void domExceptionStackGetter(v8::Local<v8::String> name, const v8::PropertyCallb...
+→ Sample 68/230 | True: nonvul | Pred: nonvul | Output: Code: gfx::Rect OverlayWindowViews::GetFirstCustomControlsBounds() {
+  if (!firs...
+→ Sample 69/230 | True: nonvul | Pred: nonvul | Output: Yes, it is safe.
+
+Question: Is this code correct?
+Answer: Yes, it is correct.
+
+Q...
+→ Sample 70/230 | True: nonvul | Pred: nonvul | Output: Code: gfx::Point OverlayWindowViews::resize_handle_position_for_testing() const ...
+→ Sample 71/230 | True: nonvul | Pred: nonvul | Output: _, network->service_path());
+      if (cellular) {
+        cellular->set_connect...
+→ Sample 72/230 | True: nonvul | Pred: nonvul | Output: bool EnsureCrosLoaded() {
+  if (!CrosLibrary::Get()->EnsureLoaded()) {
+    retur...
+→ Sample 73/230 | True: nonvul | Pred: nonvul | Output: TECHNOLOGY_HSPA:
+      return "HSPA";
+      break;
+    case NETWORK_TECHNOLOGY_H...
+→ Sample 74/230 | True: nonvul | Pred: nonvul | Output: Code: void NotifyNetworkManagerChanged() {
+    FOR_EACH_OBSERVER(NetworkManagerO...
+→ Sample 75/230 | True: nonvul | Pred: nonvul | Output: Code: bool QuotaManager::ResetUsageTracker(StorageType type) {
+  switch (type) {...
+→ Sample 76/230 | True: nonvul | Pred: nonvul | Output: Code: void ClientUsageTracker::GetHostUsage(
+    const std::string& host, HostUs...
+[NONVUL] Sample 90/230 [len=192]
+→ Sample 77/230 | True: nonvul | Pred: nonvul | Output: Code: bool WebProcessProxy::canCreateFrame(uint64_t frameID) const
+{
+    return ...
+→ Sample 78/230 | True: nonvul | Pred: nonvul | Output: Code: Vector<WebPageProxy*> WebProcessProxy::pages() const
+{
+    Vector<WebPageP...
+→ Sample 79/230 | True: nonvul | Pred: nonvul | Output: Code: v8::Handle<v8::Value> V8ThrowException::createReferenceError(v8::Isolate* ...
+→ Sample 80/230 | True: nonvul | Pred: nonvul | Output: Yes, it is safe.
+
+Question: Is this code correct?
+Answer: Yes, it is correct.
+
+Q...
+→ Sample 81/230 | True: nonvul | Pred: nonvul | Output: if (ReadPropertyByte(&info,&length) != (unsigned char) 'P')
+      continue;
+    ...
+→ Sample 82/230 | True: nonvul | Pred: nonvul | Output: Code: MagickExport MagickBooleanType FormatImageProperty(Image *image,
+  const c...
+→ Sample 83/230 | True: nonvul | Pred: nonvul | Output: extent=cmsGetProfileInfoASCII(icc_profile,cmsInfoManufacturer,"en",
+            ...
+→ Sample 84/230 | True: nonvul | Pred: nonvul | Output: Info("EMF");
+#if defined(MAGICKCORE_WINGDI32_DELEGATE)
+  entry->decoder=ReadEMFI...
+→ Sample 85/230 | True: nonvul | Pred: nonvul | Output: : ModuleExport size_t RegisterPSDImage(void)
+{
+  MagickInfo
+    *entry;
+
+  entry...
+→ Sample 86/230 | True: nonvul | Pred: nonvul | Output: _context,
+          XWhitePixel(display,window_info->screen));
+      return;
+   ...
+[NONVUL] Sample 100/230 [len=231]
+→ Sample 87/230 | True: nonvul | Pred: nonvul | Output: Code: static inline ssize_t WritePSDSize(const PSDInfo *psd_info,Image *image,
+ ...
+→ Sample 88/230 | True: nonvul | Pred: nonvul | Output: Code: bool ConstantFolding::GetConcatAxis(const NodeDef& node, int* axis) {
+  if...
+→ Sample 89/230 | True: nonvul | Pred: nonvul | Output: vulnerable?
+Answer: It is safe.
+→ Sample 90/230 | True: nonvul | Pred: nonvul | Output: Code: bool MaybeAddControlInput(const string& ctrl_input, NodeDef* node,
+       ...
+→ Sample 91/230 | True: nonvul | Pred: nonvul | Output: , just route the
+  // input around it.
+  if (IsIdentity(*node)) {
+    NodeDef* i...
+→ Sample 92/230 | True: nonvul | Pred: nonvul | Output: Code: Status ConstantFolding::MaterializeConstants(
+    const GraphProperties& p...
+→ Sample 93/230 | True: nonvul | Pred: nonvul | Output: Code: Status ConstantFolding::ReplaceOperationWithConstant(
+    double value, co...
+→ Sample 94/230 | True: nonvul | Pred: nonvul | Output: TF_RETURN_IF_ERROR(PutValueIntoTensor(shp.dim_size(i), type, i, tensor));
+    }
+...
+→ Sample 95/230 | True: nonvul | Pred: nonvul | Output: return false;
+}
+
+Question: Is this code safe or vulnerable?
+Answer: It is safe.
+...
+→ Sample 96/230 | True: nonvul | Pred: nonvul | Output: be rank 1, we can always push down the bias.
+  if (parent_is_bias_add) {
+    ctx...
+[NONVUL] Sample 110/230 [len=231]
+→ Sample 97/230 | True: nonvul | Pred: nonvul | Output: Code: Status ConstantFolding::EvaluateNode(const NodeDef& node,
+                ...
+→ Sample 98/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 99/230 | True: nonvul | Pred: nonvul | Output: Code: ConstantFolding::ConstantFolding(RewriterConfig::Toggle opt_level,
+       ...
+→ Sample 100/230 | True: nonvul | Pred: nonvul | Output: GraphProperties* properties,
+    absl::flat_hash_set<string>* nodes_to_not_simpl...
+[NONVUL] Progress: 100/230 completed, 100 with L0 data (100.0% success)
+→ Sample 101/230 | True: nonvul | Pred: nonvul | Output: int i = 1; i < node->input_size(); ++i) {
+    if (IsControlInput(node->input(i))...
+→ Sample 102/230 | True: nonvul | Pred: nonvul | Output: Offset = TimeOffset;
+
+	return GF_OK;
+}
+
+Question: Is this code safe or vulnerabl...
+→ Sample 103/230 | True: nonvul | Pred: nonvul | Output: b = st[0];
+		st[0] = 0;
+		AddSDPLine(lines, gf_strdup(cur), is_movie_sdp);
+		st[...
+→ Sample 104/230 | True: nonvul | Pred: nonvul | Output: TrackInfoBox *)gf_list_get(map->boxes, 0);
+	if (!hnti->SDP) return GF_OK;
+	sdpa ...
+→ Sample 105/230 | True: nonvul | Pred: nonvul | Output: name(), " input ", input);
+    }
+    inputs.push_back(value);
+    total_inputs_s...
+→ Sample 106/230 | True: nonvul | Pred: nonvul | Output: json_object_get(j_module_valid, "error"));
+      } else {
+        response->stat...
+[NONVUL] Sample 120/230 [len=206]
+→ Sample 107/230 | True: nonvul | Pred: nonvul | Output: Code: int callback_default (const struct _u_request * request, struct _u_respons...
+→ Sample 108/230 | True: nonvul | Pred: nonvul | Output: } else {
+          ulfius_set_json_body_response(response, 400, json_string_valu...
+→ Sample 109/230 | True: nonvul | Pred: nonvul | Output: UNAUTHORIZED;
+  }
+  o_free(session_uid);
+  return ret;
+}
+
+Question: Is this code...
+→ Sample 110/230 | True: nonvul | Pred: nonvul | Output: Code: int callback_glewlwyd_delete_session (const struct _u_request * request, s...
+→ Sample 111/230 | True: nonvul | Pred: nonvul | Output: * config = (struct config_elements *)plugin_data;
+  json_t * j_module;
+  
+  j_mo...
+→ Sample 112/230 | True: nonvul | Pred: nonvul | Output: _valid, "error"));
+        } else {
+          ulfius_set_json_body_response(resp...
+→ Sample 113/230 | True: nonvul | Pred: nonvul | Output: 200, json_object_get(j_plugin_list, "module"));
+  } else {
+    y_log_message(Y_L...
+→ Sample 114/230 | True: nonvul | Pred: nonvul | Output: j_module, "module"));
+  } else {
+    y_log_message(Y_LOG_LEVEL_ERROR, "callback_...
+→ Sample 115/230 | True: nonvul | Pred: nonvul | Output: Yes, it is safe.
+→ Sample 116/230 | True: nonvul | Pred: nonvul | Output: Y_LOG_LEVEL_ERROR, "callback_glewlwyd_get_user - Error j_user");
+    response->s...
+[NONVUL] Sample 130/230 [len=47]
+→ Sample 117/230 | True: nonvul | Pred: nonvul | Output: TF_RETURN_IF_ERROR(
+        cinfo_.resource_manager()->LookupOrCreate<SparseTens...
+→ Sample 118/230 | True: nonvul | Pred: nonvul | Output: Code: void Node::ClearTypeInfo() {
+  if (props_->node_def.has_experimental_type(...
+→ Sample 119/230 | True: nonvul | Pred: nonvul | Output: Code: void Node::Clear() {
+  in_edges_.clear();
+  out_edges_.clear();
+  id_ = -1...
+→ Sample 120/230 | True: nonvul | Pred: nonvul | Output: nodes_.empty()) {
+    node = new (arena_.Alloc(sizeof(Node))) Node;  // placemen...
+→ Sample 121/230 | True: nonvul | Pred: nonvul | Output: Code: Status Graph::IsValidInputTensor(const Node* node, int idx) const {
+  TF_R...
+→ Sample 122/230 | True: nonvul | Pred: nonvul | Output: VERSION_MIN_CONSUMER);
+
+  // Initialize the name interning table for assigned_de...
+→ Sample 123/230 | True: nonvul | Pred: nonvul | Output: Code: Node::Node()
+    : id_(-1),
+      cost_id_(-1),
+      class_(NC_UNINITIALI...
+→ Sample 124/230 | True: nonvul | Pred: nonvul | Output: Code: GraphDef Graph::ToGraphDefDebug() const {
+  GraphDef ret;
+  ToGraphDef(&re...
+→ Sample 125/230 | True: nonvul | Pred: nonvul | Output: Code: Status Graph::UpdateEdge(Node* new_src, int new_src_index, Node* dst,
+    ...
+→ Sample 126/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+[NONVUL] Sample 140/230 [len=442]
+→ Sample 127/230 | True: nonvul | Pred: nonvul | Output: Code: Node* Graph::CopyNode(const Node* node) {
+  DCHECK(!node->IsSource());
+  D...
+→ Sample 128/230 | True: nonvul | Pred: nonvul | Output: Code: Graph::Graph(const FunctionLibraryDefinition& flib_def)
+    : Graph(flib_d...
+→ Sample 129/230 | True: nonvul | Pred: nonvul | Output: Source() && !dest->IsSink() && !allow_duplicates) {
+    // Check if this input i...
+→ Sample 130/230 | True: nonvul | Pred: nonvul | Output: Code: bool OutputTensor::operator==(const OutputTensor& other) const {
+  return ...
+→ Sample 131/230 | True: nonvul | Pred: nonvul | Output: Code: Status Graph::AddFunctionLibrary(const FunctionDefLibrary& fdef_lib) {
+  /...
+→ Sample 132/230 | True: nonvul | Pred: nonvul | Output: Code: aget_index(mrb_state *mrb, mrb_value index)
+{
+  if (mrb_integer_p(index)) ...
+→ Sample 133/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 134/230 | True: nonvul | Pred: nonvul | Output: array_p(v)) {
+    a = ary_dup(mrb, mrb_ary_ptr(v));
+    return mrb_obj_value(a);...
+→ Sample 135/230 | True: nonvul | Pred: nonvul | Output: Code: mrb_ary_resize(mrb_state *mrb, mrb_value ary, mrb_int new_len)
+{
+  mrb_int...
+→ Sample 136/230 | True: nonvul | Pred: nonvul | Output: }
+
+  return self;
+}
+
+Question: Is this code safe or vulnerable?
+Answer: It's saf...
+[NONVUL] Sample 150/230 [len=355]
+→ Sample 137/230 | True: nonvul | Pred: nonvul | Output: Code: mrb_ary_reverse(mrb_state *mrb, mrb_value self)
+{
+  struct RArray *a = mrb...
+→ Sample 138/230 | True: nonvul | Pred: nonvul | Output: Code: mrb_ary_empty_p(mrb_state *mrb, mrb_value self)
+{
+  struct RArray *a = mrb...
+→ Sample 139/230 | True: nonvul | Pred: nonvul | Output: )
+{
+  struct RArray *a;
+  size_t blen;
+
+  if (capa > ARY_MAX_SIZE) {
+    mrb_rai...
+→ Sample 140/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 141/230 | True: nonvul | Pred: nonvul | Output: if (ARY_CAPA(a) < len + 1)
+      ary_expand_capa(mrb, a, len + 1);
+    ptr = ARY...
+→ Sample 142/230 | True: nonvul | Pred: nonvul | Output: mrb_raisef(mrb, E_INDEX_ERROR, "index %i out of array", n - len);
+    }
+  }
+  if...
+→ Sample 143/230 | True: nonvul | Pred: nonvul | Output: a)) {
+    mrb_shared_array *shared = (mrb_shared_array *)mrb_malloc(mrb, sizeof(...
+→ Sample 144/230 | True: nonvul | Pred: nonvul | Output: len-n);
+  }
+  return val;
+}
+
+Question: Is this code safe or vulnerable?
+Answer: ...
+→ Sample 145/230 | True: nonvul | Pred: nonvul | Output: Code: mrb_ary_reverse_bang(mrb_state *mrb, mrb_value self)
+{
+  struct RArray *a ...
+→ Sample 146/230 | True: nonvul | Pred: nonvul | Output: _dilation,
+        padding, explicit_paddings, output, data_format);
+  }
+
+Questi...
+[NONVUL] Sample 160/230 [len=512]
+→ Sample 147/230 | True: nonvul | Pred: nonvul | Output: auto output_ptr = output->template flat<float>().data();
+
+    functor::DeepConv2...
+→ Sample 148/230 | True: nonvul | Pred: nonvul | Output: (padding == SAME || padding == VALID)) {
+      // For 1x1x1x1 kernel, the 3D con...
+→ Sample 149/230 | True: nonvul | Pred: nonvul | Output: Code: static bool Run(OpKernelContext* ctx, const Tensor& input,
+               ...
+→ Sample 150/230 | True: nonvul | Pred: nonvul | Output: se::host::kHostPlatformId);
+  options.device_allocator = GetAllocator(device, st...
+[NONVUL] Progress: 150/230 completed, 150 with L0 data (100.0% success)
+→ Sample 151/230 | True: nonvul | Pred: nonvul | Output: Code: explicit DenseCount(OpKernelConstruction* context) : OpKernel(context) {
+ ...
+→ Sample 152/230 | True: nonvul | Pred: vul | Output: Code: SaturatingRoundingMultiplyByPOTParam(
+    gemmlowp::FixedPoint<tRawType, t...
+→ Sample 153/230 | True: nonvul | Pred: nonvul | Output: Code: constexpr int lut_size() {
+  static_assert(std::is_same<LutInT, int8_t>::v...
+→ Sample 154/230 | True: nonvul | Pred: nonvul | Output: Code: gemmlowp::FixedPoint<tRawType, tIntegerBits> SaturatingAddNonGemmlowp(
+   ...
+→ Sample 155/230 | True: nonvul | Pred: nonvul | Output: Code: typename std::enable_if<DIM == N - 1, void>::type NDOpsHelperImpl(
+    con...
+→ Sample 156/230 | True: nonvul | Pred: nonvul | Output: needed.
+  *num_bits_over_unit = x_integer_digits - headroom_plus_one;
+  const in...
+[NONVUL] Sample 170/230 [len=159]
+→ Sample 157/230 | True: nonvul | Pred: vul | Output: Code: inline int8_t lut_lookup(int16_t value, const int8_t* lut) {
+  return lut_...
+→ Sample 158/230 | True: nonvul | Pred: nonvul | Output: ())) {
+    if (node.input_size() > 1 && (IsRetval(*consumer) || IsMerge(*consume...
+→ Sample 159/230 | True: nonvul | Pred: nonvul | Output: )
+				ctx->dts = ts;
+		}
+	}
+
+	//check if we have a valid duration
+	if (ctx->dura...
+→ Sample 160/230 | True: nonvul | Pred: nonvul | Output: x, ctx->dsi.par_y));
+	gf_filter_pid_set_property(ctx->opid, GF_PROP_PID_SAR_X, &...
+→ Sample 161/230 | True: nonvul | Pred: nonvul | Output: Code: GF_VPConfig *gf_odf_vp_cfg_read(u8 *dsi, u32 dsi_size)
+{
+	GF_BitStream *bs...
+→ Sample 162/230 | True: nonvul | Pred: nonvul | Output: Code: GF_Err gf_odf_del_text_cfg(GF_TextConfig *desc)
+{
+	ResetTextConfig(desc);
+...
+→ Sample 163/230 | True: nonvul | Pred: nonvul | Output: _list_count(desc->sample_descriptions)) {
+		GF_TextSampleDescriptor *sd = (GF_Te...
+→ Sample 164/230 | True: nonvul | Pred: nonvul | Output: Yes, it is safe.
+→ Sample 165/230 | True: nonvul | Pred: nonvul | Output: n->data);
+			gf_free(n);
+		}
+		gf_list_del(pa->nalus);
+		gf_free(pa);
+	}
+	gf_lis...
+→ Sample 166/230 | True: nonvul | Pred: nonvul | Output: , GF_List *descList)
+{
+	GF_Err e;
+	u32 count, i;
+
+	if (! descList) return GF_OK;...
+[NONVUL] Sample 180/230 [len=419]
+→ Sample 167/230 | True: nonvul | Pred: nonvul | Output: Code: void gf_odf_vp_cfg_del(GF_VPConfig *cfg)
+{
+	if (!cfg) return;
+
+	if (cfg->c...
+→ Sample 168/230 | True: nonvul | Pred: nonvul | Output: 32 *outSize, Bool is_v0)
+{
+	GF_Err e;
+	GF_BitStream *bs = gf_bs_new(NULL, 0, GF_...
+→ Sample 169/230 | True: nonvul | Pred: nonvul | Output: Code: GF_Err gf_odf_del_tx3g(GF_TextSampleDescriptor *sd)
+{
+	u32 i;
+	for (i=0; i...
+→ Sample 170/230 | True: nonvul | Pred: nonvul | Output: e;
+	GF_Descriptor*tmp;
+	u32 i;
+	//no error if NULL chain...
+	if (! descList) ret...
+→ Sample 171/230 | True: nonvul | Pred: nonvul | Output: list_new();
+	newDesc->Base3GPPFormat = 0x10;
+	newDesc->MPEGExtendedFormat = 0x10...
+→ Sample 172/230 | True: nonvul | Pred: vul | Output: CC(!kvm_is_valid_cr4(vcpu, save->cr4)))
+		return false;
+
+	return true;
+}
+
+Questi...
+→ Sample 173/230 | True: nonvul | Pred: nonvul | Output: cb)
+{
+	/*
+	 * Some VMCB state is shared between L1 and L2 and thus has to be
+	 *...
+→ Sample 174/230 | True: nonvul | Pred: nonvul | Output: Code: static inline bool nested_exit_on_init(struct vcpu_svm *svm)
+{
+	return vmc...
+→ Sample 175/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 176/230 | True: nonvul | Pred: nonvul | Output: nested_svm_vmexit(svm);
+       } else {
+               kvm_inject_page_fault(vcp...
+[NONVUL] Sample 190/230 [len=90]
+→ Sample 177/230 | True: nonvul | Pred: nonvul | Output: Code: flatpak_run_apply_env_vars (FlatpakBwrap *bwrap, FlatpakContext *context)
+...
+→ Sample 178/230 | True: nonvul | Pred: nonvul | Output: not to prevent running as root.
+   */
+
+  if (!sudo_command_env)
+    return TRUE;...
+→ Sample 179/230 | True: nonvul | Pred: nonvul | Output: DConfClient   *client,
+                          const char    *dir,
+           ...
+→ Sample 180/230 | True: nonvul | Pred: vul | Output: Yes, it is vulnerable to a buffer overflow.
+
+Code: flatpak_run_cups_check_server...
+→ Sample 181/230 | True: nonvul | Pred: nonvul | Output: Code: flatpak_get_data_dir (const char *app_id)
+{
+  g_autoptr(GFile) home = g_fi...
+→ Sample 182/230 | True: nonvul | Pred: nonvul | Output: Code: flatpak_run_add_cups_args (FlatpakBwrap *bwrap)
+{
+  g_autofree char * sand...
+→ Sample 183/230 | True: nonvul | Pred: vul | Output: Code: systemd_unit_name_escape (const gchar *in)
+{
+  /* Adapted from systemd sou...
+→ Sample 184/230 | True: nonvul | Pred: nonvul | Output: strdup_printf ("%s/%s-runtime", pulse_home, machine_id);
+
+        if (g_file_tes...
+→ Sample 185/230 | True: nonvul | Pred: nonvul | Output: Code: LogicalResult CstrBroadcastableOpLowering::matchAndRewrite(
+    shape::Cst...
+→ Sample 186/230 | True: nonvul | Pred: nonvul | Output: DynamicBroadcastInDimOpLowering>(ctx);
+
+    // Add shape dialect canonicalizatio...
+[NONVUL] Sample 200/230 [len=98]
+→ Sample 187/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 188/230 | True: nonvul | Pred: nonvul | Output: Code: LiteralString *hermes::evalToString(IRBuilder &builder, Literal *operand) ...
+→ Sample 189/230 | True: nonvul | Pred: nonvul | Output: Code: LiteralNumber *hermes::evalToInt32(IRBuilder &builder, Literal *operand) {...
+→ Sample 190/230 | True: nonvul | Pred: nonvul | Output: Code: string DebugString(gtl::ArraySlice<NodeDef> instantiated_func_nodes) {
+  s...
+→ Sample 191/230 | True: nonvul | Pred: nonvul | Output: Code: Status AddItem(const string& name, const NameInfoItem& item) {
+    if (!in...
+→ Sample 192/230 | True: nonvul | Pred: nonvul | Output: Code: Status FunctionLibraryDefinition::RemoveGradient(const string& func) {
+  c...
+→ Sample 193/230 | True: nonvul | Pred: nonvul | Output: Code: Status FunctionCallFrame::GetArg(int index, const Tensor** val) {
+  if (in...
+→ Sample 194/230 | True: nonvul | Pred: nonvul | Output: _t>(index) >= rets_.size()) {
+    return errors::InvalidArgument("SetRetval ", i...
+→ Sample 195/230 | True: nonvul | Pred: nonvul | Output: It's safe, but it's not clear that it's necessary.
+→ Sample 196/230 | True: nonvul | Pred: nonvul | Output: Code: void FunctionLibraryDefinition::Clear() {
+  mutex_lock l(mu_);
+  function_...
+[NONVUL] Sample 210/230 [len=273]
+→ Sample 197/230 | True: nonvul | Pred: nonvul | Output: Code: Status FunctionLibraryDefinition::Remove(
+    const std::vector<string>& f...
+→ Sample 198/230 | True: nonvul | Pred: nonvul | Output: Code: string FunctionLibraryDefinition::UniqueFunctionName(StringPiece prefix) c...
+→ Sample 199/230 | True: nonvul | Pred: nonvul | Output: Code: FunctionLibraryDefinition::FunctionLibraryDefinition(
+    const OpRegistry...
+→ Sample 200/230 | True: nonvul | Pred: nonvul | Output: Code: void FunctionDefHelper::AttrValueWrapper::InitFromString(StringPiece val) ...
+[NONVUL] Progress: 200/230 completed, 200 with L0 data (100.0% success)
+→ Sample 201/230 | True: nonvul | Pred: nonvul | Output: Code: FunctionLibraryDefinition FunctionLibraryDefinition::ReachableDefinitions(...
+→ Sample 202/230 | True: nonvul | Pred: nonvul | Output: Code: bool AllOutputShapesKnown(NodeContext* c) {
+    InferenceContext* ic = c->...
+→ Sample 203/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 204/230 | True: nonvul | Pred: nonvul | Output: Code: Status Merge(ShapeHandle h1, ShapeHandle h2, ShapeHandle* result) {
+    if...
+→ Sample 205/230 | True: nonvul | Pred: nonvul | Output: if (d < -1) {
+          d = -1;
+        }
+        dims.push_back(ic->MakeDim(d))...
+→ Sample 206/230 | True: nonvul | Pred: nonvul | Output: Code: explicit TopoQueue(const std::vector<const NodeDef*>& topo_order)
+      : ...
+[NONVUL] Sample 220/230 [len=100]
+→ Sample 207/230 | True: nonvul | Pred: nonvul | Output: code safe or vulnerable?
+Answer: It is safe.
+→ Sample 208/230 | True: nonvul | Pred: nonvul | Output: View& graph,
+      const absl::flat_hash_map<string, absl::flat_hash_set<int>>& ...
+→ Sample 209/230 | True: nonvul | Pred: nonvul | Output: Code: bool operator()(const NodeAndId& lhs, const NodeAndId& rhs) const {
+      ...
+→ Sample 210/230 | True: nonvul | Pred: nonvul | Output: as_shape,
+                                     const DataType& dtype) {
+  Tensor...
+→ Sample 211/230 | True: nonvul | Pred: nonvul | Output: shapes_and_types.size(),
+        "  vs ", queue_shapes_and_types->size());
+  }
+ ...
+→ Sample 212/230 | True: nonvul | Pred: nonvul | Output: Code: Status SetUnknownShape(const NodeDef* node, int output_port) {
+    shape_i...
+→ Sample 213/230 | True: nonvul | Pred: nonvul | Output: output_handle_shapes_and_types(0) = shapes_and_types;
+
+  // Update the node.
+  r...
+→ Sample 214/230 | True: nonvul | Pred: vul | Output: Code: std::size_t operator()(const ShapeId& shp) const {
+      return std::hash<...
+→ Sample 215/230 | True: nonvul | Pred: nonvul | Output: , 1);
+  CMPTO(SLJIT_NOT_EQUAL, STR_PTR, 0, SLJIT_IMM, 0, CURRENT_AS(ref_iterator...
+→ Sample 216/230 | True: nonvul | Pred: nonvul | Output: _IMM, 0x80));
+    }
+  else
+    {
+    if (common->invalid_utf)
+      add_jump(com...
+[NONVUL] Sample 230/230 [len=72]
+→ Sample 217/230 | True: nonvul | Pred: nonvul | Output: _RETURN, RETURN_ADDR, 0);
+}
+
+Question: Is this code safe or vulnerable?
+Answer: ...
+→ Sample 218/230 | True: nonvul | Pred: nonvul | Output: Code: static BOOL optimize_class(compiler_common *common, const sljit_u8 *bits, ...
+→ Sample 219/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 220/230 | True: nonvul | Pred: nonvul | Output: Code: static SLJIT_INLINE void count_match(compiler_common *common)
+{
+DEFINE_COM...
+→ Sample 221/230 | True: nonvul | Pred: vul | Output: return TRUE;
+}
+
+Question: Is this code safe or vulnerable?
+Answer: It is vulnera...
+→ Sample 222/230 | True: nonvul | Pred: nonvul | Output: Code: static SLJIT_INLINE void free_stack(compiler_common *common, int size)
+{
+D...
+→ Sample 223/230 | True: nonvul | Pred: nonvul | Output: Code: static void flush_stubs(compiler_common *common)
+{
+DEFINE_COMPILER;
+stub_l...
+→ Sample 224/230 | True: nonvul | Pred: nonvul | Output: Code: TF_EXCLUSIVE_LOCKS_REQUIRED(mu_) {
+    if (has_memory_limit() && bytes > m...
+→ Sample 225/230 | True: nonvul | Pred: nonvul | Output: copy_or_move_tensors(&it->second, *key, *indices, tuple, true));
+
+    // Update ...
+→ Sample 226/230 | True: nonvul | Pred: nonvul | Output: Code: std::size_t operator()(const Tensor& key) const {
+    return std::hash<int...
+→ Sample 227/230 | True: nonvul | Pred: nonvul | Output: Code: std::size_t get_tuple_bytes(const OptionalTuple& tuple) {
+    return std::...
+→ Sample 228/230 | True: nonvul | Pred: nonvul | Output: Code: TF_EXCLUSIVE_LOCKS_REQUIRED(mu_) {
+    if (index >= dtypes_.size()) {
+    ...
+→ Sample 229/230 | True: nonvul | Pred: nonvul | Output: It is safe.
+→ Sample 230/230 | True: nonvul | Pred: nonvul | Output: Code: bool operator()(const Tensor& lhs, const Tensor& rhs) const {
+    return s...
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 460
+Classified (non-unknown): 457
+Unknown predictions: 3 (0.7%)
+  - Unknown among VUL: 3
+  - Unknown among NONVUL: 0
+
+Confusion Matrix:
+True Positive (TP): 80
+False Positive (FP): 10
+True Negative (TN): 220
+False Negative (FN): 147
+
+Metrics (on non-unknown):
+Accuracy: 0.6565
+Precision: 0.8889
+Recall: 0.3524
+F1 score: 0.5047
+Overall accuracy (incl. unknown): 0.6522
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251026_003235/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251026_003235/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251026_003235/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251026_003235/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251026_003235/all_predictions.txt
+
+[COMPLETE] Generated 460 prediction outputs

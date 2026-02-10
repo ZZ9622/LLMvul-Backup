@@ -1,0 +1,13 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:10,  2.35it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 21.69it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 34.09it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 43.49it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 32.67it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:14,  7.23s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:18<00:09,  9.61s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:19<00:00,  5.64s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:19<00:00,  6.47s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[START] Analysis...
+[INFO] Processing 236 VUL samples...
+[VUL] 10 done. Active nodes (avg): 2005252
+[VUL] 20 done. Active nodes (avg): 267970
+[VUL] 30 done. Active nodes (avg): 1300923
+[VUL] 40 done. Active nodes (avg): 111003

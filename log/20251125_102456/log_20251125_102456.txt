@@ -1,0 +1,23 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:11,  2.23it/s]Fetching 26 files:  42%|####2     | 11/26 [00:00<00:00, 25.70it/s]Fetching 26 files:  69%|######9   | 18/26 [00:00<00:00, 36.94it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 42.46it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 33.28it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:09<00:18,  9.18s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:24<00:12, 12.50s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:25<00:00,  7.30s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:25<00:00,  8.37s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 236 VUL samples (optimized GPU utilization)
+Exception in thread Thread-3 (producer):
+Traceback (most recent call last):
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "/lunarc/nobackup/projects/lu2024-17-13/chun7871/script/prime2.py", line 677, in producer
+    batch_results = run_prediction_batch(batch)
+  File "/lunarc/nobackup/projects/lu2024-17-13/chun7871/script/prime2.py", line 514, in run_prediction_batch
+    output_ids = rm.generate(
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+TypeError: HookedTransformer.generate() got an unexpected keyword argument 'use_cache'

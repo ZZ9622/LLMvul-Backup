@@ -1,0 +1,13 @@
+{
+  "source": "/home/chun7871/lu2025-17-14/chun7871/data/primevul_test.jsonl",
+  "out_vul": "/home/chun7871/lu2025-17-14/chun7871/data/primevul_vul.jsonl",
+  "out_nonvul": "/home/chun7871/lu2025-17-14/chun7871/data/primevul_nonvul_sample1000.jsonl",
+  "counts": {
+    "total": 24788,
+    "vul_all": 549,
+    "nonvul_all": 24239,
+    "nonvul_sampled": 1000
+  },
+  "k": 1000,
+  "seed": 42
+}

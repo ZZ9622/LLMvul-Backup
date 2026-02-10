@@ -1,0 +1,77 @@
+================================================================================
+Attention Head Importance Analysis
+================================================================================
+Timestamp: 20251130_225719
+Device: cuda:0
+Output: /home/chun7871/lu2025-17-14/chun7871/plots/attention_analysis_20251130_225719
+================================================================================
+
+[1/5] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:08,  3.03it/s]Fetching 26 files:  42%|████▏     | 11/26 [00:00<00:00, 29.96it/s]Fetching 26 files:  73%|███████▎  | 19/26 [00:00<00:00, 41.64it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 40.78it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:15,  7.55s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:19<00:10, 10.37s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  6.25s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  7.08s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+  Model: Gemma-2-2B
+  Layers: 26
+  Heads per layer: 8
+  Total heads: 208
+
+[2/5] Loading TP/TN samples from /home/chun7871/lu2025-17-14/chun7871/data/tp_tn_samples.jsonl...
+  Loaded 83 TP samples (Vulnerable, correctly detected)
+  Loaded 222 TN samples (Safe, correctly detected)
+  Limited to 100 TN samples
+
+[3/5] Extracting attention patterns from TP samples...
+  Progress: 10/83
+  Progress: 20/83
+  Progress: 30/83
+  Progress: 40/83
+  Progress: 50/83
+  Progress: 60/83
+  Progress: 70/83
+  Progress: 80/83
+  Successfully processed 83/83 samples
+
+[3/5] Extracting attention patterns from TN samples...
+  Progress: 10/100
+  Progress: 20/100
+  Progress: 30/100
+  Progress: 40/100
+  Progress: 50/100
+  Progress: 60/100
+  Progress: 70/100
+  Progress: 80/100
+  Progress: 90/100
+  Progress: 100/100
+  Successfully processed 100/100 samples
+
+[4/5] Computing Attention Importance Scores...
+
+  Top-10 Most Important Attention Heads:
+  Rank   Layer    Head     Importance      Mean(TP)        Mean(TN)       
+  ---------------------------------------------------------------------------
+  1      0        0              0.000000       1.000000       1.000000
+  2      0        1              0.000000       1.000000       1.000000
+  3      0        2              0.000000       1.000000       1.000000
+  4      0        3              0.000000       1.000000       1.000000
+  5      0        4              0.000000       1.000000       1.000000
+  6      0        5              0.000000       1.000000       1.000000
+  7      0        6              0.000000       1.000000       1.000000
+  8      0        7              0.000000       1.000000       1.000000
+  9      1        0              0.000000       1.000000       1.000000
+  10     1        1              0.000000       1.000000       1.000000
+Traceback (most recent call last):
+  File "/lunarc/nobackup/projects/lu2024-17-13/chun7871/script/attention_analysis.py", line 286, in <module>
+    json.dump(head_importance, f, indent=2)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/json/encoder.py", line 429, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/json/encoder.py", line 325, in _iterencode_list
+    yield from chunks
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/home/chun7871/.conda/envs/ct-env/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type float32 is not JSON serializable

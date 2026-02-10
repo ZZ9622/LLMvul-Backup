@@ -1,0 +1,403 @@
+{
+  "query": "France's capital city is called",
+  "ai_decision": {
+    "answer": " Paris",
+    "confidence": 0.7509765625,
+    "alternatives": [
+      " \"",
+      " ",
+      " the"
+    ]
+  },
+  "thinking_process": [
+    {
+      "step": 1,
+      "stage": "input_analysis",
+      "description": "AI identifies: subject=['France'], key_concepts=[' capital']"
+    },
+    {
+      "step": 2,
+      "stage": "token_encoding",
+      "description": "Layer 0: Token and positional encoding",
+      "evidence": "596 features activated"
+    },
+    {
+      "step": 3,
+      "stage": "token_encoding",
+      "description": "Layer 1: Token and positional encoding",
+      "evidence": "373 features activated"
+    },
+    {
+      "step": 4,
+      "stage": "token_encoding",
+      "description": "Layer 2: Token and positional encoding",
+      "evidence": "324 features activated"
+    },
+    {
+      "step": 5,
+      "stage": "local_syntax",
+      "description": "Layer 3: Local syntactic patterns and word relationships",
+      "evidence": "341 features activated"
+    },
+    {
+      "step": 6,
+      "stage": "local_syntax",
+      "description": "Layer 4: Local syntactic patterns and word relationships",
+      "evidence": "565 features activated"
+    },
+    {
+      "step": 7,
+      "stage": "local_syntax",
+      "description": "Layer 5: Local syntactic patterns and word relationships",
+      "evidence": "607 features activated"
+    },
+    {
+      "step": 8,
+      "stage": "local_syntax",
+      "description": "Layer 6: Local syntactic patterns and word relationships",
+      "evidence": "757 features activated"
+    },
+    {
+      "step": 9,
+      "stage": "phrase_structure",
+      "description": "Layer 7: Phrase-level structure and grammatical relationships",
+      "evidence": "537 features activated"
+    },
+    {
+      "step": 10,
+      "stage": "phrase_structure",
+      "description": "Layer 8: Phrase-level structure and grammatical relationships",
+      "evidence": "313 features activated"
+    },
+    {
+      "step": 11,
+      "stage": "phrase_structure",
+      "description": "Layer 9: Phrase-level structure and grammatical relationships",
+      "evidence": "389 features activated"
+    },
+    {
+      "step": 12,
+      "stage": "phrase_structure",
+      "description": "Layer 10: Phrase-level structure and grammatical relationships",
+      "evidence": "452 features activated"
+    },
+    {
+      "step": 13,
+      "stage": "phrase_structure",
+      "description": "Layer 11: Phrase-level structure and grammatical relationships",
+      "evidence": "45 features activated"
+    },
+    {
+      "step": 14,
+      "stage": "phrase_structure",
+      "description": "Layer 12: Phrase-level structure and grammatical relationships",
+      "evidence": "34 features activated"
+    },
+    {
+      "step": 15,
+      "stage": "semantic_composition",
+      "description": "Layer 13: Semantic role assignment and meaning composition",
+      "evidence": "44 features activated"
+    },
+    {
+      "step": 16,
+      "stage": "semantic_composition",
+      "description": "Layer 14: Semantic role assignment and meaning composition",
+      "evidence": "54 features activated"
+    },
+    {
+      "step": 17,
+      "stage": "semantic_composition",
+      "description": "Layer 15: Semantic role assignment and meaning composition",
+      "evidence": "59 features activated"
+    },
+    {
+      "step": 18,
+      "stage": "semantic_composition",
+      "description": "Layer 16: Semantic role assignment and meaning composition",
+      "evidence": "83 features activated"
+    },
+    {
+      "step": 19,
+      "stage": "semantic_composition",
+      "description": "Layer 17: Semantic role assignment and meaning composition",
+      "evidence": "79 features activated"
+    },
+    {
+      "step": 20,
+      "stage": "semantic_composition",
+      "description": "Layer 18: Semantic role assignment and meaning composition",
+      "evidence": "86 features activated"
+    },
+    {
+      "step": 21,
+      "stage": "knowledge_integration",
+      "description": "Layer 19: Accessing and integrating world knowledge",
+      "evidence": "92 features activated"
+    },
+    {
+      "step": 22,
+      "stage": "knowledge_integration",
+      "description": "Layer 20: Accessing and integrating world knowledge",
+      "evidence": "73 features activated"
+    },
+    {
+      "step": 23,
+      "stage": "knowledge_integration",
+      "description": "Layer 21: Accessing and integrating world knowledge",
+      "evidence": "76 features activated"
+    },
+    {
+      "step": 24,
+      "stage": "knowledge_integration",
+      "description": "Layer 22: Accessing and integrating world knowledge",
+      "evidence": "105 features activated"
+    },
+    {
+      "step": 25,
+      "stage": "decision_formation",
+      "description": "Layer 23: Final decision making and output generation",
+      "evidence": "152 features activated"
+    },
+    {
+      "step": 26,
+      "stage": "decision_formation",
+      "description": "Layer 24: Final decision making and output generation",
+      "evidence": "205 features activated"
+    },
+    {
+      "step": 27,
+      "stage": "decision_formation",
+      "description": "Layer 25: Final decision making and output generation",
+      "evidence": "254 features activated"
+    },
+    {
+      "step": 28,
+      "stage": "final_decision",
+      "description": "AI selects ' Paris' with 75.1% confidence",
+      "alternatives_rejected": [
+        "' \"' (3.9%)",
+        "' ' (3.8%)",
+        "' the' (3.3%)"
+      ]
+    }
+  ],
+  "layer_analysis": [
+    {
+      "layer": 0,
+      "features_activated": 596,
+      "max_activation": 1.0,
+      "reasoning_type": "token_encoding",
+      "description": "Layer 0: Token and positional encoding"
+    },
+    {
+      "layer": 1,
+      "features_activated": 373,
+      "max_activation": 1.0,
+      "reasoning_type": "token_encoding",
+      "description": "Layer 1: Token and positional encoding"
+    },
+    {
+      "layer": 2,
+      "features_activated": 324,
+      "max_activation": 1.0,
+      "reasoning_type": "token_encoding",
+      "description": "Layer 2: Token and positional encoding"
+    },
+    {
+      "layer": 3,
+      "features_activated": 341,
+      "max_activation": 1.0,
+      "reasoning_type": "local_syntax",
+      "description": "Layer 3: Local syntactic patterns and word relationships"
+    },
+    {
+      "layer": 4,
+      "features_activated": 565,
+      "max_activation": 1.0,
+      "reasoning_type": "local_syntax",
+      "description": "Layer 4: Local syntactic patterns and word relationships"
+    },
+    {
+      "layer": 5,
+      "features_activated": 607,
+      "max_activation": 1.0,
+      "reasoning_type": "local_syntax",
+      "description": "Layer 5: Local syntactic patterns and word relationships"
+    },
+    {
+      "layer": 6,
+      "features_activated": 757,
+      "max_activation": 1.0,
+      "reasoning_type": "local_syntax",
+      "description": "Layer 6: Local syntactic patterns and word relationships"
+    },
+    {
+      "layer": 7,
+      "features_activated": 537,
+      "max_activation": 1.0,
+      "reasoning_type": "phrase_structure",
+      "description": "Layer 7: Phrase-level structure and grammatical relationships"
+    },
+    {
+      "layer": 8,
+      "features_activated": 313,
+      "max_activation": 1.0,
+      "reasoning_type": "phrase_structure",
+      "description": "Layer 8: Phrase-level structure and grammatical relationships"
+    },
+    {
+      "layer": 9,
+      "features_activated": 389,
+      "max_activation": 1.0,
+      "reasoning_type": "phrase_structure",
+      "description": "Layer 9: Phrase-level structure and grammatical relationships"
+    },
+    {
+      "layer": 10,
+      "features_activated": 452,
+      "max_activation": 1.0,
+      "reasoning_type": "phrase_structure",
+      "description": "Layer 10: Phrase-level structure and grammatical relationships"
+    },
+    {
+      "layer": 11,
+      "features_activated": 45,
+      "max_activation": 1.0,
+      "reasoning_type": "phrase_structure",
+      "description": "Layer 11: Phrase-level structure and grammatical relationships"
+    },
+    {
+      "layer": 12,
+      "features_activated": 34,
+      "max_activation": 1.0,
+      "reasoning_type": "phrase_structure",
+      "description": "Layer 12: Phrase-level structure and grammatical relationships"
+    },
+    {
+      "layer": 13,
+      "features_activated": 44,
+      "max_activation": 1.0,
+      "reasoning_type": "semantic_composition",
+      "description": "Layer 13: Semantic role assignment and meaning composition"
+    },
+    {
+      "layer": 14,
+      "features_activated": 54,
+      "max_activation": 1.0,
+      "reasoning_type": "semantic_composition",
+      "description": "Layer 14: Semantic role assignment and meaning composition"
+    },
+    {
+      "layer": 15,
+      "features_activated": 59,
+      "max_activation": 1.0,
+      "reasoning_type": "semantic_composition",
+      "description": "Layer 15: Semantic role assignment and meaning composition"
+    },
+    {
+      "layer": 16,
+      "features_activated": 83,
+      "max_activation": 1.0,
+      "reasoning_type": "semantic_composition",
+      "description": "Layer 16: Semantic role assignment and meaning composition"
+    },
+    {
+      "layer": 17,
+      "features_activated": 79,
+      "max_activation": 1.0,
+      "reasoning_type": "semantic_composition",
+      "description": "Layer 17: Semantic role assignment and meaning composition"
+    },
+    {
+      "layer": 18,
+      "features_activated": 86,
+      "max_activation": 1.0,
+      "reasoning_type": "semantic_composition",
+      "description": "Layer 18: Semantic role assignment and meaning composition"
+    },
+    {
+      "layer": 19,
+      "features_activated": 92,
+      "max_activation": 1.0,
+      "reasoning_type": "knowledge_integration",
+      "description": "Layer 19: Accessing and integrating world knowledge"
+    },
+    {
+      "layer": 20,
+      "features_activated": 73,
+      "max_activation": 1.0,
+      "reasoning_type": "knowledge_integration",
+      "description": "Layer 20: Accessing and integrating world knowledge"
+    },
+    {
+      "layer": 21,
+      "features_activated": 76,
+      "max_activation": 1.0,
+      "reasoning_type": "knowledge_integration",
+      "description": "Layer 21: Accessing and integrating world knowledge"
+    },
+    {
+      "layer": 22,
+      "features_activated": 105,
+      "max_activation": 1.0,
+      "reasoning_type": "knowledge_integration",
+      "description": "Layer 22: Accessing and integrating world knowledge"
+    },
+    {
+      "layer": 23,
+      "features_activated": 152,
+      "max_activation": 1.0,
+      "reasoning_type": "decision_formation",
+      "description": "Layer 23: Final decision making and output generation"
+    },
+    {
+      "layer": 24,
+      "features_activated": 205,
+      "max_activation": 1.0,
+      "reasoning_type": "decision_formation",
+      "description": "Layer 24: Final decision making and output generation"
+    },
+    {
+      "layer": 25,
+      "features_activated": 254,
+      "max_activation": 1.0,
+      "reasoning_type": "decision_formation",
+      "description": "Layer 25: Final decision making and output generation"
+    }
+  ],
+  "summary": {
+    "how_ai_thinks": "AI decided on ' Paris' with 75.1% confidence through 28 reasoning steps.",
+    "key_insights": [
+      "Step 1: AI identifies: subject=['France'], key_concepts=[' capital']",
+      "Step 2: Layer 0: Token and positional encoding",
+      "Step 3: Layer 1: Token and positional encoding",
+      "Step 4: Layer 2: Token and positional encoding",
+      "Step 5: Layer 3: Local syntactic patterns and word relationships",
+      "Step 6: Layer 4: Local syntactic patterns and word relationships",
+      "Step 7: Layer 5: Local syntactic patterns and word relationships",
+      "Step 8: Layer 6: Local syntactic patterns and word relationships",
+      "Step 9: Layer 7: Phrase-level structure and grammatical relationships",
+      "Step 10: Layer 8: Phrase-level structure and grammatical relationships",
+      "Step 11: Layer 9: Phrase-level structure and grammatical relationships",
+      "Step 12: Layer 10: Phrase-level structure and grammatical relationships",
+      "Step 13: Layer 11: Phrase-level structure and grammatical relationships",
+      "Step 14: Layer 12: Phrase-level structure and grammatical relationships",
+      "Step 15: Layer 13: Semantic role assignment and meaning composition",
+      "Step 16: Layer 14: Semantic role assignment and meaning composition",
+      "Step 17: Layer 15: Semantic role assignment and meaning composition",
+      "Step 18: Layer 16: Semantic role assignment and meaning composition",
+      "Step 19: Layer 17: Semantic role assignment and meaning composition",
+      "Step 20: Layer 18: Semantic role assignment and meaning composition",
+      "Step 21: Layer 19: Accessing and integrating world knowledge",
+      "Step 22: Layer 20: Accessing and integrating world knowledge",
+      "Step 23: Layer 21: Accessing and integrating world knowledge",
+      "Step 24: Layer 22: Accessing and integrating world knowledge",
+      "Step 25: Layer 23: Final decision making and output generation",
+      "Step 26: Layer 24: Final decision making and output generation",
+      "Step 27: Layer 25: Final decision making and output generation",
+      "Step 28: AI selects ' Paris' with 75.1% confidence"
+    ],
+    "processing_stages": 26
+  }
+}

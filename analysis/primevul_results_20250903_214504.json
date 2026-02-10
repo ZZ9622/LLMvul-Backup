@@ -1,0 +1,13 @@
+{
+  "timestamp": "20250903_214505",
+  "summary": {
+    "total": 0,
+    "TP": 0,
+    "FP": 0,
+    "TN": 0,
+    "FN": 0,
+    "THRESHOLD": 0.5,
+    "skipped_due_to_token": 0
+  },
+  "results": []
+}

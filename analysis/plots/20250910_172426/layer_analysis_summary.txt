@@ -1,0 +1,55 @@
+=== Layer-wise L0 Analysis Summary ===
+
+Vulnerable samples analyzed: 549
+Non-vulnerable samples analyzed: 500
+
+=== Score Distribution ===
+Vulnerable L0 scores: mean=975.568±50.310, range=[834.814, 1166.230]
+Non-vulnerable L0 scores: mean=982.825±64.973, range=[804.020, 1202.629]
+
+=== Vulnerable Code Layer Patterns ===
+Layer  0: avg_L0=72.422±6.429 (n=549)
+Layer  1: avg_L0=63.466±7.340 (n=549)
+Layer  2: avg_L0=57.022±6.683 (n=549)
+Layer  3: avg_L0=48.589±6.982 (n=549)
+Layer  4: avg_L0=79.572±10.340 (n=549)
+Layer  5: avg_L0=78.349±6.312 (n=549)
+Layer  6: avg_L0=94.658±5.994 (n=549)
+Layer  7: avg_L0=68.753±3.024 (n=549)
+Layer  8: avg_L0=46.725±1.912 (n=549)
+Layer  9: avg_L0=68.344±2.732 (n=549)
+Layer 10: avg_L0=96.137±5.146 (n=549)
+Layer 11: avg_L0=5.284±0.350 (n=549)
+Layer 12: avg_L0=5.614±0.434 (n=549)
+Layer 13: avg_L0=7.709±0.601 (n=549)
+Layer 14: avg_L0=7.694±0.524 (n=549)
+
+=== Non-vulnerable Code Layer Patterns ===
+Layer  0: avg_L0=74.846±8.283 (n=500)
+Layer  1: avg_L0=67.962±9.643 (n=500)
+Layer  2: avg_L0=57.719±8.310 (n=500)
+Layer  3: avg_L0=49.306±8.435 (n=500)
+Layer  4: avg_L0=82.321±13.048 (n=500)
+Layer  5: avg_L0=79.779±8.149 (n=500)
+Layer  6: avg_L0=93.750±7.232 (n=500)
+Layer  7: avg_L0=71.462±4.829 (n=500)
+Layer  8: avg_L0=47.166±2.899 (n=500)
+Layer  9: avg_L0=66.605±4.398 (n=500)
+Layer 10: avg_L0=90.509±7.918 (n=500)
+Layer 11: avg_L0=5.121±0.407 (n=500)
+Layer 12: avg_L0=5.271±0.531 (n=500)
+Layer 13: avg_L0=7.204±0.738 (n=500)
+Layer 14: avg_L0=7.314±0.632 (n=500)
+
+=== Layers with Largest Differences ===
+Top 10 layers by absolute difference:
+Layer 10: diff=+5.628 (vul=96.137, nonvul=90.509)
+Layer  1: diff=-4.496 (vul=63.466, nonvul=67.962)
+Layer  4: diff=-2.749 (vul=79.572, nonvul=82.321)
+Layer  7: diff=-2.709 (vul=68.753, nonvul=71.462)
+Layer  0: diff=-2.425 (vul=72.422, nonvul=74.846)
+Layer  9: diff=+1.739 (vul=68.344, nonvul=66.605)
+Layer  5: diff=-1.430 (vul=78.349, nonvul=79.779)
+Layer  6: diff=+0.909 (vul=94.658, nonvul=93.750)
+Layer  3: diff=-0.717 (vul=48.589, nonvul=49.306)
+Layer  2: diff=-0.696 (vul=57.022, nonvul=57.719)

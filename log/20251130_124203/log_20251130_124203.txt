@@ -1,0 +1,78 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:12,  2.02it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 18.69it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 30.74it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 40.11it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 29.85it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:06<00:13,  6.72s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:17<00:09,  9.40s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:18<00:00,  5.51s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:18<00:00,  6.29s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[START] Begin analysis...
+[INFO] Processing 236 VUL samples...
+[VUL] Sample 1/236
+[VUL] Sample 10/236
+[VUL] Sample 20/236
+[VUL] Sample 30/236
+[VUL] Sample 40/236
+[VUL] Sample 50/236
+[VUL] Sample 60/236
+[VUL] Progress: 50/236, 50 attr success
+[VUL] Sample 70/236
+[VUL] Sample 80/236
+[VUL] Sample 90/236
+[VUL] Sample 100/236
+[VUL] Sample 110/236
+[VUL] Progress: 100/236, 100 attr success
+[VUL] Sample 120/236
+[VUL] Sample 130/236
+[VUL] Sample 140/236
+[VUL] Sample 150/236
+[VUL] Sample 160/236
+[VUL] Progress: 150/236, 150 attr success
+[VUL] Sample 170/236
+[VUL] Sample 180/236
+[VUL] Sample 190/236
+[VUL] Sample 200/236
+[VUL] Sample 210/236
+[VUL] Progress: 200/236, 200 attr success
+[VUL] Sample 220/236
+[VUL] Sample 230/236
+[INFO] Processing 236 NONVUL samples...
+[NONVUL] Sample 1/236
+[NONVUL] Sample 10/236
+[NONVUL] Sample 20/236
+[NONVUL] Sample 30/236
+[NONVUL] Sample 40/236
+[NONVUL] Sample 50/236
+[NONVUL] Sample 60/236
+[NONVUL] Progress: 50/236, 50 attr success
+[NONVUL] Sample 70/236
+[NONVUL] Sample 80/236
+[NONVUL] Sample 90/236
+[NONVUL] Sample 100/236
+[NONVUL] Sample 110/236
+[NONVUL] Progress: 100/236, 100 attr success
+[NONVUL] Sample 120/236
+[NONVUL] Sample 130/236
+[NONVUL] Sample 140/236
+[NONVUL] Sample 150/236
+[NONVUL] Sample 160/236
+[NONVUL] Progress: 150/236, 150 attr success
+[NONVUL] Sample 170/236
+[NONVUL] Sample 180/236
+[NONVUL] Sample 190/236
+[NONVUL] Sample 200/236
+[NONVUL] Sample 210/236
+[NONVUL] Progress: 200/236, 200 attr success
+[NONVUL] Sample 220/236
+[NONVUL] Sample 230/236
+
+[INFO] Starting MLP Neuron Specialization Analysis...
+Analyzing Layer 6...
+[SAVED] Heatmap for Layer 6: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_124203/heatmap_layer_6_vul_activations.png
+Analyzing Layer 7...
+[SAVED] Heatmap for Layer 7: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_124203/heatmap_layer_7_vul_activations.png
+Analyzing Layer 10...
+[SAVED] Heatmap for Layer 10: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_124203/heatmap_layer_10_vul_activations.png
+Analyzing Layer 11...
+[SAVED] Heatmap for Layer 11: /home/chun7871/lu2025-17-14/chun7871/plots/20251130_124203/heatmap_layer_11_vul_activations.png
+
+[DONE] Analysis complete. Data saved to /home/chun7871/lu2025-17-14/chun7871/log/20251130_124203/neuron_analysis.json

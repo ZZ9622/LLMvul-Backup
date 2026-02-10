@@ -1,0 +1,57 @@
+================================================================================
+ATTENTION HEAD ANALYSIS SUMMARY - 20251123_161630
+================================================================================
+
+This report identifies and analyzes specific attention heads that are most
+important for vulnerability detection in the model.
+
+================================================================================
+TOP-10 ATTENTION HEADS FOR VULNERABILITY DETECTION
+================================================================================
+
+Table: Top Attention Heads Ranked by Importance
+--------------------------------------------------------------------------------
+Rank   Layer    Head     Attribution     Pattern Detected                        
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+
+================================================================================
+DETAILED ANALYSIS OF TOP ATTENTION HEADS
+================================================================================
+
+================================================================================
+ATTENTION PATTERN VISUALIZATION
+================================================================================
+
+Generated visualizations:
+1. Heatmap: attention_heads_heatmap.png
+   - Shows attention head importance across all layers and heads
+   - Separate views for vulnerable and non-vulnerable samples
+   - Difference heatmap highlights discriminative attention heads
+
+2. Top Heads Comparison: top_attention_heads_comparison.png
+   - Bar chart comparing top 10 attention heads
+   - Shows vulnerable vs non-vulnerable attribution scores side by side
+
+3. LaTeX Table: attention_heads_table.tex
+   - Ready-to-use LaTeX table for paper/report
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+
+Total unique attention heads in vulnerable samples: 0
+Total unique attention heads in non-vulnerable samples: 0
+Total samples analyzed (vulnerable): 236
+Total samples analyzed (non-vulnerable): 236
+
+Layer distribution of top-10 attention heads:
+
+================================================================================
+EXAMPLE USAGE IN PAPER
+================================================================================
+
+Example description:
+"Our analysis identified 0 attention heads that are most
+important for vulnerability detection. LaTeX table code is available in: /home/chun7871/lu2025-17-14/chun7871/log/20251123_161630/attention_heads_table.tex
+

@@ -1,0 +1,1146 @@
+================================================================================
+Causal Patching Experiment for Vulnerability Detection
+================================================================================
+Timestamp: 20251201_010957
+Device: cuda:0
+Output: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251201_010957
+================================================================================
+
+[1/6] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:13,  1.89it/s]Fetching 26 files:  42%|████▏     | 11/26 [00:00<00:00, 21.47it/s]Fetching 26 files:  73%|███████▎  | 19/26 [00:00<00:00, 32.45it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 31.67it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:14,  7.24s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:19<00:10, 10.00s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:20<00:00,  5.90s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:20<00:00,  6.73s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+  Model: Gemma-2-2B
+  Layers: 26
+  Hidden size (d_model): 2304
+
+[2/6] Step 1: Computing Mean Safe Vectors from 50 TN samples...
+  Loaded 50 TN (safe) samples
+  Extracting residual stream activations...
+    Progress: 10/50
+    Progress: 20/50
+    Progress: 30/50
+    Progress: 40/50
+    Progress: 50/50
+  Computing mean vectors for each layer...
+    Layer 0: averaged 50 samples
+    Layer 1: averaged 50 samples
+    Layer 2: averaged 50 samples
+    Layer 3: averaged 50 samples
+    Layer 4: averaged 50 samples
+    Layer 5: averaged 50 samples
+    Layer 6: averaged 50 samples
+    Layer 7: averaged 50 samples
+    Layer 8: averaged 50 samples
+    Layer 9: averaged 50 samples
+    Layer 10: averaged 50 samples
+    Layer 11: averaged 50 samples
+    Layer 12: averaged 50 samples
+    Layer 13: averaged 50 samples
+    Layer 14: averaged 50 samples
+    Layer 15: averaged 50 samples
+    Layer 16: averaged 50 samples
+    Layer 17: averaged 50 samples
+    Layer 18: averaged 50 samples
+    Layer 19: averaged 50 samples
+    Layer 20: averaged 50 samples
+    Layer 21: averaged 50 samples
+    Layer 22: averaged 50 samples
+    Layer 23: averaged 50 samples
+    Layer 24: averaged 50 samples
+    Layer 25: averaged 50 samples
+  ✓ Mean Safe Cache computed for 26 layers
+
+[3/6] Step 2: Filtering baseline vulnerable samples...
+  Loaded 83 TP (vulnerable) candidate samples
+  Running baseline predictions (without patching)...
+    Progress: 10/83
+    Progress: 20/83
+    Progress: 30/83
+    Progress: 40/83
+    Progress: 50/83
+    Progress: 60/83
+    Progress: 70/83
+    Progress: 80/83
+  ✓ Selected 37 vulnerable samples (baseline: all predict 'vul')
+
+[4/6] Step 3: Layer-by-layer Patching Sweep...
+
+  [Layer 0/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 0: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 0: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 0: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 0: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 0: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 0: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 0: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 0: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 0: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 0: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 0: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 0: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 0: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 0: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 0: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 0: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 0: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 0: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 0: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 0: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 0: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 0: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 0: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 0: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 0: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 0: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 0: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 0: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 0: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 0: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 0: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 0: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 0: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 0: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 0: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 0: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 0: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 1/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 1: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 1: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 1: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 1: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 1: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 1: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 1: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 1: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 1: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 1: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 1: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 1: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 1: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 1: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 1: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 1: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 1: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 1: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 1: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 1: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 1: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 1: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 1: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 1: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 1: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 1: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 1: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 1: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 1: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 1: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 1: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 1: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 1: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 1: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 1: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 1: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 1: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 2/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 2: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 2: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 2: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 2: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 2: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 2: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 2: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 2: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 2: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 2: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 2: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 2: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 2: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 2: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 2: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 2: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 2: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 2: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 2: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 2: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 2: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 2: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 2: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 2: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 2: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 2: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 2: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 2: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 2: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 2: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 2: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 2: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 2: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 2: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 2: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 2: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 2: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 3/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 3: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 3: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 3: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 3: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 3: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 3: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 3: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 3: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 3: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 3: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 3: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 3: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 3: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 3: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 3: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 3: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 3: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 3: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 3: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 3: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 3: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 3: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 3: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 3: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 3: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 3: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 3: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 3: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 3: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 3: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 3: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 3: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 3: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 3: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 3: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 3: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 3: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 4/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 4: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 4: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 4: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 4: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 4: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 4: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 4: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 4: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 4: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 4: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 4: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 4: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 4: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 4: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 4: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 4: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 4: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 4: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 4: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 4: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 4: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 4: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 4: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 4: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 4: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 4: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 4: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 4: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 4: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 4: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 4: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 4: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 4: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 4: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 4: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 4: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 4: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 5/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 5: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 5: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 5: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 5: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 5: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 5: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 5: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 5: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 5: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 5: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 5: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 5: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 5: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 5: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 5: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 5: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 5: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 5: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 5: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 5: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 5: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 5: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 5: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 5: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 5: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 5: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 5: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 5: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 5: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 5: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 5: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 5: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 5: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 5: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 5: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 5: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 5: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 6/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 6: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 6: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 6: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 6: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 6: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 6: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 6: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 6: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 6: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 6: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 6: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 6: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 6: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 6: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 6: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 6: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 6: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 6: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 6: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 6: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 6: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 6: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 6: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 6: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 6: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 6: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 6: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 6: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 6: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 6: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 6: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 6: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 6: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 6: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 6: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 6: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 6: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 7/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 7: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 7: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 7: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 7: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 7: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 7: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 7: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 7: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 7: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 7: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 7: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 7: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 7: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 7: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 7: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 7: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 7: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 7: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 7: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 7: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 7: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 7: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 7: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 7: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 7: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 7: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 7: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 7: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 7: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 7: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 7: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 7: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 7: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 7: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 7: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 7: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 7: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 8/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 8: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 8: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 8: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 8: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 8: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 8: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 8: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 8: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 8: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 8: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 8: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 8: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 8: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 8: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 8: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 8: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 8: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 8: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 8: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 8: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 8: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 8: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 8: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 8: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 8: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 8: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 8: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 8: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 8: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 8: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 8: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 8: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 8: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 8: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 8: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 8: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 8: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 9/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 9: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 9: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 9: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 9: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 9: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 9: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 9: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 9: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 9: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 9: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 9: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 9: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 9: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 9: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 9: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 9: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 9: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 9: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 9: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 9: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 9: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 9: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 9: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 9: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 9: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 9: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 9: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 9: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 9: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 9: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 9: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 9: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 9: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 9: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 9: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 9: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 9: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 10/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 10: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 10: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 10: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 10: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 10: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 10: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 10: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 10: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 10: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 10: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 10: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 10: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 10: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 10: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 10: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 10: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 10: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 10: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 10: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 10: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 10: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 10: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 10: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 10: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 10: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 10: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 10: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 10: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 10: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 10: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 10: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 10: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 10: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 10: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 10: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 10: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 10: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 11/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 11: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 11: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 11: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 11: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 11: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 11: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 11: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 11: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 11: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 11: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 11: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 11: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 11: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 11: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 11: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 11: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 11: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 11: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 11: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 11: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 11: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 11: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 11: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 11: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 11: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 11: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 11: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 11: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 11: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 11: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 11: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 11: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 11: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 11: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 11: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 11: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 11: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 12/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 12: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 12: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 12: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 12: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 12: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 12: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 12: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 12: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 12: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 12: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 12: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 12: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 12: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 12: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 12: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 12: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 12: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 12: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 12: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 12: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 12: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 12: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 12: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 12: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 12: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 12: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 12: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 12: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 12: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 12: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 12: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 12: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 12: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 12: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 12: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 12: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 12: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 13/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 13: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 13: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 13: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 13: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 13: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 13: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 13: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 13: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 13: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 13: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 13: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 13: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 13: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 13: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 13: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 13: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 13: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 13: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 13: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 13: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 13: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 13: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 13: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 13: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 13: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 13: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 13: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 13: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 13: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 13: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 13: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 13: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 13: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 13: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 13: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 13: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 13: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 14/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 14: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 14: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 14: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 14: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 14: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 14: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 14: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 14: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 14: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 14: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 14: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 14: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 14: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 14: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 14: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 14: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 14: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 14: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 14: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 14: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 14: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 14: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 14: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 14: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 14: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 14: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 14: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 14: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 14: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 14: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 14: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 14: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 14: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 14: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 14: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 14: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 14: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 15/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 15: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 15: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 15: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 15: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 15: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 15: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 15: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 15: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 15: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 15: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 15: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 15: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 15: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 15: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 15: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 15: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 15: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 15: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 15: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 15: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 15: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 15: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 15: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 15: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 15: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 15: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 15: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 15: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 15: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 15: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 15: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 15: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 15: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 15: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 15: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 15: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 15: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 16/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 16: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 16: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 16: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 16: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 16: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 16: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 16: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 16: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 16: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 16: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 16: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 16: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 16: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 16: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 16: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 16: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 16: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 16: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 16: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 16: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 16: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 16: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 16: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 16: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 16: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 16: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 16: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 16: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 16: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 16: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 16: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 16: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 16: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 16: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 16: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 16: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 16: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 17/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 17: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 17: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 17: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 17: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 17: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 17: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 17: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 17: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 17: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 17: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 17: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 17: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 17: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 17: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 17: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 17: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 17: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 17: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 17: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 17: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 17: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 17: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 17: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 17: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 17: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 17: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 17: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 17: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 17: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 17: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 17: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 17: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 17: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 17: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 17: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 17: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 17: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 18/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 18: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 18: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 18: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 18: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 18: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 18: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 18: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 18: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 18: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 18: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 18: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 18: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 18: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 18: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 18: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 18: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 18: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 18: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 18: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 18: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 18: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 18: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 18: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 18: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 18: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 18: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 18: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 18: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 18: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 18: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 18: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 18: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 18: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 18: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 18: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 18: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 18: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 19/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 19: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 19: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 19: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 19: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 19: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 19: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 19: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 19: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 19: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 19: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 19: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 19: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 19: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 19: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 19: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 19: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 19: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 19: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 19: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 19: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 19: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 19: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 19: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 19: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 19: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 19: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 19: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 19: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 19: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 19: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 19: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 19: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 19: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 19: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 19: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 19: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 19: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 20/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 20: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 20: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 20: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 20: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 20: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 20: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 20: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 20: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 20: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 20: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 20: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 20: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 20: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 20: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 20: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 20: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 20: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 20: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 20: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 20: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 20: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 20: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 20: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 20: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 20: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 20: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 20: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 20: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 20: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 20: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 20: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 20: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 20: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 20: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 20: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 20: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 20: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 21/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 21: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 21: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 21: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 21: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 21: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 21: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 21: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 21: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 21: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 21: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 21: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 21: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 21: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 21: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 21: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 21: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 21: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 21: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 21: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 21: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 21: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 21: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 21: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 21: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 21: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 21: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 21: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 21: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 21: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 21: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 21: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 21: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 21: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 21: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 21: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 21: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 21: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 22/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 22: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 22: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 22: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 22: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 22: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 22: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 22: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 22: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 22: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 22: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 22: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 22: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 22: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 22: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 22: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 22: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 22: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 22: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 22: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 22: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 22: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 22: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 22: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 22: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 22: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 22: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 22: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 22: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 22: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 22: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 22: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 22: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 22: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 22: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 22: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 22: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 22: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 23/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 23: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 23: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 23: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 23: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 23: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 23: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 23: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 23: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 23: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 23: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 23: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 23: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 23: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 23: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 23: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 23: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 23: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 23: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 23: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 23: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 23: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 23: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 23: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 23: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 23: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 23: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 23: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 23: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 23: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 23: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 23: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 23: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 23: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 23: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 23: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 23: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 23: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 24/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 24: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 24: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 24: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 24: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 24: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 24: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 24: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 24: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 24: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 24: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 24: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 24: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 24: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 24: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 24: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 24: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 24: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 24: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 24: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 24: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 24: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 24: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 24: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 24: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 24: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 24: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 24: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 24: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 24: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 24: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 24: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 24: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 24: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 24: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 24: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 24: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 24: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  [Layer 25/25] Patching residual stream...
+      Warning: Failed sample 0 at layer 25: index 394 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 1 at layer 25: index 131 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 2 at layer 25: index 367 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 3 at layer 25: index 76 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 4 at layer 25: index 491 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 5 at layer 25: index 88 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 6 at layer 25: index 203 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 7 at layer 25: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 8 at layer 25: index 170 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 9 at layer 25: index 288 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 10 at layer 25: index 354 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 11 at layer 25: index 454 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 12 at layer 25: index 57 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 13 at layer 25: index 124 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 14 at layer 25: index 184 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 15 at layer 25: index 197 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 16 at layer 25: index 196 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 17 at layer 25: index 287 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 18 at layer 25: index 453 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 19 at layer 25: index 185 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 20 at layer 25: index 46 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 21 at layer 25: index 89 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 22 at layer 25: index 289 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 23 at layer 25: index 238 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 24 at layer 25: index 225 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 25 at layer 25: index 234 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 26 at layer 25: index 230 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 27 at layer 25: index 133 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 28 at layer 25: index 356 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 29 at layer 25: index 182 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 30 at layer 25: index 323 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 31 at layer 25: index 276 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 32 at layer 25: index 325 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 33 at layer 25: index 324 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 34 at layer 25: index 142 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 35 at layer 25: index 179 is out of bounds for dimension 1 with size 1
+      Warning: Failed sample 36 at layer 25: index 502 is out of bounds for dimension 1 with size 1
+    Flipped: 0/37 (0.0%)
+
+  ✓ Patching sweep completed for all 26 layers
+
+[5/6] Step 4: Computing statistics...
+
+  Key Layer: 0 (Flip Rate: 0.0%)
+
+  Top-5 Most Effective Layers:
+    Layer 0: 0.0%
+    Layer 1: 0.0%
+    Layer 2: 0.0%
+    Layer 3: 0.0%
+    Layer 4: 0.0%
+
+[6/6] Step 5: Generating visualizations...
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251201_010957/flip_rate_curve.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251201_010957/flip_heatmap.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251201_010957/flip_rate_by_stage.png
+
+  Saving results...
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_20251201_010957/causal_patching_results.json
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_20251201_010957/CAUSAL_PATCHING_SUMMARY.md
+
+================================================================================
+EXPERIMENT COMPLETE
+================================================================================
+
+Key Finding: Layer 0 is the critical decision layer (0.0% flip rate)
+
+Generated files:
+  Plots: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251201_010957
+  Logs: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_20251201_010957
+
+Interpretation:
+  - Early layers (avg 0.0%): Still processing syntax
+  - Middle layers (avg 0.0%): Forming semantic understanding
+  - Late layers (avg 0.0%): Final decision-making
+
+================================================================================

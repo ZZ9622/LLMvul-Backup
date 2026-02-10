@@ -1,0 +1,3031 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:03,  7.29it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 39.68it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 49.03it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 56.59it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 49.38it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:14,  7.24s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:19<00:10, 10.12s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:20<00:00,  5.96s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:20<00:00,  6.79s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=62]
+→ Sample 1/400 | True: vul | Pred: unknown | Output: char *name;
+	char *
+
+Verdict: This code is not secure.
+[VUL] Sample 10/400 [len=67]
+→ Sample 2/400 | True: vul | Pred: unknown | Output: Security analysis of code: Status GetDeviceForInput(const EagerOperation& op, co...
+→ Sample 3/400 | True: vul | Pred: unknown | Output: code: inline void BiasAndClamp(float clamp_min, float clamp_max, int bias_size,
+...
+→ Sample 4/400 | True: vul | Pred: unknown | Output: correct.
+→ Sample 5/400 | True: vul | Pred: unknown | Output: (const uint8_t *private_key,
+                            const uint8_t *message_...
+→ Sample 6/400 | True: vul | Pred: unknown | Output: argc, char **argv, libcrun_error_t *err)
+{
+  int first
+
+Verdict: This code is no...
+[VUL] Sample 20/400 [len=64]
+→ Sample 7/400 | True: vul | Pred: unknown | Output: iterator_handler_t handler)
+{
+    double    
+
+Verdict: This code is not secure.
+→ Sample 8/400 | True: vul | Pred: vul | Output: hdl *qeh, unsigned max_table_size,
+             unsigned dyn_table_size, unsigne...
+→ Sample 9/400 | True: vul | Pred: nonvul | Output: p;
+    REG3
+
+Verdict: This code is secure.
+
+    /*
+     * This code is secure.
+ ...
+→ Sample 10/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 11/400 | True: vul | Pred: nonvul | Output: t *buf,
+                               int size)
+{
+    NetCli
+
+Verdict: This cod...
+→ Sample 12/400 | True: vul | Pred: vul | Output: Field *org_field,
+                                   const char *name, TABL
+
+Ver...
+→ Sample 13/400 | True: vul | Pred: unknown | Output: _systemd_running;
+	struct sta
+
+Verdict: This code is not secure.
+The function ge...
+→ Sample 14/400 | True: vul | Pred: unknown | Output: ensure_bundle_remote (FlatpakDir         *self,
+                                ...
+→ Sample 15/400 | True: vul | Pred: vul | Output: {
+	squashfs_dir_he
+
+Verdict: This code is not secure. The code is vulnerable to ...
+→ Sample 16/400 | True: vul | Pred: unknown | Output: /* Update list of con
+
+Verdict: This code is not secure.
+*/
+  for (j = 0; j < fa...
+[VUL] Sample 30/400 [len=51]
+→ Sample 17/400 | True: vul | Pred: nonvul | Output: _type_ == DataType::DT_UINT8
+
+Verdict: This code is secure.
+
+The code is secure ...
+→ Sample 18/400 | True: vul | Pred: unknown | Output: not secure.
+*/
+	if (avc->slice_type == AVC_SLICE_TYPE_B) {
+		if (avc->slice_type...
+→ Sample 19/400 | True: vul | Pred: unknown | Output: back_dev
+
+Verdict: This code is not secure.
+
+The function v4l2_querycap() is use...
+→ Sample 20/400 | True: vul | Pred: unknown | Output: is not vulnerable to any known attacks.
+→ Sample 21/400 | True: vul | Pred: unknown | Output: of code: bool TensorSliceReader::CopySliceData(const string& name,
+             ...
+→ Sample 22/400 | True: vul | Pred: vul | Output: _head,
+
+Verdict: This code is not secure. The code is vulnerable to a buffer ove...
+→ Sample 23/400 | True: vul | Pred: nonvul | Output: int group_id)
+{
+
+Verdict: This code is not secure.
+
+The code is not secure becau...
+→ Sample 24/400 | True: vul | Pred: nonvul | Output: if (!IsIdentity(node) && !IsIdentityN(node
+
+Verdict: This code is safe to remove...
+→ Sample 25/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function vhost_user_set_inflight_fd() is ...
+→ Sample 26/400 | True: vul | Pred: vul | Output: = ctx->input(1);
+
+
+Verdict: This code is not secure. The code is vulnerable to a...
+[VUL] Sample 40/400 [len=56]
+→ Sample 27/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function qh_help() is called with a NULL ...
+→ Sample 28/400 | True: vul | Pred: unknown | Output: not secure.
+Reason: The code is vulnerable to a buffer overflow attack.
+→ Sample 29/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function find_next_quote() is used to fin...
+→ Sample 30/400 | True: vul | Pred: unknown | Output: *ptr)
+{
+
+Verdict: This code is vulnerable to buffer overflow.
+
+Explanation: The ...
+→ Sample 31/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function __io_sync_cancel() is used to ca...
+→ Sample 32/400 | True: vul | Pred: unknown | Output: ::Tensor>* out_tensor) const {
+  
+
+Verdict: This code is secure.
+→ Sample 33/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 34/400 | True: vul | Pred: vul | Output: _dir_he
+
+Verdict: This code is not secure. The code is vulnerable to buffer over...
+→ Sample 35/400 | True: vul | Pred: unknown | Output: code is not secure.
+	if (argc < 2) {
+		printk(KERN_ERR "Usage: do_i2c_md <chip> ...
+→ Sample 36/400 | True: vul | Pred: nonvul | Output: -
+
+Verdict: This code is not secure.
+
+The code is not secure because it is not p...
+[VUL] Sample 50/400 [len=57]
+→ Sample 37/400 | True: vul | Pred: nonvul | Output: Examples::Initialize(OpKernelContext* const context,
+                           ...
+→ Sample 38/400 | True: vul | Pred: vul | Output: not secure.
+    The code is vulnerable to buffer overflow.
+    The code is vulne...
+→ Sample 39/400 | True: vul | Pred: unknown | Output: is vulnerable to buffer overflow.
+
+The function ssl3_get_new_session_ticket() is...
+→ Sample 40/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 41/400 | True: vul | Pred: vul | Output: vulnerable to buffer overflow.
+→ Sample 42/400 | True: vul | Pred: unknown | Output: void SparseFillEmptyRowsOpImpl(OpKernelContext* context,
+                       ...
+→ Sample 43/400 | True: vul | Pred: nonvul | Output: input(0);
+    const Tensor& input = ctx-
+
+Verdict: This code is not secure.
+
+The...
+→ Sample 44/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 45/400 | True: vul | Pred: nonvul | Output: 1;
+}
+
+Verdict: This code is not secure.
+
+The code is not secure because it does ...
+→ Sample 46/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+[VUL] Sample 60/400 [len=61]
+→ Sample 47/400 | True: vul | Pred: unknown | Output: code is not secure.
+The function esp6_output_head() is used to output the ESP he...
+→ Sample 48/400 | True: vul | Pred: vul | Output: int computed_size = sizeof(dummy) + sizeo
+
+Verdict: This code is not secure.
+
+Th...
+→ Sample 49/400 | True: vul | Pred: unknown | Output: windows_size)
+{
+	unsigned i
+
+Verdict: This code is not secure.
+	if (line_length ...
+→ Sample 50/400 | True: vul | Pred: unknown | Output: is vulnerable to buffer overflow.
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: unknown | Output: a
+
+Verdict: This code is not secure.
+→ Sample 52/400 | True: vul | Pred: unknown | Output: ri
+
+Verdict: This code is not secure.
+
+The function net_bind(short unsigned *por...
+→ Sample 53/400 | True: vul | Pred: vul | Output: Ssl();
+ 
+
+Verdict: This code is not secure. The code is vulnerable to a man-in-t...
+→ Sample 54/400 | True: vul | Pred: unknown | Output: not secure. The function parse_relocation_info() is vulnerable to a buffer overf...
+→ Sample 55/400 | True: vul | Pred: nonvul | Output: age
+
+Verdict: This code is not secure.
+
+The code is not secure because it does n...
+→ Sample 56/400 | True: vul | Pred: nonvul | Output: // Create a new SparseTensorSliceDatasetOp::
+
+Verdict: This code is not secure.
+...
+[VUL] Sample 70/400 [len=66]
+→ Sample 57/400 | True: vul | Pred: unknown | Output: is not secure.
+Reason: The function esp_output_head() is vulnerable to buffer ov...
+→ Sample 58/400 | True: vul | Pred: nonvul | Output: _value_index,
+                         int end_value_index, int d
+
+Verdict: This...
+→ Sample 59/400 | True: vul | Pred: nonvul | Output: sw_fl
+
+Verdict: This code is not secure.
+
+The code is not secure because it does...
+→ Sample 60/400 | True: vul | Pred: nonvul | Output: code is not secure.
+
+The code is not secure because it does not check the return...
+→ Sample 61/400 | True: vul | Pred: unknown | Output: This code is not vulnerable to buffer overflow.
+→ Sample 62/400 | True: vul | Pred: unknown | Output: : This code is not vulnerable to any known security issues.
+
+Security analysis o...
+→ Sample 63/400 | True: vul | Pred: unknown | Output: This code is not vulnerable to any known security issues.
+→ Sample 64/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 65/400 | True: vul | Pred: nonvul | Output: GetBitContex
+
+Verdict: This code is not secure.
+
+The code is not secure because ...
+→ Sample 66/400 | True: vul | Pred: nonvul | Output: nullptr;
+    OP_REQUIRES_OK(ctx, GetStaging
+
+Verdict: This code is not secure. T...
+[VUL] Sample 80/400 [len=36]
+→ Sample 67/400 | True: vul | Pred: nonvul | Output: Def::ArgDef& arg_def, AttrSlice attr_values,
+                            const F...
+→ Sample 68/400 | True: vul | Pred: vul | Output: perm_shape = c->input(1)
+
+Verdict: This code is not secure.
+The code is vulnerab...
+→ Sample 69/400 | True: vul | Pred: vul | Output: num_migrate,
+		 struct
+
+Verdict: This code is not secure. The code is vulnerable...
+→ Sample 70/400 | True: vul | Pred: unknown | Output: not secure.
+*/
+	if (wddx_stack_size(user_data) == 0)
+		return;
+
+	ent1 = wddx_sta...
+→ Sample 71/400 | True: vul | Pred: nonvul | Output: mp;
+	uoff_t max
+
+Verdict: This code is not secure.
+
+The code is not secure becau...
+→ Sample 72/400 | True: vul | Pred: nonvul | Output: Map<const Eigen::Matrix<T, Eigen::Dynamic, Eigen::D
+
+Verdict: This code is not s...
+→ Sample 73/400 | True: vul | Pred: unknown | Output: Y,double *Z)
+{
+  as
+
+Verdict: This code is secure.
+
+Security analysis of code: s...
+→ Sample 74/400 | True: vul | Pred: unknown | Output: old_rlim;
+	
+
+Verdict: This code is not secure.
+
+The function sys_setrlimit() is ...
+→ Sample 75/400 | True: vul | Pred: nonvul | Output: ;
+
+	
+
+Verdict: This code is not secure.
+
+The code is not secure because it does ...
+→ Sample 76/400 | True: vul | Pred: nonvul | Output: QDict *options, int flags,
+                          Error **errp)
+{
+   
+
+Verdic...
+[VUL] Sample 90/400 [len=40]
+→ Sample 77/400 | True: vul | Pred: nonvul | Output: int64 id = ctx->session_state()
+
+Verdict: This code is not secure.
+
+The code is ...
+→ Sample 78/400 | True: vul | Pred: unknown | Output: __be16 *stre
+
+Verdict: This code is not vulnerable to buffer overflow.
+
+Security...
+→ Sample 79/400 | True: vul | Pred: unknown | Output: not secure.
+
+The function block_insert() is called by the function block_insert_...
+→ Sample 80/400 | True: vul | Pred: unknown | Output: code: void RestoreTensor(OpKernelContext* context,
+                   checkpoint...
+→ Sample 81/400 | True: vul | Pred: vul | Output: This code is vulnerable to buffer overflow.
+
+The code is vulnerable to buffer ov...
+→ Sample 82/400 | True: vul | Pred: unknown | Output: Verdict: This code is safe.
+
+Security analysis of code: gen_assignment(codegen_s...
+→ Sample 83/400 | True: vul | Pred: nonvul | Output: not vulnerable to buffer overflow.
+*/
+→ Sample 84/400 | True: vul | Pred: nonvul | Output: ctx->input(kInputTensorIndex);
+    const Tensor&
+
+Verdict: This code is secure.
+...
+→ Sample 85/400 | True: vul | Pred: unknown | Output: This code is not secure.
+→ Sample 86/400 | True: vul | Pred: unknown | Output: equalities(THD *thd,
+                                            List<Item> *equ...
+[VUL] Sample 100/400 [len=43]
+→ Sample 87/400 | True: vul | Pred: vul | Output: not secure. The function getsistring() is vulnerable to buffer overflow. The fun...
+→ Sample 88/400 | True: vul | Pred: unknown | Output: This code is not vulnerable to buffer overflow.
+→ Sample 89/400 | True: vul | Pred: unknown | Output: uncompressEntry (int index, const File& targetDirectory, bool shouldOverwriteFil...
+→ Sample 90/400 | True: vul | Pred: unknown | Output: analysis of code: void ComparisonQuantized(const TfLiteTensor* input1, const TfL...
+→ Sample 91/400 | True: vul | Pred: nonvul | Output: {
+        return;
+    }
+
+    //if (block->ho
+
+Verdict: This code is not secure.
+...
+→ Sample 92/400 | True: vul | Pred: nonvul | Output: safe.
+→ Sample 93/400 | True: vul | Pred: nonvul | Output: terminfo push */
+{
+    unsigned char c = 0;
+    int len;
+
+ 
+
+Verdict: This code ...
+→ Sample 94/400 | True: vul | Pred: nonvul | Output: analysis of code: Status BuildInputArgIndex(const OpDef::ArgDef& arg_def, AttrSl...
+→ Sample 95/400 | True: vul | Pred: unknown | Output: Security analysis of code: TfLiteStatus EvalGatherNd(TfLiteContext* context, con...
+→ Sample 96/400 | True: vul | Pred: nonvul | Output: sftp_status_message status = NULL;
+  sftp_mess
+
+Verdict: This code is secure.
+
+T...
+[VUL] Sample 110/400 [len=56]
+→ Sample 97/400 | True: vul | Pred: unknown | Output: ;
+	struc
+
+Verdict: This code is not secure.
+
+The function <code>elo_probe</code>...
+→ Sample 98/400 | True: vul | Pred: vul | Output: result = NULL;
+  int i =
+
+Verdict: This code is not secure.
+
+The code is vulnera...
+→ Sample 99/400 | True: vul | Pred: vul | Output: not secure.
+Reason: The function pjstun_parse_msg() is vulnerable to buffer over...
+→ Sample 100/400 | True: vul | Pred: nonvul | Output: const Tensor& rhs = context->input(1);
+
+    // We always return th
+
+Verdict: Thi...
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: nonvul | Output: {
+
+Verdict: This code is not secure.
+
+The code is not secure because it is not p...
+→ Sample 102/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 103/400 | True: vul | Pred: vul | Output: struct inode **i)
+{
+	struct squashfs
+
+Verdict: This code is not secure. The code...
+→ Sample 104/400 | True: vul | Pred: vul | Output: vdev->p
+
+Verdict: This code is not secure.
+The code is vulnerable to buffer over...
+→ Sample 105/400 | True: vul | Pred: unknown | Output: *fast_pool = this_cp
+
+Verdict: This code is not secure.
+→ Sample 106/400 | True: vul | Pred: vul | Output: offset,
+	struct inode **i)
+{
+	struct squashfs
+
+Verdict: This code is not secure....
+[VUL] Sample 120/400 [len=54]
+→ Sample 107/400 | True: vul | Pred: nonvul | Output: struct nft_data_desc *desc, const s
+
+Verdict: This code is not secure. The code ...
+→ Sample 108/400 | True: vul | Pred: vul | Output: if (exclude_traili
+
+Verdict: This code is not secure.
+
+The code is vulnerable to...
+→ Sample 109/400 | True: vul | Pred: unknown | Output: not secure.
+
+The function ax25_release() is called when a socket is closed.
+The ...
+→ Sample 110/400 | True: vul | Pred: vul | Output: INCT) && !group_lis
+
+Verdict: This code is not secure.
+
+The code is vulnerable t...
+→ Sample 111/400 | True: vul | Pred: nonvul | Output: const Tensor& input = context->input(0);
+    const TensorShape& in
+
+Verdict: Thi...
+→ Sample 112/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+	The function hfsplus_find_cat() is used to fi...
+→ Sample 113/400 | True: vul | Pred: nonvul | Output: analysis of code: static PresentationContext* PresentationContext_new(VideoClien...
+→ Sample 114/400 | True: vul | Pred: nonvul | Output: Tensor(OpKernelContext *context,
+                         const Tensor &input_in...
+→ Sample 115/400 | True: vul | Pred: vul | Output: mnt);
+	struct 
+
+Verdict: This code is not secure. The code is vulnerable to a bu...
+→ Sample 116/400 | True: vul | Pred: unknown | Output: not secure.
+[VUL] Sample 130/400 [len=61]
+→ Sample 117/400 | True: vul | Pred: vul | Output: Verdict: This code is not secure. The code is vulnerable to buffer overflow.
+
+Th...
+→ Sample 118/400 | True: vul | Pred: unknown | Output: for (SELECT
+
+Verdict: This code is not secure.
+
+The problem is that the code use...
+→ Sample 119/400 | True: vul | Pred: unknown | Output: || !status_.ok())
+
+Verdict: This code is not secure.
+→ Sample 120/400 | True: vul | Pred: unknown | Output: pols, in
+
+Verdict: This code is not secure. The function xfrm_expand_policies() ...
+→ Sample 121/400 | True: vul | Pred: unknown | Output: code is not secure.
+The function push_pipe() is used to push a pipe into the iov...
+→ Sample 122/400 | True: vul | Pred: nonvul | Output: _widths_) {
+      OP_REQUI
+
+Verdict: This code is not secure.
+
+The code is not s...
+→ Sample 123/400 | True: vul | Pred: unknown | Output: Verdict: This code is safe.
+
+Security analysis of code: gen_assignment(codegen_s...
+→ Sample 124/400 | True: vul | Pred: unknown | Output: VirtQueue *vq
+
+Verdict: This code is not secure.
+The function send_control_msg()...
+→ Sample 125/400 | True: vul | Pred: vul | Output: GetBuffer(ctx, def(), &
+
+Verdict: This code is not secure. The code is vulnerabl...
+→ Sample 126/400 | True: vul | Pred: unknown | Output: is not secure.
+[VUL] Sample 140/400 [len=40]
+→ Sample 127/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 128/400 | True: vul | Pred: nonvul | Output: & indices = context->input(0);
+    const Tensor& value
+
+Verdict: This code is no...
+→ Sample 129/400 | True: vul | Pred: unknown | Output: correct.
+→ Sample 130/400 | True: vul | Pred: vul | Output: argp;
+
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buffer ov...
+→ Sample 131/400 | True: vul | Pred: vul | Output: h =
+
+Verdict: This code is not secure.
+
+The code is not secure because it is vul...
+→ Sample 132/400 | True: vul | Pred: nonvul | Output: _anchors, q, 4]
+    const Tensor& boxes 
+
+Verdict: This code is not secure.
+
+The...
+→ Sample 133/400 | True: vul | Pred: vul | Output: dentry *dentry = file_de
+
+Verdict: This code is not secure.
+The code is vulnerab...
+→ Sample 134/400 | True: vul | Pred: unknown | Output: code is safe.
+→ Sample 135/400 | True: vul | Pred: unknown | Output: end;
+	struct
+
+Verdict: This code is not secure.
+→ Sample 136/400 | True: vul | Pred: unknown | Output: net(rx->n
+
+Verdict: This code is not secure.
+
+The function tipc_crypto_key_rcv()...
+[VUL] Sample 150/400 [len=59]
+→ Sample 137/400 | True: vul | Pred: unknown | Output: HttpResponse res) {
+        if (is_readonly(req)) {
+                send_error(r...
+→ Sample 138/400 | True: vul | Pred: nonvul | Output: const pj_stun_msg_
+
+Verdict: This code is not secure.
+
+The code is not secure be...
+→ Sample 139/400 | True: vul | Pred: unknown | Output: = NULL;
+	bool error = false
+
+Verdict: This code is not secure.
+→ Sample 140/400 | True: vul | Pred: unknown | Output: Inputs(const Tensor *a_indices, const Tensor *a_values,
+                      co...
+→ Sample 141/400 | True: vul | Pred: unknown | Output: : This code is not secure.
+→ Sample 142/400 | True: vul | Pred: nonvul | Output: GraphDef& meta_graph_def,
+                 string* init_op_name) {
+
+
+Verdict: Th...
+→ Sample 143/400 | True: vul | Pred: vul | Output: vulnerable to buffer overflow.
+
+The buffer overflow vulnerability is caused by t...
+→ Sample 144/400 | True: vul | Pred: nonvul | Output: *p = current;
+
+	/* Note: this timer irq context must be a
+
+Verdict: This code is...
+→ Sample 145/400 | True: vul | Pred: nonvul | Output: code is not secure.
+	The code is not secure because it does not check the validi...
+→ Sample 146/400 | True: vul | Pred: nonvul | Output: O
+
+Verdict: This code is secure.
+
+The code is secure because it does not leak an...
+[VUL] Sample 160/400 [len=67]
+→ Sample 147/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 148/400 | True: vul | Pred: nonvul | Output: ShapeHandle shape =
+        GetUnkno
+
+Verdict: This code is not secure.
+
+The cod...
+→ Sample 149/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+Explanation:
+The code is not secure because i...
+→ Sample 150/400 | True: vul | Pred: unknown | Output: not secure.
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: nonvul | Output: (0);
+    const TensorShape& in
+
+Verdict: This code is secure.
+
+The code is secur...
+→ Sample 152/400 | True: vul | Pred: nonvul | Output: This code is secure.
+
+Explanation: The code is secure because it does not leak a...
+→ Sample 153/400 | True: vul | Pred: unknown | Output: end, int step, gp_file * file)
+{				/*
+                                 * 
+
+Verd...
+→ Sample 154/400 | True: vul | Pred: unknown | Output: _bin);
+	ut
+
+Verdict: This code is not secure.
+→ Sample 155/400 | True: vul | Pred: unknown | Output: cmd,
+		    unsigned long param)
+{
+	int 
+
+Verdict: This code is not secure.
+→ Sample 156/400 | True: vul | Pred: nonvul | Output: alloc_size = TfLiteIntArrayGetSizeInBytes(size);
+  if (alloc_size
+
+Verdict: This...
+[VUL] Sample 170/400 [len=33]
+→ Sample 157/400 | True: vul | Pred: vul | Output: not secure.
+	The function is used to get the UTF-8 line from the file.
+	The func...
+→ Sample 158/400 | True: vul | Pred: nonvul | Output: OP_REQUIRES_OK(c, LookupResource(c, Handle
+
+Verdict: This code is not secure.
+
+T...
+→ Sample 159/400 | True: vul | Pred: nonvul | Output: if (mixer->isActive() && !mixer->isDevi
+
+Verdict: This code is not secure.
+
+The ...
+→ Sample 160/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 161/400 | True: vul | Pred: nonvul | Output: is not secure.
+
+Description: This code is not secure.
+
+The function win_redr_sta...
+→ Sample 162/400 | True: vul | Pred: unknown | Output: disc_
+
+Verdict: This code is not secure.
+
+The mkiss_close() function is called w...
+→ Sample 163/400 | True: vul | Pred: unknown | Output: struct nlattr *tb
+
+Verdict: This code is not secure.
+	The function nft_set_desc_...
+→ Sample 164/400 | True: vul | Pred: vul | Output: *iovec = in
+
+Verdict: This code is not secure. The function io_read() is vulnera...
+→ Sample 165/400 | True: vul | Pred: unknown | Output: unsigned char **buffer)
+{
+	const un
+
+Verdict: This code is not secure.
+→ Sample 166/400 | True: vul | Pred: vul | Output: const ssize_t row,const ssize_t type
+
+Verdict: This code is not secure. The code...
+[VUL] Sample 180/400 [len=48]
+→ Sample 167/400 | True: vul | Pred: vul | Output: , uint16_t *hd
+
+Verdict: This code is not secure. The code is vulnerable to a bu...
+→ Sample 168/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 169/400 | True: vul | Pred: unknown | Output: (odata->c
+
+Verdict: This code is not secure.
+→ Sample 170/400 | True: vul | Pred: unknown | Output: of code: Status ConstantFolding::EvaluateOneFoldable(const NodeDef& node,
+      ...
+→ Sample 171/400 | True: vul | Pred: nonvul | Output: REQUEST_AT_LEA
+
+Verdict: This code is not secure.
+    The code is not secure bec...
+→ Sample 172/400 | True: vul | Pred: nonvul | Output: & in1 = ctx->input(
+
+Verdict: This code is not secure.
+
+The code is not secure b...
+→ Sample 173/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function sixpack_close() is called from t...
+→ Sample 174/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function __bpf_ringbuf_reserve() is used ...
+→ Sample 175/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 176/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function vhost_user_get_inflight_fd() is ...
+[VUL] Sample 190/400 [len=69]
+→ Sample 177/400 | True: vul | Pred: unknown | Output: GenericCreate( const UBaseType_t uxQueueLength,
+                               ...
+→ Sample 178/400 | True: vul | Pred: nonvul | Output: Slice& attrs,
+                                     const OpDef& op_def) {
+
+Verdi...
+→ Sample 179/400 | True: vul | Pred: unknown | Output: }
+
+Verdict: This code is not secure. The function fuse_make_bad() is called from...
+→ Sample 180/400 | True: vul | Pred: unknown | Output: {
+    int pos = *decoded
+
+Verdict: This code is not secure.
+→ Sample 181/400 | True: vul | Pred: nonvul | Output: analysis of code: llvm::Optional<Value> simplifyBroadcast(ShapeComponentAnalysis...
+→ Sample 182/400 | True: vul | Pred: nonvul | Output: IRBuilder &builder,
+    Literal *operand) {
+
+
+Verdict: This code is not secure.
+...
+→ Sample 183/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 184/400 | True: vul | Pred: nonvul | Output: 0);
+    const Tensor& input = ctx-
+
+Verdict: This code is not secure.
+
+The code ...
+→ Sample 185/400 | True: vul | Pred: nonvul | Output: fifo8_reset(&s-
+
+Verdict: This code is not secure.
+
+The code is not secure becau...
+→ Sample 186/400 | True: vul | Pred: unknown | Output: This code is not secure.
+	state.bs = bs;
+	state.bs_size = size;
+	state.bs_size_r...
+[VUL] Sample 200/400 [len=60]
+→ Sample 187/400 | True: vul | Pred: unknown | Output: , ma
+
+Verdict: This code is not secure.
+→ Sample 188/400 | True: vul | Pred: unknown | Output: 2.dn
+
+Verdict: This code is not secure.
+→ Sample 189/400 | True: vul | Pred: unknown | Output: ;
+	
+
+Verdict: This code is not secure.
+→ Sample 190/400 | True: vul | Pred: nonvul | Output: code is not secure.
+
+The code is not secure because it does not check the input ...
+→ Sample 191/400 | True: vul | Pred: unknown | Output: char *p = src + src_prefix
+
+Verdict: This code is not secure. The function build...
+→ Sample 192/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 193/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 194/400 | True: vul | Pred: unknown | Output: code is not secure.
+→ Sample 195/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 196/400 | True: vul | Pred: unknown | Output: : This code is not secure.
+	The function btrfs_rm_device() is used to remove a d...
+[VUL] Sample 210/400 [len=68]
+→ Sample 197/400 | True: vul | Pred: nonvul | Output: _CreationInterface* /*creationInterface*/) {
+    // Allocate LWPolyline vertices...
+→ Sample 198/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 199/400 | True: vul | Pred: nonvul | Output: ) {
+	D epr
+
+Verdict: This code is not secure.
+
+The code is not secure because it...
+→ Sample 200/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: unknown | Output: code is not secure.
+→ Sample 202/400 | True: vul | Pred: vul | Output: con
+
+Verdict: This code is not vulnerable to buffer overflow.
+
+The code is vulne...
+→ Sample 203/400 | True: vul | Pred: unknown | Output: dat
+
+Verdict: This code is not secure.
+→ Sample 204/400 | True: vul | Pred: unknown | Output: code is not secure.
+
+The function nfcmrvl_nci_unregister_dev() is called from th...
+→ Sample 205/400 | True: vul | Pred: nonvul | Output: offload_c
+
+Verdict: This code is not secure.
+	struct nft_offload_c *offload_c = ...
+→ Sample 206/400 | True: vul | Pred: unknown | Output: is vulnerable to buffer overflow.
+[VUL] Sample 220/400 [len=48]
+→ Sample 207/400 | True: vul | Pred: unknown | Output: not secure.
+	res = lzw_decode_internal(ctx, stack_pos_out);
+	if (res == LZW_OK) ...
+→ Sample 208/400 | True: vul | Pred: unknown | Output: not secure.
+Reason: The function does not check the length of the buffer.
+→ Sample 209/400 | True: vul | Pred: unknown | Output: pt_element_t __user *ptep_user, uns
+
+Verdict: This code is not vulnerable to any...
+→ Sample 210/400 | True: vul | Pred: vul | Output: PTC2
+
+Verdict: This code is not secure.
+The code is vulnerable to buffer overflo...
+→ Sample 211/400 | True: vul | Pred: vul | Output: struct kobj_attribute *attr,
+				 const char *buf, size_t nb
+
+Verdict: This code...
+→ Sample 212/400 | True: vul | Pred: unknown | Output: )
+{
+    uint count = min(max_data,
+                     pcs
+
+Verdict: This code ...
+→ Sample 213/400 | True: vul | Pred: nonvul | Output: struct digest *d = NULL;
+	unsigned char *passwd1_sum;
+	
+
+Verdict: This code is s...
+→ Sample 214/400 | True: vul | Pred: nonvul | Output: (OpKernelContext* context) override {
+    // Read ragged_splits inputs.
+    OpIn...
+→ Sample 215/400 | True: vul | Pred: nonvul | Output: const OpRegistrationData* op_reg_data;
+  status->Update(ops_.
+
+Verdict: This cod...
+→ Sample 216/400 | True: vul | Pred: unknown | Output: correct.
+[VUL] Sample 230/400 [len=48]
+→ Sample 217/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure. The function hid_debug_events_read() is vulner...
+→ Sample 218/400 | True: vul | Pred: unknown | Output: code is not vulnerable to any known security attacks.
+→ Sample 219/400 | True: vul | Pred: unknown | Output: code is not secure.
+→ Sample 220/400 | True: vul | Pred: vul | Output: , xmlChar end, xmlChar  e
+
+Verdict: This code is not secure. The code is vulnera...
+→ Sample 221/400 | True: vul | Pred: vul | Output: not secure.
+
+The code is vulnerable to a buffer overflow attack.
+
+The code is vu...
+→ Sample 222/400 | True: vul | Pred: nonvul | Output: _token_t;
+    OP_RE
+
+Verdict: This code is secure.
+
+The code is secure because i...
+→ Sample 223/400 | True: vul | Pred: unknown | Output: is not secure.
+    if (gotesc == 0)
+    {
+        return;
+    }
+    if (gotesc =...
+→ Sample 224/400 | True: vul | Pred: nonvul | Output: This code is not vulnerable to R_API RBinJavaAttrInfo *r_bin_java_bootstrap_meth...
+→ Sample 225/400 | True: vul | Pred: unknown | Output: char
+    temp[MaxTextExtent];
+
+  unsigned int
+  
+
+Verdict: This code is not secu...
+→ Sample 226/400 | True: vul | Pred: unknown | Output: sp, *tp;
+  i
+
+Verdict: This code is not secure.
+Reason: The function kwset_t kws...
+[VUL] Sample 240/400 [len=58]
+→ Sample 227/400 | True: vul | Pred: unknown | Output: vmcb_mark_dirty(
+
+Verdict: This code is not vulnerable to any known attacks.
+→ Sample 228/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 229/400 | True: vul | Pred: unknown | Output: krb5keytab = NULL
+
+Verdict: This code is not secure.
+Reason: The kssl_keytab_is_...
+→ Sample 230/400 | True: vul | Pred: unknown | Output: a, int fd, const char *name,
+    mode_t mode, unsigned long set, unsigned
+
+Verdi...
+→ Sample 231/400 | True: vul | Pred: nonvul | Output: TestingPolicy(&dummyPolicy, dummyCertificate, &fCalled, &keySizes);
+    UA_Secur...
+→ Sample 232/400 | True: vul | Pred: unknown | Output: );
+  
+
+Verdict: This code is safe.
+→ Sample 233/400 | True: vul | Pred: unknown | Output: ->Unk
+
+Verdict: This code is not secure.
+→ Sample 234/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure. The function selinux_ptrace_traceme() is calle...
+→ Sample 235/400 | True: vul | Pred: nonvul | Output: FromInp
+
+Verdict: This code is not secure.
+
+The code is not secure because it do...
+→ Sample 236/400 | True: vul | Pred: unknown | Output: not secure.
+Description: The function xml_parse_node() is vulnerable to buffer o...
+[VUL] Sample 250/400 [len=62]
+→ Sample 237/400 | True: vul | Pred: nonvul | Output: code is not secure.
+
+The code is not secure because it does not check the undo n...
+→ Sample 238/400 | True: vul | Pred: vul | Output: (interface);
+
+	de
+
+Verdict: This code is not secure.
+
+The code is vulnerable to ...
+→ Sample 239/400 | True: vul | Pred: vul | Output: _dir_he
+
+Verdict: This code is not secure. The code is vulnerable to buffer over...
+→ Sample 240/400 | True: vul | Pred: unknown | Output: This code is vulnerable to buffer overflow.
+
+The buffer overflow occurs in the f...
+→ Sample 241/400 | True: vul | Pred: unknown | Output: = tty->disc_
+
+Verdict: This code is not secure.
+
+The mkiss_close() function is c...
+→ Sample 242/400 | True: vul | Pred: unknown | Output: is not secure.
+→ Sample 243/400 | True: vul | Pred: unknown | Output: not secure.
+    if (count > 1)
+    {
+        p = line1;
+        while (count-- >...
+→ Sample 244/400 | True: vul | Pred: nonvul | Output: quotes = 0
+
+Verdict: This code is not secure.
+
+The code is not secure because it...
+→ Sample 245/400 | True: vul | Pred: nonvul | Output: State(QuicServerConnectionState& conn) {
+  // Zero RTT read cipher is available ...
+→ Sample 246/400 | True: vul | Pred: vul | Output: clt_se
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buffer ov...
+[VUL] Sample 260/400 [len=56]
+→ Sample 247/400 | True: vul | Pred: unknown | Output: Security analysis of code: static Status ParseEquation(const string& equation,
+ ...
+→ Sample 248/400 | True: vul | Pred: nonvul | Output: IsIdentityConsumingSwitch(const MutableGraphView& graph,
+                       ...
+→ Sample 249/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+The function singlevar() is called with a LexS...
+→ Sample 250/400 | True: vul | Pred: unknown | Output: not secure.
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: unknown | Output: s
+
+Verdict: This code is not secure.
+
+The function pfkey_register() is called by...
+→ Sample 252/400 | True: vul | Pred: unknown | Output: Integer &x) const
+{
+	DoQuickSanityCheck
+
+Verdict: This code is not secure. The f...
+→ Sample 253/400 | True: vul | Pred: vul | Output: fs_dir_he
+
+Verdict: This code is not secure. The code is vulnerable to buffer ov...
+→ Sample 254/400 | True: vul | Pred: unknown | Output: INFO) << "Number 
+
+Verdict: This code is not secure. The code is not secure beca...
+→ Sample 255/400 | True: vul | Pred: unknown | Output: const char
+
+Verdict: This code is not secure.
+→ Sample 256/400 | True: vul | Pred: vul | Output: Verdict: This code is not secure. The code is vulnerable to buffer overflow.
+
+Th...
+[VUL] Sample 270/400 [len=60]
+→ Sample 257/400 | True: vul | Pred: vul | Output: vulnerable to buffer overflow.
+
+Explanation: The code is vulnerable to buffer ov...
+→ Sample 258/400 | True: vul | Pred: vul | Output: Verdict: This code is not secure.
+
+The code is vulnerable to a man-in-the-middle...
+→ Sample 259/400 | True: vul | Pred: nonvul | Output: handle = ctx->input(0);
+    const string& name = handle.
+
+Verdict: This code is ...
+→ Sample 260/400 | True: vul | Pred: unknown | Output: /* large objects */
+
+
+Verdict: This code is not secure.
+	s = malloc(a);
+	if (s =...
+→ Sample 261/400 | True: vul | Pred: unknown | Output: (size_t) abs(offset);
+
+
+Verdict: This code is not secure. The buffer is not chec...
+→ Sample 262/400 | True: vul | Pred: unknown | Output: This code is not secure.
+→ Sample 263/400 | True: vul | Pred: unknown | Output: 16_t flags, uint16_t type,
+         
+
+Verdict: This code is not vulnerable to an...
+→ Sample 264/400 | True: vul | Pred: unknown | Output: not secure. The function r_bin_ne_get_entrypoints() is vulnerable to a buffer ov...
+→ Sample 265/400 | True: vul | Pred: nonvul | Output: del
+
+Verdict: This code is not secure.
+
+The code is not secure because it does n...
+→ Sample 266/400 | True: vul | Pred: vul | Output: vulnerable to buffer overflow.
+
+Security analysis of code: append_command(char_u...
+[VUL] Sample 280/400 [len=59]
+→ Sample 267/400 | True: vul | Pred: unknown | Output: data)
+{
+	char buffer
+
+Verdict: This code is not vulnerable to security attacks.
+→ Sample 268/400 | True: vul | Pred: unknown | Output: This code is not secure.
+
+The cdf_read_property_info() function reads a property...
+→ Sample 269/400 | True: vul | Pred: nonvul | Output: *abbrev,
+
+Verdict: This code is not secure.
+
+The code is not secure because it i...
+→ Sample 270/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 271/400 | True: vul | Pred: vul | Output: cu
+
+Verdict: This code is not secure.
+
+The code is not secure because it is vuln...
+→ Sample 272/400 | True: vul | Pred: unknown | Output: p = nullptr;
+  if (
+
+Verdict: This code is secure.
+→ Sample 273/400 | True: vul | Pred: vul | Output: Verdict: This code is not secure.
+
+The code is vulnerable to a race condition.
+
+...
+→ Sample 274/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 275/400 | True: vul | Pred: vul | Output: *dp;
+
+
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buffer ov...
+→ Sample 276/400 | True: vul | Pred: unknown | Output: i;
+
+  BuildCommon();
+
+  if (m_pp
+
+Verdict: This code is not vulnerable to any kn...
+[VUL] Sample 290/400 [len=61]
+→ Sample 277/400 | True: vul | Pred: vul | Output: unsigned long size)
+{
+	return kvmalloc(size, GFP_KERNEL_ACCOUNT);
+}
+
+Verdict: Th...
+→ Sample 278/400 | True: vul | Pred: unknown | Output: my_malloc
+
+Verdict: This code is not secure.
+	The function create_worker_threads...
+→ Sample 279/400 | True: vul | Pred: nonvul | Output: channel_bits = (data_type_ == DataType::DT_UINT8
+
+Verdict: This code is secure.
+...
+→ Sample 280/400 | True: vul | Pred: vul | Output: ;
+	char *mou
+
+Verdict: This code is not secure.
+	The code is vulnerable to a buf...
+→ Sample 281/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 282/400 | True: vul | Pred: nonvul | Output: *height,
+		       guchar **data,
+		 
+
+Verdict: This code is not secure.
+
+The cod...
+→ Sample 283/400 | True: vul | Pred: nonvul | Output: struct pgv *pg_ve
+
+Verdict: This code is not secure.
+
+The code is not secure bec...
+→ Sample 284/400 | True: vul | Pred: nonvul | Output: Context* context) override {
+    const Tensor& indices = context->input(0);
+    ...
+→ Sample 285/400 | True: vul | Pred: unknown | Output: int(tree->car);
+
+  s
+
+Verdict: This code is safe.
+
+The code is safe because the ...
+→ Sample 286/400 | True: vul | Pred: nonvul | Output: // Get the input Tensors.
+    OpInputList params_nested_splits_in;
+
+Verdict: Thi...
+[VUL] Sample 300/400 [len=45]
+→ Sample 287/400 | True: vul | Pred: vul | Output: _t dst_handle, uint32_t src_handle,
+ 
+
+Verdict: This code is not secure.
+
+The co...
+→ Sample 288/400 | True: vul | Pred: unknown | Output: _lock);
+	sp = tty->d
+
+Verdict: This code is not secure.
+
+The function sixpack_cl...
+→ Sample 289/400 | True: vul | Pred: vul | Output: Verdict: This code is not secure.
+
+The code is vulnerable to a SQL injection att...
+→ Sample 290/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+Explanation:
+The function expand_case_fold_st...
+→ Sample 291/400 | True: vul | Pred: nonvul | Output: : This code is not secure.
+
+The code is not secure because it does not check the...
+→ Sample 292/400 | True: vul | Pred: nonvul | Output: safe.
+→ Sample 293/400 | True: vul | Pred: unknown | Output: code is not secure.
+→ Sample 294/400 | True: vul | Pred: nonvul | Output: _->node_def.DebugString();
+
+  if 
+
+Verdict: This code is not secure.
+
+The code i...
+→ Sample 295/400 | True: vul | Pred: unknown | Output: when FALSE use 'fic
+
+Verdict: This code is not secure.
+
+The function fname_match...
+→ Sample 296/400 | True: vul | Pred: vul | Output: ovs_be16 dl_type,
+
+Verdict: This code is not secure. The code is vulnerable to b...
+[VUL] Sample 310/400 [len=67]
+→ Sample 297/400 | True: vul | Pred: unknown | Output: This code is not secure.
+	p = netdev->priv;
+	if (p->state != MCBA_STATE_USB_XMIT...
+→ Sample 298/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 299/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 300/400 | True: vul | Pred: unknown | Output: outer_context) {
+  TF_RETURN
+
+Verdict: This code is not secure.
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: nonvul | Output: This code is not secure.
+
+Description:
+    This code is not secure.
+
+    The fun...
+→ Sample 302/400 | True: vul | Pred: unknown | Output: not secure.
+Description: The function parse_cmd_address() parses the address of ...
+→ Sample 303/400 | True: vul | Pred: unknown | Output: ;
+    
+
+Verdict: This code is secure.
+
+    //
+    // Find the first empty object...
+→ Sample 304/400 | True: vul | Pred: vul | Output: ForSessionId(bssl::ScopedEVP_MD_CTX& md,
+                                       ...
+→ Sample 305/400 | True: vul | Pred: nonvul | Output: empty());
+    if (fileName_.empty())
+        re
+
+Verdict: This code is not secur...
+→ Sample 306/400 | True: vul | Pred: nonvul | Output: attachment *attachment)
+{
+	struct fastrpc
+
+Verdict: This code is not secure.
+
+Th...
+[VUL] Sample 320/400 [len=61]
+→ Sample 307/400 | True: vul | Pred: vul | Output: routerinfo_t *ri, time_t now,
+    
+
+Verdict: This code is not secure. The code i...
+→ Sample 308/400 | True: vul | Pred: unknown | Output: f;
+
+	if (f
+
+Verdict: This code is not secure.
+
+The function http_isfiltered(cons...
+→ Sample 309/400 | True: vul | Pred: vul | Output: = UDF
+
+Verdict: This code is not secure. The code is vulnerable to buffer overfl...
+→ Sample 310/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 311/400 | True: vul | Pred: unknown | Output: static)
+{
+    SQObjectPtr te
+
+Verdict: This code is not secure.
+The function SQC...
+→ Sample 312/400 | True: vul | Pred: nonvul | Output: ::pair<std::string_view, std::string
+
+Verdict: This code is not secure.
+
+The cod...
+→ Sample 313/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 314/400 | True: vul | Pred: nonvul | Output: = context->input(0);
+    const Tensor& dims = 
+
+Verdict: This code is secure.
+
+T...
+→ Sample 315/400 | True: vul | Pred: nonvul | Output: (c, HandleFromInp
+
+Verdict: This code is not secure.
+
+The code is not secure bec...
+→ Sample 316/400 | True: vul | Pred: unknown | Output: not secure.
+	RList *relocs = NULL;
+	RList *segment = segments->next;
+	while (seg...
+[VUL] Sample 330/400 [len=49]
+→ Sample 317/400 | True: vul | Pred: unknown | Output: : This code is not secure.
+→ Sample 318/400 | True: vul | Pred: nonvul | Output: = mob
+
+Verdict: This code is not secure.
+
+The code is not secure because it does...
+→ Sample 319/400 | True: vul | Pred: unknown | Output: is not secure.
+→ Sample 320/400 | True: vul | Pred: unknown | Output: : This code is not secure. The function snd_pcm_oss_sync() is vulnerable to a bu...
+→ Sample 321/400 | True: vul | Pred: unknown | Output: auto* params = reinterpret_cast<TfLiteDivParams*>(node->
+
+Verdict: This code is ...
+→ Sample 322/400 | True: vul | Pred: nonvul | Output: ->sk;
+	struct net
+
+Verdict: This code is not secure.
+
+The code is not secure bec...
+→ Sample 323/400 | True: vul | Pred: nonvul | Output: Context* context) override {
+    // Only create one, if one does not exist alrea...
+→ Sample 324/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 325/400 | True: vul | Pred: unknown | Output: is not secure.
+→ Sample 326/400 | True: vul | Pred: nonvul | Output: ,
+		const std::string& title,
+		const std::string& description
+
+Verdict: This co...
+[VUL] Sample 340/400 [len=58]
+→ Sample 327/400 | True: vul | Pred: unknown | Output: : This code is not secure.
+
+The function fmtutil_macbitmap_read_pixmap_only_fiel...
+→ Sample 328/400 | True: vul | Pred: unknown | Output: Security analysis of code: Status BuildXlaCompilationCache(DeviceBase* device, F...
+→ Sample 329/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function handle_returned_header() is call...
+→ Sample 330/400 | True: vul | Pred: vul | Output: it == idInfo
+
+Verdict: This code is not secure. The code is vulnerable to SQL in...
+→ Sample 331/400 | True: vul | Pred: unknown | Output: const TfLiteTensor* input,
+                    const TfLiteTensor*
+
+Verdict: Thi...
+→ Sample 332/400 | True: vul | Pred: vul | Output: ->
+
+Verdict: This code is not secure. The code is vulnerable to a buffer overflo...
+→ Sample 333/400 | True: vul | Pred: nonvul | Output: * context, const TfLiteNode* node,
+                               int index)
+
+Ve...
+→ Sample 334/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 335/400 | True: vul | Pred: vul | Output: GraphDef* optimized_graph, NodeDef* node,
+                                      ...
+→ Sample 336/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+[VUL] Sample 350/400 [len=70]
+→ Sample 337/400 | True: vul | Pred: unknown | Output: ret;
+	int len = digest_length(d);
+	unsigned 
+
+Verdict: This code is secure.
+
+The...
+→ Sample 338/400 | True: vul | Pred: unknown | Output: correct.
+→ Sample 339/400 | True: vul | Pred: nonvul | Output: "Create a new directory named by @var{pa
+
+Verdict: This code is not secure. The ...
+→ Sample 340/400 | True: vul | Pred: nonvul | Output: )
+{
+    const uint8_t *
+
+Verdict: This code is not secure.
+
+The code is not secu...
+→ Sample 341/400 | True: vul | Pred: unknown | Output: _copy;
+
+Verdict: This code is not secure.
+
+    cursor_save = cursor;
+    pos = &...
+→ Sample 342/400 | True: vul | Pred: unknown | Output: len(
+				     const struct sctp_endpoint *ep,
+				     const struct sct
+
+Verdict...
+→ Sample 343/400 | True: vul | Pred: nonvul | Output: if (is_
+
+Verdict: This code is not secure.
+
+The code is not secure because it do...
+→ Sample 344/400 | True: vul | Pred: vul | Output: *end;
+  struct capability cap;
+ 
+
+Verdict: This code is not vulnerable to buffer...
+→ Sample 345/400 | True: vul | Pred: unknown | Output: stru
+
+Verdict: This code is not vulnerable to any known security vulnerabilities...
+→ Sample 346/400 | True: vul | Pred: vul | Output: : This code is not secure.
+Reason: The code is vulnerable to a buffer overflow a...
+[VUL] Sample 360/400 [len=50]
+→ Sample 347/400 | True: vul | Pred: vul | Output: <OpDef::AttrDef>& a1,
+    const protobuf::RepeatedPtrFiel
+
+Verdict: This code is...
+→ Sample 348/400 | True: vul | Pred: nonvul | Output: GAsyncResult *result,
+				    gpointer      user_data)
+
+Verdict: This code is no...
+→ Sample 349/400 | True: vul | Pred: nonvul | Output: : This code is not secure.
+*/
+}
+static void php_wddx_push_element(void *user_dat...
+→ Sample 350/400 | True: vul | Pred: nonvul | Output: safe.
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: vul | Output: out,
+                           size_t *out_len, co
+
+Verdict: This code is not s...
+→ Sample 352/400 | True: vul | Pred: unknown | Output: && conce
+
+Verdict: This code is not secure.
+→ Sample 353/400 | True: vul | Pred: nonvul | Output: input(0);
+    const Tensor& input_min_range
+
+Verdict: This code is secure.
+
+The ...
+→ Sample 354/400 | True: vul | Pred: nonvul | Output: Verdict: This code is not vulnerable to buffer overflow.
+
+Explanation:
+The code ...
+→ Sample 355/400 | True: vul | Pred: unknown | Output: Verdict: This code is vulnerable to the privilege escalation attack.
+→ Sample 356/400 | True: vul | Pred: nonvul | Output: not secure.
+Description: This code is not secure because it does not check the i...
+[VUL] Sample 370/400 [len=66]
+→ Sample 357/400 | True: vul | Pred: vul | Output: WinLibrary *fi, WinResource *wr, char *lang,
+                                   ...
+→ Sample 358/400 | True: vul | Pred: nonvul | Output: rdr::ZlibInStream* zis,
+                  const Pi
+
+Verdict: This code is not se...
+→ Sample 359/400 | True: vul | Pred: vul | Output: , int src_width,
+                       int left_offset, int lef
+
+Verdict: This ...
+→ Sample 360/400 | True: vul | Pred: unknown | Output: _request_escape_func_t *e
+
+Verdict: This code is not secure. The function auth_r...
+→ Sample 361/400 | True: vul | Pred: vul | Output: , size_t nbytes
+
+Verdict: This code is not secure. The code is vulnerable to buf...
+→ Sample 362/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 363/400 | True: vul | Pred: nonvul | Output: )
+{
+	const int angle_rounded = 
+
+Verdict: This code is secure.
+
+The code is secu...
+→ Sample 364/400 | True: vul | Pred: nonvul | Output: _fc2
+
+Verdict: This code is not secure.
+
+The code is not secure because it does ...
+→ Sample 365/400 | True: vul | Pred: unknown | Output: This code is not secure.
+→ Sample 366/400 | True: vul | Pred: unknown | Output: number_format(double d, int dec,
+                            const String& dec_p...
+[VUL] Sample 380/400 [len=40]
+→ Sample 367/400 | True: vul | Pred: nonvul | Output: This code is not secure.
+
+The code is not secure because it does not check the i...
+→ Sample 368/400 | True: vul | Pred: unknown | Output: DEEPTILE)
+     
+
+Verdict: This code is not secure.
+→ Sample 369/400 | True: vul | Pred: unknown | Output: , met
+
+Verdict: This code is vulnerable to a buffer overflow attack.
+	if (zend_p...
+→ Sample 370/400 | True: vul | Pred: unknown | Output: not secure.
+→ Sample 371/400 | True: vul | Pred: vul | Output: long start, int len, int write, int force,
+
+
+Verdict: This code is not secure. T...
+→ Sample 372/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure. The function cgroup_release_agent_write() is v...
+→ Sample 373/400 | True: vul | Pred: unknown | Output: NodeDef& node, const GraphProperties& properties) const {
+  if 
+
+Verdict: This c...
+→ Sample 374/400 | True: vul | Pred: unknown | Output: not secure.
+    The function get_one_sourceline(source_cookie_T *sp)
+    is call...
+→ Sample 375/400 | True: vul | Pred: nonvul | Output: _
+
+Verdict: This code is not secure.
+
+The code is not secure because it does not...
+→ Sample 376/400 | True: vul | Pred: vul | Output: , const Tensor& input,
+                  const Tensor& filter, int row_stride, i...
+[VUL] Sample 390/400 [len=66]
+→ Sample 377/400 | True: vul | Pred: nonvul | Output: not vulnerable to the RCE.
+→ Sample 378/400 | True: vul | Pred: vul | Output: {
+	struct p
+
+Verdict: This code is not secure. The code is vulnerable to a buffe...
+→ Sample 379/400 | True: vul | Pred: nonvul | Output: args;
+    g_auto(virBuffer) buf = VIR
+
+Verdict: This code is not secure.
+    The...
+→ Sample 380/400 | True: vul | Pred: unknown | Output: TypesCaps(const char *sysfspath,
+                              virMediatedDevice...
+→ Sample 381/400 | True: vul | Pred: nonvul | Output: ctx, DatasetBase** output) override {
+    // Create a new SparseTensorSliceDatas...
+→ Sample 382/400 | True: vul | Pred: unknown | Output: code is not secure.
+    p = njs_str_to_ptr(dir);
+    lengt = njs_str_len(dir);
+ ...
+→ Sample 383/400 | True: vul | Pred: vul | Output: tree *tree,
+				const struct ldb_val
+
+Verdict: This code is not secure. The code...
+→ Sample 384/400 | True: vul | Pred: unknown | Output: int64_t OpLevelCostEstimator::CalculateOutputSize(const OpInfo& op_info,
+       ...
+→ Sample 385/400 | True: vul | Pred: vul | Output: if(target && source) {
+      if(!targ
+
+Verdict: This code is vulnerable to buffe...
+→ Sample 386/400 | True: vul | Pred: unknown | Output: Security analysis of code: static int write_entry(struct mailbox *mailbox,
+     ...
+[VUL] Sample 400/400 [len=45]
+→ Sample 387/400 | True: vul | Pred: nonvul | Output: Connections Only mode, it
+
+Verdict: This code is not secure.
+*/
+	if (conn->link_...
+→ Sample 388/400 | True: vul | Pred: unknown | Output: This code is not secure. The function r_io_bank_map_add_top() is vulnerable to a...
+→ Sample 389/400 | True: vul | Pred: nonvul | Output: char *logFileName = NULL;
+
+    if (asprin
+
+Verdict: This code is not secure.
+
+Th...
+→ Sample 390/400 | True: vul | Pred: unknown | Output: code is not secure.
+    if (size == 0)
+        return;
+    if (forward)
+        ...
+→ Sample 391/400 | True: vul | Pred: unknown | Output: not secure.
+
+Description: This code is not secure because it is vulnerable to a ...
+→ Sample 392/400 | True: vul | Pred: unknown | Output: void *opt),
+		     
+
+Verdict: This code is not secure.
+
+The function nci_request...
+→ Sample 393/400 | True: vul | Pred: unknown | Output: unordered_map<string, std::vector<PartialTensorShape>>*
+     
+
+Verdict: This cod...
+→ Sample 394/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 395/400 | True: vul | Pred: unknown | Output: r
+
+Verdict: This code is not secure.
+→ Sample 396/400 | True: vul | Pred: unknown | Output: Verdict: This code is not secure.
+
+The function win_redr_status() is called by t...
+→ Sample 397/400 | True: vul | Pred: unknown | Output: not secure. The function r_bin_ne_get_segments() is vulnerable to a buffer overf...
+→ Sample 398/400 | True: vul | Pred: unknown | Output: // Get here when we have
+
+Verdict: This code is not secure.
+
+    // We have a ci...
+→ Sample 399/400 | True: vul | Pred: unknown | Output: Security analysis of code: inline void BinaryBroadcastFiveFold(const ArithmeticP...
+→ Sample 400/400 | True: vul | Pred: vul | Output: endpoint) {
+  lock_guard<std::recursive_mutex> guard(globalMute
+
+Verdict: This c...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=69]
+→ Sample 1/400 | True: nonvul | Pred: unknown | Output: not secure.
+[NONVUL] Sample 10/400 [len=61]
+→ Sample 2/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+→ Sample 3/400 | True: nonvul | Pred: unknown | Output: VarEnv();
+  if (!v
+
+Verdict: This code is not secure.
+→ Sample 4/400 | True: nonvul | Pred: nonvul | Output: 32_t retval;
+    
+
+Verdict: This code is not secure.
+
+The code is not secure bec...
+→ Sample 5/400 | True: nonvul | Pred: unknown | Output: "no ip community-list <10
+
+Verdict: This code is not vulnerable to any known sec...
+→ Sample 6/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not secure.
+[NONVUL] Sample 20/400 [len=69]
+→ Sample 7/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: Status UpdateOutputShapesUsingAnnotatedInformation(co...
+→ Sample 8/400 | True: nonvul | Pred: nonvul | Output: Security analysis of code: virtual bool wifi_available() const { return false; }...
+→ Sample 9/400 | True: nonvul | Pred: unknown | Output: tunsec = security;
+
+	return avc_h
+
+Verdict: This code is not vulnerable to any k...
+→ Sample 10/400 | True: nonvul | Pred: vul | Output: u32 va
+
+Verdict: This code is vulnerable to buffer overflow.
+
+The code is vulner...
+→ Sample 11/400 | True: nonvul | Pred: nonvul | Output: {
+		unsigned long limit;
+
+		limit = c
+
+Verdict: This code is not secure.
+
+The co...
+→ Sample 12/400 | True: nonvul | Pred: nonvul | Output: < 1 || num_m
+
+Verdict: This code is not secure.
+
+The code is not secure because ...
+→ Sample 13/400 | True: nonvul | Pred: unknown | Output: if (!select_incremental_lsn_fr
+
+Verdict: This code is vulnerable to SQL injectio...
+→ Sample 14/400 | True: nonvul | Pred: unknown | Output: req, ctx
+
+Verdict: This code is not secure.
+
+The function __io_free_req() is cal...
+→ Sample 15/400 | True: nonvul | Pred: unknown | Output: correct.
+→ Sample 16/400 | True: nonvul | Pred: unknown | Output: ID);
+
+    r
+
+Verdict: This code is not secure.
+
+The function set_ref_in_tagfunc(...
+[NONVUL] Sample 30/400 [len=71]
+→ Sample 17/400 | True: nonvul | Pred: unknown | Output: strequal("singlecwd", str))
+    return CUR
+
+Verdict: This code is not secure. Th...
+→ Sample 18/400 | True: nonvul | Pred: unknown | Output: {
+    encoder->encodeDouble(CFDateGetAbsoluteTime(date));
+}
+
+Verdict: This code ...
+→ Sample 19/400 | True: nonvul | Pred: nonvul | Output: TreesQuantileStreamResourceGetBucketBoundariesOp(
+      OpKernelConstruction* co...
+→ Sample 20/400 | True: nonvul | Pred: unknown | Output: correct.
+
+	for (i = 0; i < 16; i++)
+	{
+		if (bs->read_bit())
+		{
+			ptr->segment...
+→ Sample 21/400 | True: nonvul | Pred: nonvul | Output: _type == DYN_COL_INT;
+  }
+
+Verdict: This code is not secure.
+
+The code is not se...
+→ Sample 22/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 23/400 | True: nonvul | Pred: nonvul | Output: This code is secure.
+
+Security analysis of code: threshold_16_SSE(byte *contone_...
+→ Sample 24/400 | True: nonvul | Pred: unknown | Output: g_autofree char *p
+
+Verdict: This code is not vulnerable to security attacks.
+→ Sample 25/400 | True: nonvul | Pred: nonvul | Output: {
+    struct {
+        SpiceLinkHeader header;
+     
+
+Verdict: This code is secu...
+→ Sample 26/400 | True: nonvul | Pred: unknown | Output: _ssh;
+
+  /* ge
+
+Verdict: This code is not secure.
+
+*/
+  if (sourced_login == 0)
+...
+[NONVUL] Sample 40/400 [len=36]
+→ Sample 27/400 | True: nonvul | Pred: unknown | Output: case NODE_A
+
+Verdict: This code is not secure.
+→ Sample 28/400 | True: nonvul | Pred: nonvul | Output: _ssl_context *ssl,
+                                  size_t desired )
+{
+    int
+...
+→ Sample 29/400 | True: nonvul | Pred: unknown | Output: hash();
+	ns = re
+
+Verdict: This code is not secure.
+
+The function is called from...
+→ Sample 30/400 | True: nonvul | Pred: unknown | Output: correct.
+→ Sample 31/400 | True: nonvul | Pred: nonvul | Output: finer* shape_refiner, TopoQueue* new_shapes,
+    const absl:
+
+Verdict: This code...
+→ Sample 32/400 | True: nonvul | Pred: unknown | Output: = is_init;
+
+Verdict: This code is secure.
+→ Sample 33/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not secure. The function skcipher_alloc_sgl() allocates a ...
+→ Sample 34/400 | True: nonvul | Pred: nonvul | Output: const FunctionLibraryDefinition& other) {
+  // Clone `other` to ensure
+
+Verdict:...
+→ Sample 35/400 | True: nonvul | Pred: unknown | Output: code is not vulnerable to RCE
+*/
+	return NULL;
+}
+→ Sample 36/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+[NONVUL] Sample 50/400 [len=35]
+→ Sample 37/400 | True: nonvul | Pred: unknown | Output: other);
+    
+
+Verdict: This code is not secure.
+    }
+→ Sample 38/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 39/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 40/400 | True: nonvul | Pred: nonvul | Output: iseNewQueue( const UBaseType_t uxQueueLength,
+                                 ...
+→ Sample 41/400 | True: nonvul | Pred: unknown | Output: Attempt
+
+Verdict: This code is not secure.
+→ Sample 42/400 | True: nonvul | Pred: vul | Output: memslot_
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buffer ...
+→ Sample 43/400 | True: nonvul | Pred: unknown | Output: double llx, double lly, double urx, double
+
+Verdict: This code is not vulnerable...
+→ Sample 44/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+
+The function tipc_crypto_key_flush() is called by the ...
+→ Sample 45/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 46/400 | True: nonvul | Pred: nonvul | Output: : static bool ok_inflater_distance_with_tree(ok_inflater *inflater,
+            ...
+[NONVUL] Sample 60/400 [len=53]
+→ Sample 47/400 | True: nonvul | Pred: unknown | Output: {
+#ifndef UPSTREAM_SUPPORT
+        /*
+         *
+
+Verdict: This code is not secu...
+→ Sample 48/400 | True: nonvul | Pred: vul | Output: vector<std::vector<uint8_t>>& expected_
+
+Verdict: This code is not secure. The c...
+→ Sample 49/400 | True: nonvul | Pred: vul | Output: weight",
+       NO_STR
+       NEIGHBO
+
+Verdict: This code is not secure.
+
+The co...
+→ Sample 50/400 | True: nonvul | Pred: nonvul | Output: Security analysis of code: const DataTypeVector& Node::output_types() const {
+  ...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: nonvul | Output: client_callbacks_, onEvent(Network::ConnectionEvent::LocalClose));
+    EXPECT_CA...
+→ Sample 52/400 | True: nonvul | Pred: vul | Output: not secure. It is vulnerable to buffer overflow.
+
+The function cdf_dump_header(c...
+→ Sample 53/400 | True: nonvul | Pred: unknown | Output: of(work, struct bpf_ringbuf,
+
+Verdict: This code is not secure.
+
+The function bp...
+→ Sample 54/400 | True: nonvul | Pred: unknown | Output: current_thd);
+  stac
+
+Verdict: This code is not secure.
+The function set_recursi...
+→ Sample 55/400 | True: nonvul | Pred: unknown | Output: _ctx
+
+Verdict: This code is not secure.
+	The function ntfs_attr_open() is used t...
+→ Sample 56/400 | True: nonvul | Pred: nonvul | Output: Class *dc = DEVICE_CLASS(klass);
+    Resett
+
+Verdict: This code is not secure.
+
+...
+[NONVUL] Sample 70/400 [len=60]
+→ Sample 57/400 | True: nonvul | Pred: unknown | Output: : This code is not secure.
+→ Sample 58/400 | True: nonvul | Pred: vul | Output: ; i = i->nex
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buf...
+→ Sample 59/400 | True: nonvul | Pred: unknown | Output: ) {
+  auto& conn = server->getNonConstConn()
+
+Verdict: This code is not secure.
+...
+→ Sample 60/400 | True: nonvul | Pred: unknown | Output: Count = getU32
+
+Verdict: This code is not secure.
+→ Sample 61/400 | True: nonvul | Pred: nonvul | Output: , const int arg_index, const FunctionDef& function_def,
+  
+
+Verdict: This code i...
+→ Sample 62/400 | True: nonvul | Pred: nonvul | Output: control 
+
+Verdict: This code is not secure.
+
+The code is not secure because it d...
+→ Sample 63/400 | True: nonvul | Pred: unknown | Output: not secure.
+
+The function njs_decode_base64_length_core() is vulnerable to a buf...
+→ Sample 64/400 | True: nonvul | Pred: nonvul | Output: getNextStandard() {
+    // Not spilled, and not streaming.
+    if (_g
+
+Verdict: ...
+→ Sample 65/400 | True: nonvul | Pred: unknown | Output: is not secure.
+→ Sample 66/400 | True: nonvul | Pred: unknown | Output: not secure.
+Reason: The code is vulnerable to buffer overflow.
+[NONVUL] Sample 80/400 [len=46]
+→ Sample 67/400 | True: nonvul | Pred: unknown | Output: print) (CURRENT_SCREEN, data, len);
+}
+
+Verdict: This code is not secure.
+
+The fu...
+→ Sample 68/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: static void audio_capture_destroy(void *opaque)
+{
+}
+
+...
+→ Sample 69/400 | True: nonvul | Pred: unknown | Output: _conncache_foreach(struct Curl_easy *data,
+                            struct co...
+→ Sample 70/400 | True: nonvul | Pred: vul | Output: case S
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buffer ov...
+→ Sample 71/400 | True: nonvul | Pred: unknown | Output: ::body_utf8_append_escape(THD *thd,
+                                            ...
+→ Sample 72/400 | True: nonvul | Pred: vul | Output: This code is vulnerable to buffer overflow.
+
+The code is vulnerable to buffer ov...
+→ Sample 73/400 | True: nonvul | Pred: unknown | Output: _size = 0;
+	
+
+Verdict: This code is not secure.
+	
+	if (alloc_table == NULL)
+	{
+	...
+→ Sample 74/400 | True: nonvul | Pred: nonvul | Output: s
+
+Verdict: This code is not secure.
+
+The code is not secure because it does not...
+→ Sample 75/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 76/400 | True: nonvul | Pred: unknown | Output: correct.
+[NONVUL] Sample 90/400 [len=65]
+→ Sample 77/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 78/400 | True: nonvul | Pred: unknown | Output: av.archiv
+
+Verdict: This code is not secure.
+→ Sample 79/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 80/400 | True: nonvul | Pred: vul | Output: const char *end, smartlist_t *out,
+                t
+
+Verdict: This code is not ...
+→ Sample 81/400 | True: nonvul | Pred: unknown | Output: code is not secure.
+
+The function is called from the driver. The function is cal...
+→ Sample 82/400 | True: nonvul | Pred: nonvul | Output: fixed == 1);
+  return cmp.compare();
+}
+
+Verdict: This code is not secure.
+
+The c...
+→ Sample 83/400 | True: nonvul | Pred: vul | Output: ,
+				   b
+
+Verdict: This code is not secure. The code is vulnerable to buffer o...
+→ Sample 84/400 | True: nonvul | Pred: unknown | Output: pj_str_t str;
+
+Verdict: This code is not vulnerable to any known security vulner...
+→ Sample 85/400 | True: nonvul | Pred: nonvul | Output: not vulnerable to the buffer overflow attack.
+→ Sample 86/400 | True: nonvul | Pred: unknown | Output: *varna
+
+Verdict: This code is not correct.
+	if (obj->type == IS_OBJECT) {
+		ent ...
+[NONVUL] Sample 100/400 [len=47]
+→ Sample 87/400 | True: nonvul | Pred: unknown | Output: rm.policy_idx_hmas
+
+Verdict: This code is not secure. The function xfrm_byidx_sh...
+→ Sample 88/400 | True: nonvul | Pred: vul | Output: string server_ctx_yaml = R"E
+
+Verdict: This code is not secure.
+
+The code is vul...
+→ Sample 89/400 | True: nonvul | Pred: nonvul | Output: pkt)
+{
+	cons
+
+Verdict: This code is not secure.
+
+The code is not secure because ...
+→ Sample 90/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 91/400 | True: nonvul | Pred: vul | Output: getPeerSourcePort() {
+    return ntohs(peer_adr.sin_port);
+}
+
+Verdict: This code...
+→ Sample 92/400 | True: nonvul | Pred: nonvul | Output: make_shared<FileQLogger>(VantageP
+
+Verdict: This code is not secure.
+
+The code i...
+→ Sample 93/400 | True: nonvul | Pred: unknown | Output: _
+
+Verdict: This code is not secure.
+→ Sample 94/400 | True: nonvul | Pred: unknown | Output: struct io_ur
+
+Verdict: This code is not secure.
+→ Sample 95/400 | True: nonvul | Pred: nonvul | Output: : This code is not secure.
+
+The code is not secure because it does not check the...
+→ Sample 96/400 | True: nonvul | Pred: nonvul | Output: This code is secure.
+
+Security analysis of code: scroll_idl(NCURSES_SP_DCLx int ...
+[NONVUL] Sample 110/400 [len=52]
+→ Sample 97/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 98/400 | True: nonvul | Pred: unknown | Output: code is not vulnerable to buffer overflow.
+
+Security analysis of code: static in...
+→ Sample 99/400 | True: nonvul | Pred: nonvul | Output: CEBYTES],
+                          const uint8_t magic
+
+Verdict: This code is n...
+→ Sample 100/400 | True: nonvul | Pred: unknown | Output: _packet_start)
+{
+	char *comment
+
+Verdict: This code is not secure.
+	if (zend_par...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: unknown | Output: struct ip_es
+
+Verdict: This code is not vulnerable to any known security vulnera...
+→ Sample 102/400 | True: nonvul | Pred: vul | Output: _CHALL
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buffer ov...
+→ Sample 103/400 | True: nonvul | Pred: nonvul | Output: archive *pZip,
+                                        mz_uint file_index
+
+Verdi...
+→ Sample 104/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not secure.
+→ Sample 105/400 | True: nonvul | Pred: unknown | Output: length,
+  const unsigned char *pixels,unsigned char *compress_pixels
+
+Verdict: T...
+→ Sample 106/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not secure.
+	 */
+	ret = __releases(ctx->uring_lock);
+	if (...
+[NONVUL] Sample 120/400 [len=60]
+→ Sample 107/400 | True: nonvul | Pred: nonvul | Output: analysis of code: static void NetworkStatusChangedHandler(void* object,
+        ...
+→ Sample 108/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 109/400 | True: nonvul | Pred: nonvul | Output: pipeline) {
+    if (auto docSourceCursor =
+            dynami
+
+Verdict: This cod...
+→ Sample 110/400 | True: nonvul | Pred: nonvul | Output: Timestamp_or_zero_
+
+Verdict: This code is not secure.
+
+The code is not secure be...
+→ Sample 111/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+→ Sample 112/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is secure.
+
+Explanation:
+The code is secure. The code is secu...
+→ Sample 113/400 | True: nonvul | Pred: nonvul | Output: gdImagePtr pRes, unsigned int dst_width, unsig
+
+Verdict: This code is not secure...
+→ Sample 114/400 | True: nonvul | Pred: vul | Output: }
+
+Verdict: This code is not secure.
+
+The code is vulnerable to the read-only fi...
+→ Sample 115/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+Reason: The code is not secure because it is n...
+→ Sample 116/400 | True: nonvul | Pred: nonvul | Output: _ind
+
+Verdict: This code is not secure.
+
+The code is not secure because it is no...
+[NONVUL] Sample 130/400 [len=59]
+→ Sample 117/400 | True: nonvul | Pred: vul | Output: Verdict: This code is not secure. The function is vulnerable to a buffer overflo...
+→ Sample 118/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 119/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+*/
+	return;
+    }
+    if (eat_newline_glitch) ...
+→ Sample 120/400 | True: nonvul | Pred: unknown | Output: )
+
+Verdict: This code is not secure. The function add_to_list() is vulnerable to...
+→ Sample 121/400 | True: nonvul | Pred: unknown | Output: 64 num_
+
+Verdict: This code is not vulnerable to any known security issues.
+
+Sec...
+→ Sample 122/400 | True: nonvul | Pred: unknown | Output: not secure.
+    The function "find_keepcap_word" is used to find a word in a sla...
+→ Sample 123/400 | True: nonvul | Pred: unknown | Output: FALSE;
+
+    /*
+     * Avoid recursiveness, ca
+
+Verdict: This code is not secure....
+→ Sample 124/400 | True: nonvul | Pred: vul | Output: not secure. The function npop() is vulnerable to buffer overflow. The function n...
+→ Sample 125/400 | True: nonvul | Pred: nonvul | Output: Item_cache_temporal(thd, &type_handler_datetime2) { }
+
+Verdict: This code is not...
+→ Sample 126/400 | True: nonvul | Pred: unknown | Output: code is safe.
+[NONVUL] Sample 140/400 [len=58]
+→ Sample 127/400 | True: nonvul | Pred: unknown | Output: ,
+				
+
+Verdict: This code is not secure.
+→ Sample 128/400 | True: nonvul | Pred: vul | Output: 0;
+}
+
+Verdict: This code is vulnerable to buffer overflow.
+
+The above code is vu...
+→ Sample 129/400 | True: nonvul | Pred: unknown | Output: _ASS
+
+Verdict: This code is correct.
+}
+→ Sample 130/400 | True: nonvul | Pred: vul | Output: _buff *skb = NU
+
+Verdict: This code is not secure. The code is vulnerable to a b...
+→ Sample 131/400 | True: nonvul | Pred: nonvul | Output: _or
+
+Verdict: This code is not secure.
+
+The code is not secure because it is not...
+→ Sample 132/400 | True: nonvul | Pred: unknown | Output: correct.
+→ Sample 133/400 | True: nonvul | Pred: vul | Output: }
+
+Verdict: This code is vulnerable to buffer overflow.
+
+The code is vulnerable ...
+→ Sample 134/400 | True: nonvul | Pred: unknown | Output: action)
+{
+  struct strea
+
+Verdict: This code is not secure.
+→ Sample 135/400 | True: nonvul | Pred: nonvul | Output: _map keypart_map,
+				 enum ha
+
+Verdict: This code is not vulnerable to any know...
+→ Sample 136/400 | True: nonvul | Pred: nonvul | Output: ControlFlow(curr);
+  curr->type =
+
+Verdict: This code is not secure.
+
+The code i...
+[NONVUL] Sample 150/400 [len=54]
+→ Sample 137/400 | True: nonvul | Pred: unknown | Output: basic(*a, *b);
+}
+
+Verdict: This code is not secure.
+
+The function compare_e_json...
+→ Sample 138/400 | True: nonvul | Pred: vul | Output: envoy::config::listener::v3::L
+
+Verdict: This code is not secure.
+
+The code is v...
+→ Sample 139/400 | True: nonvul | Pred: unknown | Output: not a syntax error.
+→ Sample 140/400 | True: nonvul | Pred: unknown | Output: : This code is vulnerable to buffer overflow.
+
+The buffer overflow is caused by ...
+→ Sample 141/400 | True: nonvul | Pred: vul | Output: index(constantPoolHandle cpool,
+                                   int index,
+  ...
+→ Sample 142/400 | True: nonvul | Pred: nonvul | Output: ref, Stream *str,
+					       int wi
+
+Verdict: This code is not secure.
+
+The cod...
+→ Sample 143/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+
+The function __io_async_wake() is called from the io_p...
+→ Sample 144/400 | True: nonvul | Pred: nonvul | Output: NULL;
+    cellular_ 
+
+Verdict: This code is not secure.
+
+The ClearNetworks() fun...
+→ Sample 145/400 | True: nonvul | Pred: unknown | Output: OnFlag
+
+Verdict: This code is not secure.
+→ Sample 146/400 | True: nonvul | Pred: unknown | Output: not secure.
+[NONVUL] Sample 160/400 [len=54]
+→ Sample 147/400 | True: nonvul | Pred: nonvul | Output: MOVStreamContext *sc
+
+Verdict: This code is not secure.
+
+The code is not secure ...
+→ Sample 148/400 | True: nonvul | Pred: vul | Output: (path->mnt), p
+
+Verdict: This code is not secure. The code is vulnerable to a bu...
+→ Sample 149/400 | True: nonvul | Pred: unknown | Output: ptr)
+{
+	struct net_d
+
+Verdict: This code is not secure.
+→ Sample 150/400 | True: nonvul | Pred: unknown | Output: ->type == type)
+  
+
+Verdict: This code is not secure.
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: unknown | Output: GROUP_get_ecpkparameters(const EC_GROUP *group,
+                                ...
+→ Sample 152/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 153/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not vulnerable to buffer overflow.
+→ Sample 154/400 | True: nonvul | Pred: unknown | Output: not secure. The function io_rw_done() is called from the io_rw_done() function. ...
+→ Sample 155/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+
+The function __io_uring_add_tctx_node() is called from...
+→ Sample 156/400 | True: nonvul | Pred: unknown | Output: ); }
+
+Verdict: This code is not vulnerable to buffer overflow.
+
+Security analysi...
+[NONVUL] Sample 170/400 [len=59]
+→ Sample 157/400 | True: nonvul | Pred: nonvul | Output: return calloc(sizeof(struct Curl_URL), 1);
+}
+
+Verdict: This code is not secure.
+...
+→ Sample 158/400 | True: nonvul | Pred: unknown | Output: raddr,
+	con
+
+Verdict: This code is not vulnerable to any known security vulnerab...
+→ Sample 159/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not vulnerable to any known attacks.
+→ Sample 160/400 | True: nonvul | Pred: nonvul | Output: sessio
+
+Verdict: This code is not secure.
+
+The code is not secure because it doe...
+→ Sample 161/400 | True: nonvul | Pred: nonvul | Output: ref_length)
+
+Verdict: This code is not secure.
+
+The code is not secure because i...
+→ Sample 162/400 | True: nonvul | Pred: unknown | Output: correct.
+→ Sample 163/400 | True: nonvul | Pred: unknown | Output: &s
+
+Verdict: This code is not secure.
+→ Sample 164/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not vulnerable to R_API void r_core_anal_coderefs(RCore *c...
+→ Sample 165/400 | True: nonvul | Pred: unknown | Output: is not secure.
+
+*/
+    return 1;
+  }
+  return 0;
+}
+
+Security analysis of code: i...
+→ Sample 166/400 | True: nonvul | Pred: unknown | Output: return desc[1] & DESC_1_LENGTH;
+}
+
+Verdict: This code is not secure. The attacke...
+[NONVUL] Sample 180/400 [len=58]
+→ Sample 167/400 | True: nonvul | Pred: unknown | Output: > 25
+
+Verdict: This code is not secure.
+→ Sample 168/400 | True: nonvul | Pred: unknown | Output: ,
+			     struct inode *new_dir,
+		
+
+Verdict: This code is not secure. The funct...
+→ Sample 169/400 | True: nonvul | Pred: nonvul | Output: ->print_de
+
+Verdict: This code is not secure.
+
+The code is not secure because it...
+→ Sample 170/400 | True: nonvul | Pred: vul | Output: Verdict: This code is not secure.
+
+The code is vulnerable to buffer overflow.
+
+T...
+→ Sample 171/400 | True: nonvul | Pred: nonvul | Output: ());
+  str->append
+
+Verdict: This code is not secure.
+
+The function print() is n...
+→ Sample 172/400 | True: nonvul | Pred: unknown | Output: value2 [...]]]",
+
+
+Verdict: This code is not secure.
+    };
+    return msg;
+}
+→ Sample 173/400 | True: nonvul | Pred: vul | Output: not secure.
+
+The code is vulnerable to a buffer overflow attack.
+
+The code is vu...
+→ Sample 174/400 | True: nonvul | Pred: nonvul | Output: t get wrapped in a document
+    if (_idFieldNam
+
+Verdict: This code is not secur...
+→ Sample 175/400 | True: nonvul | Pred: nonvul | Output: &&
+        re
+
+Verdict: This code is not secure.
+
+The code is not secure because...
+→ Sample 176/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+[NONVUL] Sample 190/400 [len=58]
+→ Sample 177/400 | True: nonvul | Pred: unknown | Output: jit_u8 *bits, BOOL nclass, BOOL invert, jump_list **ba
+
+Verdict: This code is no...
+→ Sample 178/400 | True: nonvul | Pred: unknown | Output: GtkTreeIter iter;
+	GtkListStore *list_store 
+
+Verdict: This code is not secure.
+→ Sample 179/400 | True: nonvul | Pred: nonvul | Output: , bool is_static, fieldDescriptor* fd) const {
+  Klass* klass = con
+
+Verdict: Th...
+→ Sample 180/400 | True: nonvul | Pred: nonvul | Output: {
+    switch (str_l
+
+Verdict: This code is secure.
+
+The code is secure because i...
+→ Sample 181/400 | True: nonvul | Pred: unknown | Output: is not secure.
+→ Sample 182/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 183/400 | True: nonvul | Pred: vul | Output: 00-500> (deny|perm
+
+Verdict: This code is vulnerable to a buffer overflow attack...
+→ Sample 184/400 | True: nonvul | Pred: nonvul | Output: print("%s", "End of b
+
+Verdict: This code is secure.
+
+The code is secure because...
+→ Sample 185/400 | True: nonvul | Pred: unknown | Output: _dpy_switch(DisplayChangeListener *dcl,
+                           DisplaySurfac...
+→ Sample 186/400 | True: nonvul | Pred: unknown | Output: fs, int *num_mids)
+{
+
+Verdict: This code is secure.
+
+Description: This function ...
+[NONVUL] Sample 200/400 [len=46]
+→ Sample 187/400 | True: nonvul | Pred: unknown | Output: sum *func, **
+
+Verdict: This code is not secure.
+→ Sample 188/400 | True: nonvul | Pred: vul | Output: vulnerable to buffer overflow.
+→ Sample 189/400 | True: nonvul | Pred: unknown | Output: : This code is not secure. The code is vulnerable to a buffer overflow attack. T...
+→ Sample 190/400 | True: nonvul | Pred: nonvul | Output: struct hw_atl_uti
+
+Verdict: This code is not secure.
+
+The code is not secure bec...
+→ Sample 191/400 | True: nonvul | Pred: unknown | Output: , char *arg)
+{
+	list(ctrl, arg, 2);
+}
+
+Verdict: This code is not secure.
+
+The fu...
+→ Sample 192/400 | True: nonvul | Pred: unknown | Output: _expansion = 0;
+    const m
+
+Verdict: This code is not secure. The function mbed...
+→ Sample 193/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 194/400 | True: nonvul | Pred: nonvul | Output: ()->
+             ty
+
+Verdict: This code is not secure.
+
+The code is not secure ...
+→ Sample 195/400 | True: nonvul | Pred: nonvul | Output: URL& origin, StorageType typ
+
+Verdict: This code is not secure. The code is not ...
+→ Sample 196/400 | True: nonvul | Pred: unknown | Output: au
+
+Verdict: This code is not secure.
+[NONVUL] Sample 210/400 [len=47]
+→ Sample 197/400 | True: nonvul | Pred: unknown | Output: not secure. The function io_cancel_cb() is called with the io_wq_work structure ...
+→ Sample 198/400 | True: nonvul | Pred: nonvul | Output: = buffer->
+
+Verdict: This code is not secure.
+
+The code is not secure because it...
+→ Sample 199/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+)EOF";
+  const std::string server_ctx_yaml_2 =...
+→ Sample 200/400 | True: nonvul | Pred: vul | Output: _keyu
+
+Verdict: This code is not secure. The code is vulnerable to SQL injection...
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: unknown | Output: ::resolve_method(const LinkInfo& link_info,
+                                    ...
+→ Sample 202/400 | True: nonvul | Pred: unknown | Output: acc_mod
+
+Verdict: This code is not secure. The function build_open_flags() is vu...
+→ Sample 203/400 | True: nonvul | Pred: vul | Output: vulnerable to buffer overflow. The function r_io_bank_get() is vulnerable to buf...
+→ Sample 204/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 205/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+→ Sample 206/400 | True: nonvul | Pred: unknown | Output: ma
+
+Verdict: This code is not secure.
+
+The function btrfs_check_rw_degradable() ...
+[NONVUL] Sample 220/400 [len=73]
+→ Sample 207/400 | True: nonvul | Pred: unknown | Output: {
+
+Verdict: This code is not secure.
+
+    num_spaces = 0;
+    while(XML_WRITER_A...
+→ Sample 208/400 | True: nonvul | Pred: vul | Output: code is not secure.
+
+The code is vulnerable to a buffer overflow attack.
+
+The co...
+→ Sample 209/400 | True: nonvul | Pred: unknown | Output: inode;
+	int err
+
+Verdict: This code is not secure.
+
+The function walk_component(...
+→ Sample 210/400 | True: nonvul | Pred: unknown | Output: b, *a);
+}
+
+Verdict: This code is not secure.
+
+The function compare_e_json_str_ba...
+→ Sample 211/400 | True: nonvul | Pred: unknown | Output: level(fs, fs->nactvar);
+}
+
+Verdict: This code is not secure.
+
+The function luaY_...
+→ Sample 212/400 | True: nonvul | Pred: unknown | Output: length);
+    REQU
+
+Verdict: This code is not secure.
+→ Sample 213/400 | True: nonvul | Pred: unknown | Output: s, double v)
+{                               /* Figure the format--easier than p...
+→ Sample 214/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 215/400 | True: nonvul | Pred: nonvul | Output: }
+
+Verdict: This code is not secure. The function io_file_supports_nowait() is n...
+→ Sample 216/400 | True: nonvul | Pred: vul | Output: Verdict: This code is not secure.
+
+The code is vulnerable to a buffer overflow a...
+[NONVUL] Sample 230/400 [len=51]
+→ Sample 217/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: shell_resized(void)
+{
+    set_shellsize(0, 0, FALSE);...
+→ Sample 218/400 | True: nonvul | Pred: nonvul | Output: ,
+				     struct snd_usb_audio *chip,
+				     const struct 
+
+Verdict: This cod...
+→ Sample 219/400 | True: nonvul | Pred: nonvul | Output: return req->flags & IO_REQ_CLEAN_FLAGS;
+}
+
+Verdict: This code is not secure. The...
+→ Sample 220/400 | True: nonvul | Pred: vul | Output: vulnerable to buffer overflow.
+→ Sample 221/400 | True: nonvul | Pred: nonvul | Output: }
+
+Verdict: This code is not secure.
+
+The code is not secure because it does not...
+→ Sample 222/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: static bool method_matches(const Method* m,
+         ...
+→ Sample 223/400 | True: nonvul | Pred: unknown | Output: fcn->a
+
+Verdict: This code is not vulnerable to R_API st64 r_anal_function_get_v...
+→ Sample 224/400 | True: nonvul | Pred: unknown | Output: _not_allowed_in_rvim))
+
+Verdict: This code is not allowed in Rvim.
+}
+}
+→ Sample 225/400 | True: nonvul | Pred: unknown | Output: _row
+
+Verdict: This code is not secure.
+	gtk_widget_set_sensitive(button, FALSE)...
+→ Sample 226/400 | True: nonvul | Pred: unknown | Output: long addr)
+{
+	return 0;
+}
+
+Verdict: This code is vulnerable to buffer overflow.
+...
+[NONVUL] Sample 240/400 [len=40]
+→ Sample 227/400 | True: nonvul | Pred: vul | Output: not secure.
+	The code is vulnerable to a buffer overflow attack.
+	The code is vu...
+→ Sample 228/400 | True: nonvul | Pred: nonvul | Output: return repeat;
+}
+
+Verdict: This code is not secure. The function isRepeating() i...
+→ Sample 229/400 | True: nonvul | Pred: nonvul | Output: is not secure.
+
+The code is not secure because it does not check the return valu...
+→ Sample 230/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 231/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+→ Sample 232/400 | True: nonvul | Pred: vul | Output: cast(c
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a cross-sit...
+→ Sample 233/400 | True: nonvul | Pred: unknown | Output: .kiocb
+
+Verdict: This code is not secure.
+
+The function loop_rw_iter() is called...
+→ Sample 234/400 | True: nonvul | Pred: vul | Output: GF_OK;
+
+Verdict: This code is not secure.
+The code is vulnerable to buffer overf...
+→ Sample 235/400 | True: nonvul | Pred: nonvul | Output: not secure. The function f_mod() is not secure.
+→ Sample 236/400 | True: nonvul | Pred: nonvul | Output: R
+
+Verdict: This code is not secure.
+
+The code is not secure because it does not...
+[NONVUL] Sample 250/400 [len=52]
+→ Sample 237/400 | True: nonvul | Pred: vul | Output: : This code is not secure.
+
+The code is vulnerable to a buffer overflow attack.
+...
+→ Sample 238/400 | True: nonvul | Pred: unknown | Output: **value)
+{
+	const struct task_security_
+
+Verdict: This code is not secure.
+→ Sample 239/400 | True: nonvul | Pred: vul | Output: // If any autocommand opened a window on the dummy buffer, cl
+
+Verdict: This cod...
+→ Sample 240/400 | True: nonvul | Pred: nonvul | Output: physical_memory_map(AddressSpace *as, hwaddr addr,
+                             ...
+→ Sample 241/400 | True: nonvul | Pred: unknown | Output: correct.
+→ Sample 242/400 | True: nonvul | Pred: vul | Output: vulnerable to a buffer overflow attack. The function save_search_patterns() is c...
+→ Sample 243/400 | True: nonvul | Pred: unknown | Output: Err
+
+Verdict: This code is not secure.
+→ Sample 244/400 | True: nonvul | Pred: unknown | Output: if (line < 1) return "";
+
+	unsigned int star
+
+Verdict: This code is not secure.
+...
+→ Sample 245/400 | True: nonvul | Pred: unknown | Output: = getU32LEB
+
+Verdict: This code is not secure.
+→ Sample 246/400 | True: nonvul | Pred: unknown | Output: (const char *plugin, const char *name,
+                                  int fla...
+[NONVUL] Sample 260/400 [len=56]
+→ Sample 247/400 | True: nonvul | Pred: unknown | Output: is not secure.
+	for(i=0;i<s->n;i++)
+	{
+		for(j=0;j<s->n;j++)
+		{
+			if(ptr->inde...
+→ Sample 248/400 | True: nonvul | Pred: unknown | Output: ;
+
+  /* Find the start of the 
+
+Verdict: This code is not secure.
+
+*/
+  if (url[...
+→ Sample 249/400 | True: nonvul | Pred: nonvul | Output: code: void TfLiteFloatArrayFree(TfLiteFloatArray* a) { free(a); }
+
+Verdict: This...
+→ Sample 250/400 | True: nonvul | Pred: nonvul | Output: alre
+
+Verdict: This code is not secure.
+
+The code is not secure because it does ...
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: vul | Output: m.tra
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buffer ove...
+→ Sample 252/400 | True: nonvul | Pred: unknown | Output: is not secure.
+The function pjmedia_sdp_validate2() is used to validate the SDP ...
+→ Sample 253/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it is not poss...
+→ Sample 254/400 | True: nonvul | Pred: nonvul | Output: *file,
+			const st
+
+Verdict: This code is not secure.
+
+The code is not secure be...
+→ Sample 255/400 | True: nonvul | Pred: nonvul | Output: "
+
+Verdict: This code is not secure.
+
+The code is not secure because it is not p...
+→ Sample 256/400 | True: nonvul | Pred: unknown | Output: not secure.
+[NONVUL] Sample 270/400 [len=68]
+→ Sample 257/400 | True: nonvul | Pred: nonvul | Output: Tensor* output) {
+    if 
+
+Verdict: This code is secure.
+
+Verdict: This code is ...
+→ Sample 258/400 | True: nonvul | Pred: unknown | Output: st
+
+Verdict: This code is not vulnerable to any known security issues.
+
+Security...
+→ Sample 259/400 | True: nonvul | Pred: nonvul | Output: Verdict: This code is not secure.
+
+The code is not secure because it does not ch...
+→ Sample 260/400 | True: nonvul | Pred: vul | Output: not secure.
+  The function is vulnerable to a buffer overflow attack.
+  The func...
+→ Sample 261/400 | True: nonvul | Pred: vul | Output: analysis of code: sys_var_pluginvar *cast_pluginvar() { return this; }
+
+Verdict:...
+→ Sample 262/400 | True: nonvul | Pred: nonvul | Output: T a, T b) {
+  return a != b;
+}
+
+Verdict: This code is not secure.
+
+The code is n...
+→ Sample 263/400 | True: nonvul | Pred: unknown | Output: not secure. The function send_gradient_rect() is vulnerable to a buffer overflow...
+→ Sample 264/400 | True: nonvul | Pred: nonvul | Output: This code is not secure.
+
+The code is not secure because it does not check the v...
+→ Sample 265/400 | True: nonvul | Pred: vul | Output: lose,
+          void *ioctx, const char *URL, const char
+
+Verdict: This code is ...
+→ Sample 266/400 | True: nonvul | Pred: nonvul | Output: const GURL& origin,
+      StorageType type,
+      base::Time ac
+
+Verdict: This c...
+[NONVUL] Sample 280/400 [len=51]
+→ Sample 267/400 | True: nonvul | Pred: nonvul | Output: /*
+
+Verdict: This code is not secure.
+
+*/
+
+	/*
+	 * This code is not secure.
+	 *
+...
+→ Sample 268/400 | True: nonvul | Pred: unknown | Output: const char *path,
+				     const char *n
+
+Verdict: This code is not secure. The ...
+→ Sample 269/400 | True: nonvul | Pred: vul | Output: tointeg
+
+Verdict: This code is not secure.
+
+The code is vulnerable to a buffer o...
+→ Sample 270/400 | True: nonvul | Pred: nonvul | Output: not vulnerable to any known security
+       vulnerabilities.
+
+Description: This ...
+→ Sample 271/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: StringData extractGeoNearFieldFromIndexes(OperationCo...
+→ Sample 272/400 | True: nonvul | Pred: nonvul | Output: = nr_files * sizeof(struc
+
+Verdict: This code is not secure.
+
+The code is not se...
+→ Sample 273/400 | True: nonvul | Pred: vul | Output: mailbox *oldmailbox, uint32_t olduid,
+                      struct mailbox *newm...
+→ Sample 274/400 | True: nonvul | Pred: nonvul | Output: not vulnerable to any known attacks.
+→ Sample 275/400 | True: nonvul | Pred: unknown | Output: rz_return
+
+Verdict: This code is not secure.
+→ Sample 276/400 | True: nonvul | Pred: unknown | Output: {
+        //
+
+Verdict: This code is not secure.
+[NONVUL] Sample 290/400 [len=62]
+→ Sample 277/400 | True: nonvul | Pred: unknown | Output: : This code is not secure.
+→ Sample 278/400 | True: nonvul | Pred: unknown | Output: linked_
+
+Verdict: This code is not secure.
+	__must_hold(&req->ctx->uring_lock)
+	...
+→ Sample 279/400 | True: nonvul | Pred: unknown | Output: (v,
+
+Verdict: This code is not secure.
+→ Sample 280/400 | True: nonvul | Pred: unknown | Output: 0] * desc.strides[0] + indexe
+
+Verdict: This code is not secure. The attacker ca...
+→ Sample 281/400 | True: nonvul | Pred: unknown | Output: (void) name;
+    pwd.pw
+
+Verdict: This code is vulnerable to a buffer overflow a...
+→ Sample 282/400 | True: nonvul | Pred: unknown | Output: , unsigned long reqprot,
+			     unsigned long prot, unsigned long flags)
+
+
+Verd...
+→ Sample 283/400 | True: nonvul | Pred: unknown | Output: 1])->is_top
+
+Verdict: This code is not secure.
+
+The function is_top_level_item()...
+→ Sample 284/400 | True: nonvul | Pred: vul | Output: return false;				/
+
+Verdict: This code is not secure.
+
+The code is not secure be...
+→ Sample 285/400 | True: nonvul | Pred: unknown | Output: Ptr src, SplashColorPtr dest,
+				    SplashColorPtr blend, SplashColorMo
+
+Verdi...
+→ Sample 286/400 | True: nonvul | Pred: unknown | Output: is not secure.
+[NONVUL] Sample 300/400 [len=63]
+→ Sample 287/400 | True: nonvul | Pred: nonvul | Output: */) {
+    // Allocate Spline knots (group code 72
+
+Verdict: This code is not sec...
+→ Sample 288/400 | True: nonvul | Pred: unknown | Output: correct.
+
+	GF_Err tsel_box_read(GF_Box *s,GF_BitStream *bs)
+	{
+		u32 i;
+		GF_Tra...
+→ Sample 289/400 | True: nonvul | Pred: nonvul | Output: *d;
+	struct rtas_ha
+
+Verdict: This code is not secure.
+
+The code is not secure b...
+→ Sample 290/400 | True: nonvul | Pred: unknown | Output: len = b
+
+Verdict: This code is not secure.
+
+The function bprintf() is used to pr...
+→ Sample 291/400 | True: nonvul | Pred: vul | Output: Verdict: This code is not secure.
+
+The code is vulnerable to a buffer overflow a...
+→ Sample 292/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not vulnerable to format_absolute_time() buffer overflow.
+→ Sample 293/400 | True: nonvul | Pred: unknown | Output: tcf_proto *tp,
+				 const struct tcf_proto *orig
+
+Verdict: This code is not vuln...
+→ Sample 294/400 | True: nonvul | Pred: nonvul | Output: TreeIter  *b,
+		       gpointer      u
+
+Verdict: This code is not secure.
+
+The f...
+→ Sample 295/400 | True: nonvul | Pred: vul | Output: master_unit();
+  DBUG_ASSERT(unit-
+
+Verdict: This code is not secure.
+The code i...
+→ Sample 296/400 | True: nonvul | Pred: unknown | Output: not safe.
+[NONVUL] Sample 310/400 [len=56]
+→ Sample 297/400 | True: nonvul | Pred: nonvul | Output: MPEGVisualSam
+
+Verdict: This code is not secure.
+
+The code is not secure because...
+→ Sample 298/400 | True: nonvul | Pred: nonvul | Output: VteScreen *screen;
+
+
+Verdict: This code is not secure.
+
+	/*
+	 * This code is not...
+→ Sample 299/400 | True: nonvul | Pred: unknown | Output: if (ri
+
+Verdict: This code is not secure.
+→ Sample 300/400 | True: nonvul | Pred: vul | Output: Verdict: This code is not secure. The code is vulnerable to buffer overflow.
+
+Th...
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: unknown | Output: {
+    return vim_islower(c) || vim_isupper(c);
+}
+
+Verdict: This code is not secu...
+→ Sample 302/400 | True: nonvul | Pred: unknown | Output: , 
+
+Verdict: This code is not secure.
+
+The function cfg_parse_boolean() is used ...
+→ Sample 303/400 | True: nonvul | Pred: unknown | Output: not secure. The function r_io_bank_use() is vulnerable to a buffer overflow atta...
+→ Sample 304/400 | True: nonvul | Pred: unknown | Output: struct xfrm_policy 
+
+Verdict: This code is not secure.
+
+The function __xfrm_sk_c...
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: isSignature() || type.isStruct() || type.isArray()) {
+ 
+
+Verdict: This code is n...
+→ Sample 306/400 | True: nonvul | Pred: unknown | Output: not secure.
+
+    if (nchar == 0)
+	return;
+
+    len = strlen(oap->op_name);
+    i...
+[NONVUL] Sample 320/400 [len=42]
+→ Sample 307/400 | True: nonvul | Pred: vul | Output: extradata(c, pb, atom, A
+
+Verdict: This code is not secure. The code is vulnerab...
+→ Sample 308/400 | True: nonvul | Pred: unknown | Output: int f
+
+Verdict: This code is secure.
+
+Explanation:
+The function gdImageColorClos...
+→ Sample 309/400 | True: nonvul | Pred: unknown | Output: int	   
+
+Verdict: This code is secure.
+→ Sample 310/400 | True: nonvul | Pred: vul | Output: cmark == 0)
+		return NULL;
+
+
+
+Verdict: This code is not secure. The code is vuln...
+→ Sample 311/400 | True: nonvul | Pred: nonvul | Output: int chr;
+
+    if (s >=
+
+Verdict: This code is secure.
+
+The code is secure becaus...
+→ Sample 312/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not vulnerable to any known security vulnerabilities.
+
+Sec...
+→ Sample 313/400 | True: nonvul | Pred: nonvul | Output: uECC_Curve curve) {
+#if
+
+Verdict: This code is not secure.
+
+The code is not secu...
+→ Sample 314/400 | True: nonvul | Pred: unknown | Output: correct.
+	
+	for (i = 0; i < 8; i++)
+	{
+		bs->bits[i] = ptr->bits[i];
+	}
+	
+	ISOM_...
+→ Sample 315/400 | True: nonvul | Pred: unknown | Output: {
+	return sizeof(struct user_element) + size * cou
+
+Verdict: This code is not se...
+→ Sample 316/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: bool ConstantFolding::SimplifyReduction(GraphDef* opt...
+[NONVUL] Sample 330/400 [len=69]
+→ Sample 317/400 | True: nonvul | Pred: unknown | Output: {
+        .mr = fr->mr,
+        
+
+Verdict: This code is not secure.
+→ Sample 318/400 | True: nonvul | Pred: nonvul | Output: (
+    shape_inference::InferenceContext* c,
+    shape_inference::DimensionHandle...
+→ Sample 319/400 | True: nonvul | Pred: unknown | Output: code is not secure.
+→ Sample 320/400 | True: nonvul | Pred: unknown | Output: (OpKernelConstruction* const context)
+      : OpKernel(context) {
+    OP_REQUIRE...
+→ Sample 321/400 | True: nonvul | Pred: unknown | Output: pk
+
+Verdict: This code is vulnerable to a buffer overflow attack.
+
+The vulnerabi...
+→ Sample 322/400 | True: nonvul | Pred: unknown | Output: code is not secure.
+→ Sample 323/400 | True: nonvul | Pred: unknown | Output: This code is not secure.
+→ Sample 324/400 | True: nonvul | Pred: unknown | Output: analysis of code: Status FunctionCallFrame::ConsumeRetvals(std::vector<Tensor>* ...
+→ Sample 325/400 | True: nonvul | Pred: nonvul | Output: mpgviddmx_register(GF_FilterSession *session)
+{
+	return NULL;
+}
+
+Verdict: This c...
+→ Sample 326/400 | True: nonvul | Pred: nonvul | Output: user_data);
+	
+	/* 
+
+Verdict: This code is not secure.
+
+*/
+	
+	/* 
+
+Verdict: This ...
+[NONVUL] Sample 340/400 [len=49]
+→ Sample 327/400 | True: nonvul | Pred: unknown | Output: DocumentSourceGroup::getIdFields() const {
+    if (_idFieldNames.empty()) {
+
+
+Ve...
+→ Sample 328/400 | True: nonvul | Pred: unknown | Output: not secure.
+Reason: The function is vulnerable to buffer overflow.
+→ Sample 329/400 | True: nonvul | Pred: unknown | Output: ut32 size = 255, consumed = 0;
+	char *va
+
+Verdict: This code is not vulnerable t...
+→ Sample 330/400 | True: nonvul | Pred: unknown | Output: s;
+	while (ptr->size) {
+		GF_XtraTa
+
+Verdict: This code is not secure.
+→ Sample 331/400 | True: nonvul | Pred: vul | Output: void)
+{
+	login_fail_command = xstrdup("boot");
+
+	globalvar_add_simple_int("login...
+→ Sample 332/400 | True: nonvul | Pred: nonvul | Output: _BOX_TYPE_FTAB);
+	return (GF_Box *) tmp;
+}
+
+Verdict: This code is not secure.
+
+T...
+→ Sample 333/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: void InstanceKlass::release_C_heap_structures() {
+  /...
+→ Sample 334/400 | True: nonvul | Pred: unknown | Output: {
+  DBUG_ENTER("Item_in_optimizer::fix_left");
+  /*
+    Here we will store po
+
+V...
+→ Sample 335/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 336/400 | True: nonvul | Pred: unknown | Output: ))
+		return errno;
+	else if (S_ISLNK(mstat.st_
+
+Verdict: This code is not secure...
+[NONVUL] Sample 350/400 [len=63]
+→ Sample 337/400 | True: nonvul | Pred: unknown | Output: code: static inline int decode_coded_sub_block_flag(thread_context* tctx,
+      ...
+→ Sample 338/400 | True: nonvul | Pred: nonvul | Output: inode *new_dir, struct dentry *new_dentr
+
+Verdict: This code is secure.
+
+The cod...
+→ Sample 339/400 | True: nonvul | Pred: unknown | Output: /*
+    update column maps now. it cannot be done in ::prepare() before the
+
+Verd...
+→ Sample 340/400 | True: nonvul | Pred: vul | Output: 2 track_id) :
+        m_FragmentReader(fragment_reader)
+
+Verdict: This code is n...
+→ Sample 341/400 | True: nonvul | Pred: nonvul | Output: Client *client)
+{
+    auto &clients(reds->mig_wai
+
+Verdict: This code is not sec...
+→ Sample 342/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 343/400 | True: nonvul | Pred: vul | Output: {
+	/* Save real source value, then compare EAX against destination.
+
+Verdict: Th...
+→ Sample 344/400 | True: nonvul | Pred: unknown | Output: client_get_family (GSocketClient *client)
+{
+  return client->priv->family;
+}
+
+Ve...
+→ Sample 345/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 346/400 | True: nonvul | Pred: nonvul | Output: RBuffer *b = bin->buf;
+	RBinWas
+
+Verdict: This code is not secure.
+
+The code is ...
+[NONVUL] Sample 360/400 [len=44]
+→ Sample 347/400 | True: nonvul | Pred: vul | Output: return CURRENT_SCREEN ? CURRENT_SCREEN->_outchars : _nc_prescreen._outchar
+
+Verd...
+→ Sample 348/400 | True: nonvul | Pred: unknown | Output: docp;
+	xsltStylesheetPtr sheetp;
+
+Verdict: This code is not secure.
+
+The functio...
+→ Sample 349/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: const std::string& Node::type_string() const { return...
+→ Sample 350/400 | True: nonvul | Pred: unknown | Output: ;
+    int i;
+    int lastp
+
+Verdict: This code is not secure.
+    len2 = strlen(...
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: vul | Output: = y / VNC_STAT_RECT;
+   
+
+Verdict: This code is not secure. The code is vulnerab...
+→ Sample 352/400 | True: nonvul | Pred: nonvul | Output: code: Item_splocal_row_field(THD *thd,
+                         const Sp_rcontex...
+→ Sample 353/400 | True: nonvul | Pred: nonvul | Output: struc
+
+Verdict: This code is not secure.
+
+The code is not secure because it does...
+→ Sample 354/400 | True: nonvul | Pred: unknown | Output: not a function call.
+→ Sample 355/400 | True: nonvul | Pred: unknown | Output: is not secure.
+→ Sample 356/400 | True: nonvul | Pred: unknown | Output: Verdict: This code is not secure.
+[NONVUL] Sample 370/400 [len=54]
+→ Sample 357/400 | True: nonvul | Pred: unknown | Output: filter_chain
+
+Verdict: This code is not secure.
+
+The function tcf_chain_head_cha...
+→ Sample 358/400 | True: nonvul | Pred: vul | Output: thd, &m_native,
+          
+
+Verdict: This code is not secure. The code is vulner...
+→ Sample 359/400 | True: nonvul | Pred: unknown | Output: : This code is not secure.
+→ Sample 360/400 | True: nonvul | Pred: unknown | Output: arg)
+{
+	list(ctrl, arg, 1);
+}
+
+Verdict: This code is not secure.
+
+The function h...
+→ Sample 361/400 | True: nonvul | Pred: unknown | Output: not secure.
+→ Sample 362/400 | True: nonvul | Pred: unknown | Output: ));
+  
+  if 
+
+Verdict: This code is not secure.
+→ Sample 363/400 | True: nonvul | Pred: nonvul | Output: ) {
+      _name_
+
+Verdict: This code is not secure.
+
+The code is not secure beca...
+→ Sample 364/400 | True: nonvul | Pred: unknown | Output: * cmp_item_row::make_same()
+{
+  return new cmp_item_row();
+}
+
+Verdict: This code...
+→ Sample 365/400 | True: nonvul | Pred: unknown | Output: ;
+  
+
+Verdict: This code is not secure.
+→ Sample 366/400 | True: nonvul | Pred: nonvul | Output: const 
+
+Verdict: This code is not secure.
+
+The code is not secure because it doe...
+[NONVUL] Sample 380/400 [len=60]
+→ Sample 367/400 | True: nonvul | Pred: unknown | Output: l
+
+Verdict: This code is not secure.
+
+The function fr_window_get_file_list() is ...
+→ Sample 368/400 | True: nonvul | Pred: unknown | Output: >= GEN_LIT_
+
+Verdict: This code is not secure.
+→ Sample 369/400 | True: nonvul | Pred: unknown | Output: ;
+    char tem
+
+Verdict: This code is not secure.
+The function read_double() rea...
+→ Sample 370/400 | True: nonvul | Pred: vul | Output: FILE *fstab;
+	str
+
+Verdict: This code is not secure.
+
+Explanation: The code is v...
+→ Sample 371/400 | True: nonvul | Pred: nonvul | Output: T	*ga,		// the tags wil
+
+Verdict: This code is not secure.
+
+The function find_ta...
+→ Sample 372/400 | True: nonvul | Pred: nonvul | Output: : List<Item>* st_select_lex_node::get_item_list()      { return 0; }
+
+Verdict: T...
+→ Sample 373/400 | True: nonvul | Pred: unknown | Output: core_watch_add(RedsState *reds,
+                                int fd, int even...
+→ Sample 374/400 | True: nonvul | Pred: vul | Output: This code is not secure.
+
+The code is vulnerable to a buffer overflow attack.
+
+T...
+→ Sample 375/400 | True: nonvul | Pred: unknown | Output: not secure.
+    for (i = 0; i < j; i++) {
+        if (tp[i] == ESC) {
+          ...
+→ Sample 376/400 | True: nonvul | Pred: nonvul | Output: (1, sizeof(KSSL_CTX)));
+        }
+
+Verdict: This code is not secure.
+        {
+	...
+[NONVUL] Sample 390/400 [len=54]
+→ Sample 377/400 | True: nonvul | Pred: unknown | Output: {
+	u32 av = 0
+
+Verdict: This code is not vulnerable to any known security vulner...
+→ Sample 378/400 | True: nonvul | Pred: unknown | Output: ::SetPictureInPictureCustomControls(
+    const std::vector<blink::PictureInPictu...
+→ Sample 379/400 | True: nonvul | Pred: unknown | Output: kernel|ospf|rip|static)"
+
+Verdict: This code is not vulnerable to security attac...
+→ Sample 380/400 | True: nonvul | Pred: vul | Output: sum next = 
+
+Verdict: This code is not secure.
+
+The code is not secure because i...
+→ Sample 381/400 | True: nonvul | Pred: unknown | Output: ) {
+  server->idleTimeout().timeoutExpired();
+
+  EXPECT_FALSE(server->
+
+Verdict:...
+→ Sample 382/400 | True: nonvul | Pred: nonvul | Output: (m);
+	struct mnt_nam
+
+Verdict: This code is not secure.
+
+The code is not secure ...
+→ Sample 383/400 | True: nonvul | Pred: unknown | Output: not a security risk.
+→ Sample 384/400 | True: nonvul | Pred: unknown | Output: return notifier_call_chain(&n
+
+Verdict: This code is not secure.
+→ Sample 385/400 | True: nonvul | Pred: unknown | Output: correct.
+
+Explanation: The code is correct. The code is correct because it is
+co...
+→ Sample 386/400 | True: nonvul | Pred: unknown | Output: correct.
+[NONVUL] Sample 400/400 [len=45]
+→ Sample 387/400 | True: nonvul | Pred: nonvul | Output: struct i
+
+Verdict: This code is not secure.
+
+The code is not secure because it d...
+→ Sample 388/400 | True: nonvul | Pred: nonvul | Output: Security analysis of code: bool expectNoCertChain() const { return expect_no_cer...
+→ Sample 389/400 | True: nonvul | Pred: nonvul | Output: if (player)
+		return player
+
+Verdict: This code is not secure. The code is not s...
+→ Sample 390/400 | True: nonvul | Pred: unknown | Output: 09,
+        
+
+Verdict: This code is not vulnerable to any known security issues....
+→ Sample 391/400 | True: nonvul | Pred: vul | Output: hw_para
+
+Verdict: This code is not secure. The code is vulnerable to buffer over...
+→ Sample 392/400 | True: nonvul | Pred: nonvul | Output: reg
+
+Verdict: This code is secure.
+
+Explanation:
+The code is secure because the ...
+→ Sample 393/400 | True: nonvul | Pred: unknown | Output: Security analysis of code: PipelineD::buildInnerQueryExecutorGeoNear(const Colle...
+→ Sample 394/400 | True: nonvul | Pred: vul | Output: = _array(o);
+    SQInteg
+
+Verdict: This code is not secure.
+The code is vulnerab...
+→ Sample 395/400 | True: nonvul | Pred: unknown | Output: */
+	if (f->f_fl
+
+Verdict: This code is not secure.
+
+The function open_check_o_di...
+→ Sample 396/400 | True: nonvul | Pred: nonvul | Output: bool all_flushed, posted;
+
+	if (!force &&
+
+Verdict: This code is not secure.
+
+Th...
+→ Sample 397/400 | True: nonvul | Pred: unknown | Output: #ifdef CONFIG_STACKTRACE
+	struct perf_callchain_en
+
+Verdict: This code is not se...
+→ Sample 398/400 | True: nonvul | Pred: unknown | Output: _RESULT SWTPM_RollAndSetGlobalIvec(tlv_data *td,
+                               ...
+→ Sample 399/400 | True: nonvul | Pred: unknown | Output: correct.
+→ Sample 400/400 | True: nonvul | Pred: nonvul | Output: GtkWidget *widget, GdkEventButton *event){
+	//screen.last_x = ((GtkAdjustment *)...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 368
+Unknown predictions: 432 (54.0%)
+  - Unknown among VUL: 206
+  - Unknown among NONVUL: 226
+
+Confusion Matrix:
+True Positive (TP): 72
+False Positive (FP): 61
+True Negative (TN): 113
+False Negative (FN): 122
+
+Metrics (on non-unknown):
+Accuracy: 0.5027
+Precision: 0.5414
+Recall: 0.3711
+F1 score: 0.4404
+Overall accuracy (incl. unknown): 0.2313
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_141451/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_141451/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251019_141451/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_141451/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_141451/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

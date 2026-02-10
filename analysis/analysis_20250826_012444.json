@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "timestamp": "2025-08-26T01:25:43.139259",
+    "prompt": "France's capital city is called",
+    "model_info": "gemma"
+  },
+  "input_analysis": {
+    "original_input": "<bos>France's capital city is called",
+    "tokens": [
+      {
+        "position": 0,
+        "token_string": "<bos>",
+        "token_id": 2
+      },
+      {
+        "position": 1,
+        "token_string": "France",
+        "token_id": 21456
+      },
+      {
+        "position": 2,
+        "token_string": "'",
+        "token_id": 235303
+      },
+      {
+        "position": 3,
+        "token_string": "s",
+        "token_id": 235256
+      },
+      {
+        "position": 4,
+        "token_string": " capital",
+        "token_id": 6037
+      },
+      {
+        "position": 5,
+        "token_string": " city",
+        "token_id": 3413
+      },
+      {
+        "position": 6,
+        "token_string": " is",
+        "token_id": 603
+      },
+      {
+        "position": 7,
+        "token_string": " called",
+        "token_id": 3151
+      }
+    ]
+  },
+  "prediction_analysis": {
+    "predictions": [
+      {
+        "rank": 1,
+        "token_id": 7127,
+        "token_string": " Paris",
+        "probability": 0.7509765625,
+        "log_probability": -0.2863808360938091
+      },
+      {
+        "rank": 2,
+        "token_id": 664,
+        "token_string": " \"",
+        "probability": 0.03857421875,
+        "log_probability": -3.255171133692377
+      },
+      {
+        "rank": 3,
+        "token_id": 235248,
+        "token_string": " ",
+        "probability": 0.037994384765625,
+        "log_probability": -3.2703168995003717
+      },
+      {
+        "rank": 4,
+        "token_id": 573,
+        "token_string": " the",
+        "probability": 0.032989501953125,
+        "log_probability": -3.411565890759971
+      },
+      {
+        "rank": 5,
+        "token_id": 476,
+        "token_string": " a",
+        "probability": 0.01739501953125,
+        "log_probability": -4.051571347570584
+      }
+    ]
+  },
+  "feature_analysis": {
+    "features": []
+  }
+}

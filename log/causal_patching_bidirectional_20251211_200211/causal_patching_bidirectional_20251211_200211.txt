@@ -1,0 +1,13 @@
+================================================================================
+Bidirectional Steering Experiment (Vector Addition)
+================================================================================
+Method: output = original + coeff × (Mean_Vuln - Mean_Safe)
+Steering Coefficient: 8
+Timestamp: 20251211_200211
+Device: cuda:0
+Output: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_bidirectional_20251211_200211
+================================================================================
+
+[1/8] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:10,  2.31it/s]Fetching 26 files:  38%|███▊      | 10/26 [00:00<00:00, 23.46it/s]Fetching 26 files:  58%|█████▊    | 15/26 [00:00<00:00, 25.45it/s]Fetching 26 files:  96%|█████████▌| 25/26 [00:00<00:00, 38.56it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 29.99it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:10<00:21, 10.51s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:22<00:11, 11.62s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:24<00:00,  6.91s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:24<00:00,  8.07s/it]

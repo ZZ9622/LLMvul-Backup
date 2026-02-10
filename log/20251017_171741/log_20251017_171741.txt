@@ -1,0 +1,2796 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:03,  7.64it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 41.79it/s]Fetching 26 files:  54%|#####3    | 14/26 [00:00<00:00, 38.95it/s]Fetching 26 files:  85%|########4 | 22/26 [00:00<00:00, 52.44it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 51.68it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:08<00:16,  8.07s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:21<00:10, 10.97s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:22<00:00,  6.46s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:22<00:00,  7.39s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=512]
+[VUL] Sample 10/400 [len=199]
+→ Sample 1/400 | True: vul | Pred: unknown | Output: // function is called with the same inputs as the op.
+      *result = device;
+  ...
+→ Sample 2/400 | True: vul | Pred: unknown | Output: auto a1 = vld1q_f32(array_ptr + i + 4);
+      auto a2 = vld1q_f32(array_ptr + i ...
+→ Sample 3/400 | True: vul | Pred: unknown | Output: s. */
+      u1 = (u1 << 96) + (u0 << 96);
+      u0 = (u0 << 96) + (u1 >> 32);
+  ...
+→ Sample 4/400 | True: vul | Pred: unknown | Output: _word_t r[uECC_MAX_WORDS];
+        uECC_word_t *r2 = (uECC_word_t *)r;
+        u...
+→ Sample 5/400 | True: vul | Pred: unknown | Output: else
+    exec_opts.path = exec_options.command;
+
+  if (exec_options.env)
+    {
+ ...
+→ Sample 6/400 | True: vul | Pred: unknown | Output: _DECLINED)) {
+                if (ret == NJS_ERROR) {
+                    return...
+[VUL] Sample 20/400 [len=512]
+→ Sample 7/400 | True: vul | Pred: unknown | Output: free(qeh->qeh_enc_sm_out);
+    qeh->qeh_enc_sm_out = qeh->qeh_tsu_buf;
+    qeh->...
+→ Sample 8/400 | True: vul | Pred: unknown | Output: output(fp, name,
+					       ntohost(&hval));
+			} else {
+				output_raw = '?';
+...
+→ Sample 9/400 | True: vul | Pred: unknown | Output: );
+    if (maxcode > maxmaxcode) {
+	fprintf(stderr,
+		"\n%s: %s: max code %d exc...
+→ Sample 10/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 11/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 12/400 | True: vul | Pred: vul | Output: list= NULL;
+    new_field->option_struct= NULL;
+  }
+  return new_field;
+}
+
+Vulne...
+→ Sample 13/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 14/400 | True: vul | Pred: unknown | Output: )
+    {
+      if (gpg_data != NULL)
+        {
+          if (gpg_data->len > 0)
+ ...
+→ Sample 15/400 | True: vul | Pred: unknown | Output: ashfs_opendir: lookup_entry failed!\n");
+
+	if(bytes < 0)
+		EXIT_UNSQUASH("squash...
+→ Sample 16/400 | True: vul | Pred: vul | Output: ((stl->neighbors_start[facet_num].neighbor[0] == -1) +
+       (stl->neighbors_st...
+[VUL] Sample 30/400 [len=512]
+→ Sample 17/400 | True: vul | Pred: unknown | Output: ` op.
+    if (channels_ == 1) {
+      output = context->allocate_output(0, Tenso...
+→ Sample 18/400 | True: vul | Pred: unknown | Output: (si->field_pic_flag) {
+		si->frame_num = gf_bs_read_int_log(bs, si->sps->log2_ma...
+→ Sample 19/400 | True: vul | Pred: unknown | Output: if (dev->ready_for_output) {
+			capabilities |= V4L2_CAP_VIDEO_OUTPUT;
+		}
+	}
+
+	...
+→ Sample 20/400 | True: vul | Pred: unknown | Output: }
+
+    /* Move all locals. */
+
+    p = native->local;
+    local = native->temp;
+...
+→ Sample 21/400 | True: vul | Pred: unknown | Output: return false;
+    }
+    for (const auto& s : sts.slices) {
+      if (s.slice == ...
+→ Sample 22/400 | True: vul | Pred: unknown | Output: if (PRIVATE_DATA(cc) != 0)
+      {
+      length++;
+      SLJIT_ASSERT(PRIVATE_DA...
+→ Sample 23/400 | True: vul | Pred: vul | Output: add_size, group_id)) {
+        return NULL;
+    }
+
+    return (void*)(uintptr_t)...
+→ Sample 24/400 | True: vul | Pred: vul | Output: input)) {
+      for (const string& consumer_input : consumer->input()) {
+       ...
+→ Sample 25/400 | True: vul | Pred: unknown | Output: _LOG_CONFIG(INFO, "(%s) set_inflight_fd mmap_offset: %"PRIu64"\n",
+			dev->ifnam...
+→ Sample 26/400 | True: vul | Pred: unknown | Output: auto right = &b;
+      if (transpose_a_) {
+        std::swap(left, right);
+     ...
+[VUL] Sample 40/400 [len=512]
+→ Sample 27/400 | True: vul | Pred: vul | Output: 0;
+	}
+
+	qh = qh_find_handler(buf);
+	if (qh == NULL) {
+
+		nsock_printf_nul(sd, "N...
+→ Sample 28/400 | True: vul | Pred: vul | Output: if (vector < 0)
+		return -ENOENT;
+
+	memset(&irq, 0, sizeof(irq));
+	irq.shorthand...
+→ Sample 29/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 30/400 | True: vul | Pred: unknown | Output: LEN:
+        if (actx) {
+            actx->nonce_len = arg;
+            return 1...
+→ Sample 31/400 | True: vul | Pred: vul | Output: drop the uring_lock */
+	if ((cd->flags & IORING_ASYNC_CANCEL_FD) &&
+	    (cd->fl...
+→ Sample 32/400 | True: vul | Pred: unknown | Output: tensor, t);
+  return Status::OK();
+}
+
+Status TensorSliceReader::GetTensor(
+    c...
+→ Sample 33/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 34/400 | True: vul | Pred: unknown | Output: ("squashfs_opendir: lookup_entry failed!\n");
+
+	if(bytes < 0)
+		EXIT_UNSQUASH("s...
+→ Sample 35/400 | True: vul | Pred: unknown | Output: , &dev);
+	if (ret < 0)
+		return CMD_RET_USAGE;
+
+	if (i2c_dp_last_chip != chip) {...
+→ Sample 36/400 | True: vul | Pred: vul | Output: Look for:
+- Buffer overflows (memcpy, strcpy, gets without bounds checking)
+- NU...
+[VUL] Sample 50/400 [len=512]
+→ Sample 37/400 | True: vul | Pred: unknown | Output: _indices_tensor = sparse_example_indices_inputs[0];
+  const Tensor* feature_indi...
+→ Sample 38/400 | True: vul | Pred: vul | Output: pix = *(CARDBPP *)ptr;
+	ptr += BPP/8;
+	x = *ptr++;
+	y = *ptr++;
+	w = *ptr++;
+	h ...
+→ Sample 39/400 | True: vul | Pred: unknown | Output: TICKET, ERR_R_MALLOC_FAILURE);
+        al = SSL_AD_INTERNAL_ERROR;
+        goto ...
+→ Sample 40/400 | True: vul | Pred: unknown | Output: can't use the debugfs interface */
+	adapter->debugfs_ops = &rsi_debugfs_ops;
+#en...
+→ Sample 41/400 | True: vul | Pred: unknown | Output: _ST_SZ_BYTES(create_cq_in);
+	in = mlx5_cqwq_get_wqe(&conn->cq.wq, 0)->buf;
+	pas ...
+→ Sample 42/400 | True: vul | Pred: unknown | Output: and dense_shape.
+
+  const int64_t* indices_data = indices_t.flat<int64_t>().data...
+→ Sample 43/400 | True: vul | Pred: unknown | Output: errors::InvalidArgument(
+              "Input min tensor must have the same dime...
+→ Sample 44/400 | True: vul | Pred: unknown | Output: end-p));
+	p += printed;
+    }
+    *p++ = '\r';
+    *p++ = '\n';
+
+    /* print tr...
+→ Sample 45/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 46/400 | True: vul | Pred: unknown | Output: 0, _("%s: numeric overflow in sparse archive member"), \
+		 file->stat_info->ori...
+[VUL] Sample 60/400 [len=340]
+→ Sample 47/400 | True: vul | Pred: unknown | Output: );
+
+			spin_unlock_bh(&x->lock);
+
+			goto skip_cow;
+		}
+	}
+
+	nfrags = skb_shinfo...
+→ Sample 48/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 49/400 | True: vul | Pred: vul | Output: (overflow_error == 1 || res->ContribRow[u].Weights == NULL) {
+			u--;
+			while (...
+→ Sample 50/400 | True: vul | Pred: unknown | Output: -1;
+
+			retval = _gnutls_ext_fallback_recv_cs(session);
+			if (retval < 0) {
+			...
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: vul | Output: len > 0) {
+      fputs(WARN_PREFIX, config->errors);
+
+      if(len > (int)WARN_T...
+→ Sample 52/400 | True: vul | Pred: unknown | Output: if (setsockopt(fd, SOL_SOCKET, SO_REUSEADDR, &yes, sizeof(yes)) < 0)
+	{
+	  DPRIN...
+→ Sample 53/400 | True: vul | Pred: unknown | Output: #endif
+        log_ssl_errors("couldnt load certificates");
+        //tidy up
+  ...
+→ Sample 54/400 | True: vul | Pred: unknown | Output: = a_info.r_offset;
+		reloc->sym = sym_name;
+		reloc->sym_num = sym_num;
+		reloc-...
+→ Sample 55/400 | True: vul | Pred: unknown | Output: (LOG_ERR, "Session UID changed, disconnecting new client");
+            agent_da...
+→ Sample 56/400 | True: vul | Pred: unknown | Output: ctx, next_batch_index >= previous_batch_index,
+          errors::InvalidArgument...
+[VUL] Sample 70/400 [len=512]
+→ Sample 57/400 | True: vul | Pred: unknown | Output: tail(skb, tail, tailen);
+
+			skb_shinfo(skb)->nr_frags = nfrags + 1;
+
+			skb_shi...
+→ Sample 58/400 | True: vul | Pred: unknown | Output: , c->UnknownShape(dims));
+    return Status::OK();
+  } else {
+    // Check that ...
+→ Sample 59/400 | True: vul | Pred: vul | Output: struct nlattr *) ((unsigned char *)(*sfa) + next_offset);
+}
+
+Vulnerability asses...
+→ Sample 60/400 | True: vul | Pred: vul | Output: _align_bytes = ((unsigned long)skb->data & 0x3f);
+	if (dword_align_bytes)
+		skb_...
+→ Sample 61/400 | True: vul | Pred: unknown | Output: 1 = curbuf->b_fnum;
+			eap->line2 = curbuf->b_ml.ml_mfp->b_fnum;
+			break;
+		}
+	...
+→ Sample 62/400 | True: vul | Pred: unknown | Output: _infos_offset) {
+				continue;
+			}
+			ut64 slide_infos_size = 0;
+			if (!rz_buf...
+→ Sample 63/400 | True: vul | Pred: unknown | Output: ",
+				__func__);
+		break;
+	case ICMPV6_DEST_UNREACH_ADDR:
+		net_dbg_ratelimited...
+→ Sample 64/400 | True: vul | Pred: vul | Output: mem_region(dev);
+		rte_free(dev->mem);
+		dev->mem = NULL;
+	}
+
+	free(dev->guest_p...
+→ Sample 65/400 | True: vul | Pred: unknown | Output: {
+        av_log(s, AV_LOG_ERROR, "MPEG-4 AOT %d is not allowed in ADTS\n", adts...
+→ Sample 66/400 | True: vul | Pred: vul | Output: ctx, key_tensor->NumElements() > 0,
+                errors::InvalidArgument("key...
+[VUL] Sample 80/400 [len=512]
+→ Sample 67/400 | True: vul | Pred: unknown | Output: AddAttr("T_list", DataTypeVector(dtypes), gnode);
+      AddAttr("T_list_size", i...
+→ Sample 68/400 | True: vul | Pred: unknown | Output: &perm_elems));
+  TF_RETURN_IF_ERROR(c->WithRank(perm, rank, &perm));
+  // If we ...
+→ Sample 69/400 | True: vul | Pred: unknown | Output: /* Stage 4 - update state(s) */
+	for (i = 0, mp = m; i < num_migrate; i++, mp++)...
+→ Sample 70/400 | True: vul | Pred: unknown | Output: (ent1->data) = new_len;
+		}
+
+		if (ent1->data) {
+			if (ent1->data->type == IS_O...
+→ Sample 71/400 | True: vul | Pred: unknown | Output: parser->auth_response) {
+		mp = parser->cur + parser->state.poff;
+		if (mp >= pa...
+→ Sample 72/400 | True: vul | Pred: unknown | Output: width_cum_seq = GeneratePoolingSequence(input_size[2], output_size[2],
+         ...
+→ Sample 73/400 | True: vul | Pred: vul | Output: /3.0));
+  *Z=(*X*(((52.0*L/(u+13.0*L*(4.0*D65X/(D65X+15.0*D65Y+3.0*D65Z))))-1.0)...
+→ Sample 74/400 | True: vul | Pred: unknown | Output: secs > new_rlim.rlim_cur)
+		new_rlim.rlim_cur = it_prof_secs;
+
+	retval = securit...
+→ Sample 75/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 76/400 | True: vul | Pred: unknown | Output: s->catalog_bitmap);
+    return ret;
+}
+[VUL] Sample 90/400 [len=512]
+→ Sample 77/400 | True: vul | Pred: vul | Output: Tensor(name(), tk));
+
+    Tensor* handle = nullptr;
+    OP_REQUIRES_OK(ctx, ctx-...
+→ Sample 78/400 | True: vul | Pred: unknown | Output: p_addto_chunk(retval, sizeof(inreq), &inreq);
+
+		if (stream_len)
+			sctp_addto_c...
+→ Sample 79/400 | True: vul | Pred: unknown | Output: bdp->endspaces : bdp->startspaces);
+		if (spaces != 0)
+		    count = ts_val - 1;...
+→ Sample 80/400 | True: vul | Pred: unknown | Output: OP_REQUIRES(context, saved_shape.NumElements() > 0,
+              errors::Invali...
+→ Sample 81/400 | True: vul | Pred: vul | Output: ->data_address));
+	ctrl->data_port = e * 256 + f;
+
+	DBG("Client PORT command acc...
+→ Sample 82/400 | True: vul | Pred: unknown | Output: CV, sp, nsym(tree), val);
+    break;
+  case NODE_CONST:
+    gen_setxv(s, OP_SETC...
+→ Sample 83/400 | True: vul | Pred: vul | Output: ;
+		atomic_dec(&bmap->db_active[ji->active_ag]);
+		ji->active_ag = -1;
+	}
+	spin_...
+→ Sample 84/400 | True: vul | Pred: unknown | Output: OPENMP
+    #pragma omp parallel for
+#endif
+#endif
+    for (int i = 0; i < depth;...
+→ Sample 85/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 86/400 | True: vul | Pred: unknown | Output: _item_clone))
+      return true;
+    eq= new (thd->mem_root) Item_func_eq(thd,
+ ...
+[VUL] Sample 100/400 [len=512]
+→ Sample 87/400 | True: vul | Pred: vul | Output: Missing input validation
+
+static char *getsistring(FILE *f, uint32_t ptr, uint32...
+→ Sample 88/400 | True: vul | Pred: unknown | Output: ((ch = data->buf[size++]) != 0) {
+		if (ch == '\n') {
+			lines++;
+		}
+		if (ch =...
+→ Sample 89/400 | True: vul | Pred: unknown | Output: Failed to open target file: " + targetFile.getFullPathName());
+
+        if (! ...
+→ Sample 90/400 | True: vul | Pred: unknown | Output: _params, GetTensorShape(input1), GetTensorData<input_dtype>(input1),
+          G...
+→ Sample 91/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 92/400 | True: vul | Pred: unknown | Output: c_lcs_tabsize == 0) &&
+	(wp->w_p_list || wp->w_lcs_chars.c_lcs_tabsize == 0))
+  ...
+→ Sample 93/400 | True: vul | Pred: unknown | Output: = save_string(dp, "0");
+	dp = save_char(dp, c);
+	dp = save_string(dp, "}");
+    ...
+→ Sample 94/400 | True: vul | Pred: unknown | Output: : dtypes[i];
+      gnode->set_dtype(dtype);
+      gnode->set_device_arg_unique_i...
+→ Sample 95/400 | True: vul | Pred: vul | Output: <int32_t, IndicesT>(params, indices, output);
+    case kTfLiteInt64:
+      retur...
+→ Sample 96/400 | True: vul | Pred: unknown | Output: (msg->type != SSH_FXP_STATUS) {
+    ssh_set_error_invalid_response(sftp->session...
+[VUL] Sample 110/400 [len=497]
+→ Sample 97/400 | True: vul | Pred: vul | Output: dev)) {
+		hid_info(hdev, "broken firmware found, installing workaround\n");
+		qu...
+→ Sample 98/400 | True: vul | Pred: vul | Output: }
+      free(result);
+      free(copy);
+      return NULL;
+    }
+    result = tm...
+→ Sample 99/400 | True: vul | Pred: unknown | Output: = NULL;
+	attr_type = pj_ntohs(p_attr[0]);
+	len = pj_ntohs(p_attr[1]);
+	if (len >...
+→ Sample 100/400 | True: vul | Pred: unknown | Output: side has the same number of elements. We can avoid a memory
+        // allocatio...
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: unknown | Output: codec, sffield.far_ptr, sffield.fieldType, sffield.NDTtype, sffield.name, is_mem...
+→ Sample 102/400 | True: vul | Pred: unknown | Output: _data, 0, 8 - (end_data - data));
+
+                /* Copy the data to the print...
+→ Sample 103/400 | True: vul | Pred: unknown | Output: not found!\n");
+
+	if(bytes < 0)
+		EXIT_UNSQUASH("squashfs_opendir: directory not...
+→ Sample 104/400 | True: vul | Pred: vul | Output: rpdev_ctrl->dev.parent = &vrp->vdev->dev;
+	rpdev_ctrl->dev.release = virtio_rpms...
+→ Sample 105/400 | True: vul | Pred: unknown | Output: _after(fast_pool->last, now)) {
+		fast_pool->count++;
+		fast_pool->last = now;
+	...
+→ Sample 106/400 | True: vul | Pred: unknown | Output: offset, &bytes);
+		if(res == -1)
+			return NULL;
+		if(res == 0)
+			break;
+		if(r...
+[VUL] Sample 120/400 [len=512]
+→ Sample 107/400 | True: vul | Pred: unknown | Output: );
+		} else {
+			return -EINVAL;
+		}
+		if (chain) {
+			data->verdict.chain = cha...
+→ Sample 108/400 | True: vul | Pred: vul | Output: bd->endspaces;
+
+	while (VIM_ISWHITE(*(bd->textstart + s - 1)) && s > 0)
+	{
+	    ...
+→ Sample 109/400 | True: vul | Pred: unknown | Output: _control(ax25, AX25_DISC, AX25_POLLON, AX25_COMMAND);
+				break;
+
+			case AX25_P...
+→ Sample 110/400 | True: vul | Pred: vul | Output: array == NULL;
+}
+
+Vulnerability assessment: vul or nonvul?
+
+Vulnerability assess...
+→ Sample 111/400 | True: vul | Pred: unknown | Output: >();
+    auto flat_num_segments = num_segments_tensor.flat<NUM_SEGMENTS_TYPE>();...
+→ Sample 112/400 | True: vul | Pred: vul | Output: cnid, NULL);
+	err = hfs_brec_read(fd, &tmp, sizeof(hfsplus_cat_entry));
+	if (err...
+→ Sample 113/400 | True: vul | Pred: unknown | Output: v, width, height);
+
+	ret->frame = NULL;
+	ret->frameWidth = 0;
+	ret->frameHeight ...
+→ Sample 114/400 | True: vul | Pred: unknown | Output: context, d == output_indices_idx,
+          errors::InvalidArgument(
+           ...
+→ Sample 115/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 116/400 | True: vul | Pred: unknown | Output: }
+
+	return 0;
+
+err_exit:
+	return err;
+}
+[VUL] Sample 130/400 [len=247]
+→ Sample 117/400 | True: vul | Pred: vul | Output: _and_freelist(struct bpf_stack_map *smap)
+{
+	u32 elem_size = sizeof(struct stack...
+→ Sample 118/400 | True: vul | Pred: unknown | Output: ;
+        if (inner_join)
+        {
+          if (inner_join->is_correlated_unit...
+→ Sample 119/400 | True: vul | Pred: vul | Output: if (!status_.ok()) return;
+    }
+  }
+}
+
+Vulnerability assessment: vul or nonvul?...
+→ Sample 120/400 | True: vul | Pred: unknown | Output: n_xfrm_expand_policies(const struct flowi *fl,
+						   u16 family,
+						   str...
+→ Sample 121/400 | True: vul | Pred: vul | Output: :
+- Buffer overflow:
+- NULL pointer dereference:
+- Use-after-free:
+- Double-free...
+→ Sample 122/400 | True: vul | Pred: unknown | Output: split value must be equal to the size of the data, "
+                      "got ...
+→ Sample 123/400 | True: vul | Pred: unknown | Output: CV, sp, nsym(tree), val);
+    break;
+  case NODE_CONST:
+    gen_setxv(s, OP_SETC...
+→ Sample 124/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 125/400 | True: vul | Pred: vul | Output: NULL pointer dereferences (missing null checks)
+- Use-after-free, double-free
+- ...
+→ Sample 126/400 | True: vul | Pred: unknown | Output: /*
+	 * Restore the original value of args.rets.
+	 */
+	args.rets = orig_rets;
+
+	/...
+[VUL] Sample 140/400 [len=442]
+→ Sample 127/400 | True: vul | Pred: unknown | Output: _JAVA_USHORT (buffer, offset);
+		offset += 2;
+		icattr->outer_name_idx = R_BIN_J...
+→ Sample 128/400 | True: vul | Pred: unknown | Output: .shape(),
+          errors::InvalidArgument(
+              "The weights argument...
+→ Sample 129/400 | True: vul | Pred: vul | Output: n] = NULL;
+			return -ENOMEM;
+		}
+		memset(p2, 0xff, 64*sizeof(u16)); /* No glyp...
+→ Sample 130/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 131/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 132/400 | True: vul | Pred: unknown | Output: ` "
+                   << max_total_size_per_batch << ", which may cause OOM.";
+...
+→ Sample 133/400 | True: vul | Pred: unknown | Output: _inode;
+	err = nfs_open_inode(inode, filp, &attr, ctx);
+	if (err)
+		goto out;
+
+	...
+→ Sample 134/400 | True: vul | Pred: unknown | Output: );
+    }
+
+    ret = njs_value_to_object(vm, njs_arg(args, nargs, 3));
+    if (nj...
+→ Sample 135/400 | True: vul | Pred: unknown | Output: bgp_notify_send(peer, BGP_NOTIFY_CEASE,
+					BGP_NOTIFY_SUBCODE_UNSPECIFIC);
+			...
+→ Sample 136/400 | True: vul | Pred: unknown | Output: hdr);
+	rx->skey = skey;
+	rx->key.keys = 1;
+	rx->key.key = skey;
+	rx->key.key_gen...
+[VUL] Sample 150/400 [len=512]
+→ Sample 137/400 | True: vul | Pred: vul | Output: Monit was started without logging");
+                else
+                      ...
+→ Sample 138/400 | True: vul | Pred: vul | Output: (msghdr);
+
+    /* Create the attribute */
+    attr = PJ_POOL_ZALLOC_T(pool, pj_s...
+→ Sample 139/400 | True: vul | Pred: unknown | Output: ) {
+		RZ_FREE(s2);
+		RZ_FREE(ret);
+		return NULL;
+	}
+	s2[n2] = '\0';
+
+	ret->type...
+→ Sample 140/400 | True: vul | Pred: vul | Output: (
+          "Dimension ", i,
+          " does not equal (no broadcasting is supp...
+→ Sample 141/400 | True: vul | Pred: unknown | Output: lnum)
+	lnum = top.lnum;
+    if (lnum > bot.lnum)
+	lnum = bot.lnum;
+    if (lnum ...
+→ Sample 142/400 | True: vul | Pred: vul | Output: list().value(0);
+  }
+  return Status::OK();
+}
+
+Vulnerability assessment: vul or ...
+→ Sample 143/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 144/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 145/400 | True: vul | Pred: unknown | Output: writer->constant_dur>writer->constant_size) {
+			writer->constant_dur = writer->...
+→ Sample 146/400 | True: vul | Pred: unknown | Output: ));
+    auto tmp_reduced_val_flat = tmp_reduced_val.flat<T>();
+    tmp_reduced_v...
+[VUL] Sample 160/400 [len=512]
+→ Sample 147/400 | True: vul | Pred: unknown | Output: == color))
+	    {
+	      lastBorder = 1;
+	    }
+	  else
+	    {
+	      gdImageSet...
+→ Sample 148/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 149/400 | True: vul | Pred: unknown | Output: ,tx-ping-pong");
+	lp->tx_ping_pong_enabled = get_bool(ofdev, "xlnx,tx-ping-pong-...
+→ Sample 150/400 | True: vul | Pred: unknown | Output: R_FREE (obj);
+			goto beach;
+		}
+	}
+
+	if (pending_bin_files->count == 0) {
+		pen...
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: unknown | Output: (context, context->allocate_output(0, output_shape, &output_tensor));
+
+    // Ma...
+→ Sample 152/400 | True: vul | Pred: unknown | Output: facet.  Just return. */
+    return;
+  }
+
+  /* Find the neighbor of the facet. */...
+→ Sample 153/400 | True: vul | Pred: vul | Output: _COUNT, file);
+                gp_fputc(data, file);
+                start += ma...
+→ Sample 154/400 | True: vul | Pred: unknown | Output: (!depArray) {
+					goto next;
+				}
+				path_to_idx = cache->accel->depList;
+			...
+→ Sample 155/400 | True: vul | Pred: unknown | Output: ;
+
+	/* check for valid command */
+	if (cmd != FDEJECT && cmd != FDEJECT_NO_EJECT...
+→ Sample 156/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[VUL] Sample 170/400 [len=512]
+→ Sample 157/400 | True: vul | Pred: unknown | Output: xf8) == 0xf0) {
+					szLineConv[j] = szLine[i];
+					i++;
+					j++;
+					szLineC...
+→ Sample 158/400 | True: vul | Pred: unknown | Output: result_shape.AddDim(indices.dim_size(i));
+    }
+    for (int i = batch_dims_; i ...
+→ Sample 159/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 160/400 | True: vul | Pred: unknown | Output: (ptr, 4)
+			location_entry->item_ID = gf_bs_read_u32(bs);
+		}
+		location_entry->...
+→ Sample 161/400 | True: vul | Pred: unknown | Output: || (wp->w_buffer_type == BUFFER_TYPE_FILE
+		    && (wp->w_buffer_flags & BUFFER_...
+→ Sample 162/400 | True: vul | Pred: vul | Output: return;
+
+	/*
+	 * We have now ensured that nobody can start using ap from now on,...
+→ Sample 163/400 | True: vul | Pred: vul | Output: struct nft_set_desc *desc)
+{
+	struct nlattr *tb[NFTA_SET_FIELD_MAX + 1];
+	u32 le...
+→ Sample 164/400 | True: vul | Pred: unknown | Output: ) {
+		ret = io_setup_async_rw(req, iovec, inline_vecs, iter, true);
+		if (ret)
+	...
+→ Sample 165/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 166/400 | True: vul | Pred: unknown | Output: ; bit < number_bits; bit++)
+          {
+            if (image->depth > 1)
+      ...
+[VUL] Sample 180/400 [len=512]
+→ Sample 167/400 | True: vul | Pred: vul | Output: %d, we "
+                      "only support version %d\n", bh->min_version,
+   ...
+→ Sample 168/400 | True: vul | Pred: vul | Output: ++) {
+        if (njs_is_valid(&array->start[i])) {
+            njs_uint32_to_st...
+→ Sample 169/400 | True: vul | Pred: unknown | Output: failed"),
+					     GTK_RESPONSE_OK,
+					     NULL);
+		_gtk_dialog_set_default_...
+→ Sample 170/400 | True: vul | Pred: unknown | Output: ::Internal("Failed to create Tensor from proto");
+    }
+    inputs.push_back(val...
+→ Sample 171/400 | True: vul | Pred: unknown | Output: BellStateNotify:
+                size = 8;
+                break;
+            ca...
+→ Sample 172/400 | True: vul | Pred: vul | Output: auto in1_flat = in1.flat<Tin>();
+    const Device& eigen_device = ctx->eigen_dev...
+→ Sample 173/400 | True: vul | Pred: vul | Output: cnt))
+		wait_for_completion(&sp->dead);
+
+	/* We must stop the queue to avoid pot...
+→ Sample 174/400 | True: vul | Pred: vul | Output: :
+- Buffer overflow
+- NULL pointer dereference
+- Use-after-free
+- Double-free
+- ...
+→ Sample 175/400 | True: vul | Pred: vul | Output: )
+- Use-after-free, double-free
+- Integer overflows/underflows
+- Format string v...
+→ Sample 176/400 | True: vul | Pred: unknown | Output: msg.payload.inflight.num_queues;
+	if (num_queues > dev->nr_vring) {
+		VHOST_LOG_...
+[VUL] Sample 190/400 [len=512]
+→ Sample 177/400 | True: vul | Pred: unknown | Output: Queue != NULL )
+        {
+            /* Initialize the queue. */
+           ...
+→ Sample 178/400 | True: vul | Pred: unknown | Output: arg->add_args());
+        }
+      }
+    }
+  }
+
+  return ft;
+}
+
+StatusOr<FullType...
+→ Sample 179/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 180/400 | True: vul | Pred: unknown | Output: }
+            }
+            else {
+                const unsigned char *s = deco...
+→ Sample 181/400 | True: vul | Pred: unknown | Output: .
+  if (shapes_found.size() == 1) return shapes_found[0];
+
+  // If the output is...
+→ Sample 182/400 | True: vul | Pred: unknown | Output: );
+      } else {
+        return builder.getLiteralBool(true);
+      }
+      bre...
+→ Sample 183/400 | True: vul | Pred: vul | Output: prn *const lprn = (gx_device_lprn *) pdev;
+
+    int bh = lprn->nBh;
+    int bpl ...
+→ Sample 184/400 | True: vul | Pred: unknown | Output: shape = input_min_tensor.shape();
+    TensorShape max_shape = input_max_tensor.s...
+→ Sample 185/400 | True: vul | Pred: vul | Output: STAT] = STAT_TC | STAT_ST;
+            s->rregs[ESP_RINTR] |= INTR_BS | INTR_FC;...
+→ Sample 186/400 | True: vul | Pred: unknown | Output: "AV1: Invalid marker or version");
+		gf_odf_av1_cfg_free(cfg);
+		return NULL;
+	}...
+[VUL] Sample 200/400 [len=512]
+→ Sample 187/400 | True: vul | Pred: unknown | Output: + 1 + strlen(d.d_name) + 1);
+				goto out;
+			}
+			if (php_sys_stat(mfn, &st) ==...
+→ Sample 188/400 | True: vul | Pred: unknown | Output: ) + strlen(ttl_class_type) +
+                strlen(cert->name) + strlen(cert->k...
+→ Sample 189/400 | True: vul | Pred: unknown | Output: ;
+
+	/*
+	 * Write batch buffer to GCU
+	 */
+	ret = pxa3xx_gcu_write_batch(priv, bu...
+→ Sample 190/400 | True: vul | Pred: unknown | Output: (ax25->state) {
+			case AX25_STATE_3:
+				ax25_send_control(ax25, AX25_DISC, AX2...
+→ Sample 191/400 | True: vul | Pred: vul | Output: *r = '/';
+				r = q;
+				mkdir_attr(dst, s.st_mode, 0, 0);
+			}
+			if (!last) {
+...
+→ Sample 192/400 | True: vul | Pred: unknown | Output: list = (list_T *)rettv.vval.v_list;
+		if (qftf_list == NULL)
+		    return NULL;
+...
+→ Sample 193/400 | True: vul | Pred: vul | Output: list, com);
+	return GF_OK;
+}
+
+Vulnerability assessment: vul or nonvul?
+- Buffer ...
+→ Sample 194/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 195/400 | True: vul | Pred: unknown | Output: PIC_PARAM_EXT:
+			if (!ctx->vvc_dci) ctx->vvc_dci = gf_list_new();
+			list = ctx...
+→ Sample 196/400 | True: vul | Pred: unknown | Output: TRFS_DEV_STATE_REBUILD_TGT, &device->dev_state)) {
+		ret = BTRFS_ERROR_DEV_TGT_R...
+[VUL] Sample 210/400 [len=287]
+→ Sample 197/400 | True: vul | Pred: vul | Output: vertexIndex + 3] = toReal(groupValue);
+        }
+        return true;
+    }
+    ...
+→ Sample 198/400 | True: vul | Pred: vul | Output: QUIRRELVM v)
+{
+    SQObjectPtr o = stack_get(v,1);
+    if(sq_type(o) == OT_THREA...
+→ Sample 199/400 | True: vul | Pred: unknown | Output: 0000 0000 0000 0000 0000 0000 0000 0000| ................
+	0x00000178 |0000 0000...
+→ Sample 200/400 | True: vul | Pred: unknown | Output: + 1;
+        if (pos_host)
+            length += strlen (pos_host) + 1;
+        ...
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: unknown | Output: php_snmp_ce->ce_flags |= ZEND_ACC_FINAL_CLASS;
+
+	/* Register SNMP Class */
+	INIT...
+→ Sample 202/400 | True: vul | Pred: unknown | Output: error: SP terminator not found.");
+				FINALIZE;
+			}
+			pThis->inputState = eIn...
+→ Sample 203/400 | True: vul | Pred: unknown | Output: total;
+
+	/* device descriptor */
+	dev->device = (void *) kbuf;
+	total = le16_to_...
+→ Sample 204/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 205/400 | True: vul | Pred: unknown | Output: (flow);
+	return ERR_PTR(err);
+}
+→ Sample 206/400 | True: vul | Pred: unknown | Output: 0;
+	}
+	if (len1 == MB_CHAR2LEN(match_text))
+	{
+	    cleanup_subexpr();
+	    if (...
+[VUL] Sample 220/400 [len=512]
+→ Sample 207/400 | True: vul | Pred: unknown | Output: (ctx->dictionary_size < ctx->dictionary_capacity) {
+		/* Add to the dictionary *...
+→ Sample 208/400 | True: vul | Pred: vul | Output: 16 - padlen;
+    pj_strset(&rpsi->rpsi, (char*)p, (rpsi->rpsi_bit_len + 7)/8);
+
+...
+→ Sample 209/400 | True: vul | Pred: unknown | Output: kunmap(table);
+		mmap_read_unlock(current->mm);
+	}
+	return ret;
+}
+→ Sample 210/400 | True: vul | Pred: vul | Output: string vulnerabilities
+- Missing input validation
+
+e1000_send_packet(E1000State ...
+→ Sample 211/400 | True: vul | Pred: vul | Output: vulnerabilities. Look for:
+- Buffer overflows (memcpy, strcpy, gets without boun...
+→ Sample 212/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 213/400 | True: vul | Pred: unknown | Output: if (ret < 0)
+			goto err;
+	} else {
+		ret = digest_update(d, passwd, length);
+		...
+→ Sample 214/400 | True: vul | Pred: unknown | Output: TYPE>(
+                                batched_splits_top_vec, num_components,
+ ...
+→ Sample 215/400 | True: vul | Pred: vul | Output: : vul or nonvul?
+
+Vulnerability assessment: vul or nonvul?
+
+Vulnerability assess...
+→ Sample 216/400 | True: vul | Pred: unknown | Output: f_li = qftf_list->li_next;
+
+	while (qftf_li != NULL)
+	{
+	    if (qftf_li->li_typ...
+[VUL] Sample 230/400 [len=512]
+→ Sample 217/400 | True: vul | Pred: unknown | Output: ringbuffer[list->head],
+					len)) {
+				ret = -EFAULT;
+				goto copy_rest;
+			}...
+→ Sample 218/400 | True: vul | Pred: unknown | Output: match->cp_str = str;
+    else
+	match->cp_str = cptext;
+    match->cp_len = len;
+...
+→ Sample 219/400 | True: vul | Pred: unknown | Output: long_offsets) {
+		ISOM_DECREASE_SIZE(ptr, 8)
+		ptr->long_offsets = gf_bs_read_u6...
+→ Sample 220/400 | True: vul | Pred: unknown | Output: 0) {
+		if (val == 0) {
+		    xmlFatalErr(ctxt, XML_ERR_ENTITY_LOOP, NULL);
+		   ...
+→ Sample 221/400 | True: vul | Pred: unknown | Output: CMP(end, buf) == 0)
+	    break;
+    }
+    if (idx == 0)
+	return 0;
+
+    // If th...
+→ Sample 222/400 | True: vul | Pred: vul | Output: ref();
+      OP_REQUIRES(
+          context, false,
+          errors::InvalidArg...
+→ Sample 223/400 | True: vul | Pred: unknown | Output: if (c == ESC)
+	    return GOTO_NORMAL_MODE;
+	if (c == NUL)
+	    return GOTO_NORM...
+→ Sample 224/400 | True: vul | Pred: vul | Output: return attr;
+}
+
+Vulnerability assessment: vul or nonvul?
+
+R_API RBinJavaAttrInfo...
+→ Sample 225/400 | True: vul | Pred: unknown | Output: if (c == 0x1c)
+      {
+        c = *s++;
+        if (c == 0x1c)
+          {
+    ...
+→ Sample 226/400 | True: vul | Pred: unknown | Output: tp += d;
+                d = d1[U(tp[-1])], tp += d;
+                if (d != 0)...
+[VUL] Sample 240/400 [len=512]
+→ Sample 227/400 | True: vul | Pred: vul | Output: SMI);
+}
+
+Vulnerability assessment: vul or nonvul?
+
+Vulnerability assessment: vul...
+→ Sample 228/400 | True: vul | Pred: unknown | Output: _params.mode = CX23888_IR_MODE_RAW;
+		default_params.invert = 0;
+		default_param...
+→ Sample 229/400 | True: vul | Pred: unknown | Output: krb5rc != KRB5_KDC_ERR_NO_KEY ) {
+        rc = 1;
+        goto exit;
+    }
+
+    ...
+→ Sample 230/400 | True: vul | Pred: unknown | Output: , this code may seem a little complex, but
+	 * there seem to be some Linux syste...
+→ Sample 231/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 232/400 | True: vul | Pred: vul | Output: }
+    ARY_SET_LEN(a, len-n);
+  }
+  return val;
+}
+
+Vulnerability assessment: vul ...
+→ Sample 233/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 234/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 235/400 | True: vul | Pred: unknown | Output: // Check that we have enough update space
+        const int64_t M_big = updates....
+→ Sample 236/400 | True: vul | Pred: unknown | Output: return xml_parse_node(pool, scanner);
+    }
+
+    /* Handle PI construct (i.e. "<...
+[VUL] Sample 250/400 [len=512]
+→ Sample 237/400 | True: vul | Pred: unknown | Output: b_u_curhead;
+	else
+	    uhp = curbuf->b_u_curhead->uh_prev.ptr;
+    }
+    else
+	...
+→ Sample 238/400 | True: vul | Pred: vul | Output: = usb_get_intfdata(interface);
+
+	dev_dbg(&atusb->usb_dev->dev, "%s\n", __func__)...
+→ Sample 239/400 | True: vul | Pred: unknown | Output: ashfs_dir_header_2 *dirh_swap =
+				(squashfs_dir_header_2 *) buffer;
+			memcpy(...
+→ Sample 240/400 | True: vul | Pred: unknown | Output: atomic(kaddr);
+	}
+
+	err = udf_expand_file_adinicb_page(inode, page);
+	if (err)
+	...
+→ Sample 241/400 | True: vul | Pred: vul | Output: * We have now ensured that nobody can start using ap from now on, but
+	 * we hav...
+→ Sample 242/400 | True: vul | Pred: unknown | Output: UL)
+		{
+		    ++that;
+		    continue;
+		}
+		if (*that == '\'')
+		{
+		    ++that;...
+→ Sample 243/400 | True: vul | Pred: unknown | Output: if (line1 > line2)
+	    break;
+    }
+    if (u_restore(n, n + 1) == FAIL)
+	retur...
+→ Sample 244/400 | True: vul | Pred: unknown | Output: x.bv_len--;
+
+			if ( x.bv_len < STRLENOF( "YYMMDDhhmmssZ" ) ) return LDAP_INVALI...
+→ Sample 245/400 | True: vul | Pred: unknown | Output: }
+  if (oneRttWriteCipher) {
+    conn.writeCodec->setOneRttWriteCipher(std::move...
+→ Sample 246/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[VUL] Sample 260/400 [len=344]
+→ Sample 247/400 | True: vul | Pred: unknown | Output: }
+    }
+    output_label_counts->resize(num_labels);
+    for (int i = 0; i < num...
+→ Sample 248/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 249/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 250/400 | True: vul | Pred: unknown | Output: ) == 0)
+	return 0;
+      frame = frame_prevd(frame);
+      break;
+    case FRAME...
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: vul | Output: supported(hdr, GFP_KERNEL | __GFP_ZERO);
+	if (!supp_skb) {
+		if (hdr->sadb_msg_s...
+→ Sample 252/400 | True: vul | Pred: vul | Output: InvertibleRWFunction: computational error during private key operation");
+	retur...
+→ Sample 253/400 | True: vul | Pred: unknown | Output: swap_bytes(buffer, bytes, size);
+
+		res = read_block(start, buffer, size);
+		if(...
+→ Sample 254/400 | True: vul | Pred: unknown | Output: VLOG(1) << "Apply gradient node: " << graph_.node(i).name();
+    }
+  }
+
+  for (c...
+→ Sample 255/400 | True: vul | Pred: unknown | Output: Invalid offset");
+            return MOBI_DATA_CORRUPT;
+        }
+        const ...
+→ Sample 256/400 | True: vul | Pred: unknown | Output: for (; curr < end; curr++) {
+		val = *curr;
+		if (~val) {
+			n = be32_to_cpu(val...
+[VUL] Sample 270/400 [len=512]
+→ Sample 257/400 | True: vul | Pred: unknown | Output: (mkdir(TMATE_WORKDIR_TMP, 0701)        < 0 && errno != EEXIST) ||
+	    (mkdir(TM...
+→ Sample 258/400 | True: vul | Pred: unknown | Output: ECDSA_SIGN_WITH_R) &&
+              (flags & PUBKEY_FLAG_ECDSA_SIGN_WITH_S))
+   ...
+→ Sample 259/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 260/400 | True: vul | Pred: vul | Output: r->large_list = (char*)s;
+		return (char*)s+ALIGNMENT;
+	}
+	/* create a new chunk...
+→ Sample 261/400 | True: vul | Pred: vul | Output: (MOBIBuffer *buf, const int offset, const size_t len) {
+    size_t aoffset = (si...
+→ Sample 262/400 | True: vul | Pred: vul | Output: strcpy, gets without bounds checking)
+- NULL pointer dereferences (missing null ...
+→ Sample 263/400 | True: vul | Pred: unknown | Output: case NBD_CMD_READ_EXTENDED:
+  case NBD_CMD_WRITE_EXTENDED:
+    if (count > MAX_R...
+→ Sample 264/400 | True: vul | Pred: unknown | Output: off >= r_buf_size (bin->buf)) {
+				break;
+			}
+			RBinAddr *entry = R_NEW0 (RBi...
+→ Sample 265/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 266/400 | True: vul | Pred: vul | Output: char_u *s = cmd;
+    char_u *d;
+
+    STRCAT(IObuff, ": ");
+    d = IObuff + STRL...
+[VUL] Sample 280/400 [len=512]
+→ Sample 267/400 | True: vul | Pred: unknown | Output: extended-part"))
+		{
+			strcat (buffer, "extended-part ");
+			want_cap = 1;
+		}
+...
+→ Sample 268/400 | True: vul | Pred: unknown | Output: sh.sh_properties;
+	*maxcount = *count;
+	p = sst->sst_data + sh.sh_offset;
+	e = p...
+→ Sample 269/400 | True: vul | Pred: unknown | Output: _dir) {
+		die->comp_dir = comp_dir;
+	}
+
+	if (line_info_offset != UT64_MAX) {
+		d...
+→ Sample 270/400 | True: vul | Pred: unknown | Output: + 4));
+        break;
+    case VNC_MSG_CLIENT_SET_PIXEL_FORMAT_EXT:
+        if (...
+→ Sample 271/400 | True: vul | Pred: vul | Output: save_col = curwin->w_cursor.col;
+    curwin->w_cursor.col = col;
+    if (has_mby...
+→ Sample 272/400 | True: vul | Pred: vul | Output: && buf_ != nullptr && buf_->data() != nullptr) {
+    LogMemory::RecordTensorAllo...
+→ Sample 273/400 | True: vul | Pred: unknown | Output: rejected;
+    rejected_reaction->type = NJS_PROMISE_REJECT;
+
+    function = njs_...
+→ Sample 274/400 | True: vul | Pred: unknown | Output: ->sync_pid = cpu_to_be16(args.sync_pid);
+
+	e->es_pid = cpu_to_be16(args.es_pid);...
+→ Sample 275/400 | True: vul | Pred: unknown | Output: break;
+      case 0xffd0:
+	jh->sraw = data[1];
+	break;
+      case 0xffd1:
+	jh->s...
+→ Sample 276/400 | True: vul | Pred: vul | Output: TablesOf()->isChromaCentered());
+        m_bSubsampling   = true;
+      }
+    }
+...
+[VUL] Sample 290/400 [len=512]
+→ Sample 277/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 278/400 | True: vul | Pred: unknown | Output: ->ctrl_mutex);
+	}
+
+	return threads;
+
+err:
+	for (i = 0; i < n; i++) {
+		comp_thre...
+→ Sample 279/400 | True: vul | Pred: unknown | Output: output = context->allocate_output(0, TensorShape({channels_, width, height, 4}))...
+→ Sample 280/400 | True: vul | Pred: unknown | Output: ");
+		rc = EX_FILEIO;
+		goto add_mtab_exit;
+	}
+
+	mountent.mnt_fsype = fstype;
+	m...
+→ Sample 281/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 282/400 | True: vul | Pred: unknown | Output: x_hot", type))
+				hx = (int) value;
+			if (!strcmp ("y_hot", type))
+				hy = (i...
+→ Sample 283/400 | True: vul | Pred: unknown | Output: 0))
+			goto out;
+
+		if (unlikely(req->tp_block_size >
+			     (1 << po->tp_hdrle...
+→ Sample 284/400 | True: vul | Pred: unknown | Output: ().DebugString()));
+
+    int64_t* indices_data = indices.flat<int64_t>().data();...
+→ Sample 285/400 | True: vul | Pred: unknown | Output: CV, sp, nsym(tree), val);
+    break;
+  case NODE_CONST:
+    gen_setxv(s, OP_SETC...
+→ Sample 286/400 | True: vul | Pred: unknown | Output: WriteValueSlices(value_slices, params_dense_values_in,
+                         ...
+[VUL] Sample 300/400 [len=512]
+→ Sample 287/400 | True: vul | Pred: unknown | Output: x, info->src.y, info->src.width,
+                                   info->src.z,...
+→ Sample 288/400 | True: vul | Pred: vul | Output: * on the free buffers. The sp->dead completion is not sufficient
+	 * to protect ...
+→ Sample 289/400 | True: vul | Pred: vul | Output: html_quote(p),
+                       html_quote(r), qq));
+    return tmp;
+}
+
+Vu...
+→ Sample 290/400 | True: vul | Pred: unknown | Output: snode->s = p;
+        snode->end = p + len;
+      } else {
+        snode->end = ...
+→ Sample 291/400 | True: vul | Pred: unknown | Output: & IOCB_DIRECT)
+			return -EOPNOTSUPP;
+
+		kiocb->ki_complete = io_complete_rw_dir...
+→ Sample 292/400 | True: vul | Pred: unknown | Output: ctx;
+
+    ret = njs_call_function(vm, function, 0, 0);
+
+    if (ret == NJS_ERR_N...
+→ Sample 293/400 | True: vul | Pred: unknown | Output: "f", JAS_OPT_HASARG},
+		{CMDOPT_OUTOPT, "output-option", JAS_OPT_HASARG},
+		{CMD...
+→ Sample 294/400 | True: vul | Pred: unknown | Output: "Node " << node->def().DebugString()
+            << " has " << node_t.args_size(...
+→ Sample 295/400 | True: vul | Pred: vul | Output: 'fic'
+{
+    char_u	*match = NULL;
+    char_u	*p;
+
+    if (name != NULL)
+    {
+	/...
+→ Sample 296/400 | True: vul | Pred: vul | Output: _frag(ipf, pkt, dl_type, zone, now, hash_basis)) {
+                dp_packet_bat...
+[VUL] Sample 310/400 [len=146]
+→ Sample 297/400 | True: vul | Pred: unknown | Output: _msg.eid);
+	} else {
+		/* store 28-18 bits */
+		sid = cf->can_id & 0x1ffc0000;
+	...
+→ Sample 298/400 | True: vul | Pred: vul | Output: goto out;
+	}
+
+	asoc = sctp_id2assoc(sk, authkey->sca_assoc_id);
+	if (!asoc && au...
+→ Sample 299/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 300/400 | True: vul | Pred: unknown | Output: // Shapes for these nodes are provided in the outer inference
+    // context.
+
+ ...
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: vul | Output: ;
+    }
+    reset_VIsual_and_resel();
+    return OK;
+}
+
+Vulnerability assessment...
+→ Sample 302/400 | True: vul | Pred: unknown | Output: break;
+			}
+		    default:
+			eap->line1 = 1;
+			eap->line2 = curbuf->b_ml.ml_li...
+→ Sample 303/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 304/400 | True: vul | Pred: nonvul | Output: not?
+→ Sample 305/400 | True: vul | Pred: vul | Output: Path.begin()->string() != "..")))
+    {
+        filesystem::path fsUploadPath(ut...
+→ Sample 306/400 | True: vul | Pred: vul | Output: a), GFP_KERNEL);
+	if (!a)
+		return -ENOMEM;
+
+	ret = dma_get_sgtable(buffer->dev,...
+[VUL] Sample 320/400 [len=512]
+→ Sample 307/400 | True: vul | Pred: unknown | Output: (ri) > 0 ||
+       router_get_advertised_bandwidth(ri) < 0)) {
+    rs->is_fast_b...
+→ Sample 308/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 309/400 | True: vul | Pred: unknown | Output: _lenAlloc,
+		       iinfo->i_len - iinfo->i_lenAlloc);
+		iinfo->i_lenAlloc += ii...
+→ Sample 310/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 311/400 | True: vul | Pred: unknown | Output: else {
+                SQClassMember m;
+                m.val = theval;
+        ...
+→ Sample 312/400 | True: vul | Pred: unknown | Output: Create a new topic */
+                Topic *newTopic = new Topic(segment);
+    ...
+→ Sample 313/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 314/400 | True: vul | Pred: vul | Output: vul?
+→ Sample 315/400 | True: vul | Pred: unknown | Output: // Check that we have enough update space
+        const int64_t M_big = updates....
+→ Sample 316/400 | True: vul | Pred: unknown | Output: ) <= buf_size) {
+			ut16 type = r_buf_read_le16_at (bin->buf, off);
+			if (type ...
+[VUL] Sample 330/400 [len=150]
+→ Sample 317/400 | True: vul | Pred: unknown | Output: ",editor,filename);
+        execlp(p,p,NULL);
+        Print("cannot exec %s\n",p...
+→ Sample 318/400 | True: vul | Pred: unknown | Output: dic->symbols = (MOBISymbol *)malloc(sizeof(MOBISymbol) * huff_rec_count);
+    if...
+→ Sample 319/400 | True: vul | Pred: unknown | Output: fixed length arguments */
+    regs[0] = mrb_ary_subseq(mrb, regs[0], 0, n - 1);
+...
+→ Sample 320/400 | True: vul | Pred: unknown | Output: .buffer_used == 0) {
+			size = runtime->oss.period_bytes;
+			err = snd_pcm_oss_s...
+→ Sample 321/400 | True: vul | Pred: vul | Output: } else {
+    context->ReportError(
+        context,
+        "Div only supports F...
+→ Sample 322/400 | True: vul | Pred: unknown | Output: , timeout);
+		return -EINVAL;
+	}
+
+	/* If socket belongs to a communication group...
+→ Sample 323/400 | True: vul | Pred: vul | Output: OP_REQUIRES_OK(context, context->input(kNumStreamsName, &num_streams_t));
+    in...
+→ Sample 324/400 | True: vul | Pred: unknown | Output: if (depth == 0)
+	    {
+		// We're at the root.
+		if (byts[arridx[depth]] == '\0'...
+→ Sample 325/400 | True: vul | Pred: unknown | Output: 2_len) {
+				CK((*filter->output_function)(w, filter->data));
+			} else {
+				CK...
+→ Sample 326/400 | True: vul | Pred: vul | Output: cmd' accordingly.");
+	}
+}
+
+Vulnerability assessment: vul or nonvul?
+
+std::string...
+[VUL] Sample 340/400 [len=389]
+→ Sample 327/400 | True: vul | Pred: unknown | Output: =%d, component size=%d",
+		(int)bi->pixeltype, (int)bi->pixelsize, (int)bi->cmpc...
+→ Sample 328/400 | True: vul | Pred: unknown | Output: client_options.set_xla_device_metadata(
+      platform_info.xla_device_metadata(...
+→ Sample 329/400 | True: vul | Pred: vul | Output: 2);
+            eol = strchr (url->errormsg, '\r');
+            if (eol == NULL)...
+→ Sample 330/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 331/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 332/400 | True: vul | Pred: vul | Output: ctx, i, v, &y));
+    }
+    ctx->set_output(0, y);
+  }
+
+Vulnerability assessment:...
+→ Sample 333/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 334/400 | True: vul | Pred: unknown | Output: ,
+		       transaction->params_len);
+
+		pr_debug("transaction: %s\n", transactio...
+→ Sample 335/400 | True: vul | Pred: unknown | Output: type() != "Conv2D" && conv_node->type() != "Conv3D") {
+    return false;
+  }
+
+  ...
+→ Sample 336/400 | True: vul | Pred: unknown | Output: 0, 0,
+					  x0, y,
+					  spans[0].x - x0, h);
+#endif
+	    }
+	    x0 = spans[0]...
+[VUL] Sample 350/400 [len=439]
+→ Sample 337/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 338/400 | True: vul | Pred: unknown | Output: ret = 1;
+		}
+		break;
+
+	case GF_AVC_NALU_SLICE:
+		slice = 1;
+		ret = 0;
+		break;...
+→ Sample 339/400 | True: vul | Pred: vul | Output: }.  The return value is unspecified.")
+#define FUNC_NAME s_scm_mkdir
+{
+  int rv;...
+→ Sample 340/400 | True: vul | Pred: vul | Output: , digp))
+	    break;
+
+	p += (pkt.body - pkt.head) + pkt.blen;
+	if (pkttype == PG...
+→ Sample 341/400 | True: vul | Pred: vul | Output: , next findmatch will change it
+	trypos = &pos_copy;
+	curwin->w_cursor = *trypos...
+→ Sample 342/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 343/400 | True: vul | Pred: vul | Output: BOOTH_RUN_DIR, booth_conf->name);
+	}
+
+out:
+	return rv;
+}
+
+Vulnerability assessme...
+→ Sample 344/400 | True: vul | Pred: unknown | Output: is 0x00000000. */
+      if (cap.code != 0x00000000)
+        {
+          zlog_inf...
+→ Sample 345/400 | True: vul | Pred: unknown | Output: while (b < e) {
+      mrb_value v = *b++;
+      if (v == MRB_NIL) {
+        mrb_...
+→ Sample 346/400 | True: vul | Pred: unknown | Output: 2 && buf[len - 1] == '\r'))
+	    && (len >= 3 && buf[len - 2] == '\n')
+	    && (...
+[VUL] Sample 360/400 [len=512]
+→ Sample 347/400 | True: vul | Pred: vul | Output: a1) {
+    DCHECK(a1_set.find(def.name()) == a1_set.end())
+        << "AttrDef na...
+→ Sample 348/400 | True: vul | Pred: unknown | Output: lable_set_cancellable (attempt_entry->cancellable,
+				     attempt->cancellable...
+→ Sample 349/400 | True: vul | Pred: unknown | Output: if (Z_TYPE(ent1->data) == IS_OBJECT) {
+			pce = Z_OBJCE(ent1->data);
+			if (pce-...
+→ Sample 350/400 | True: vul | Pred: vul | Output: ga_concat(gap, buf);
+	    ga_concat(gap, (char_u *)" times]");
+	    p = s - 1;
+	...
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: unknown | Output: ENCRYPT, GOST_R_RAND_FAILED);
+            return -1;
+        }
+        data->sha...
+→ Sample 352/400 | True: vul | Pred: unknown | Output: _old_cursor_col = curwin->w_cursor.col;
+	curwin->w_old_cursor_vmode = curwin->w_...
+→ Sample 353/400 | True: vul | Pred: unknown | Output: input.template tensor<float, 4>();
+    auto output_min_tensor_tensor =
+        o...
+→ Sample 354/400 | True: vul | Pred: unknown | Output: If interpolating, set *arg and return here
+    if (interpolate)
+    {
+	*arg = p;...
+→ Sample 355/400 | True: vul | Pred: vul | Output: memcpy, strcpy, gets without bounds checking)
+- NULL pointer dereferences (missi...
+→ Sample 356/400 | True: vul | Pred: unknown | Output: pic_flag) {
+			si->bottom_field_flag = gf_bs_read_int_log(bs, 1, "bottom_field_f...
+[VUL] Sample 370/400 [len=512]
+→ Sample 357/400 | True: vul | Pred: unknown | Output: (fi, wr, name, &level, &iconsize);
+		if (fwr == NULL) {
+			/* get_resource_entry...
+→ Sample 358/400 | True: vul | Pred: unknown | Output: } else {
+          // palette
+
+          for (int i = 0; i < t.area(); i++) {
+  ...
+→ Sample 359/400 | True: vul | Pred: vul | Output: += left_width;
+    /* Now the full parts */
+    for (ii = 0; ii < num_tiles; ii+...
+→ Sample 360/400 | True: vul | Pred: unknown | Output: tab[6].value = net_ip2addr(&auth_request->remote_ip);
+	if (auth_request->remote_...
+→ Sample 361/400 | True: vul | Pred: vul | Output: for security vulnerabilities. Look for:
+- Buffer overflows (memcpy, strcpy, gets...
+→ Sample 362/400 | True: vul | Pred: unknown | Output: );
+      genop_2(s, OP_ARYPUSH, cursp(), n);
+      push();
+    }
+  }
+}
+
+int main...
+→ Sample 363/400 | True: vul | Pred: vul | Output: not vul?
+→ Sample 364/400 | True: vul | Pred: unknown | Output: ->cpuset_v2_mode = true;
+		break;
+	case Opt_cpuset_v2_mode_no_cpuset:
+		ctx->cpu...
+→ Sample 365/400 | True: vul | Pred: vul | Output: n(len*2);
+      if (!update) {
+        genop_2(s, OP_HASH, cursp(), len);
+      ...
+→ Sample 366/400 | True: vul | Pred: unknown | Output: } else {
+    dp = strpbrk(tmpbuf, ".,0");
+  }
+  if (dp == nullptr) {
+    tmpstr ...
+[VUL] Sample 380/400 [len=292]
+→ Sample 367/400 | True: vul | Pred: vul | Output: _session *sess,
+			   const void *pkt,
+			   pj_size_t size)
+{
+    pj_str_t reas...
+→ Sample 368/400 | True: vul | Pred: unknown | Output: data->numXTiles, _data->numYTiles, _data->numXLevels, _data->numYLevels);
+    _d...
+→ Sample 369/400 | True: vul | Pred: unknown | Output: );
+
+	if (iv_len > 0) {
+		outbuf = emalloc(data_len + iv_len + keylen);
+		memset(...
+→ Sample 370/400 | True: vul | Pred: unknown | Output: ;
+			}
+			RBinAddr *entry = R_NEW0 (RBinAddr);
+			if (!entry) {
+				r_list_free ...
+→ Sample 371/400 | True: vul | Pred: unknown | Output: return i ? : -EFAULT;
+			pte = pte_offset_kernel(pmd, pg);
+			if (pte_none(*pte)...
+→ Sample 372/400 | True: vul | Pred: vul | Output: -after-free, double-free
+- Integer overflows/underflows
+- Format string vulnerab...
+→ Sample 373/400 | True: vul | Pred: unknown | Output: }
+  if (prop.shape().size() != 1) {
+    return errors::Internal("Node ", node.na...
+→ Sample 374/400 | True: vul | Pred: unknown | Output: mode.
+	if (sp->dos_mode && buf[ga.ga_len - 1] == CTRL_Z)
+	    continue;
+	// Igno...
+→ Sample 375/400 | True: vul | Pred: vul | Output: q->dnsclass = pj_ntohs(q->dnsclass);
+    p += 2;
+
+    *parsed_len = (int)(p - st...
+→ Sample 376/400 | True: vul | Pred: unknown | Output: (); };
+
+    // Shuffle input tensor.
+    auto input_shuffled = input.Shuffle(shu...
+[VUL] Sample 390/400 [len=511]
+→ Sample 377/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 378/400 | True: vul | Pred: vul | Output: _head;
+out:
+	i->count -= bytes;
+	return bytes;
+}
+
+Vulnerability assessment: vul ...
+→ Sample 379/400 | True: vul | Pred: vul | Output: \n",
+                        data->backing, data->expect, xml);
+        return -...
+→ Sample 380/400 | True: vul | Pred: vul | Output: DeviceGetMdevTypesCaps(const char *sysfspath,
+                              virM...
+→ Sample 381/400 | True: vul | Pred: unknown | Output: that the input is ordered.
+    OP_REQUIRES(ctx, TensorShapeUtils::IsVector(indic...
+→ Sample 382/400 | True: vul | Pred: unknown | Output: -vul?
+→ Sample 383/400 | True: vul | Pred: unknown | Output: ;
+
+		*matched = true;
+		return LDB_SUCCESS;
+	}
+
+	/*
+	 * This deals with wildcard...
+→ Sample 384/400 | True: vul | Pred: vul | Output: shape = output.shape();
+    int64_t output_size = DataTypeSize(BaseType(dt));
+  ...
+→ Sample 385/400 | True: vul | Pred: vul | Output: + add_len + 1;
+         int incr = target->size * 2;
+
+         /* align to SIMPL...
+→ Sample 386/400 | True: vul | Pred: unknown | Output: _ERR_NOACCESS;
+            goto out;
+        }
+    }
+
+    r = _annotate_set_valu...
+[VUL] Sample 400/400 [len=351]
+→ Sample 387/400 | True: vul | Pred: vul | Output: BT_DBG("hcon %p", conn);
+
+	/* In Secure Connections Only mode, it is required th...
+→ Sample 388/400 | True: vul | Pred: unknown | Output: (sm);
+		return true;
+	}
+	// otherwise, we need to delete the old submap and inse...
+→ Sample 389/400 | True: vul | Pred: vul | Output: ) == -1) {
+                FatalError("Cannot move old log file \"%s\" to \"%s\"...
+→ Sample 390/400 | True: vul | Pred: vul | Output: vul
+→ Sample 391/400 | True: vul | Pred: unknown | Output: UL)
+		{
+		    ++that;
+		    continue;
+		}
+		if (*that == '\'')
+		{
+		    ++that;...
+→ Sample 392/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 393/400 | True: vul | Pred: unknown | Output: false;
+  }
+  if (n->IsGetSessionHandleFromTensor() ||
+      n->IsGetSessionTenso...
+→ Sample 394/400 | True: vul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 395/400 | True: vul | Pred: vul | Output: return res;
+}
+
+Vulnerability assessment: vul or nonvul?
+- Vul:
+- Nonvul:
+- Vul:
+...
+→ Sample 396/400 | True: vul | Pred: unknown | Output: || (wp->w_buffer_type == BUFFER_TYPE_FILE
+		    && (wp->w_buffer_flags & BUFFER_...
+→ Sample 397/400 | True: vul | Pred: vul | Output: paddr = (ut64)se->offset * bin->alignment;
+		bs->name = r_str_newf ("%s.%" PFMT6...
+→ Sample 398/400 | True: vul | Pred: unknown | Output: _mode == CTRL_X_WHOLE_LINE)
+	    curwin->w_cursor.col = prev_col;
+	else
+	    cur...
+→ Sample 399/400 | True: vul | Pred: unknown | Output: of the two inputs.
+  for (int i = 0; i < params.input1_multiplier; ++i) {
+    fo...
+→ Sample 400/400 | True: vul | Pred: vul | Output: initServerSocket(fd);
+  local.sun_family = AF_UNIX; /* local is declared before ...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=153]
+[NONVUL] Sample 10/400 [len=231]
+→ Sample 1/400 | True: nonvul | Pred: vul | Output: GF_OK;
+	}
+	if (e==GF_EOS) {
+		if (ctx->swf_parse->finalize) {
+			ctx->swf_parse-...
+→ Sample 2/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 3/400 | True: nonvul | Pred: vul | Output: ;
+}
+
+Vulnerability assessment: vul or nonvul?
+
+Vulnerability assessment: vul or ...
+→ Sample 4/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 5/400 | True: nonvul | Pred: vul | Output: - NULL pointer dereferences (missing null checks)
+- Use-after-free, double-free
+...
+→ Sample 6/400 | True: nonvul | Pred: unknown | Output: shape " << ic->output(i)
+            << ", annotated output shape " << output_sh...
+[NONVUL] Sample 20/400 [len=512]
+→ Sample 7/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 8/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 9/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 10/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 11/400 | True: nonvul | Pred: unknown | Output: );
+out_big:
+	return -ERANGE;
+}
+→ Sample 12/400 | True: nonvul | Pred: vul | Output: m[i].proto == m[j].proto &&
+			    m[i].mode == m[j].mode &&
+			    m[i].reqid =...
+→ Sample 13/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 14/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 15/400 | True: nonvul | Pred: vul | Output: - Format string vulnerabilities
+- Missing input validation
+
+swap_node(Node* a, N...
+→ Sample 16/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 30/400 [len=207]
+→ Sample 17/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 18/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 19/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 20/400 | True: nonvul | Pred: unknown | Output: _at = gf_bs_read_u32(bs);
+		ptr->refs[i].ends_at = gf_bs_read_u32(bs);
+		ptr->re...
+→ Sample 21/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 22/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 23/400 | True: nonvul | Pred: vul | Output: result_int = _mm_movemask_epi8(input2);
+    /* bit wise reversal on 16 bit word ...
+→ Sample 24/400 | True: nonvul | Pred: vul | Output: if (pulse_clientconfig)
+    return flatpak_run_get_pulseaudio_server_user_config...
+→ Sample 25/400 | True: nonvul | Pred: vul | Output: 2_t error)
+{
+    struct {
+        SpiceLinkHeader header;
+        SpiceLinkReply...
+→ Sample 26/400 | True: nonvul | Pred: unknown | Output: the
+     login shell is interactive. */
+  if (interactive_shell && login_shell &...
+[NONVUL] Sample 40/400 [len=512]
+→ Sample 27/400 | True: nonvul | Pred: unknown | Output: state);
+      }
+      else if (en->type == ENCLOSURE_REPEAT) {
+        if (IS_NO...
+→ Sample 28/400 | True: nonvul | Pred: unknown | Output: 1 );
+}
+→ Sample 29/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 30/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 31/400 | True: nonvul | Pred: unknown | Output: GetFanouts(n)) {
+          new_shapes->push(fanout);
+        }
+      }
+    }
+
+  ...
+→ Sample 32/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 33/400 | True: nonvul | Pred: vul | Output: GL_ENTS + 1);
+		sgl->cur = 0;
+
+		if (sg) {
+			scatterwalk_sg_chain(sg, MAX_SGL_E...
+→ Sample 34/400 | True: nonvul | Pred: vul | Output: ::OK();
+}
+
+Vulnerability assessment: vul or nonvul?
+
+Status AddHelper(const Func...
+→ Sample 35/400 | True: nonvul | Pred: vul | Output: (item && (item->tag == R_BIN_JAVA_CP_UTF8) && item->metas->ord == idx) {
+				val...
+→ Sample 36/400 | True: nonvul | Pred: vul | Output: *st;
+    uint8_t profile_level;
+    int ret;
+
+    if (c->fc->nb_streams < 1)
+   ...
+[NONVUL] Sample 50/400 [len=102]
+→ Sample 37/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 38/400 | True: nonvul | Pred: vul | Output: , kMax},
+                            {TensorType_UINT8, {}, kMin, kMax},
+       ...
+→ Sample 39/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 40/400 | True: nonvul | Pred: unknown | Output: #if ( configUSE_QUEUE_SETS == 1 )
+        {
+            pxNewQueue->pxQueueSet...
+→ Sample 41/400 | True: nonvul | Pred: vul | Output: obj->metas->ord);
+	printf ("  Offset: 0x%08"PFMT64x "", obj->file_offset);
+	prin...
+→ Sample 42/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 43/400 | True: nonvul | Pred: unknown | Output: x1 < xMin) {
+    xMin = x1;
+  }
+  if (x1 > xMax) {
+    xMax = x1;
+  }
+  state->t...
+→ Sample 44/400 | True: nonvul | Pred: vul | Output: );
+	for (k = KEY_MIN; k <= KEY_MAX; k++)
+		tipc_crypto_key_detach(c->aead[k], &c...
+→ Sample 45/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 46/400 | True: nonvul | Pred: unknown | Output: ;
+            buffer_offset += n2;
+            if (n2 != n) {
+                //...
+[NONVUL] Sample 60/400 [len=125]
+→ Sample 47/400 | True: nonvul | Pred: unknown | Output: _method == CONNECT) {
+                /*
+                 * We are connecting to...
+→ Sample 48/400 | True: nonvul | Pred: vul | Output: return false;
+  }
+  uint8_t* spki = nullptr;
+  const int len = i2d_X509_PUBKEY(p...
+→ Sample 49/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 50/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 52/400 | True: nonvul | Pred: vul | Output: n",
+		    "master_sat", i, h->h_master_sat[i]);
+	}
+}
+
+Vulnerability assessment: ...
+→ Sample 53/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 54/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 55/400 | True: nonvul | Pred: unknown | Output: ;
+
+	a = ctx->attr;
+	if (a) {
+		if (a->attr_type == type) {
+			na->attr_type = ty...
+→ Sample 56/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 70/400 [len=206]
+→ Sample 57/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 58/400 | True: nonvul | Pred: vul | Output: ->outputbuffer, "</td></tr>");
+        }
+}
+
+Vulnerability assessment: vul or non...
+→ Sample 59/400 | True: nonvul | Pred: vul | Output: _EQ(conn.peerConnectionIds.size(), 2);
+  EXPECT_THROW(deliverData(packetToBuf(pa...
+→ Sample 60/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 61/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 62/400 | True: nonvul | Pred: vul | Output: _matches(kctl, id))
+			return kctl;
+
+	return NULL;
+}
+
+Vulnerability assessment: ...
+→ Sample 63/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 64/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 65/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 66/400 | True: nonvul | Pred: unknown | Output: we're in a syntax-highlight mode.
+    r->regflags |= RF_SYN_HL;
+#endif
+    if (f...
+[NONVUL] Sample 80/400 [len=512]
+→ Sample 67/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 68/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 69/400 | True: nonvul | Pred: vul | Output: curr = bundle->conn_list.head;
+    while(curr) {
+      /* Yes, we need to update...
+→ Sample 70/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 71/400 | True: nonvul | Pred: nonvul | Output: nonvul?
+→ Sample 72/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 73/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 74/400 | True: nonvul | Pred: unknown | Output: NORMAL
+	    && cap->oap->op_arg.op_arg_type == OP_ARG_STRING
+	    && cap->oap->o...
+→ Sample 75/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 76/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 90/400 [len=512]
+→ Sample 77/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 78/400 | True: nonvul | Pred: vul | Output: -free, double-free
+- Integer overflows/underflows
+- Format string vulnerabilitie...
+→ Sample 79/400 | True: nonvul | Pred: unknown | Output: _perms(inode, &file->permissions);
+			file->user_info.frFlags = cpu_to_be16(0x50...
+→ Sample 80/400 | True: nonvul | Pred: unknown | Output: if (prev_len) {
+        for (i = 0; i < prev_len; ++i) {
+          tok = smartli...
+→ Sample 81/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 82/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 83/400 | True: nonvul | Pred: vul | Output: flows
+- Format string vulnerabilities
+- Missing input validation
+
+static int par...
+→ Sample 84/400 | True: nonvul | Pred: unknown | Output: ')) {
+	    break;
+	}
+
+	/* format */
+	pj_scan_get_until_chr(scanner, " \t\r\n", &...
+→ Sample 85/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 86/400 | True: nonvul | Pred: unknown | Output: FOREACH_KEY_VAL(objhash, idx, key, ent) {
+				if (Z_TYPE_P(ent) == IS_STRING) {
+...
+[NONVUL] Sample 100/400 [len=260]
+→ Sample 87/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 88/400 | True: nonvul | Pred: vul | Output: "EOF(
+  common_tls_context:
+    tls_params:
+      cipher_suites:
+      - TLS_RSA...
+→ Sample 89/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 90/400 | True: nonvul | Pred: unknown | Output: , frame_len);
+
+	return rsi_send_skb(skb, common->dev);
+}
+→ Sample 91/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 92/400 | True: nonvul | Pred: vul | Output: ->packetSize, 45);
+  EXPECT_EQ(event->dropReason, kCipherUnavailable);
+}
+
+Vulner...
+→ Sample 93/400 | True: nonvul | Pred: vul | Output: Rcvd(pThis, &pData, pEnd - pData, stTime, ttGenTime, &multiSub, &nMsgs));
+		pDat...
+→ Sample 94/400 | True: nonvul | Pred: unknown | Output: _rings[reg.offset] = NULL;
+			ret = -EFAULT;
+			break;
+		}
+	}
+
+	return ret;
+}
+→ Sample 95/400 | True: nonvul | Pred: vul | Output: ++ function for security vulnerabilities. Look for:
+- Buffer overflows (memcpy, ...
+→ Sample 96/400 | True: nonvul | Pred: unknown | Output: NCURSES_PUTP2("insert_line", insert_line);
+	}
+    }
+
+    return ERR;
+}
+[NONVUL] Sample 110/400 [len=147]
+→ Sample 97/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 98/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 99/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 100/400 | True: nonvul | Pred: vul | Output: for security vulnerabilities. Look for:
+- Buffer overflows (memcpy, strcpy, gets...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: vul | Output: = xo->seq.hi;
+		else
+			seqhi = XFRM_SKB_CB(skb)->seq.output.hi;
+
+		extra->espho...
+→ Sample 102/400 | True: nonvul | Pred: unknown | Output: error_get_pretty(err));
+        error_free(err);
+        goto reject;
+    }
+
+   ...
+→ Sample 103/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 104/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 105/400 | True: nonvul | Pred: unknown | Output: *q++=(unsigned char) ((256-count)+1);
+            *q++=(*pixels);
+            wh...
+→ Sample 106/400 | True: nonvul | Pred: unknown | Output: ctx, arg[0]);
+		break;
+	case IORING_UNREGISTER_EVENTFD:
+		ret = -EINVAL;
+		if (a...
+[NONVUL] Sample 120/400 [len=129]
+→ Sample 107/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 108/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 109/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 110/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 111/400 | True: nonvul | Pred: vul | Output: field> == 0" */
+    Query_arena backup, *arena;
+    Item *new_item;
+    bool rc=...
+→ Sample 112/400 | True: nonvul | Pred: unknown | Output: }
+→ Sample 113/400 | True: nonvul | Pred: vul | Output: ][uCol] = gdTrueColorAlpha(r, g, b, a);
+	}
+}
+
+Vulnerability assessment: vul or n...
+→ Sample 114/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 115/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 116/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 130/400 [len=383]
+→ Sample 117/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 118/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 119/400 | True: nonvul | Pred: unknown | Output: _cursor(SP_PARM);
+}
+
+The function is called from a C program. The function is ca...
+→ Sample 120/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 121/400 | True: nonvul | Pred: vul | Output: _start += *hole_size;
+			*hole_size = 0;
+			return true;
+		}
+
+		*hole_start += z...
+→ Sample 122/400 | True: nonvul | Pred: unknown | Output: [depth]] == NUL)
+	{
+	    // "fword" is empty: "cannot happen"
+	    *kword = NUL;...
+→ Sample 123/400 | True: nonvul | Pred: nonvul | Output: alloc();
+
+    busy = FALSE;
+}
+→ Sample 124/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 125/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 126/400 | True: nonvul | Pred: unknown | Output: blob, to->vval.v_blob, deep, copyID);
+	    break;
+	case VAR_DICT:
+	    ret = dic...
+[NONVUL] Sample 140/400 [len=374]
+→ Sample 127/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 128/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 129/400 | True: nonvul | Pred: vul | Output: index, tab->sorted);
+  if (!error)
+    error= table->file->prepare_index_scan();...
+→ Sample 130/400 | True: nonvul | Pred: vul | Output: buf_msg(skb);
+	msg_set_conn_ack(msg, tsk->rcv_unacked);
+	tsk->rcv_unacked = 0;
+
+...
+→ Sample 131/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 132/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 133/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 134/400 | True: nonvul | Pred: unknown | Output: ABILITY, length);
+
+  return length;
+}
+→ Sample 135/400 | True: nonvul | Pred: vul | Output: Look for:
+- Buffer overflows (memcpy, strcpy, gets without bounds checking)
+- NU...
+→ Sample 136/400 | True: nonvul | Pred: vul | Output: Error("block cannot pop from outside");
+  }
+  if (end - start == 1) {
+    curr->...
+[NONVUL] Sample 150/400 [len=152]
+→ Sample 137/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 138/400 | True: nonvul | Pred: unknown | Output: certificate
+  envoy::extensions::transport_sockets::tls::v3::UpstreamTlsContext ...
+→ Sample 139/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 140/400 | True: nonvul | Pred: vul | Output: }
+
+	usb_fill_bulk_urb(urb, usb_dev, usb_rcvbulkpipe(usb_dev, 1),
+			  skb->data,...
+→ Sample 141/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 142/400 | True: nonvul | Pred: unknown | Output: 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,...
+→ Sample 143/400 | True: nonvul | Pred: vul | Output: it check for an event match first: */
+	if (mask && !(mask & poll->events))
+		ret...
+→ Sample 144/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 145/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 146/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 160/400 [len=137]
+→ Sample 147/400 | True: nonvul | Pred: vul | Output: id;
+
+    return 0;
+}
+
+Vulnerability assessment: vul or nonvul?
+- Buffer overflow...
+→ Sample 148/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 149/400 | True: nonvul | Pred: vul | Output: event(struct notifier_block *this,
+				    unsigned long event, void *ptr)
+{
+	st...
+→ Sample 150/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: unknown | Output: EXPLICIT;
+        ret->value.parameters = ECPARAMETERS_new();
+        if (ret->v...
+→ Sample 152/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 153/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 154/400 | True: nonvul | Pred: vul | Output: (missing null checks)
+- Use-after-free, double-free
+- Integer overflows/underflo...
+→ Sample 155/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 156/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 170/400 [len=300]
+→ Sample 157/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 158/400 | True: nonvul | Pred: vul | Output: node.addr;
+		a->addrlen = raddr->node.addrlen;
+		a->net = raddr->node.net;
+		act...
+→ Sample 159/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 160/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 161/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 162/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 163/400 | True: nonvul | Pred: vul | Output: , &opt);
+    if (!NIL_P(opt)) argc--;
+
+    switch (argc) {
+      case 0:
+	str = ...
+→ Sample 164/400 | True: nonvul | Pred: vul | Output: );
+			RFlagItem *item = r_flag_get_i (core->flags, ref->addr);
+			const char *ds...
+→ Sample 165/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 166/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 180/400 [len=441]
+→ Sample 167/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 168/400 | True: nonvul | Pred: unknown | Output: avc_has_perm(&selinux_state,
+			  sid, new_dsec->sid, SECCLASS_DIR,
+			  DIR__RE...
+→ Sample 169/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 170/400 | True: nonvul | Pred: vul | Output: a list, the ht is iterable too
+		c->index = r_list_length (bf->o->classes);
+		r_...
+→ Sample 171/400 | True: nonvul | Pred: vul | Output: (str, query_type);
+    str->append(',');
+    args[i+count]->print(str, query_typ...
+→ Sample 172/400 | True: nonvul | Pred: vul | Output: -a       if capability is given, test all combinations of values",
+	" -r NUM   r...
+→ Sample 173/400 | True: nonvul | Pred: unknown | Output: ?
+→ Sample 174/400 | True: nonvul | Pred: vul | Output: // _id is a multi-field document containing the elements of val
+    const vector...
+→ Sample 175/400 | True: nonvul | Pred: vul | Output: )
+- NULL pointer dereferences (missing null checks)
+- Use-after-free, double-fre...
+→ Sample 176/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 190/400 [len=441]
+→ Sample 177/400 | True: nonvul | Pred: unknown | Output: JIT_CMOV, i, 0, 0);
+  }
+
+if (char_list[len - 1] == 0)
+  {
+  i++;
+  OP2U(SLJIT_SU...
+→ Sample 178/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 179/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 180/400 | True: nonvul | Pred: vul | Output: break;
+      }
+      break;
+
+    case 3:
+      op = OP_EXACTMB3N;
+      break;
+
+...
+→ Sample 181/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 182/400 | True: nonvul | Pred: unknown | Output: gdImageSetTrueColorPixel (im, lx, ly, p);
+					} else {
+						gdImageSetPixel (i...
+→ Sample 183/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 184/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 185/400 | True: nonvul | Pred: unknown | Output: (vs);
+    }
+}
+→ Sample 186/400 | True: nonvul | Pred: vul | Output: compounds containing READ. */
+	if (pdu_length > CIFSMaxBufSize + MAX_HEADER_SIZE...
+[NONVUL] Sample 200/400 [len=512]
+→ Sample 187/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 188/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 189/400 | True: nonvul | Pred: vul | Output: ret = -ERESTARTSYS;
+				break;
+			}
+			schedule();
+		}
+
+		extract_crng(tmp);
+		i...
+→ Sample 190/400 | True: nonvul | Pred: vul | Output: )
+			goto err_exit;
+	}
+	hw_atl_utils_mpi_set_speed(self, 0);
+	hw_atl_utils_mpi_s...
+→ Sample 191/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 192/400 | True: nonvul | Pred: unknown | Output: _proto == MBEDTLS_SSL_MINOR_VERSION_1_1 )
+                transform_expansion +=...
+→ Sample 193/400 | True: nonvul | Pred: vul | Output: nerability:
+- Buffer overflow in tdc_acquire_share()
+- NULL pointer dereference ...
+→ Sample 194/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 195/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 196/400 | True: nonvul | Pred: vul | Output: checking)
+- NULL pointer dereferences (missing null checks)
+- Use-after-free, do...
+[NONVUL] Sample 210/400 [len=114]
+→ Sample 197/400 | True: nonvul | Pred: vul | Output: cancel_data *cd = data;
+
+	if (req->ctx != cd->ctx)
+		return false;
+	if (cd->flag...
+→ Sample 198/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 199/400 | True: nonvul | Pred: vul | Output: Close)
+               .setExpectedServerStats("ssl.connection_error"));
+}
+
+Vulne...
+→ Sample 200/400 | True: nonvul | Pred: unknown | Output: table. */
+  keyinfo= (KEY *)thd->mem->alloc(sizeof(KEY) * key_parts);
+  if (!key...
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: unknown | Output: -135: if the method is not found in the class hierarchy,
+      // then it is not...
+→ Sample 202/400 | True: nonvul | Pred: unknown | Output: acc_mode |= MAY_WRITE;
+
+	/*
+	 * O_NONBLOCK is implemented as __O_NONBLOCK|O_NDEL...
+→ Sample 203/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 204/400 | True: nonvul | Pred: unknown | Output: _start != SQUASHFS_INVALID_BLK) {
+		/* sanity check super block contents */
+		if...
+→ Sample 205/400 | True: nonvul | Pred: vul | Output: ++ function for security vulnerabilities. Look for:
+- Buffer overflows (memcpy, ...
+→ Sample 206/400 | True: nonvul | Pred: unknown | Output: em = NULL;
+			ret = false;
+			goto out;
+		}
+		next_start = em->start + em->len;
+...
+[NONVUL] Sample 220/400 [len=151]
+→ Sample 207/400 | True: nonvul | Pred: vul | Output: content_cdata_seen = 1;
+
+  return 0;
+}
+
+Vulnerability assessment: vul or nonvul?...
+→ Sample 208/400 | True: nonvul | Pred: unknown | Output: PF_INSN_CLASS(insn);
+			if (class == BPF_INSN_CLASS_ALU64) {
+				if (insn.code =...
+→ Sample 209/400 | True: nonvul | Pred: unknown | Output: ?
+→ Sample 210/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 211/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 212/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 213/400 | True: nonvul | Pred: vul | Output: ++ function for security vulnerabilities. Look for:
+- Buffer overflows (memcpy, ...
+→ Sample 214/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 215/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 216/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 230/400 [len=151]
+→ Sample 217/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 218/400 | True: nonvul | Pred: vul | Output: _ID_VENDOR(chip->usb_id),
+			USB_ID_PRODUCT(chip->usb_id));
+	}
+
+	strim(card->sho...
+→ Sample 219/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 220/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 221/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 222/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 223/400 | True: nonvul | Pred: unknown | Output: ?
+→ Sample 224/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 225/400 | True: nonvul | Pred: vul | Output: _layer_color_clicked  (GtkButton *button, gpointer   user_data) {
+	gint index=ca...
+→ Sample 226/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 240/400 [len=145]
+→ Sample 227/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+- Missing input validation
+
+inbound_uaway (server *serv, const m...
+→ Sample 228/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 229/400 | True: nonvul | Pred: unknown | Output: ?
+→ Sample 230/400 | True: nonvul | Pred: vul | Output: - Integer overflows/underflows
+- Format string vulnerabilities
+- Missing input v...
+→ Sample 231/400 | True: nonvul | Pred: vul | Output: if (rv == NULL)
+		cnreterr(-1, cms, "could not encode context specific data");
+	...
+→ Sample 232/400 | True: nonvul | Pred: vul | Output: methods table.
+  return ik->lookup_method_in_all_interfaces(cp_info.name(), cp_i...
+→ Sample 233/400 | True: nonvul | Pred: unknown | Output: }
+
+		ret += nr;
+		iov_iter_advance(iter);
+	}
+
+	return ret;
+}
+→ Sample 234/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 235/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 236/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 250/400 [len=512]
+→ Sample 237/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 238/400 | True: nonvul | Pred: vul | Output: return len;
+
+bad:
+	rcu_read_unlock();
+	return error;
+}
+
+Vulnerability assessment...
+→ Sample 239/400 | True: nonvul | Pred: vul | Output: caught exception.
+	leave_cleanup(&cs);
+#endif
+	// When autocommands/'autochdir' ...
+→ Sample 240/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 241/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 242/400 | True: nonvul | Pred: vul | Output: level++ == 0)
+    {
+	saved_spats[0] = spats[0];
+	if (spats[0].pat != NULL)
+	    ...
+→ Sample 243/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 244/400 | True: nonvul | Pred: vul | Output: ) return "";
+
+	// Jump over the two forward slashes
+	start = start+2;
+
+	//Jump o...
+→ Sample 245/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 246/400 | True: nonvul | Pred: vul | Output: plugin, "_", name, NullS);
+    for (p= varname + 1; *p; p++)
+      if (*p == '-'...
+[NONVUL] Sample 260/400 [len=512]
+→ Sample 247/400 | True: nonvul | Pred: unknown | Output: OUT_OF_MEM;
+		for (j = 0; j < subseg->range_count; j++) {
+			GF_SubsegmentRangeI...
+→ Sample 248/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 249/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 250/400 | True: nonvul | Pred: unknown | Output: if ((priority <= zl->maxlvl[ZLOG_DEST_STDOUT]) && zl->fp)
+    {
+      va_list ac...
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 252/400 | True: nonvul | Pred: unknown | Output: CHECK( m->desc.transport.slen != 0, PJMEDIA_SDP_EINMEDIA);
+	CHECK( m->desc.trans...
+→ Sample 253/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 254/400 | True: nonvul | Pred: unknown | Output: )) == (O_CREAT | O_TRUNC)) &&
+	    (op->open_flag & O_EXCL)) {
+		if (access(dent...
+→ Sample 255/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 256/400 | True: nonvul | Pred: vul | Output: -EINVAL;
+
+		fmt = &formats[f->index];
+
+		f->pixelformat = fmt->fourcc;
+		snprint...
+[NONVUL] Sample 270/400 [len=300]
+→ Sample 257/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 258/400 | True: nonvul | Pred: vul | Output: p_lookup_by_name (name);
+      
+      if (! bgp)
+        {
+          vty_out (vt...
+→ Sample 259/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 260/400 | True: nonvul | Pred: unknown | Output: defined (SPECIFIC_COMPLETION_FUNCTIONS) */
+}
+→ Sample 261/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 262/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 263/400 | True: nonvul | Pred: vul | Output: bytes,
+                                level, Z_FILTERED);
+    return (bytes >= ...
+→ Sample 264/400 | True: nonvul | Pred: vul | Output: ->dylinkSection->neededDynlibs) {
+      writeInlineString(neededDynlib.c_str());...
+→ Sample 265/400 | True: nonvul | Pred: vul | Output: InputBufferCreateIO(ioread, ioclose, ioctx,
+                                    ...
+→ Sample 266/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 280/400 [len=169]
+→ Sample 267/400 | True: nonvul | Pred: unknown | Output: UNUSED */
+#endif
+
+	return (utimes(name, times));
+
+#else
+	/*
+	 * The utimes()-fam...
+→ Sample 268/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 269/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 270/400 | True: nonvul | Pred: vul | Output: ip_bgp_peer_rsclient_cmd,
+       "clear ip bgp (A.B.C.D|X:X::X:X) rsclient",
+   ...
+→ Sample 271/400 | True: nonvul | Pred: unknown | Output: }
+    }
+    MONGO_UNREACHABLE;
+}
+
+void StringData::extractGeoNearFieldFromIndexe...
+→ Sample 272/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 273/400 | True: nonvul | Pred: vul | Output: struct mailbox *newmailbox, uint32_t newuid,
+                      const char *u...
+→ Sample 274/400 | True: nonvul | Pred: unknown | Output: if (string.start == NULL) {
+        return NJS_ERR_INVALID_ARG_TYPE;
+    }
+
+    ...
+→ Sample 275/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 276/400 | True: nonvul | Pred: vul | Output: 0x03] handshake supported");
+    }
+    if (memcmp(data + 5, "\x00\x00\x00\x00", ...
+[NONVUL] Sample 290/400 [len=201]
+→ Sample 277/400 | True: nonvul | Pred: vul | Output: pages_per_mr =
+		min3(clt_path->max_pages_per_mr, (u32)max_pages_per_mr,
+		     ...
+→ Sample 278/400 | True: nonvul | Pred: vul | Output: flows
+- Format string vulnerabilities
+- Missing input validation
+
+static void io...
+→ Sample 279/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 280/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 281/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 282/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 283/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 284/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 285/400 | True: nonvul | Pred: unknown | Output: src[i] = 255 - src[i];
+    }
+  }
+#endif
+}
+→ Sample 286/400 | True: nonvul | Pred: vul | Output: (RBinWasmSection *)r_list_first (customs);
+	if (!cust || !cust->name) {
+		r_list...
+[NONVUL] Sample 300/400 [len=491]
+→ Sample 287/400 | True: nonvul | Pred: unknown | Output: ;
+            }
+            fitPoints = new double[3*maxFitPoints];
+            ...
+→ Sample 288/400 | True: nonvul | Pred: vul | Output: *bs)
+{
+	u32 i;
+	GF_TrackSelectionBox *ptr = (GF_TrackSelectionBox *) s;
+
+	ISOM_D...
+→ Sample 289/400 | True: nonvul | Pred: vul | Output: as_handlers); i++) {
+		h = &rtas_handlers[i];
+		if (rtas_name_matches(h->name, n...
+→ Sample 290/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 291/400 | True: nonvul | Pred: vul | Output: dereferences (missing null checks)
+- Use-after-free, double-free
+- Integer overf...
+→ Sample 292/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 293/400 | True: nonvul | Pred: unknown | Output: __LINE__, res->rule->prio, protocol);
+		return TC_ACT_UNSPEC;
+	}
+	goto reclassif...
+→ Sample 294/400 | True: nonvul | Pred: vul | Output: -1);
+	gtk_tree_model_get (model, b, COLUMN_FILE_DATA, &fdata2, -1);
+
+	if (file_d...
+→ Sample 295/400 | True: nonvul | Pred: vul | Output: records)
+{
+  SELECT_LEX_UNIT *unit= master_unit();
+  DBUG_ASSERT(unit->derived);...
+→ Sample 296/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 310/400 [len=141]
+→ Sample 297/400 | True: nonvul | Pred: unknown | Output: 263:
+				e = HEVC_RewriteESDescriptor(mp4v);
+				break;
+			case GF_ISOM_SUBTYPE_...
+→ Sample 298/400 | True: nonvul | Pred: vul | Output: attr.underline = 1;
+		/* Cause the character to be repainted. */
+		_vte_invalida...
+→ Sample 299/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 300/400 | True: nonvul | Pred: vul | Output: value += umax_val;
+	}
+}
+
+Vulnerability assessment: vul or nonvul?
+
+Vulnerability...
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 302/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 303/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 304/400 | True: nonvul | Pred: vul | Output: vulnerabilities. Look for:
+- Buffer overflows (memcpy, strcpy, gets without boun...
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: ?
+
+Vulnerability assessment: vul or nonvul?
+
+Vulnerability assessment: vul or no...
+→ Sample 306/400 | True: nonvul | Pred: vul | Output: type == OP_NOP)
+	    foldOpenCursor();
+#endif
+	// clear any search statistics
+	i...
+[NONVUL] Sample 320/400 [len=179]
+→ Sample 307/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 308/400 | True: nonvul | Pred: vul | Output: [i], r, g, b);
+      if (first || (dist < mindist))
+	{
+	  mindist = dist;
+	  ct ...
+→ Sample 309/400 | True: nonvul | Pred: vul | Output: != NUL)
+	AppendCharToRedobuff(cmd5);
+}
+
+Vulnerability assessment: vul or nonvul?...
+→ Sample 310/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 311/400 | True: nonvul | Pred: vul | Output: int chr;
+
+    if (s >= scanner->end || !*s) {
+	pj_scan_syntax_err(scanner);
+	ret...
+→ Sample 312/400 | True: nonvul | Pred: vul | Output: , AFI_IP, SAFI_UNICAST, clear_peer,
+			BGP_CLEAR_SOFT_OUT, argv[0]);
+}
+
+Vulnerab...
+→ Sample 313/400 | True: nonvul | Pred: vul | Output: _key + curve->num_bytes, curve->num_bytes, _public + curve->num_words);
+#endif
+ ...
+→ Sample 314/400 | True: nonvul | Pred: vul | Output: 1);
+		if (i+1 < ptr->SampleCount) {
+			ptr->padbits[i+1] = gf_bs_read_int(bs, 3)...
+→ Sample 315/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 316/400 | True: nonvul | Pred: unknown | Output: indices_vector[0],
+      output_tensor_shape);
+  if (simplifiable_to_reshape || ...
+[NONVUL] Sample 330/400 [len=512]
+→ Sample 317/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 318/400 | True: nonvul | Pred: unknown | Output: _RETURN_IF_ERROR(c->Add(output_size, stride, output_size));
+      break;
+    cas...
+→ Sample 319/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 320/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 321/400 | True: nonvul | Pred: unknown | Output: err;
+        }
+    }
+#endif
+    if (idx == SSL_PKEY_RSA) {
+        if (ssl_check...
+→ Sample 322/400 | True: nonvul | Pred: vul | Output: 2(bs, ptr->session_groups[i].group_ids[k]);
+		}
+
+		gf_bs_write_u16(bs, ptr->sess...
+→ Sample 323/400 | True: nonvul | Pred: unknown | Output: ("O_NDELAY", scm_from_int (O_NDELAY));
+#endif 	       
+#ifdef O_SYNC
+  scm_c_def...
+→ Sample 324/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 325/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 326/400 | True: nonvul | Pred: unknown | Output: screen.win.toolButtonZoom), TRUE);
+			screen.tool = ZOOM;
+			screen.state = NORM...
+[NONVUL] Sample 340/400 [len=142]
+→ Sample 327/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 328/400 | True: nonvul | Pred: vul | Output: _ISOM_BOX_TYPE_PAYT) {
+			count++;
+			if (count == index) {
+				if (payID) *payI...
+→ Sample 329/400 | True: nonvul | Pred: vul | Output: memset (value, 0, size);
+				(void)snprintf (value, size, "%d.0x%04"PFMT64x ".%s...
+→ Sample 330/400 | True: nonvul | Pred: unknown | Output: the tag
+			data2 = gf_malloc(sizeof(char) * (prop_size+3));
+			gf_bs_read_data(b...
+→ Sample 331/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 332/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 333/400 | True: nonvul | Pred: unknown | Output: ::is_shared()) {
+    delete _cached_class_file;
+    _cached_class_file = NULL;
+ ...
+→ Sample 334/400 | True: nonvul | Pred: unknown | Output: () == Item_field::TYPE_INT);
+    if (args[0]->get_int(thd) == 0)
+      DBUG_RETU...
+→ Sample 335/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 336/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 350/400 [len=512]
+→ Sample 337/400 | True: nonvul | Pred: vul | Output: (LogSlice,"# coded_sub_block_flag\n");
+
+  // tricky computation of csbfCtx
+  int...
+→ Sample 338/400 | True: nonvul | Pred: vul | Output: ->d_inode, old_dentry);
+	fsnotify_oldname_free(old_name);
+
+	return error;
+}
+
+Vul...
+→ Sample 339/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 340/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 341/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 342/400 | True: nonvul | Pred: unknown | Output: }
+	if (tsel_act_names) {
+		gf_free(tsel_act_names);
+		tsel_act_names = NULL;
+	}
+...
+→ Sample 343/400 | True: nonvul | Pred: vul | Output: validation
+
+static int em_cmpxchg(struct x86_emulate_ctxt *ctxt)
+{
+	/* Save real...
+→ Sample 344/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 345/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 346/400 | True: nonvul | Pred: unknown | Output: name entry parsing due to unknown type %u", cust->type);
+		goto beach;
+	}
+
+	if (...
+[NONVUL] Sample 360/400 [len=111]
+→ Sample 347/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 348/400 | True: nonvul | Pred: vul | Output: id TSRMLS_CC);
+	sheetp = (xsltStylesheetPtr) intern->ptr;
+
+	if (zend_parse_param...
+→ Sample 349/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 350/400 | True: nonvul | Pred: unknown | Output: 0) {
+		    tc_BUMP();
+		}
+		level += 1;
+		lastpop = -1;
+		break;
+
+	    case 'n':...
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: vul | Output: continue;
+        }
+
+        vs->lossy_rect[sty][stx] = 0;
+        for (j = 0; j...
+→ Sample 352/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 353/400 | True: nonvul | Pred: vul | Output: , gets without bounds checking)
+- NULL pointer dereferences (missing null checks...
+→ Sample 354/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 355/400 | True: nonvul | Pred: unknown | Output: == 1) {
+        u8 = njs_data_view_get_u8(view, index);
+        if (njs_slow_pat...
+→ Sample 356/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 370/400 [len=418]
+→ Sample 357/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 358/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 359/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 360/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 361/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 362/400 | True: nonvul | Pred: unknown | Output: filesort_result)
+          {
+            delete curr_tab->filesort_result;
+     ...
+→ Sample 363/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 364/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 365/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 366/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 380/400 [len=160]
+→ Sample 367/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 368/400 | True: nonvul | Pred: vul | Output: *2);
+    if (!update) {
+      genop_2(s, OP_HASH, cursp(), len);
+    }
+    else ...
+→ Sample 369/400 | True: nonvul | Pred: unknown | Output: wantdigits = ndigits;
+	    scale = 1.0;
+	} else {
+	    wantdigits = ndigits + 1;...
+→ Sample 370/400 | True: nonvul | Pred: vul | Output: the options from fstab before passing them
+	 * to us. It is non-trivial to test ...
+→ Sample 371/400 | True: nonvul | Pred: unknown | Output: count;
+    args[2].v_type = VAR_DICT;
+    args[2].vval.v_dict = d;
+
+    // creat...
+→ Sample 372/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 373/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 374/400 | True: nonvul | Pred: vul | Output: 32 *) gf_malloc(ptr->nb_entries * sizeof(u32) );
+		if (ptr->offsets == NULL) ret...
+→ Sample 375/400 | True: nonvul | Pred: unknown | Output: gval = hexhex2nr(tp_g);
+		    bval = hexhex2nr(tp_b);
+		    if (rval < 0 || gval...
+→ Sample 376/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 390/400 [len=145]
+→ Sample 377/400 | True: nonvul | Pred: vul | Output: - Missing input validation
+
+static int selinux_task_prlimit(const struct cred *c...
+→ Sample 378/400 | True: nonvul | Pred: vul | Output: pointer dereferences (missing null checks)
+- Use-after-free, double-free
+- Integ...
+→ Sample 379/400 | True: nonvul | Pred: vul | Output: {
+  int type;
+
+  type = bgp_str2route_type (AFI_IP, argv[0]);
+  if (! type)
+    ...
+→ Sample 380/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 381/400 | True: nonvul | Pred: vul | Output: missing null checks)
+- Use-after-free, double-free
+- Integer overflows/underflow...
+→ Sample 382/400 | True: nonvul | Pred: vul | Output: ?
+
+Vulnerability assessment: vul or nonvul?
+
+Vulnerability assessment: vul or no...
+→ Sample 383/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 384/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 385/400 | True: nonvul | Pred: unknown | Output: dy_flags & DY_UHEX) ? 4 : 2;
+	}
+	g_chartab[c] = 0;
+	g_chartab[c + 1] = 0;
+	g_cha...
+→ Sample 386/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Sample 400/400 [len=137]
+→ Sample 387/400 | True: nonvul | Pred: vul | Output: (req->flags & REQ_F_PARTIAL_IO)
+		return;
+
+	if (issue_flags & IO_URING_F_UNLOCKE...
+→ Sample 388/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 389/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 390/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 391/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 392/400 | True: nonvul | Pred: vul | Output: key, table);
+    FIND_ENTRY(table, ptr, hash_val, bin_pos);
+
+    if (ptr == 0) {...
+→ Sample 393/400 | True: nonvul | Pred: unknown | Output: Field = geoNearStage->getLocationField(),
+                                   pip...
+→ Sample 394/400 | True: nonvul | Pred: vul | Output: ; n < size; n++) {
+            a->Get(n,other);
+            v->Push(o);
+        ...
+→ Sample 395/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 396/400 | True: nonvul | Pred: vul | Output: ->completion_lock);
+	if (posted)
+		io_cqring_ev_posted(ctx);
+	return all_flushed...
+→ Sample 397/400 | True: nonvul | Pred: vul | Output: int i;
+
+		/* copy data from the end to avoid using extra buffer */
+		for (i = en...
+→ Sample 398/400 | True: nonvul | Pred: vul | Output: buf)
+                   ? g_ivec_length
+                   : sizeof(hashbuf));
+ ...
+→ Sample 399/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+→ Sample 400/400 | True: nonvul | Pred: vul | Output: Analyze this C/C++ function for security vulnerabilities. Look for:
+- Buffer ove...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 479
+Unknown predictions: 321 (40.1%)
+  - Unknown among VUL: 243
+  - Unknown among NONVUL: 78
+
+Confusion Matrix:
+True Positive (TP): 156
+False Positive (FP): 320
+True Negative (TN): 2
+False Negative (FN): 1
+
+Metrics (on non-unknown):
+Accuracy: 0.3299
+Precision: 0.3277
+Recall: 0.9936
+F1 score: 0.4929
+Overall accuracy (incl. unknown): 0.1975
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251017_171741/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251017_171741/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251017_171741/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251017_171741/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251017_171741/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

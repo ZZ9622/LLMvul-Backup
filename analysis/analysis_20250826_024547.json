@@ -1,0 +1,17 @@
+{
+  "query": "France's capital city is called",
+  "ai_decision": {
+    "answer": "unknown",
+    "confidence": 0,
+    "alternatives": []
+  },
+  "thinking_process": [],
+  "layer_analysis": [],
+  "cognitive_insights": {},
+  "summary": {
+    "how_ai_thinks": "Unable to analyze decision process",
+    "key_insights": [],
+    "processing_stages": 0,
+    "cognitive_pattern": []
+  }
+}

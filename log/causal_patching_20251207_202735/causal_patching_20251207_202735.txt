@@ -1,0 +1,184 @@
+================================================================================
+Causal Patching Experiment for Vulnerability Detection
+================================================================================
+Timestamp: 20251207_202735
+Device: cuda:0
+Output: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251207_202735
+================================================================================
+
+[1/6] Loading Model & Tokenizer...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|▍         | 1/26 [00:00<00:06,  3.73it/s]Fetching 26 files:  38%|███▊      | 10/26 [00:00<00:00, 30.87it/s]Fetching 26 files:  69%|██████▉   | 18/26 [00:00<00:00, 43.74it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 51.38it/s]Fetching 26 files: 100%|██████████| 26/26 [00:00<00:00, 41.03it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:11<00:23, 11.71s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:25<00:13, 13.03s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:26<00:00,  7.67s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:26<00:00,  8.99s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+  Model: Gemma-2-2B
+  Layers: 26
+  Hidden size (d_model): 2304
+
+[2/6] Step 1: Computing Mean Safe Vectors from 50 TN samples...
+  Loaded 50 TN (safe) samples
+  Extracting residual stream activations...
+    Progress: 10/50
+    Progress: 20/50
+    Progress: 30/50
+    Progress: 40/50
+    Progress: 50/50
+  Computing mean vectors for each layer...
+    Layer 0: averaged 50 samples
+    Layer 1: averaged 50 samples
+    Layer 2: averaged 50 samples
+    Layer 3: averaged 50 samples
+    Layer 4: averaged 50 samples
+    Layer 5: averaged 50 samples
+    Layer 6: averaged 50 samples
+    Layer 7: averaged 50 samples
+    Layer 8: averaged 50 samples
+    Layer 9: averaged 50 samples
+    Layer 10: averaged 50 samples
+    Layer 11: averaged 50 samples
+    Layer 12: averaged 50 samples
+    Layer 13: averaged 50 samples
+    Layer 14: averaged 50 samples
+    Layer 15: averaged 50 samples
+    Layer 16: averaged 50 samples
+    Layer 17: averaged 50 samples
+    Layer 18: averaged 50 samples
+    Layer 19: averaged 50 samples
+    Layer 20: averaged 50 samples
+    Layer 21: averaged 50 samples
+    Layer 22: averaged 50 samples
+    Layer 23: averaged 50 samples
+    Layer 24: averaged 50 samples
+    Layer 25: averaged 50 samples
+  ✓ Mean Safe Cache computed for 26 layers
+
+[3/6] Step 2: Filtering baseline vulnerable samples...
+  Loaded 83 TP (vulnerable) candidate samples
+  Running baseline predictions (without patching)...
+    Progress: 10/83
+    Progress: 20/83
+    Progress: 30/83
+    Progress: 40/83
+    Progress: 50/83
+    Progress: 60/83
+    Progress: 70/83
+    Progress: 80/83
+  ✓ Selected 50 vulnerable samples (baseline: all predict 'vul')
+
+[4/6] Step 3: Layer-by-layer Patching Sweep...
+
+  [Layer 0/25] Patching residual stream...
+    Flipped: 7/50 (14.0%)
+
+  [Layer 1/25] Patching residual stream...
+    Flipped: 4/50 (8.0%)
+
+  [Layer 2/25] Patching residual stream...
+    Flipped: 3/50 (6.0%)
+
+  [Layer 3/25] Patching residual stream...
+    Flipped: 3/50 (6.0%)
+
+  [Layer 4/25] Patching residual stream...
+    Flipped: 4/50 (8.0%)
+
+  [Layer 5/25] Patching residual stream...
+    Flipped: 4/50 (8.0%)
+
+  [Layer 6/25] Patching residual stream...
+    Flipped: 6/50 (12.0%)
+
+  [Layer 7/25] Patching residual stream...
+    Flipped: 5/50 (10.0%)
+
+  [Layer 8/25] Patching residual stream...
+    Flipped: 3/50 (6.0%)
+
+  [Layer 9/25] Patching residual stream...
+    Flipped: 4/50 (8.0%)
+
+  [Layer 10/25] Patching residual stream...
+    Flipped: 8/50 (16.0%)
+
+  [Layer 11/25] Patching residual stream...
+    Flipped: 15/50 (30.0%)
+
+  [Layer 12/25] Patching residual stream...
+    Flipped: 17/50 (34.0%)
+
+  [Layer 13/25] Patching residual stream...
+    Flipped: 15/50 (30.0%)
+
+  [Layer 14/25] Patching residual stream...
+    Flipped: 23/50 (46.0%)
+
+  [Layer 15/25] Patching residual stream...
+    Flipped: 19/50 (38.0%)
+
+  [Layer 16/25] Patching residual stream...
+    Flipped: 23/50 (46.0%)
+
+  [Layer 17/25] Patching residual stream...
+    Flipped: 13/50 (26.0%)
+
+  [Layer 18/25] Patching residual stream...
+    Flipped: 13/50 (26.0%)
+
+  [Layer 19/25] Patching residual stream...
+    Flipped: 12/50 (24.0%)
+
+  [Layer 20/25] Patching residual stream...
+    Flipped: 13/50 (26.0%)
+
+  [Layer 21/25] Patching residual stream...
+    Flipped: 14/50 (28.0%)
+
+  [Layer 22/25] Patching residual stream...
+    Flipped: 11/50 (22.0%)
+
+  [Layer 23/25] Patching residual stream...
+    Flipped: 10/50 (20.0%)
+
+  [Layer 24/25] Patching residual stream...
+    Flipped: 10/50 (20.0%)
+
+  [Layer 25/25] Patching residual stream...
+    Flipped: 8/50 (16.0%)
+
+  ✓ Patching sweep completed for all 26 layers
+
+[5/6] Step 4: Computing statistics...
+
+  Key Layer: 14 (Flip Rate: 46.0%)
+
+  Top-5 Most Effective Layers:
+    Layer 14: 46.0%
+    Layer 16: 46.0%
+    Layer 15: 38.0%
+    Layer 12: 34.0%
+    Layer 11: 30.0%
+
+[6/6] Step 5: Generating visualizations...
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251207_202735/flip_rate_curve.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251207_202735/flip_heatmap.png
+  Saved: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251207_202735/flip_rate_by_stage.png
+
+  Saving results...
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_20251207_202735/causal_patching_results.json
+  Saved: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_20251207_202735/CAUSAL_PATCHING_SUMMARY.md
+
+================================================================================
+EXPERIMENT COMPLETE
+================================================================================
+
+Key Finding: Layer 14 is the critical decision layer (46.0% flip rate)
+
+Generated files:
+  Plots: /home/chun7871/lu2025-17-14/chun7871/plots/causal_patching_20251207_202735
+  Logs: /home/chun7871/lu2025-17-14/chun7871/log/causal_patching_20251207_202735
+
+Interpretation:
+  - Early layers (avg 9.0%): Still processing syntax
+  - Middle layers (avg 28.2%): Forming semantic understanding
+  - Late layers (avg 23.1%): Final decision-making
+
+================================================================================

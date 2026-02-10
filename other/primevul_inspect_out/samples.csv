@@ -1,0 +1,396 @@
+idx,project,commit_id,project_url,commit_url,commit_message,target,func,func_hash,file_name,file_hash,cwe,cve,cve_desc,nvd_url
+459514,linux,30e29a9a2bc6a4888335a6ede968b75cd329657a,https://github.com/torvalds/linux,https://github.com/torvalds/linux/commit/30e29a9a2bc6a4888335a6ede968b75cd329657a,"bpf: Fix integer overflow in prealloc_elems_and_freelist()
+
+In prealloc_elems_and_freelist(), the multiplication to calculate the
+size passed to bpf_map_area_alloc() could lead to an integer overflow.
+As a result, out-of-bounds write could occur in pcpu_freelist_populate()
+as reported by KASAN:
+
+[...]
+[   16.968613] BUG: KASAN: slab-out-of-bounds in pcpu_freelist_populate+0xd9/0x100
+[   16.969408] Write of size 8 at addr ffff888104fc6ea0 by task crash/78
+[   16.970038]
+[   16.970195] CPU: 0 PID:...",0,"static __u64 count_kernel_ip(struct perf_callchain_entry *trace)
+{
+	__u64 nr_kernel = 0;
+
+	while (nr_kernel < trace->nr) {
+		if (trace->ip[nr_kernel] == PERF_CONTEXT_USER)
+			break;
+		nr_kernel++;
+	}
+	return nr_kernel;
+}",27830021881236784241728539942935093937,stackmap.c,198452357082465344097055898312719400384,['CWE-787'],CVE-2021-41864,prealloc_elems_and_freelist in kernel/bpf/stackmap.c in the Linux kernel before 5.14.12 allows unprivileged users to trigger an eBPF multiplication integer overflow with a resultant out-of-bounds write.,https://nvd.nist.gov/vuln/detail/CVE-2021-41864
+226429,tensorflow,965b97e4a9650495cda5a8c210ef6684b4b9eceb,https://github.com/tensorflow/tensorflow,https://github.com/tensorflow/tensorflow/commit/965b97e4a9650495cda5a8c210ef6684b4b9eceb,"Properly validate sparse tensor in `SparseTensorSliceDataset`
+
+Existing validation was incomplete.
+
+PiperOrigin-RevId: 415375048
+Change-Id: I14cd18f29ede73286f3ffac35171bd15828997e9",0,"  int64_t CardinalityInternal() const override {
+    return sparse_tensor_.shape()[0];
+  }",182645308338813217827323739221075955088,sparse_tensor_slice_dataset_op.cc,223168035118292217298610217555690212472,['CWE-476'],CVE-2022-21736,"Tensorflow is an Open Source Machine Learning Framework. The implementation of `SparseTensorSliceDataset` has an undefined behavior: under certain condition it can be made to dereference a `nullptr` value. The 3 input arguments to `SparseTensorSliceDataset` represent a sparse tensor. However, there are some preconditions that these arguments must satisfy but these are not validated in the implementation. The fix will be included in TensorFlow 2.8.0. We will also cherrypick this commit on TensorF...",https://nvd.nist.gov/vuln/detail/CVE-2022-21736
+206273,radare2,a7ce29647fcb38386d7439696375e16e093d6acb,https://github.com/radare/radare2,https://github.com/radareorg/radare2/commit/a7ce29647fcb38386d7439696375e16e093d6acb,"Fix UAF in aaaa on arm/thumb switching ##crash
+
+* Reported by @peacock-doris via huntr.dev
+* Reproducer tests_65185
+* This is a logic fix, but not the fully safe as changes in the code
+  can result on UAF again, to properly protect r2 from crashing we
+  need to break the ABI and add refcounting to RRegItem, which can't
+  happen in 5.6.x because of abi-compat rules",1,"static void extract_arg(RAnal *anal, RAnalFunction *fcn, RAnalOp *op, const char *reg, const char *sign, char type) {
+	st64 ptr = 0;
+	char *addr, *esil_buf = NULL;
+	const st64 maxstackframe = 1024 * 8; 
+
+	r_return_if_fail (anal && fcn && op && reg);
+
+	size_t i;
+	for (i = 0; i < R_ARRAY_SIZE (op->src); i++) {
+		if (op->src[i] && op->src[i]->reg && op->src[i]->reg->name) {
+			if (!strcmp (reg, op->src[i]->reg->name)) {
+				st64 delta = op->src[i]->delta;
+				if ((delta > 0 && *sign == '+') || (del...",336184840247355587470651192558617642560,None,,['CWE-416'],CVE-2022-1031,Use After Free in op_is_set_bp in GitHub repository radareorg/radare2 prior to 5.6.6.,https://nvd.nist.gov/vuln/detail/CVE-2022-1031
+513071,server,807945f2eb5fa22e6f233cc17b85a2e141efe2c8,https://github.com/MariaDB/server,https://github.com/MariaDB/server/commit/807945f2eb5fa22e6f233cc17b85a2e141efe2c8,"MDEV-26402: A SEGV in Item_field::used_tables/update_depend_map_for_order...
+
+When doing condition pushdown from HAVING into WHERE,
+Item_equal::create_pushable_equalities() calls
+item->set_extraction_flag(IMMUTABLE_FL) for constant items.
+Then, Item::cleanup_excluding_immutables_processor() checks for this flag
+to see if it should call item->cleanup() or leave the item as-is.
+
+The failure happens when a constant item has a non-constant one inside it,
+like:
+
+   (tbl.col=0 AND impossible_cond)
+
+it...",0,"bool Arg_comparator::set_cmp_func_int()
+{
+  THD *thd= current_thd;
+  func= is_owner_equal_func() ? &Arg_comparator::compare_e_int :
+                                &Arg_comparator::compare_int_signed;
+  if ((*a)->field_type() == MYSQL_TYPE_YEAR &&
+      (*b)->field_type() == MYSQL_TYPE_YEAR)
+  {
+    func= is_owner_equal_func() ? &Arg_comparator::compare_e_datetime :
+                                  &Arg_comparator::compare_datetime;
+  }
+  else if (func == &Arg_comparator::compare_int_signed)
+  ...",304365561133647861806602395939885533834,None,,['CWE-617'],CVE-2022-27382,MariaDB Server v10.7 and below was discovered to contain a segmentation fault via the component Item_field::used_tables/update_depend_map_for_order.,https://nvd.nist.gov/vuln/detail/CVE-2022-27382
+273412,tensorflow,803404044ae7a1efac48ba82d74111fce1ddb09a,https://github.com/tensorflow/tensorflow,https://github.com/tensorflow/tensorflow/commit/803404044ae7a1efac48ba82d74111fce1ddb09a,"Fix security vulnerability with LSTMBlockCellOp
+
+PiperOrigin-RevId: 446028341",0,"  void FinishTimeStep() {
+    for (const auto& p : copy_out_) {
+      const Tensor& aligned = p.second;
+      Tensor original = p.first;
+      // Copy from aligned back to original.
+      functor::TensorCopyToUnaligned<Device, T>()(device_, aligned.flat<T>(),
+                                                  original.unaligned_flat<T>());
+    }
+    copy_out_.clear();
+    // Mark all entries as not in use.
+    for (auto& entry : pool_) {
+      entry.second.second = false;
+    }
+  }",160275249957230596550829057467738611836,lstm_ops.cc,177796578902754451713518476941050283987,['CWE-703'],CVE-2022-29200,"TensorFlow is an open source platform for machine learning. Prior to versions 2.9.0, 2.8.1, 2.7.2, and 2.6.4, the implementation of `tf.raw_ops.LSTMBlockCell` does not fully validate the input arguments. This results in a `CHECK`-failure which can be used to trigger a denial of service attack. The code does not validate the ranks of any of the arguments to this API call. This results in `CHECK`-failures when the elements of the tensor are accessed. Versions 2.9.0, 2.8.1, 2.7.2, and 2.6.4 contain...",https://nvd.nist.gov/vuln/detail/CVE-2022-29200
+261188,wolfMQTT,84d4b53122e0fa0280c7872350b89d5777dabbb2,https://github.com/wolfSSL/wolfMQTT,https://github.com/wolfSSL/wolfMQTT/commit/84d4b53122e0fa0280c7872350b89d5777dabbb2,Fix wolfmqtt-fuzzer: Null-dereference WRITE in MqttProps_Free,0,"int MqttClient_Ping_ex(MqttClient *client, MqttPing* ping)
+{
+    int rc, len;
+
+    /* Validate required arguments */
+    if (client == NULL || ping == NULL) {
+        return MQTT_CODE_ERROR_BAD_ARG;
+    }
+
+    if (ping->stat == MQTT_MSG_BEGIN) {
+    #ifdef WOLFMQTT_MULTITHREAD
+        /* Lock send socket mutex */
+        rc = wm_SemLock(&client->lockSend);
+        if (rc != 0) {
+            return rc;
+        }
+    #endif
+
+        /* Encode the subscribe packet */
+        rc = MqttEncode_Ping(cl...",275952950389266794449241914735771335127,mqtt_client.c,315446679366477562127453021881917079842,['CWE-787'],CVE-2021-45936,wolfSSL wolfMQTT 1.9 has a heap-based buffer overflow in MqttDecode_Disconnect (called from MqttClient_DecodePacket and MqttClient_WaitType).,https://nvd.nist.gov/vuln/detail/CVE-2021-45936
+253624,linux,d6f5e358452479fa8a773b5c6ccc9e4ec5a20880,https://github.com/torvalds/linux,https://github.com/torvalds/linux/commit/d6f5e358452479fa8a773b5c6ccc9e4ec5a20880,"cifs: fix NULL ptr dereference in smb2_ioctl_query_info()
+
+When calling smb2_ioctl_query_info() with invalid
+smb_query_info::flags, a NULL ptr dereference is triggered when trying
+to kfree() uninitialised rqst[n].rq_iov array.
+
+This also fixes leaked paths that are created in SMB2_open_init()
+which required SMB2_open_free() to properly free them.
+
+Here is a small C reproducer that triggers it
+
+	#include <stdio.h>
+	#include <stdlib.h>
+	#include <stdint.h>
+	#include <unistd.h>
+	#include <fcntl.h>
+...",0,"smb2_is_network_name_deleted(char *buf, struct TCP_Server_Info *server)
+{
+	struct smb2_hdr *shdr = (struct smb2_hdr *)buf;
+	struct list_head *tmp, *tmp1;
+	struct cifs_ses *ses;
+	struct cifs_tcon *tcon;
+
+	if (shdr->Status != STATUS_NETWORK_NAME_DELETED)
+		return;
+
+	spin_lock(&cifs_tcp_ses_lock);
+	list_for_each(tmp, &server->smb_ses_list) {
+		ses = list_entry(tmp, struct cifs_ses, smb_ses_list);
+		list_for_each(tmp1, &ses->tcon_list) {
+			tcon = list_entry(tmp1, struct cifs_tcon, tcon_list);
+			if...",278363155831839015333932520879089334927,smb2ops.c,47994558507495050769673628437345181509,['CWE-476'],None,None,https://nvd.nist.gov/vuln/detail/None
+233896,php-src,0c8a2a2cd1056b7dc403eacb5d2c0eec6ce47c6f,https://github.com/php/php-src,https://github.com/php/php-src/commit/0c8a2a2cd1056b7dc403eacb5d2c0eec6ce47c6f,"Fix for bug #72790 and bug #72799
+
+(cherry picked from commit a14fdb9746262549bbbb96abb87338bacd147e1b)
+
+Conflicts:
+	ext/wddx/wddx.c",0," */
+static void php_wddx_push_element(void *user_data, const XML_Char *name, const XML_Char **atts)
+{
+	st_entry ent;
+	wddx_stack *stack = (wddx_stack *)user_data;
+	if (!strcmp((char *)name, EL_PACKET)) {
+		int i;
+
+		if (atts) for (i=0; atts[i]; i++) {
+			if (!strcmp((char *)atts[i], EL_VERSION)) {
+				/* nothing for now */
+			}
+		}
+	} else if (!strcmp((char *)name, EL_STRING)) {
+		ent.type = ST_STRING;
+		SET_STACK_VARNAME;
+
+		ZVAL_STR(&ent.data, ZSTR_EMPTY_ALLOC());
+		wddx_stack_push((wddx_stack...",227358745301846585359509419976605978774,wddx.c,138061260196786413886706259778202745956,['CWE-476'],CVE-2016-7132,"ext/wddx/wddx.c in PHP before 5.6.25 and 7.x before 7.0.10 allows remote attackers to cause a denial of service (NULL pointer dereference and application crash) or possibly have unspecified other impact via an invalid wddxPacket XML document that is mishandled in a wddx_deserialize call, as demonstrated by a stray element inside a boolean element, leading to incorrect pop processing.",https://nvd.nist.gov/vuln/detail/CVE-2016-7132
+512901,server,807945f2eb5fa22e6f233cc17b85a2e141efe2c8,https://github.com/MariaDB/server,https://github.com/MariaDB/server/commit/807945f2eb5fa22e6f233cc17b85a2e141efe2c8,"MDEV-26402: A SEGV in Item_field::used_tables/update_depend_map_for_order...
+
+When doing condition pushdown from HAVING into WHERE,
+Item_equal::create_pushable_equalities() calls
+item->set_extraction_flag(IMMUTABLE_FL) for constant items.
+Then, Item::cleanup_excluding_immutables_processor() checks for this flag
+to see if it should call item->cleanup() or leave the item as-is.
+
+The failure happens when a constant item has a non-constant one inside it,
+like:
+
+   (tbl.col=0 AND impossible_cond)
+
+it...",0,"void Item_equal::update_const(THD *thd)
+{
+  List_iterator<Item> it(equal_items);
+  if (with_const)
+    it++;
+  Item *item;
+  while ((item= it++))
+  {
+    if (item->const_item() && !item->is_expensive() &&
+        /*
+          Don't propagate constant status of outer-joined column.
+          Such a constant status here is a result of:
+            a) empty outer-joined table: in this case such a column has a
+               value of NULL; but at the same time other arguments of
+               Item_...",126980652965912958627400561708107931896,None,,['CWE-617'],CVE-2022-27382,MariaDB Server v10.7 and below was discovered to contain a segmentation fault via the component Item_field::used_tables/update_depend_map_for_order.,https://nvd.nist.gov/vuln/detail/CVE-2022-27382
+226139,gpac,64a2e1b799352ac7d7aad1989bc06e7b0f2b01db,https://github.com/gpac/gpac,https://github.com/gpac/gpac/commit/64a2e1b799352ac7d7aad1989bc06e7b0f2b01db,fixed #2092,0,"
+GF_Box *emsg_box_new()
+{
+	ISOM_DECL_BOX_ALLOC(GF_EventMessageBox, GF_ISOM_BOX_TYPE_EMSG);
+	return (GF_Box *)tmp;",322249230820918096326044918759151722127,box_code_base.c,49851003819063672326837979869211393199,['CWE-476'],CVE-2021-4043,NULL Pointer Dereference in GitHub repository gpac/gpac prior to 1.1.0.,https://nvd.nist.gov/vuln/detail/CVE-2021-4043
+483512,linux,1957a85b0032a81e6482ca4aab883643b8dae06e,https://github.com/torvalds/linux,https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1957a85b0032a81e6482ca4aab883643b8dae06e,"efi: Restrict efivar_ssdt_load when the kernel is locked down
+
+efivar_ssdt_load allows the kernel to import arbitrary ACPI code from an
+EFI variable, which gives arbitrary code execution in ring 0. Prevent
+that when the kernel is locked down.
+
+Signed-off-by: Matthew Garrett <mjg59@google.com>
+Acked-by: Ard Biesheuvel <ard.biesheuvel@linaro.org>
+Reviewed-by: Kees Cook <keescook@chromium.org>
+Cc: Ard Biesheuvel <ard.biesheuvel@linaro.org>
+Cc: linux-efi@vger.kernel.org
+Signed-off-by: James Morris <...",0,"static int register_update_efi_random_seed(void)
+{
+	if (efi.rng_seed == EFI_INVALID_TABLE_ADDR)
+		return 0;
+	return register_reboot_notifier(&efi_random_seed_nb);
+}",81805414342798427453820707017764938151,efi.c,182994439594463254461684283086079599753,['NVD-CWE-noinfo'],CVE-2019-20908,"An issue was discovered in drivers/firmware/efi/efi.c in the Linux kernel before 5.4. Incorrect access permissions for the efivar_ssdt ACPI variable could be used by attackers to bypass lockdown or secure boot restrictions, aka CID-1957a85b0032.",https://nvd.nist.gov/vuln/detail/CVE-2019-20908
+513041,server,807945f2eb5fa22e6f233cc17b85a2e141efe2c8,https://github.com/MariaDB/server,https://github.com/MariaDB/server/commit/807945f2eb5fa22e6f233cc17b85a2e141efe2c8,"MDEV-26402: A SEGV in Item_field::used_tables/update_depend_map_for_order...
+
+When doing condition pushdown from HAVING into WHERE,
+Item_equal::create_pushable_equalities() calls
+item->set_extraction_flag(IMMUTABLE_FL) for constant items.
+Then, Item::cleanup_excluding_immutables_processor() checks for this flag
+to see if it should call item->cleanup() or leave the item as-is.
+
+The failure happens when a constant item has a non-constant one inside it,
+like:
+
+   (tbl.col=0 AND impossible_cond)
+
+it...",0,"  bool update_null()
+  {
+    return maybe_null &&
+           (null_value= cached_time.check_date_with_warn(current_thd));
+  }",123310825251913850848823930828363418426,None,,['CWE-617'],CVE-2022-27382,MariaDB Server v10.7 and below was discovered to contain a segmentation fault via the component Item_field::used_tables/update_depend_map_for_order.,https://nvd.nist.gov/vuln/detail/CVE-2022-27382
+409413,vim,27efc62f5d86afcb2ecb7565587fe8dea4b036fe,https://github.com/vim/vim,https://github.com/vim/vim/commit/27efc62f5d86afcb2ecb7565587fe8dea4b036fe,"patch 9.0.0018: going over the end of the typahead
+
+Problem:    Going over the end of the typahead.
+Solution:   Put a NUL after the typeahead.",0,"may_req_bg_color(void)
+{
+    if (can_get_termresponse() && starting == 0)
+    {
+	int didit = FALSE;
+
+# ifdef FEAT_TERMINAL
+	// Only request foreground if t_RF is set.
+	if (rfg_status.tr_progress == STATUS_GET && *T_RFG != NUL)
+	{
+	    MAY_WANT_TO_LOG_THIS;
+	    LOG_TR((""Sending FG request""));
+	    out_str(T_RFG);
+	    termrequest_sent(&rfg_status);
+	    didit = TRUE;
+	}
+# endif
+
+	// Only request background if t_RB is set.
+	if (rbg_status.tr_progress == STATUS_GET && *T_RBG != NUL)
+	{
+	    MAY_WA...",49431779447473001164962230055246231241,term.c,255079853890988870585830908048537470004,['CWE-787'],CVE-2022-2285,Integer Overflow or Wraparound in GitHub repository vim/vim prior to 9.0.,https://nvd.nist.gov/vuln/detail/CVE-2022-2285
+225629,gpac,64a2e1b799352ac7d7aad1989bc06e7b0f2b01db,https://github.com/gpac/gpac,https://github.com/gpac/gpac/commit/64a2e1b799352ac7d7aad1989bc06e7b0f2b01db,fixed #2092,0,"
+void xtra_box_del(GF_Box *s)
+{
+	GF_XtraBox *ptr = (GF_XtraBox *)s;
+	while (gf_list_count(ptr->tags)) {
+		GF_XtraTag *tag = gf_list_pop_back(ptr->tags);
+		if (tag->name) gf_free(tag->name);
+		if (tag->prop_value) gf_free(tag->prop_value);
+		gf_free(tag);
+	}
+	gf_list_del(ptr->tags);
+	gf_free(s);",13941972308489341278112600423199263573,box_code_base.c,49851003819063672326837979869211393199,['CWE-476'],CVE-2021-4043,NULL Pointer Dereference in GitHub repository gpac/gpac prior to 1.1.0.,https://nvd.nist.gov/vuln/detail/CVE-2021-4043
+436093,linux,89c2b3b74918200e46699338d7bcc19b1ea12110,https://github.com/torvalds/linux,https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=89c2b3b74918200e46699338d7bcc19b1ea12110,"io_uring: reexpand under-reexpanded iters
+
+[   74.211232] BUG: KASAN: stack-out-of-bounds in iov_iter_revert+0x809/0x900
+[   74.212778] Read of size 8 at addr ffff888025dc78b8 by task
+syz-executor.0/828
+[   74.214756] CPU: 0 PID: 828 Comm: syz-executor.0 Not tainted
+5.14.0-rc3-next-20210730 #1
+[   74.216525] Hardware name: QEMU Standard PC (i440FX + PIIX, 1996),
+BIOS rel-1.14.0-0-g155821a1990b-prebuilt.qemu.org 04/01/2014
+[   74.219033] Call Trace:
+[   74.219683]  dump_stack_lvl+0x8b/0xb3
+[   74...",0,"static int io_tee(struct io_kiocb *req, unsigned int issue_flags)
+{
+	struct io_splice *sp = &req->splice;
+	struct file *in = sp->file_in;
+	struct file *out = sp->file_out;
+	unsigned int flags = sp->flags & ~SPLICE_F_FD_IN_FIXED;
+	long ret = 0;
+
+	if (issue_flags & IO_URING_F_NONBLOCK)
+		return -EAGAIN;
+	if (sp->len)
+		ret = do_tee(in, out, sp->len, flags);
+
+	if (!(sp->flags & SPLICE_F_FD_IN_FIXED))
+		io_put_file(in);
+	req->flags &= ~REQ_F_NEED_CLEANUP;
+
+	if (ret != sp->len)
+		req_set_fail(req);
+	...",264687792876986062565868572518126097694,io_uring.c,29368837531971764003549686425861293292,['CWE-125'],CVE-2022-1508,An out-of-bounds read flaw was found in the Linux kernel’s io_uring module in the way a user triggers the io_read() function with some special parameters. This flaw allows a local user to read some memory out of bounds.,https://nvd.nist.gov/vuln/detail/CVE-2022-1508
+343125,linux,ebe48d368e97d007bfeb76fcb065d6cfc4c96645,https://github.com/torvalds/linux,https://github.com/torvalds/linux/commit/ebe48d368e97d007bfeb76fcb065d6cfc4c96645,"esp: Fix possible buffer overflow in ESP transformation
+
+The maximum message size that can be send is bigger than
+the  maximum site that skb_page_frag_refill can allocate.
+So it is possible to write beyond the allocated buffer.
+
+Fix this by doing a fallback to COW in that case.
+
+v2:
+
+Avoid get get_order() costs as suggested by Linus Torvalds.
+
+Fixes: cac2661c53f3 (""esp4: Avoid skb_cow_data whenever possible"")
+Fixes: 03e2a30f6a27 (""esp6: Avoid skb_cow_data whenever possible"")
+Reported-by: valis <...",0,"static void esp_output_done_esn(struct crypto_async_request *base, int err)
+{
+	struct sk_buff *skb = base->data;
+
+	esp_output_restore_header(skb);
+	esp_output_done(base, err);
+}",7825814447551365266466068259724648885,esp4.c,243441935638352226599130061922041332693,['CWE-787'],CVE-2022-27666,A heap buffer overflow flaw was found in IPsec ESP transformation code in net/ipv4/esp4.c and net/ipv6/esp6.c. This flaw allows a local attacker with a normal user privilege to overwrite kernel heap objects and may cause a local privilege escalation threat.,https://nvd.nist.gov/vuln/detail/CVE-2022-27666
+216726,openssl,f426625b6ae9a7831010750490a5f0ad689c5ba3,https://github.com/openssl/openssl,https://git.openssl.org/gitweb/?p=openssl.git;a=commitdiff;h=f426625b6ae9a7831010750490a5f0ad689c5ba3,"Prevent over long nonces in ChaCha20-Poly1305
+
+ChaCha20-Poly1305 is an AEAD cipher, and requires a unique nonce input for
+every encryption operation. RFC 7539 specifies that the nonce value (IV)
+should be 96 bits (12 bytes). OpenSSL allows a variable nonce length and
+front pads the nonce with 0 bytes if it is less than 12 bytes. However it
+also incorrectly allows a nonce to be set of up to 16 bytes. In this case
+only the last 12 bytes are significant and any additional leading bytes are
+ignored....",1,"static int chacha20_poly1305_ctrl(EVP_CIPHER_CTX *ctx, int type, int arg,
+                                  void *ptr)
+{
+    EVP_CHACHA_AEAD_CTX *actx = aead_data(ctx);
+
+    switch(type) {
+    case EVP_CTRL_INIT:
+        if (actx == NULL)
+            actx = ctx->cipher_data
+                 = OPENSSL_zalloc(sizeof(*actx) + Poly1305_ctx_size());
+        if (actx == NULL) {
+            EVPerr(EVP_F_CHACHA20_POLY1305_CTRL, EVP_R_INITIALIZATION_ERROR);
+            return 0;
+        }
+        actx->l...",82290393614199201513765816848927157706,None,,['CWE-327'],CVE-2019-1543,"ChaCha20-Poly1305 is an AEAD cipher, and requires a unique nonce input for every encryption operation. RFC 7539 specifies that the nonce value (IV) should be 96 bits (12 bytes). OpenSSL allows a variable nonce length and front pads the nonce with 0 bytes if it is less than 12 bytes. However it also incorrectly allows a nonce to be set of up to 16 bytes. In this case only the last 12 bytes are significant and any additional leading bytes are ignored. It is a requirement of using this cipher that ...",https://nvd.nist.gov/vuln/detail/CVE-2019-1543
+212433,vim,ccfde4d028e891a41e3548323c3d47b06fb0b83e,https://github.com/vim/vim,https://github.com/vim/vim/commit/ccfde4d028e891a41e3548323c3d47b06fb0b83e,"patch 9.0.0389: crash when 'tagfunc' closes the window
+
+Problem:    Crash when 'tagfunc' closes the window.
+Solution:   Bail out when the window was closed.",1,"do_tag(
+    char_u	*tag,		// tag (pattern) to jump to
+    int		type,
+    int		count,
+    int		forceit,	// :ta with !
+    int		verbose)	// print ""tag not found"" message
+{
+    taggy_T	*tagstack = curwin->w_tagstack;
+    int		tagstackidx = curwin->w_tagstackidx;
+    int		tagstacklen = curwin->w_tagstacklen;
+    int		cur_match = 0;
+    int		cur_fnum = curbuf->b_fnum;
+    int		oldtagstackidx = tagstackidx;
+    int		prevtagstackidx = tagstackidx;
+    int		prev_num_matches;
+    int		new_tag = FALSE;
+  ...",163270354086098606424218695920397836600,tag.c,256312624888395967188545141531528405807,['CWE-416'],CVE-2022-3134,Use After Free in GitHub repository vim/vim prior to 9.0.0389.,https://nvd.nist.gov/vuln/detail/CVE-2022-3134
+225851,gpac,64a2e1b799352ac7d7aad1989bc06e7b0f2b01db,https://github.com/gpac/gpac,https://github.com/gpac/gpac/commit/64a2e1b799352ac7d7aad1989bc06e7b0f2b01db,fixed #2092,0,"
+GF_Err udta_on_child_box(GF_Box *s, GF_Box *a, Bool is_rem)
+{
+	GF_Err e;
+	u32 box_type;
+	GF_UserDataMap *map;
+	GF_UserDataBox *ptr = (GF_UserDataBox *)s;
+	if (!ptr) return GF_BAD_PARAM;
+	if (!a) return GF_OK;
+
+	//detach from parent list if any
+	gf_list_del_item(ptr->child_boxes, a);
+
+	/* for unknown udta boxes, we reference them by their original box type */
+	box_type = a->type;
+	if (box_type == GF_ISOM_BOX_TYPE_UNKNOWN) {
+		GF_UnknownBox* unkn = (GF_UnknownBox *)a;
+		box_type = unkn->original_...",111789011686284746906757392593908898513,box_code_base.c,49851003819063672326837979869211393199,['CWE-476'],CVE-2021-4043,NULL Pointer Dereference in GitHub repository gpac/gpac prior to 1.1.0.,https://nvd.nist.gov/vuln/detail/CVE-2021-4043
+252431,tinyexr,a685e3332f61cd4e59324bf3f669d36973d64270,https://github.com/syoyo/tinyexr,https://github.com/syoyo/tinyexr/commit/a685e3332f61cd4e59324bf3f669d36973d64270,Make line_no with too large value(2**20) invalid. Fixes #124,0,"mz_bool mz_zip_writer_init_heap(mz_zip_archive *pZip,
+                                size_t size_to_reserve_at_beginning,
+                                size_t initial_allocation_size) {
+  pZip->m_pWrite = mz_zip_heap_write_func;
+  pZip->m_pIO_opaque = pZip;
+  if (!mz_zip_writer_init(pZip, size_to_reserve_at_beginning)) return MZ_FALSE;
+  if (0 != (initial_allocation_size = MZ_MAX(initial_allocation_size,
+                                             size_to_reserve_at_beginning))) {
+    if (NU...",1748985536836253089698466797458026556,tinyexr.h,117099710183052888477970990927407043374,['CWE-20'],CVE-2020-19490,"tinyexr 0.9.5 has a integer overflow over-write in tinyexr::DecodePixelData in tinyexr.h, related to OpenEXR code.",https://nvd.nist.gov/vuln/detail/CVE-2020-19490

@@ -1,0 +1,948 @@
+_has_label,label_raw,label_norm,idx,project,file_name,commit_id,cwe,cve,func[:200]
+True,0,0,90104,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"std::string CellularNetwork::ActivationStateToString(
+    ActivationState activation_state) {
+  switch (activation_state) {
+    case ACTIVATION_STATE_ACTIVATED:
+      return l10n_util::GetStringUTF8(
+..."
+True,0,0,90105,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void AddCellularDataPlanObserver(CellularDataPlanObserver* observer) {
+    if (!data_plan_observers_.HasObserver(observer))
+      data_plan_observers_.AddObserver(observer);
+  }
+"
+True,0,0,90106,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void AddNetworkManagerObserver(NetworkManagerObserver* observer) {
+    if (!network_manager_observers_.HasObserver(observer))
+      network_manager_observers_.AddObserver(observer);
+  }
+"
+True,0,0,90107,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void AddNetworkManagerObserver(NetworkManagerObserver* observer) {}
+"
+True,0,0,90108,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void AddNetworkObserver(const std::string& service_path,
+                                  NetworkObserver* observer) {
+    DCHECK(observer);
+    if (!EnsureCrosLoaded())
+      return;
+    N..."
+True,0,0,90109,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void AddNetworkObserver(const std::string& service_path,
+                                  NetworkObserver* observer) {}
+"
+True,0,0,90110,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"CellularNetwork::CellularNetwork()
+    : WirelessNetwork(),
+      activation_state_(ACTIVATION_STATE_UNKNOWN),
+      network_technology_(NETWORK_TECHNOLOGY_UNKNOWN),
+      roaming_state_(ROAMING_STATE..."
+True,0,0,90111,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"CellularNetwork::CellularNetwork(const CellularNetwork& network)
+    : WirelessNetwork(network) {
+  activation_state_ = network.activation_state();
+  network_technology_ = network.network_technology()..."
+True,0,0,90112,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"CellularNetwork::CellularNetwork(const ServiceInfo* service)
+    : WirelessNetwork(service) {
+  service_name_ = SafeString(service->name);
+  activation_state_ = service->activation_state;
+  network_te..."
+True,0,0,90113,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"void Network::Clear() {
+  state_ = STATE_UNKNOWN;
+  error_ = ERROR_UNKNOWN;
+  service_path_.clear();
+  device_path_.clear();
+  ip_address_.clear();
+  is_active_ = false;
+}
+"
+True,0,0,90114,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"void WirelessNetwork::Clear() {
+  Network::Clear();
+  name_.clear();
+  strength_ = 0;
+  auto_connect_ = false;
+  favorite_ = false;
+}
+"
+True,0,0,90115,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"void CellularNetwork::Clear() {
+  WirelessNetwork::Clear();
+  activation_state_ = ACTIVATION_STATE_UNKNOWN;
+  roaming_state_ = ROAMING_STATE_UNKNOWN;
+  network_technology_ = NETWORK_TECHNOLOGY_UNKNOWN..."
+True,0,0,90116,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"void WifiNetwork::Clear() {
+  WirelessNetwork::Clear();
+  encryption_ = SECURITY_NONE;
+  passphrase_.clear();
+  identity_.clear();
+  cert_path_.clear();
+}
+"
+True,0,0,90117,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  void ClearNetworks() {
+    if (ethernet_)
+      delete ethernet_;
+    ethernet_ = NULL;
+    wifi_ = NULL;
+    cellular_ = NULL;
+    STLDeleteElements(&wifi_networks_);
+    wifi_networks_.clear();
+  ..."
+True,0,0,90118,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void ConnectToWifiNetwork(const WifiNetwork* network,
+                                    const std::string& password,
+                                    const std::string& identity,
+      ..."
+True,0,0,90119,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void ConnectToWifiNetwork(ConnectionSecurity security,
+                                    const std::string& ssid,
+                                    const std::string& password,
+         ..."
+True,0,0,90120,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void ConnectToWifiNetwork(const WifiNetwork* network,
+                                    const std::string& password,
+                                    const std::string& identity,
+      ..."
+True,0,0,90121,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void ConnectToWifiNetwork(ConnectionSecurity security,
+                                    const std::string& ssid,
+                                    const std::string& password,
+         ..."
+True,0,0,90122,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  bool Connected() const {
+    return ethernet_connected() || wifi_connected() || cellular_connected();
+  }
+"
+True,0,0,90123,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  bool Connected() const { return true; }
+"
+True,0,0,90124,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  bool Connecting() const {
+    return ethernet_connecting() || wifi_connecting() || cellular_connecting();
+  }
+"
+True,0,0,90125,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  bool Connecting() const { return false; }
+"
+True,0,0,90126,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void DisconnectFromWirelessNetwork(const WirelessNetwork* network) {
+    DCHECK(network);
+    if (!EnsureCrosLoaded() || !network)
+      return;
+    if (DisconnectFromNetwork(network->servic..."
+True,0,0,90127,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void DisconnectFromWirelessNetwork(const WirelessNetwork* network) {}
+"
+True,0,0,90128,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void EnableCellularNetworkDevice(bool enable) {
+    EnableNetworkDeviceType(TYPE_CELLULAR, enable);
+  }
+"
+True,0,0,90129,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void EnableEthernetNetworkDevice(bool enable) {
+    EnableNetworkDeviceType(TYPE_ETHERNET, enable);
+  }
+"
+True,0,0,90130,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void EnableEthernetNetworkDevice(bool enable) {}
+"
+True,0,0,90131,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  void EnableNetworkDeviceType(ConnectionType device, bool enable) {
+    if (!EnsureCrosLoaded())
+      return;
+
+    if (enable && (enabled_devices_ & (1 << device))) {
+      LOG(WARNING) << ""Trying t..."
+True,0,0,90132,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void EnableOfflineMode(bool enable) {
+    if (!EnsureCrosLoaded())
+      return;
+
+    if (enable && offline_mode_) {
+      VLOG(1) << ""Trying to enable offline mode when it's already enabled..."
+True,0,0,90133,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void EnableOfflineMode(bool enable) {}
+"
+True,0,0,90134,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void EnableWifiNetworkDevice(bool enable) {
+    EnableNetworkDeviceType(TYPE_WIFI, enable);
+  }
+"
+True,0,0,90135,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual CellularNetwork* FindCellularNetworkByPath(
+      const std::string& path) { return NULL; }
+"
+True,0,0,90136,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual WifiNetwork* FindWifiNetworkByPath(
+      const std::string& path) {
+    return GetWirelessNetworkByPath(wifi_networks_, path);
+  }
+"
+True,0,0,90137,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual WifiNetwork* FindWifiNetworkByPath(
+      const std::string& path) { return NULL; }
+"
+True,0,0,90138,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void ForgetWifiNetwork(const std::string& service_path) {
+    if (!EnsureCrosLoaded())
+      return;
+    if (DeleteRememberedService(service_path.c_str())) {
+      for (WifiNetworkVector::it..."
+True,0,0,90139,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"std::string CellularNetwork::GetActivationStateString() const {
+  return ActivationStateToString(this->activation_state_);
+}
+"
+True,0,0,90140,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"std::string WifiNetwork::GetEncryptionString() {
+  switch (encryption_) {
+    case SECURITY_UNKNOWN:
+      break;
+    case SECURITY_NONE:
+      return """";
+    case SECURITY_WEP:
+      return ""WEP"";
+  ..."
+True,0,0,90141,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"std::string Network::GetErrorString() const {
+  switch (error_) {
+    case ERROR_UNKNOWN:
+      return l10n_util::GetStringUTF8(IDS_CHROMEOS_NETWORK_ERROR_UNKNOWN);
+    case ERROR_OUT_OF_RANGE:
+      ..."
+True,0,0,90142,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual std::string GetHtmlInfo(int refresh) {
+    std::string output;
+    output.append(""<html><head><title>About Network</title>"");
+    if (refresh > 0)
+      output.append(""<meta http-equiv=\""ref..."
+True,0,0,90143,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual std::string GetHtmlInfo(int refresh) { return std::string(); }
+"
+True,0,0,90144,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual NetworkIPConfigVector GetIPConfigs(const std::string& device_path,
+                                             std::string* hardware_address) {
+    hardware_address->clear();
+    NetworkIPC..."
+True,0,0,90145,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual NetworkIPConfigVector GetIPConfigs(const std::string& device_path,
+                                             std::string* hardware_address) {
+    hardware_address->clear();
+    return Net..."
+True,0,0,90146,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"NetworkLibrary* NetworkLibrary::GetImpl(bool stub) {
+  if (stub)
+    return new NetworkLibraryStubImpl();
+  else
+    return new NetworkLibraryImpl();
+}
+"
+True,0,0,90147,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"std::string CellularNetwork::GetRoamingStateString() const {
+  switch (this->roaming_state_) {
+    case ROAMING_STATE_HOME:
+      return l10n_util::GetStringUTF8(
+          IDS_CHROMEOS_NETWORK_ROAMIN..."
+True,0,0,90148,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"std::string Network::GetStateString() const {
+  switch (state_) {
+    case STATE_UNKNOWN:
+      return l10n_util::GetStringUTF8(IDS_CHROMEOS_NETWORK_STATE_UNKNOWN);
+    case STATE_IDLE:
+      return l..."
+True,0,0,90149,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool GetWifiAccessPoints(WifiAccessPointVector* result) {
+    if (!EnsureCrosLoaded())
+      return false;
+    DeviceNetworkList* network_list = GetDeviceNetworkList();
+    if (network_list ..."
+True,0,0,90150,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool GetWifiAccessPoints(WifiAccessPointVector* result) {
+    return false;
+  }
+"
+True,0,0,90151,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  WifiNetwork* GetWifiNetworkByName(const std::string& name) {
+    for (size_t i = 0; i < wifi_networks_.size(); ++i) {
+      if (wifi_networks_[i]->name().compare(name) == 0) {
+        return wifi_ne..."
+True,0,0,90152,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  template<typename T> T GetWirelessNetworkByPath(
+      std::vector<T>& networks, const std::string& path) {
+    typedef typename std::vector<T>::iterator iter_t;
+    iter_t iter = std::find_if(netwo..."
+True,0,0,90153,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  template<typename T> const T GetWirelessNetworkByPath(
+      const std::vector<T>& networks, const std::string& path) const {
+    typedef typename std::vector<T>::const_iterator iter_t;
+    iter_t i..."
+True,0,0,90154,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  const std::string& IPAddress() const {
+    const Network* active = active_network();
+    if (active != NULL)
+      return active->ip_address();
+    if (ethernet_)
+      return ethernet_->ip_address(..."
+True,0,0,90155,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  const std::string& IPAddress() const { return ip_address_; }
+"
+True,0,0,90156,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  void Init() {
+    VLOG(1) << ""Getting initial CrOS network info."";
+    UpdateSystemInfo();
+  }
+"
+True,0,0,90157,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  void InitTestData() {
+    ethernet_ = new EthernetNetwork();
+    ethernet_->set_connected(true);
+    ethernet_->set_service_path(""eth1"");
+
+    STLDeleteElements(&wifi_networks_);
+    wifi_networks_...."
+True,0,0,90158,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"bool WifiNetwork::IsCertificateLoaded() const {
+  static const std::string settings_string(""SETTINGS:"");
+  static const std::string pkcs11_key(""key_id"");
+  if (cert_path_.find(settings_string) == 0) {..."
+True,0,0,90159,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"Network::Network(const Network& network) {
+  service_path_ = network.service_path();
+  device_path_ = network.device_path();
+  ip_address_ = network.ip_address();
+  type_ = network.type();
+  state_ = ..."
+True,0,0,90160,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"Network::Network(const ServiceInfo* service) {
+  type_ = service->type;
+  state_ = service->state;
+  error_ = service->error;
+  service_path_ = SafeString(service->service_path);
+  device_path_ = Safe..."
+True,0,0,90161,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  NetworkLibraryImpl()
+      : network_manager_monitor_(NULL),
+        data_plan_monitor_(NULL),
+        ethernet_(NULL),
+        wifi_(NULL),
+        cellular_(NULL),
+        available_devices_(0),
+ ..."
+True,0,0,90162,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"    NetworkObserverList(NetworkLibraryImpl* library,
+                        const std::string& service_path) {
+      network_monitor_ = MonitorNetworkService(&NetworkStatusChangedHandler,
+           ..."
+True,0,0,90163,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"    static void NetworkStatusChangedHandler(void* object,
+                                            const char* path,
+                                            const char* key,
+                   ..."
+True,0,0,90164,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  void NotifyNetworkChanged(Network* network) {
+    DCHECK(network);
+    NetworkObserverMap::const_iterator iter = network_observers_.find(
+        network->service_path());
+    if (iter != network_ob..."
+True,0,0,90165,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static ActivationState ParseActivationState(
+    const std::string& activation_state) {
+  if (activation_state == kActivationStateActivated)
+    return ACTIVATION_STATE_ACTIVATED;
+  if (activation_sta..."
+True,0,0,90166,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static NetworkTechnology ParseNetworkTechnology(
+    const std::string& technology) {
+    if (technology == kNetworkTechnology1Xrtt)
+    return NETWORK_TECHNOLOGY_1XRTT;
+  if (technology == kNetworkTe..."
+True,0,0,90167,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static NetworkRoamingState ParseRoamingState(
+    const std::string& roaming_state) {
+    if (roaming_state == kRoamingStateHome)
+    return ROAMING_STATE_HOME;
+  if (roaming_state == kRoamingStateRoa..."
+True,0,0,90168,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static ConnectionState ParseState(const std::string& state) {
+  if (state == kStateIdle)
+    return STATE_IDLE;
+  if (state == kStateCarrier)
+    return STATE_CARRIER;
+  if (state == kStateAssociation..."
+True,0,0,90169,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  static void ParseSystem(SystemInfo* system,
+      EthernetNetwork** ethernet,
+      WifiNetworkVector* wifi_networks,
+      CellularNetworkVector* cellular_networks,
+      WifiNetworkVector* remembe..."
+True,0,0,90170,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RefreshCellularDataPlans(const CellularNetwork* network) {
+    DCHECK(network);
+    if (!EnsureCrosLoaded() || !network)
+      return;
+    RequestCellularDataPlanUpdate(network->service..."
+True,0,0,90171,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RefreshCellularDataPlans(const CellularNetwork* network) {}
+"
+True,0,0,90172,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RemoveCellularDataPlanObserver(
+      CellularDataPlanObserver* observer) {
+    data_plan_observers_.RemoveObserver(observer);
+  }
+"
+True,0,0,90173,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RemoveCellularDataPlanObserver(
+      CellularDataPlanObserver* observer) {}
+"
+True,0,0,90174,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RemoveNetworkManagerObserver(NetworkManagerObserver* observer) {
+    network_manager_observers_.RemoveObserver(observer);
+  }
+"
+True,0,0,90175,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RemoveNetworkManagerObserver(NetworkManagerObserver* observer) {}
+"
+True,0,0,90176,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RemoveNetworkObserver(const std::string& service_path,
+                                     NetworkObserver* observer) {
+    DCHECK(observer);
+    DCHECK(service_path.size());
+    Netwo..."
+True,0,0,90177,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RemoveNetworkObserver(const std::string& service_path,
+                                     NetworkObserver* observer) {}
+"
+True,0,0,90178,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RemoveObserverForAllNetworks(NetworkObserver* observer) {
+    DCHECK(observer);
+    NetworkObserverMap::iterator map_iter = network_observers_.begin();
+    while (map_iter != network_ob..."
+True,0,0,90179,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RemoveObserverForAllNetworks(NetworkObserver* observer) {}
+"
+True,0,0,90180,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RequestWifiScan() {
+    if (EnsureCrosLoaded()) {
+      RequestScan(TYPE_WIFI);
+    }
+  }
+"
+True,0,0,90181,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void RequestWifiScan() {}
+"
+True,0,0,90182,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static std::string SafeString(const char* s) {
+  return s ? std::string(s) : std::string();
+}
+"
+True,0,0,90183,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void SaveCellularNetwork(const CellularNetwork* network) {
+    DCHECK(network);
+    if (!EnsureCrosLoaded() || !network)
+      return;
+
+    SetAutoConnect(network->service_path().c_str(), ne..."
+True,0,0,90184,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void SaveCellularNetwork(const CellularNetwork* network) {}
+"
+True,0,0,90185,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void SaveWifiNetwork(const WifiNetwork* network) {
+    DCHECK(network);
+    if (!EnsureCrosLoaded() || !network)
+      return;
+    SetPassphrase(
+        network->service_path().c_str(), net..."
+True,0,0,90186,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual void SaveWifiNetwork(const WifiNetwork* network) {}
+"
+True,0,0,90187,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"bool CellularNetwork::StartActivation() const {
+  if (!EnsureCrosLoaded())
+    return false;
+  return ActivateCellularModem(service_path_.c_str(), NULL);
+}
+"
+True,0,0,90188,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static std::string ToHtmlTableHeader(Network* network) {
+  std::string str;
+  if (network->type() == TYPE_WIFI || network->type() == TYPE_CELLULAR) {
+    str += WrapWithTH(""Name"") + WrapWithTH(""Auto-C..."
+True,0,0,90189,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static std::string ToHtmlTableRow(Network* network) {
+  std::string str;
+  if (network->type() == TYPE_WIFI || network->type() == TYPE_CELLULAR) {
+    WirelessNetwork* wireless = static_cast<WirelessN..."
+True,0,0,90190,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  void UpdateCellularDataPlan(const CellularDataPlanList* data_plans) {
+    DCHECK(cellular_);
+    cellular_->SetDataPlans(data_plans);
+    NotifyCellularDataPlanChanged();
+  }
+"
+True,0,0,90191,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  void UpdateNetworkStatus(const char* path,
+                           const char* key,
+                           const Value* value) {
+    if (key == NULL || value == NULL)
+      return;
+    if (!B..."
+True,0,0,90192,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  void UpdateSystemInfo() {
+    if (EnsureCrosLoaded()) {
+      UpdateNetworkManagerStatus();
+    }
+  }
+"
+True,0,0,90193,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"WifiNetwork::WifiNetwork()
+    : WirelessNetwork(),
+      encryption_(SECURITY_NONE) {
+  type_ = TYPE_WIFI;
+}
+"
+True,0,0,90194,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"WifiNetwork::WifiNetwork(const WifiNetwork& network)
+    : WirelessNetwork(network) {
+  encryption_ = network.encryption();
+  passphrase_ = network.passphrase();
+  identity_ = network.identity();
+  ce..."
+True,0,0,90195,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"WirelessNetwork::WirelessNetwork(const WirelessNetwork& network)
+    : Network(network) {
+  name_ = network.name();
+  strength_ = network.strength();
+  auto_connect_ = network.auto_connect();
+  favori..."
+True,0,0,90196,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"WirelessNetwork::WirelessNetwork(const ServiceInfo* service)
+    : Network(service) {
+  name_ = SafeString(service->name);
+  strength_ = service->strength;
+  auto_connect_ = service->auto_connect;
+  f..."
+True,0,0,90197,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static std::string WrapWithTD(std::string text) {
+  return ""<td>"" + text + ""</td>"";
+}
+"
+True,0,0,90198,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"static std::string WrapWithTH(std::string text) {
+  return ""<th>"" + text + ""</th>"";
+}
+"
+True,0,0,90199,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual const Network* active_network() const {
+    if (ethernet_ && ethernet_->is_active())
+      return ethernet_;
+    if (wifi_ && wifi_->is_active())
+      return wifi_;
+    if (cellular_ && cel..."
+True,0,0,90200,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual const Network* active_network() const { return NULL; }
+"
+True,0,0,90201,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool cellular_available() const {
+    return available_devices_ & (1 << TYPE_CELLULAR);
+  }
+"
+True,0,0,90202,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool cellular_available() const { return false; }
+"
+True,0,0,90203,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool cellular_connected() const {
+    return cellular_ ? cellular_->connected() : false;
+  }
+"
+True,0,0,90204,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool cellular_connected() const { return false; }
+"
+True,0,0,90205,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool cellular_connecting() const {
+    return cellular_ ? cellular_->connecting() : false;
+  }
+"
+True,0,0,90206,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool cellular_connecting() const { return false; }
+"
+True,0,0,90207,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool cellular_enabled() const {
+    return enabled_devices_ & (1 << TYPE_CELLULAR);
+  }
+"
+True,0,0,90208,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual CellularNetwork* cellular_network() { return cellular_; }
+"
+True,0,0,90209,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual const CellularNetworkVector& cellular_networks() const {
+    return cellular_networks_;
+  }
+"
+True,0,0,90210,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"CellularNetwork::DataLeft CellularNetwork::data_left() const {
+  if (data_plans_.empty())
+    return DATA_NORMAL;
+  const CellularDataPlan& plan(data_plans_[0]);
+  if (plan.plan_type == CELLULAR_DATA_..."
+True,0,0,90211,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool ethernet_available() const { return true; }
+"
+True,0,0,90212,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool ethernet_connected() const {
+    return ethernet_ ? ethernet_->connected() : false;
+  }
+"
+True,0,0,90213,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool ethernet_connected() const { return true; }
+"
+True,0,0,90214,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool ethernet_connecting() const { return false; }
+"
+True,0,0,90215,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool ethernet_enabled() const {
+    return enabled_devices_ & (1 << TYPE_ETHERNET);
+  }
+"
+True,0,0,90216,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool ethernet_enabled() const { return true; }
+"
+True,0,0,90217,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual EthernetNetwork* ethernet_network() { return ethernet_; }
+"
+True,0,0,90218,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool has_cellular_networks() const {
+    return cellular_networks_.begin() != cellular_networks_.end();
+  }
+"
+True,0,0,90219,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"bool CellularNetwork::is_gsm() const {
+  return network_technology_ != NETWORK_TECHNOLOGY_EVDO &&
+      network_technology_ != NETWORK_TECHNOLOGY_1XRTT &&
+      network_technology_ != NETWORK_TECHNOLO..."
+True,0,0,90220,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool offline_mode() const { return offline_mode_; }
+"
+True,0,0,90221,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool offline_mode() const { return false; }
+"
+True,0,0,90222,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual const WifiNetworkVector& remembered_wifi_networks() const {
+    return remembered_wifi_networks_;
+  }
+"
+True,0,0,90223,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual const WifiNetworkVector& remembered_wifi_networks() const {
+    return wifi_networks_;
+  }
+"
+True,0,0,90224,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool wifi_available() const {
+    return available_devices_ & (1 << TYPE_WIFI);
+  }
+"
+True,0,0,90225,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool wifi_available() const { return false; }
+"
+True,0,0,90226,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool wifi_connected() const { return false; }
+"
+True,0,0,90227,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool wifi_connecting() const {
+    return wifi_ ? wifi_->connecting() : false;
+  }
+"
+True,0,0,90228,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool wifi_connecting() const { return false; }
+"
+True,0,0,90229,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool wifi_enabled() const {
+    return enabled_devices_ & (1 << TYPE_WIFI);
+  }
+"
+True,0,0,90230,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual bool wifi_enabled() const { return false; }
+"
+True,0,0,90231,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual WifiNetwork* wifi_network() { return wifi_; }
+"
+True,0,0,90232,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  virtual const WifiNetworkVector& wifi_networks() const {
+    return wifi_networks_;
+  }
+"
+True,0,0,90233,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"CellularNetwork::~CellularNetwork() {
+}
+"
+True,0,0,90234,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  ~NetworkLibraryImpl() {
+    network_manager_observers_.Clear();
+    if (network_manager_monitor_)
+      DisconnectPropertyChangeMonitor(network_manager_monitor_);
+    data_plan_observers_.Clear();
+ ..."
+True,0,0,90235,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"  ~NetworkLibraryStubImpl() { if (ethernet_) delete ethernet_; }
+"
+True,0,0,90236,Chrome,None,a3e2afaedd8190398ae45ccef34fcdee00fb19aa,[],None,"    virtual ~NetworkObserverList() {
+      if (network_monitor_)
+        DisconnectPropertyChangeMonitor(network_monitor_);
+    }
+"
+True,0,0,90744,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  bool AddCallback(GetUsageAndQuotaCallback* callback, bool unlimited) {
+    if (unlimited)
+      unlimited_callbacks_.push_back(callback);
+    else
+      callbacks_.push_back(callback);
+    return (c..."
+True,0,0,90745,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  bool AppendEntry(const TableEntry& entry) {
+    entries_.push_back(entry);
+    return true;
+  }
+"
+True,0,0,90746,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  void CallCallbacksAndClear(
+      CallbackList* callbacks, QuotaStatusCode status,
+      int64 usage, int64 quota) {
+    for (CallbackList::iterator iter = callbacks->begin();
+         iter != callb..."
+True,0,0,90747,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  void CheckCompleted() {
+    if (--waiting_callbacks_ <= 0) {
+      DispatchCallbacks();
+      DCHECK(callbacks_.empty());
+      DCHECK(unlimited_callbacks_.empty());
+
+      UsageAndQuotaDispatcherTa..."
+True,0,0,90748,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void CountOriginType(const std::set<GURL>& origins,
+                     SpecialStoragePolicy* policy,
+                     size_t* protected_origins,
+                     size_t* unlimited_origins) {..."
+True,0,0,90749,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"QuotaManager::UsageAndQuotaDispatcherTask::Create(
+    QuotaManager* manager, const std::string& host, StorageType type) {
+  switch (type) {
+    case kStorageTypeTemporary:
+      return new UsageAndQu..."
+True,0,0,90750,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DeleteOnCorrectThread() const {
+  if (!io_thread_->BelongsToCurrentThread()) {
+    io_thread_->DeleteSoon(FROM_HERE, this);
+    return;
+  }
+  delete this;
+}
+"
+True,0,0,90751,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DeleteOriginData(
+    const GURL& origin, StorageType type, StatusCallback* callback) {
+  LazyInitialize();
+
+  if (origin.is_empty() || clients_.empty()) {
+    callback->Run(kQuotaS..."
+True,0,0,90752,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  DeleteOriginInfo(
+      QuotaManager* manager,
+      const GURL& origin,
+      StorageType type)
+      : DatabaseTaskBase(manager),
+        origin_(origin),
+        type_(type) {}
+"
+True,0,0,90753,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  void DidDeleteOriginData(QuotaStatusCode status) {
+    DCHECK_GT(remaining_clients_, 0);
+
+    if (status != kQuotaStatusOk)
+      ++error_count_;
+
+    if (--remaining_clients_ == 0)
+      CallComple..."
+True,0,0,90754,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DidGetAvailableSpaceForEviction(
+    QuotaStatusCode status,
+    int64 available_space) {
+  eviction_context_.get_usage_and_quota_callback->Run(status,
+      eviction_context_.usage..."
+True,0,0,90755,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DidGetDatabaseLRUOrigin(const GURL& origin) {
+  if (origins_in_use_.find(origin) != origins_in_use_.end() ||
+      access_notified_origins_.find(origin) != access_notified_origins_...."
+True,0,0,90756,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  void DidGetGlobalQuota(QuotaStatusCode status,
+                         StorageType type,
+                         int64 quota) {
+    DCHECK_EQ(type_, type);
+    quota_status_ = status;
+    quota_ =..."
+True,0,0,90757,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DidGetGlobalQuotaForEviction(
+    QuotaStatusCode status,
+    StorageType type,
+    int64 quota) {
+  DCHECK_EQ(type, kStorageTypeTemporary);
+  if (status != kQuotaStatusOk) {
+    ev..."
+True,0,0,90758,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  void DidGetGlobalUsage(StorageType type, int64 usage,
+                         int64 unlimited_usage) {
+    DCHECK_EQ(type_, type);
+    DCHECK_GE(usage, unlimited_usage);
+    global_usage_ = usage;
+..."
+True,0,0,90759,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DidGetGlobalUsageForEviction(
+    StorageType type, int64 usage, int64 unlimited_usage) {
+  DCHECK_EQ(type, kStorageTypeTemporary);
+  DCHECK_GE(usage, unlimited_usage);
+  eviction_c..."
+True,0,0,90760,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  void DidGetHostQuota(QuotaStatusCode status,
+                       const std::string& host,
+                       StorageType type,
+                       int64 quota) {
+    DCHECK_EQ(host_, host)..."
+True,0,0,90761,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  void DidGetHostUsage(const std::string& host,
+                       StorageType type,
+                       int64 usage) {
+    DCHECK_EQ(host_, host);
+    DCHECK_EQ(type_, type);
+    host_usage_ =..."
+True,0,0,90762,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DidGetPersistentGlobalUsageForHistogram(
+    StorageType type,
+    int64 usage,
+    int64 unlimited_usage) {
+  UMA_HISTOGRAM_MBYTES(""Quota.GlobalUsageOfPersistentStorage"", usage);
+
+..."
+True,0,0,90763,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DidInitializeTemporaryGlobalQuota(int64 quota) {
+  temporary_global_quota_ = quota;
+  temporary_global_quota_callbacks_.Run(
+      db_disabled_ ? kQuotaErrorInvalidAccess : kQuotaSt..."
+True,0,0,90764,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DidRunInitialGetTemporaryGlobalUsage(
+    StorageType type, int64 usage_unused, int64 unlimited_usage_unused) {
+  DCHECK_EQ(type, kStorageTypeTemporary);
+  scoped_refptr<InitializeT..."
+True,0,0,90765,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DumpOriginInfoTable(
+    DumpOriginInfoTableCallback* callback) {
+  make_scoped_refptr(new DumpOriginInfoTableTask(this, callback))->Start();
+}
+"
+True,0,0,90766,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  DumpOriginInfoTableTask(
+      QuotaManager* manager,
+      Callback* callback)
+      : DatabaseTaskBase(manager),
+        callback_(callback) {
+  }
+"
+True,0,0,90767,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::DumpQuotaTable(DumpQuotaTableCallback* callback) {
+  make_scoped_refptr(new DumpQuotaTableTask(this, callback))->Start();
+}
+"
+True,0,0,90768,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  DumpQuotaTableTask(
+      QuotaManager* manager,
+      Callback* callback)
+      : DatabaseTaskBase(manager),
+        callback_(callback) {
+  }
+"
+True,0,0,90769,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::EvictOriginData(
+    const GURL& origin,
+    StorageType type,
+    EvictOriginDataCallback* callback) {
+  DCHECK(io_thread_->BelongsToCurrentThread());
+  DCHECK_EQ(type, kStorageTyp..."
+True,0,0,90770,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetAvailableSpace(AvailableSpaceCallback* callback) {
+  scoped_refptr<AvailableSpaceQueryTask> task(
+      new AvailableSpaceQueryTask(this, db_thread_, profile_path_, callback));
+ ..."
+True,0,0,90771,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetCachedOrigins(
+    StorageType type, std::set<GURL>* origins) {
+  DCHECK(origins);
+  LazyInitialize();
+  switch (type) {
+    case kStorageTypeTemporary:
+      DCHECK(temporary_us..."
+True,0,0,90772,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetGlobalUsage(
+    StorageType type,
+    GlobalUsageCallback* callback) {
+  LazyInitialize();
+  GetUsageTracker(type)->GetGlobalUsage(callback);
+}
+"
+True,0,0,90773,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetHostUsage(const std::string& host, StorageType type,
+                                HostUsageCallback* callback) {
+  LazyInitialize();
+  GetUsageTracker(type)->GetHostUsage(host..."
+True,0,0,90774,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"int64 GetInitialTemporaryStorageQuotaSize(const FilePath& path,
+                                          bool is_incognito) {
+  int64 free_space = base::SysInfo::AmountOfFreeDiskSpace(path);
+  UMA_HI..."
+True,0,0,90775,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetLRUOrigin(
+    StorageType type,
+    GetLRUOriginCallback* callback) {
+  LazyInitialize();
+  DCHECK(!lru_origin_callback_.get());
+  lru_origin_callback_.reset(callback);
+  if (db..."
+True,0,0,90776,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  GetLRUOriginTask(
+      QuotaManager* manager,
+      StorageType type,
+      const std::map<GURL, int>& origins_in_use,
+      const std::map<GURL, int>& origins_in_error,
+      GetLRUOriginCallback ..."
+True,0,0,90777,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  GetModifiedSinceTask(
+      QuotaManager* manager,
+      StorageType type,
+      base::Time modified_since,
+      GetOriginsCallback* callback)
+      : DatabaseTaskBase(manager),
+        type_(type)..."
+True,0,0,90778,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetOriginsModifiedSince(
+    StorageType type,
+    base::Time modified_since,
+    GetOriginsCallback* callback) {
+  LazyInitialize();
+  make_scoped_refptr(new GetModifiedSinceTask(
+..."
+True,0,0,90779,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  GetPersistentHostQuotaTask(
+      QuotaManager* manager,
+      const std::string& host,
+      HostQuotaCallback* callback)
+      : DatabaseTaskBase(manager),
+        host_(host),
+        quota_(-1),..."
+True,0,0,90780,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetStatistics(
+    std::map<std::string, std::string>* statistics) {
+  DCHECK(statistics);
+  if (temporary_storage_evictor_.get()) {
+    std::map<std::string, int64> stats;
+    temp..."
+True,0,0,90781,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetTemporaryGlobalQuota(QuotaCallback* callback) {
+  LazyInitialize();
+  if (temporary_global_quota_ >= 0) {
+    callback->Run(kQuotaStatusOk,
+                  kStorageTypeTemporar..."
+True,0,0,90782,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None," void QuotaManager::GetUsageAndQuota(
+     const GURL& origin, StorageType type,
+     GetUsageAndQuotaCallback* callback_ptr) {
+  scoped_ptr<GetUsageAndQuotaCallback> callback(callback_ptr);
+  LazyIni..."
+True,0,0,90783,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::GetUsageAndQuotaForEviction(
+    GetUsageAndQuotaForEvictionCallback* callback) {
+  DCHECK(io_thread_->BelongsToCurrentThread());
+  DCHECK(!eviction_context_.get_usage_and_quota_cal..."
+True,0,0,90784,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"UsageTracker* QuotaManager::GetUsageTracker(StorageType type) const {
+  switch (type) {
+    case kStorageTypeTemporary:
+      return temporary_usage_tracker_.get();
+    case kStorageTypePersistent:
+  ..."
+True,0,0,90785,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  InitializeTask(
+      QuotaManager* manager,
+      const FilePath& profile_path,
+      bool is_incognito)
+      : DatabaseTaskBase(manager),
+        profile_path_(profile_path),
+        is_incognito..."
+True,0,0,90786,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  InitializeTemporaryOriginsInfoTask(
+      QuotaManager* manager,
+      UsageTracker* temporary_usage_tracker)
+      : DatabaseTaskBase(manager),
+        has_registered_origins_(false) {
+    DCHECK(t..."
+True,0,0,90787,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::LazyInitialize() {
+  DCHECK(io_thread_->BelongsToCurrentThread());
+  if (database_.get()) {
+    return;
+  }
+
+  database_.reset(new QuotaDatabase(is_incognito_ ? FilePath() :
+      p..."
+True,0,0,90788,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  QuotaCallback* NewWaitableGlobalQuotaCallback() {
+    ++waiting_callbacks_;
+    return callback_factory_.NewCallback(
+            &UsageAndQuotaDispatcherTask::DidGetGlobalQuota);
+  }
+"
+True,0,0,90789,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  GlobalUsageCallback* NewWaitableGlobalUsageCallback() {
+    ++waiting_callbacks_;
+    return callback_factory_.NewCallback(
+            &UsageAndQuotaDispatcherTask::DidGetGlobalUsage);
+  }
+"
+True,0,0,90790,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  HostQuotaCallback* NewWaitableHostQuotaCallback() {
+    ++waiting_callbacks_;
+    return callback_factory_.NewCallback(
+            &UsageAndQuotaDispatcherTask::DidGetHostQuota);
+  }
+"
+True,0,0,90791,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  HostUsageCallback* NewWaitableHostUsageCallback() {
+    ++waiting_callbacks_;
+    return callback_factory_.NewCallback(
+            &UsageAndQuotaDispatcherTask::DidGetHostUsage);
+  }
+"
+True,0,0,90792,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::NotifyOriginInUse(const GURL& origin) {
+  DCHECK(io_thread_->BelongsToCurrentThread());
+  origins_in_use_[origin]++;
+}
+"
+True,0,0,90793,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManagerProxy::NotifyOriginInUse(
+    const GURL& origin) {
+  if (!io_thread_->BelongsToCurrentThread()) {
+    io_thread_->PostTask(FROM_HERE, NewRunnableMethod(
+        this, &QuotaManagerPr..."
+True,0,0,90794,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::NotifyOriginNoLongerInUse(const GURL& origin) {
+  DCHECK(io_thread_->BelongsToCurrentThread());
+  DCHECK(IsOriginInUse(origin));
+  int& count = origins_in_use_[origin];
+  if (--coun..."
+True,0,0,90795,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManagerProxy::NotifyOriginNoLongerInUse(
+    const GURL& origin) {
+  if (!io_thread_->BelongsToCurrentThread()) {
+    io_thread_->PostTask(FROM_HERE, NewRunnableMethod(
+        this, &QuotaM..."
+True,0,0,90796,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::NotifyStorageAccessed(
+    QuotaClient::ID client_id,
+    const GURL& origin, StorageType type) {
+  NotifyStorageAccessedInternal(client_id, origin, type, base::Time::Now());
+}
+"
+True,0,0,90797,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManagerProxy::NotifyStorageAccessed(
+    QuotaClient::ID client_id,
+    const GURL& origin,
+    StorageType type) {
+  if (!io_thread_->BelongsToCurrentThread()) {
+    io_thread_->PostTask(FR..."
+True,0,0,90798,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::NotifyStorageAccessedInternal(
+    QuotaClient::ID client_id,
+    const GURL& origin, StorageType type,
+    base::Time accessed_time) {
+  LazyInitialize();
+  if (type == kStorageTyp..."
+True,0,0,90799,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::NotifyStorageModified(
+    QuotaClient::ID client_id,
+    const GURL& origin, StorageType type, int64 delta) {
+  NotifyStorageModifiedInternal(client_id, origin, type, delta,
+      ..."
+True,0,0,90800,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManagerProxy::NotifyStorageModified(
+    QuotaClient::ID client_id,
+    const GURL& origin,
+    StorageType type,
+    int64 delta) {
+  if (!io_thread_->BelongsToCurrentThread()) {
+    io_thr..."
+True,0,0,90801,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::NotifyStorageModifiedInternal(
+    QuotaClient::ID client_id,
+    const GURL& origin,
+    StorageType type,
+    int64 delta,
+    base::Time modified_time) {
+  LazyInitialize();
+  Ge..."
+True,0,0,90802,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  OriginDataDeleter(QuotaManager* manager,
+                    const GURL& origin,
+                    StorageType type,
+                    StatusCallback* callback)
+      : QuotaTask(manager),
+     ..."
+True,0,0,90803,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"QuotaManager::QuotaManager(bool is_incognito,
+                           const FilePath& profile_path,
+                           base::MessageLoopProxy* io_thread,
+                           base::Me..."
+True,0,0,90804,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"QuotaManagerProxy::QuotaManagerProxy(
+    QuotaManager* manager, base::MessageLoopProxy* io_thread)
+    : manager_(manager), io_thread_(io_thread) {
+}
+"
+True,0,0,90805,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::RegisterClient(QuotaClient* client) {
+  DCHECK(io_thread_->BelongsToCurrentThread());
+  DCHECK(!database_.get());
+  clients_.push_back(client);
+}
+"
+True,0,0,90806,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManagerProxy::RegisterClient(QuotaClient* client) {
+  if (!io_thread_->BelongsToCurrentThread()) {
+    io_thread_->PostTask(FROM_HERE, NewRunnableMethod(
+        this, &QuotaManagerProxy::Re..."
+True,0,0,90807,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::SetPersistentHostQuota(const std::string& host,
+                                          int64 new_quota,
+                                          HostQuotaCallback* callback_ptr)..."
+True,0,0,90808,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::SetTemporaryGlobalQuota(int64 new_quota,
+                                           QuotaCallback* callback) {
+  LazyInitialize();
+  if (new_quota < 0) {
+    callback->Run(kQuotaErr..."
+True,0,0,90809,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"void QuotaManager::StartEviction() {
+  DCHECK(!temporary_storage_evictor_.get());
+  temporary_storage_evictor_.reset(new QuotaTemporaryStorageEvictor(this,
+      kEvictionIntervalInMilliSeconds));
+  t..."
+True,0,0,90810,Chrome,None,610f904d8215075c4681be4eb413f4348860bf9f,[],None,"  UpdateAccessTimeTask(
+      QuotaManager* manager,
+      const GURL& origin,
+      StorageType type,
+      base::Time accessed_time)
+      : DatabaseTaskBase(manager),
+        origin_(origin),
+     ..."

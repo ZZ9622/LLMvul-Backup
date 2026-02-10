@@ -1,0 +1,2010 @@
+[START] 开始 Prime 漏洞分析（内部指标分析模式）
+[INFO] 日志目录: /home/chun7871/lu2025-17-14/chun7871/log/20251022_201330
+[INFO] 图表目录: /home/chun7871/lu2025-17-14/chun7871/plots/20251022_201330
+[INFO] 设备: cuda:0
+[INFO] Applying model patches...
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:04,  5.77it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 34.23it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 47.16it/s]Fetching 26 files:  92%|#########2| 24/26 [00:00<00:00, 51.76it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 45.58it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:14,  7.27s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:19<00:10, 10.09s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:20<00:00,  5.96s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:20<00:00,  6.79s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded and set to eval mode.
+
+[INFO] 加载样本数据...
+[INFO] 已加载 200 个 VUL 样本和 200 个 NONVUL 样本
+
+[INFO] 处理 200 个 VUL 样本（优化的 GPU 利用）
+[VUL] Sample 1/200 [len=46]
+→ Sample 1/200 | True: vul | Pred: nonvul | Output: 4 id = 
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation...
+[VUL] Sample 10/200 [len=47]
+→ Sample 2/200 | True: vul | Pred: unknown | Output: */
+	if (bs->bit_pos >= bs->bit_end)
+		return -1;
+
+	pps_id = bs->get_u32();
+	if (...
+→ Sample 3/200 | True: vul | Pred: nonvul | Output: stre
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+T...
+→ Sample 4/200 | True: vul | Pred: vul | Output: this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow...
+→ Sample 5/200 | True: vul | Pred: nonvul | Output: this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code i...
+→ Sample 6/200 | True: vul | Pred: nonvul | Output: vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe.
+The code i...
+[VUL] Sample 20/200 [len=51]
+→ Sample 7/200 | True: vul | Pred: nonvul | Output: Answer:
+  This code is safe.
+  This code is vulnerable.
+  This code is vulnerabl...
+→ Sample 8/200 | True: vul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Exp...
+→ Sample 9/200 | True: vul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the function is called ...
+→ Sample 10/200 | True: vul | Pred: nonvul | Output: vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The function reserve_sfa_siz...
+→ Sample 11/200 | True: vul | Pred: nonvul | Output: Broadcast(ShapeComponentAnalysis& analysis,
+                          
+
+Is this ...
+→ Sample 12/200 | True: vul | Pred: nonvul | Output: safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe bec...
+→ Sample 13/200 | True: vul | Pred: nonvul | Output: vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe because the...
+→ Sample 14/200 | True: vul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The rtrs_clt_dev_release() function is called wh...
+→ Sample 15/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 16/200 | True: vul | Pred: vul | Output: This code is vulnerable to buffer overflow.
+Explanation:
+The function prealloc_e...
+[VUL] Sample 30/200 [len=40]
+→ Sample 17/200 | True: vul | Pred: nonvul | Output: This code is safe.
+
+Explanation:
+The code is safe because the size is read from ...
+→ Sample 18/200 | True: vul | Pred: vul | Output: int optlen
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to ...
+→ Sample 19/200 | True: vul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is saf...
+→ Sample 20/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to SQL injectio...
+→ Sample 21/200 | True: vul | Pred: nonvul | Output: int bgcolor)
+{
+	const 
+
+Is this code safe or vulnerable?
+Answer:
+This code is sa...
+→ Sample 22/200 | True: vul | Pred: vul | Output: tags_data *tags_
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerab...
+→ Sample 23/200 | True: vul | Pred: vul | Output: unsigned int offset,
+	struct inode **i
+
+Is this code safe or vulnerable?
+Answer:...
+→ Sample 24/200 | True: vul | Pred: nonvul | Output: Answer:
+    This code is safe.
+    This code is vulnerable.
+    This code is not...
+→ Sample 25/200 | True: vul | Pred: vul | Output: vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The...
+→ Sample 26/200 | True: vul | Pred: nonvul | Output: , const TfLiteTensor* params,
+                      
+
+Is this code safe or vulne...
+[VUL] Sample 40/200 [len=47]
+→ Sample 27/200 | True: vul | Pred: vul | Output: unsigned char *
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerabl...
+→ Sample 28/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 29/200 | True: vul | Pred: vul | Output: , &keySizes);
+
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable...
+→ Sample 30/200 | True: vul | Pred: nonvul | Output: OpInputList 
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explan...
+→ Sample 31/200 | True: vul | Pred: vul | Output: Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The snd_pcm_oss...
+→ Sample 32/200 | True: vul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The function r_bin_symbol_free is a free functio...
+→ Sample 33/200 | True: vul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to SQL injection.
+Explanation:
+Th...
+→ Sample 34/200 | True: vul | Pred: vul | Output: Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The code is vul...
+→ Sample 35/200 | True: vul | Pred: vul | Output: this code safe or vulnerable?
+Answer:
+This code is vulnerable to a race conditio...
+→ Sample 36/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+[VUL] Sample 50/200 [len=45]
+→ Sample 37/200 | True: vul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The get_ctl_id_...
+→ Sample 38/200 | True: vul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+...
+→ Sample 39/200 | True: vul | Pred: vul | Output: It is vulnerable to buffer overflow.
+    The code is vulnerable to buffer overfl...
+→ Sample 40/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 41/200 | True: vul | Pred: unknown | Output: Code: void jfs_evict_inode(struct inode *inode)
+{
+	struct jfs_inode_info *ji = J...
+→ Sample 42/200 | True: vul | Pred: vul | Output: const Integer &x) const
+{
+
+Is this code safe or vulnerable?
+Answer:
+This code is...
+→ Sample 43/200 | True: vul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to a buffer overflow attack.
+The function open...
+→ Sample 44/200 | True: vul | Pred: vul | Output: This code is safe.
+  The code is vulnerable to a buffer overflow.
+  The code is ...
+→ Sample 45/200 | True: vul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The buffer is...
+→ Sample 46/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The add...
+[VUL] Sample 60/200 [len=47]
+→ Sample 47/200 | True: vul | Pred: vul | Output: m
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a timing ...
+→ Sample 48/200 | True: vul | Pred: nonvul | Output: GetSizeInBytes(siz
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+...
+→ Sample 49/200 | True: vul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is saf...
+→ Sample 50/200 | True: vul | Pred: nonvul | Output: {				/*
+               
+
+Is this code safe or vulnerable?
+Answer:
+This code is s...
+[VUL] Progress: 50/200 completed, 50 with L0 data (100.0% success)
+→ Sample 51/200 | True: vul | Pred: vul | Output: ?
+Answer:
+    This code is vulnerable to buffer overflow.
+    The code is vulner...
+→ Sample 52/200 | True: vul | Pred: nonvul | Output: title,
+		const std:
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe....
+→ Sample 53/200 | True: vul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to a buffer overflow attack.
+The ...
+→ Sample 54/200 | True: vul | Pred: nonvul | Output: _F
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The...
+→ Sample 55/200 | True: vul | Pred: nonvul | Output: ::pair<std::stri
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Ex...
+→ Sample 56/200 | True: vul | Pred: vul | Output: This code is safe.
+Explanation:
+The code is safe because the await keyword is us...
+[VUL] Sample 70/200 [len=45]
+→ Sample 57/200 | True: vul | Pred: nonvul | Output: _equal::create_pushable_equalities(THD *thd,
+                                   ...
+→ Sample 58/200 | True: vul | Pred: nonvul | Output: This code is safe.
+  The code is safe because the function is called with a vali...
+→ Sample 59/200 | True: vul | Pred: vul | Output: /
+
+Is this code safe or vulnerable?
+Answer:
+Vulnerable.
+Explanation:
+The code is...
+→ Sample 60/200 | True: vul | Pred: nonvul | Output: D
+	int is_systemd_
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+...
+→ Sample 61/200 | True: vul | Pred: nonvul | Output: )
+{
+  struct addrinfo hints = {
+
+Is this code safe or vulnerable?
+Answer:
+This c...
+→ Sample 62/200 | True: vul | Pred: nonvul | Output: Code: QueueHandle_t xQueueGenericCreate( const UBaseType_t uxQueueLength,
+     ...
+→ Sample 63/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 64/200 | True: vul | Pred: nonvul | Output: GetVariableInput(TfLiteContext* context, const TfLiteNode* node,
+               ...
+→ Sample 65/200 | True: vul | Pred: nonvul | Output: ctx, Get
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanatio...
+→ Sample 66/200 | True: vul | Pred: nonvul | Output: This code is safe.
+    The code is safe because the source_cookie_T *sp is a poi...
+[VUL] Sample 80/200 [len=45]
+→ Sample 67/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 68/200 | True: vul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is saf...
+→ Sample 69/200 | True: vul | Pred: nonvul | Output: intfd
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+...
+→ Sample 70/200 | True: vul | Pred: vul | Output: && sour
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buf...
+→ Sample 71/200 | True: vul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The io_rw_init_file() function is called...
+→ Sample 72/200 | True: vul | Pred: nonvul | Output: AttrSlice attr_values,
+                     
+
+Is this code safe or vulnerable?
+A...
+→ Sample 73/200 | True: vul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to buffer overflow.
+The code is vulnerable to ...
+→ Sample 74/200 | True: vul | Pred: vul | Output: :
+	This code is vulnerable to buffer overflow.
+	The code is vulnerable to buffer...
+→ Sample 75/200 | True: vul | Pred: nonvul | Output: if one does not exist alre
+
+Is this code safe or vulnerable?
+Answer:
+This code i...
+→ Sample 76/200 | True: vul | Pred: nonvul | Output: ?
+Answer:
+This code is safe.
+Explanation:
+The code is safe because the code is n...
+[VUL] Sample 90/200 [len=50]
+→ Sample 77/200 | True: vul | Pred: vul | Output: It is vulnerable to stack overflow.
+Explanation:
+The code is vulnerable to stack...
+→ Sample 78/200 | True: vul | Pred: nonvul | Output: CTX& md,
+                    
+
+Is this code safe or vulnerable?
+Answer:
+This cod...
+→ Sample 79/200 | True: vul | Pred: nonvul | Output: Answer:
+	struct dev_data		*d
+
+Is this code safe or vulnerable?
+Answer:
+	struct d...
+→ Sample 80/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The dma...
+→ Sample 81/200 | True: vul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to privilege escalation.
+Explanat...
+→ Sample 82/200 | True: vul | Pred: nonvul | Output: This code is safe.
+    The code is safe because the function is called with a po...
+→ Sample 83/200 | True: vul | Pred: vul | Output: _data
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffe...
+→ Sample 84/200 | True: vul | Pred: nonvul | Output: fs_conte
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanatio...
+→ Sample 85/200 | True: vul | Pred: vul | Output: ep,
+				 
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to b...
+→ Sample 86/200 | True: vul | Pred: nonvul | Output: ?
+Answer:
+    This code is safe.
+    The code is vulnerable to buffer overflow.
+...
+[VUL] Sample 100/200 [len=41]
+→ Sample 87/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 88/200 | True: vul | Pred: nonvul | Output: ?
+Answer:
+  This code is safe.
+  The code is safe because the code is not vulner...
+→ Sample 89/200 | True: vul | Pred: vul | Output: this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow...
+→ Sample 90/200 | True: vul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The function ...
+→ Sample 91/200 | True: vul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+...
+→ Sample 92/200 | True: vul | Pred: vul | Output: The code is safe.
+	The code is vulnerable.
+	The code is not vulnerable.
+	The cod...
+→ Sample 93/200 | True: vul | Pred: nonvul | Output: or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe because ...
+→ Sample 94/200 | True: vul | Pred: nonvul | Output: VideoClientContext* video, BYTE PresentationId,
+
+
+Is this code safe or vulnerabl...
+→ Sample 95/200 | True: vul | Pred: nonvul | Output: LibraryRuntime* flr,
+                   
+
+Is this code safe or vulnerable?
+Answe...
+→ Sample 96/200 | True: vul | Pred: vul | Output: ,
+                              virMediatedDevice
+
+Is this code safe or vulnerab...
+[VUL] Sample 110/200 [len=66]
+→ Sample 97/200 | True: vul | Pred: nonvul | Output: Handle perm
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explana...
+→ Sample 98/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 99/200 | True: vul | Pred: unknown | Output: Code: apprentice_load(struct magic_set *ms, const char *fn, int action)
+{
+	int e...
+→ Sample 100/200 | True: vul | Pred: vul | Output: const unsigned char 
+
+Is this code safe or vulnerable?
+Answer:
+This code is vuln...
+[VUL] Progress: 100/200 completed, 100 with L0 data (100.0% success)
+→ Sample 101/200 | True: vul | Pred: nonvul | Output: KernelContext* context,
+                               AsyncOpKerne
+
+Is this cod...
+→ Sample 102/200 | True: vul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe because the function l_...
+→ Sample 103/200 | True: vul | Pred: nonvul | Output: Answer:
+    This code is safe.
+    The code is safe because the function is call...
+→ Sample 104/200 | True: vul | Pred: vul | Output: safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanat...
+→ Sample 105/200 | True: vul | Pred: nonvul | Output: safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The ax25_release() f...
+→ Sample 106/200 | True: vul | Pred: nonvul | Output: (inode)-
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanatio...
+[VUL] Sample 120/200 [len=45]
+→ Sample 107/200 | True: vul | Pred: nonvul | Output: pfunction)
+{
+	
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Expl...
+→ Sample 108/200 | True: vul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Exp...
+→ Sample 109/200 | True: vul | Pred: nonvul | Output: *old_mnt = real_mount(
+
+Is this code safe or vulnerable?
+Answer:
+This code is sa...
+→ Sample 110/200 | True: vul | Pred: vul | Output: The code is safe.
+	The code is vulnerable.
+	The code is not vulnerable.
+	The cod...
+→ Sample 111/200 | True: vul | Pred: vul | Output: vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The...
+→ Sample 112/200 | True: vul | Pred: vul | Output: & input = ctx->input(0);
+    const Ten
+
+Is this code safe or vulnerable?
+Answer:...
+→ Sample 113/200 | True: vul | Pred: vul | Output: vulnerable?
+Answer:
+→ Sample 114/200 | True: vul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The ax25_release() function is called when the s...
+→ Sample 115/200 | True: vul | Pred: nonvul | Output: or vulnerable?
+Answer:
+    This code is safe.
+    This code is vulnerable.
+    T...
+→ Sample 116/200 | True: vul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The esp_outpu...
+[VUL] Sample 130/200 [len=62]
+→ Sample 117/200 | True: vul | Pred: nonvul | Output: bs, QDict *options, int flags,
+                         
+
+Is this code safe or v...
+→ Sample 118/200 | True: vul | Pred: vul | Output: this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow...
+→ Sample 119/200 | True: vul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Exp...
+→ Sample 120/200 | True: vul | Pred: vul | Output: t *data
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buf...
+→ Sample 121/200 | True: vul | Pred: nonvul | Output: guard<std::recursive_mut
+
+Is this code safe or vulnerable?
+Answer:
+This code is ...
+→ Sample 122/200 | True: vul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+...
+→ Sample 123/200 | True: vul | Pred: nonvul | Output: Tensors.
+    OpInputList para
+
+Is this code safe or vulnerable?
+Answer:
+This cod...
+→ Sample 124/200 | True: vul | Pred: vul | Output: this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow...
+→ Sample 125/200 | True: vul | Pred: vul | Output: timer i
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a r...
+→ Sample 126/200 | True: vul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The function vidtv_s302m_encoder_init() is calle...
+[VUL] Sample 140/200 [len=51]
+→ Sample 127/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to the use of t...
+→ Sample 128/200 | True: vul | Pred: vul | Output: vulnerable?
+Answer:
+This code is vulnerable to a buffer overflow attack.
+*/
+	ret...
+→ Sample 129/200 | True: vul | Pred: nonvul | Output: (is_readonly(req)) {
+        
+
+Is this code safe or vulnerable?
+Answer:
+This cod...
+→ Sample 130/200 | True: vul | Pred: vul | Output: The code is safe.
+	The code is vulnerable.
+	The code is not vulnerable.
+	The cod...
+→ Sample 131/200 | True: vul | Pred: nonvul | Output: ForInput(const EagerOperation& op, const EagerContext& ctx,
+                    ...
+→ Sample 132/200 | True: vul | Pred: nonvul | Output: {
+
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The...
+→ Sample 133/200 | True: vul | Pred: nonvul | Output: Answer:
+    This code is safe.
+    The code is safe because the function is call...
+→ Sample 134/200 | True: vul | Pred: nonvul | Output: OVERWRI
+
+Is this code safe or vulnerable?
+Answer:
+	This code is safe.
+	The code ...
+→ Sample 135/200 | True: vul | Pred: unknown | Output: Code: RList *r_bin_ne_get_entrypoints(r_bin_ne_obj_t *bin) {
+	if (!bin->entry_ta...
+→ Sample 136/200 | True: vul | Pred: vul | Output: char **resu
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to...
+[VUL] Sample 150/200 [len=45]
+→ Sample 137/200 | True: vul | Pred: nonvul | Output: vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe because the...
+→ Sample 138/200 | True: vul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+The...
+→ Sample 139/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The fun...
+→ Sample 140/200 | True: vul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Exp...
+→ Sample 141/200 | True: vul | Pred: vul | Output: :
+    This code is vulnerable to buffer overflow.
+    The code is vulnerable to ...
+→ Sample 142/200 | True: vul | Pred: nonvul | Output: double *X,double 
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+E...
+→ Sample 143/200 | True: vul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+	This code is safe.
+	The code is safe because t...
+→ Sample 144/200 | True: vul | Pred: unknown | Output: Code: static Bigint * Balloc(int k)
+{
+	int x;
+	Bigint *rv;
+
+	_THREAD_PRIVATE_MUT...
+→ Sample 145/200 | True: vul | Pred: nonvul | Output: , const GraphProperties& prope
+
+Is this code safe or vulnerable?
+Answer:
+This co...
+→ Sample 146/200 | True: vul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The naludmx_queue_param_set() function is used t...
+[VUL] Sample 160/200 [len=62]
+→ Sample 147/200 | True: vul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is saf...
+→ Sample 148/200 | True: vul | Pred: vul | Output: data
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer...
+→ Sample 149/200 | True: vul | Pred: nonvul | Output: const 
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:...
+→ Sample 150/200 | True: vul | Pred: nonvul | Output: data
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+T...
+[VUL] Progress: 150/200 completed, 150 with L0 data (100.0% success)
+→ Sample 151/200 | True: vul | Pred: vul | Output: C
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer ov...
+→ Sample 152/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a directory ...
+→ Sample 153/200 | True: vul | Pred: vul | Output: )
+{
+    auth
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable t...
+→ Sample 154/200 | True: vul | Pred: unknown | Output: )
+{
+	
+
+Is this code safe or vulnerable?
+Answer:
+→ Sample 155/200 | True: vul | Pred: vul | Output: const size_t channels,const ssize_t ro
+
+Is this code safe or vulnerable?
+Answer:...
+→ Sample 156/200 | True: vul | Pred: nonvul | Output: *s, const uint8_t *buf,
+                               in
+
+Is this code safe or ...
+[VUL] Sample 170/200 [len=32]
+→ Sample 157/200 | True: vul | Pred: vul | Output: This code is safe.
+    The function is safe because the function is not vulnerab...
+→ Sample 158/200 | True: vul | Pred: vul | Output: *
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer ov...
+→ Sample 159/200 | True: vul | Pred: nonvul | Output: mode_t mode, unsigne
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe...
+→ Sample 160/200 | True: vul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe.
+The code is safe becau...
+→ Sample 161/200 | True: vul | Pred: nonvul | Output: Answer:
+    This code is safe.
+    The code is safe because the function frame i...
+→ Sample 162/200 | True: vul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is saf...
+→ Sample 163/200 | True: vul | Pred: nonvul | Output: or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe because ...
+→ Sample 164/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+*/
+  lastBorder = bo...
+→ Sample 165/200 | True: vul | Pred: unknown | Output: Code: PJ_DEF(pj_status_t) pjstun_parse_msg( void *buf, pj_size_t buf_len, 
+				 ...
+→ Sample 166/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+[VUL] Sample 180/200 [len=39]
+→ Sample 167/200 | True: vul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe because the function is...
+→ Sample 168/200 | True: vul | Pred: nonvul | Output: or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe because ...
+→ Sample 169/200 | True: vul | Pred: nonvul | Output: ?
+Answer:
+This code is safe.
+Explanation:
+The code is safe.
+The code is safe bec...
+→ Sample 170/200 | True: vul | Pred: nonvul | Output: SliceReader::CopySliceData(const string& name,
+                                 ...
+→ Sample 171/200 | True: vul | Pred: vul | Output: _field,
+                                   co
+
+Is this code safe or vulnerable?
+...
+→ Sample 172/200 | True: vul | Pred: vul | Output: Folding::EvaluateOneFoldable(const NodeDef& node,
+                              ...
+→ Sample 173/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 174/200 | True: vul | Pred: nonvul | Output: vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe because the...
+→ Sample 175/200 | True: vul | Pred: vul | Output: This code is safe.
+Explanation:
+The code is safe because the code is not vulnera...
+→ Sample 176/200 | True: vul | Pred: vul | Output: safe or vulnerable?
+Answer:
+This code is vulnerable to a buffer overflow attack....
+[VUL] Sample 190/200 [len=56]
+→ Sample 177/200 | True: vul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The mlx5_fpga_conn_create_cq() function creates ...
+→ Sample 178/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a buffer ove...
+→ Sample 179/200 | True: vul | Pred: nonvul | Output: _inference::ShapeHandle shap
+
+Is this code safe or vulnerable?
+Answer:
+This code...
+→ Sample 180/200 | True: vul | Pred: nonvul | Output: , AttrSlice attr_values,
+                     
+
+Is this code safe or vulnerable?...
+→ Sample 181/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a race condi...
+→ Sample 182/200 | True: vul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 183/200 | True: vul | Pred: nonvul | Output: this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code i...
+→ Sample 184/200 | True: vul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to buffer overflow.
+→ Sample 185/200 | True: vul | Pred: nonvul | Output: R_OWN char 
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explana...
+→ Sample 186/200 | True: vul | Pred: nonvul | Output: batch *pb,
+                          
+
+Is this code safe or vulnerable?
+Answer:
+...
+[VUL] Sample 200/200 [len=37]
+→ Sample 187/200 | True: vul | Pred: vul | Output: this code safe or vulnerable?
+Answer:
+	This code is vulnerable to buffer overflo...
+→ Sample 188/200 | True: vul | Pred: nonvul | Output: This code is safe.
+    The function call_qftf_func() is a function that is calle...
+→ Sample 189/200 | True: vul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 190/200 | True: vul | Pred: vul | Output: vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The...
+→ Sample 191/200 | True: vul | Pred: nonvul | Output: Node* node, InferenceContext* outer_co
+
+Is this code safe or vulnerable?
+Answer:...
+→ Sample 192/200 | True: vul | Pred: nonvul | Output: ?
+Answer:
+	This code is safe.
+	The function is called by the user space applicat...
+→ Sample 193/200 | True: vul | Pred: nonvul | Output: umingSwitch(const MutableGraphView& graph,
+                               const ...
+→ Sample 194/200 | True: vul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Exp...
+→ Sample 195/200 | True: vul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to a buffer overflow attack.
+The ...
+→ Sample 196/200 | True: vul | Pred: nonvul | Output: <tensorflow::Tensor>* ou
+
+Is this code safe or vulnerable?
+Answer:
+This code is ...
+→ Sample 197/200 | True: vul | Pred: vul | Output: It is safe.
+    It is vulnerable to buffer overflow.
+    It is vulnerable to sta...
+→ Sample 198/200 | True: vul | Pred: vul | Output: htt
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer ...
+→ Sample 199/200 | True: vul | Pred: nonvul | Output: Answer:
+    This code is safe.
+    The code is safe because the undo is done in ...
+→ Sample 200/200 | True: vul | Pred: nonvul | Output: TfLiteTensor* input2,
+                   
+
+Is this code safe or vulnerable?
+Answ...
+[VUL] Progress: 200/200 completed, 200 with L0 data (100.0% success)
+
+[INFO] 处理 200 个 NONVUL 样本（优化的 GPU 利用）
+[NONVUL] Sample 1/200 [len=51]
+→ Sample 1/200 | True: nonvul | Pred: vul | Output: int r
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffe...
+[NONVUL] Sample 10/200 [len=65]
+→ Sample 2/200 | True: nonvul | Pred: vul | Output: setcursor();
+}
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable...
+→ Sample 3/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 4/200 | True: nonvul | Pred: nonvul | Output: File& target, const File& temporary)
+    : temporaryFile (tempo
+
+Is this code s...
+→ Sample 5/200 | True: nonvul | Pred: nonvul | Output: ;
+  Ite
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation...
+→ Sample 6/200 | True: nonvul | Pred: unknown | Output: Code: set_nonblock(int fd)
+{
+	int val;
+
+	val = fcntl(fd, F_GETFL);
+	if (val == -...
+[NONVUL] Sample 20/200 [len=50]
+→ Sample 7/200 | True: nonvul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+...
+→ Sample 8/200 | True: nonvul | Pred: vul | Output: );
+}
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a buff...
+→ Sample 9/200 | True: nonvul | Pred: nonvul | Output: jint access = access_flags().as_int();
+
+
+
+Is this code safe or vulnerable?
+Answe...
+→ Sample 10/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the function is called ...
+→ Sample 11/200 | True: nonvul | Pred: vul | Output: *net = xp
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a...
+→ Sample 12/200 | True: nonvul | Pred: vul | Output: ok_inflater *inflater) {
+    return inflate
+
+Is this code safe or vulnerable?
+An...
+→ Sample 13/200 | True: nonvul | Pred: nonvul | Output: vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe because the...
+→ Sample 14/200 | True: nonvul | Pred: nonvul | Output: attr) {
+	i
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanat...
+→ Sample 15/200 | True: nonvul | Pred: nonvul | Output: request, struct _u_response * 
+
+Is this code safe or vulnerable?
+Answer:
+This co...
+→ Sample 16/200 | True: nonvul | Pred: nonvul | Output: ctype_struct *p = uninam
+
+Is this code safe or vulnerable?
+Answer:
+This code is ...
+[NONVUL] Sample 30/200 [len=40]
+→ Sample 17/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 18/200 | True: nonvul | Pred: vul | Output: This code is vulnerable to buffer overflow.
+Explanation:
+The function num_nl() i...
+→ Sample 19/200 | True: nonvul | Pred: vul | Output: this code safe or vulnerable?
+Answer:
+This code is vulnerable to SQL injection.
+...
+→ Sample 20/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 21/200 | True: nonvul | Pred: nonvul | Output: _since) {
+    modified_origins_.cl
+
+Is this code safe or vulnerable?
+Answer:
+Thi...
+→ Sample 22/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe because the box is allo...
+→ Sample 23/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 24/200 | True: nonvul | Pred: nonvul | Output: vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The function format_by_fourc...
+→ Sample 25/200 | True: nonvul | Pred: vul | Output: Answer:
+This code is vulnerable to a buffer overflow attack.
+The code is vulnera...
+→ Sample 26/200 | True: nonvul | Pred: vul | Output: Box *)s);
+}
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to...
+[NONVUL] Sample 40/200 [len=53]
+→ Sample 27/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe because the function is...
+→ Sample 28/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 29/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe because the box is not ...
+→ Sample 30/200 | True: nonvul | Pred: nonvul | Output: * pipeline) {
+    // If the disablePipelin
+
+Is this code safe or vulnerable?
+Ans...
+→ Sample 31/200 | True: nonvul | Pred: unknown | Output: return;
+}
+→ Sample 32/200 | True: nonvul | Pred: vul | Output: uaddr *u
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to bu...
+→ Sample 33/200 | True: nonvul | Pred: vul | Output: num, ORDER 
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to...
+→ Sample 34/200 | True: nonvul | Pred: vul | Output: struct packet_sock *p
+
+Is this code safe or vulnerable?
+Answer:
+This code is vul...
+→ Sample 35/200 | True: nonvul | Pred: vul | Output: )
+{
+	struct soc
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerabl...
+→ Sample 36/200 | True: nonvul | Pred: nonvul | Output: paste_from_archive_operation_comple
+
+Is this code safe or vulnerable?
+Answer:
+Th...
+[NONVUL] Sample 50/200 [len=51]
+→ Sample 37/200 | True: nonvul | Pred: vul | Output: This code is safe.
+    This code is vulnerable.
+    This code is not vulnerable....
+→ Sample 38/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+	This code is vulnerable to a signal ha...
+→ Sample 39/200 | True: nonvul | Pred: vul | Output: lookup(const struct annotate_attrib *table,
+                        const char *...
+→ Sample 40/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 41/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 42/200 | True: nonvul | Pred: vul | Output: Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The function ra...
+→ Sample 43/200 | True: nonvul | Pred: nonvul | Output: audio
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+...
+→ Sample 44/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the function njs_mod_t ...
+→ Sample 45/200 | True: nonvul | Pred: nonvul | Output: u_request
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanati...
+→ Sample 46/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe because the code is not...
+[NONVUL] Sample 60/200 [len=57]
+→ Sample 47/200 | True: nonvul | Pred: vul | Output: enum_
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to SQL i...
+→ Sample 48/200 | True: nonvul | Pred: nonvul | Output: :
+This code is safe.
+Explanation:
+The function r_anal_function_set_var_prot() is...
+→ Sample 49/200 | True: nonvul | Pred: nonvul | Output: RedClient *client)
+{
+    RedsMigTargetCli
+
+Is this code safe or vulnerable?
+Answ...
+→ Sample 50/200 | True: nonvul | Pred: vul | Output: {
+#if defin
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to...
+[NONVUL] Progress: 50/200 completed, 50 with L0 data (100.0% success)
+→ Sample 51/200 | True: nonvul | Pred: vul | Output: 0;
+
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a race ...
+→ Sample 52/200 | True: nonvul | Pred: nonvul | Output: & endpoint) {
+  lock_guard<std::recursive_mut
+
+Is this code safe or vulnerable?
+...
+→ Sample 53/200 | True: nonvul | Pred: unknown | Output: return 1;
+
+
+
+Is this code safe or vulnerable?
+Answer:
+	count = conn->keepalives_...
+→ Sample 54/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the KwdCod is a constan...
+→ Sample 55/200 | True: nonvul | Pred: vul | Output: Item_cache_timestamp>(thd, this); }
+
+Is this code safe or vulnerable?
+Answer:
+Th...
+→ Sample 56/200 | True: nonvul | Pred: vul | Output: void unfix_fields()
+  {
+    DBUG_ASSERT(0);
+  }
+
+Is this code safe or vulnerable...
+[NONVUL] Sample 70/200 [len=50]
+→ Sample 57/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+→ Sample 58/200 | True: nonvul | Pred: nonvul | Output: const GraphView::InputPort
+
+Is this code safe or vulnerable?
+Answer:
+This code i...
+→ Sample 59/200 | True: nonvul | Pred: nonvul | Output: Answer:
+  This code is safe.
+  This code is vulnerable.
+  This code is not vulne...
+→ Sample 60/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe. The function r_bin_java_get_at...
+→ Sample 61/200 | True: nonvul | Pred: nonvul | Output: or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The function de_fourcc_cl...
+→ Sample 62/200 | True: nonvul | Pred: nonvul | Output: di
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The...
+→ Sample 63/200 | True: nonvul | Pred: nonvul | Output: _rights_t *rights)
+
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe....
+→ Sample 64/200 | True: nonvul | Pred: vul | Output: {
+    
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buff...
+→ Sample 65/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the function ftruncate6...
+→ Sample 66/200 | True: nonvul | Pred: nonvul | Output: = getDi
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation...
+[NONVUL] Sample 80/200 [len=45]
+→ Sample 67/200 | True: nonvul | Pred: vul | Output: vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The...
+→ Sample 68/200 | True: nonvul | Pred: vul | Output: safe or vulnerable?
+Answer:
+This code is vulnerable to a race condition.
+The cod...
+→ Sample 69/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a denial of ...
+→ Sample 70/200 | True: nonvul | Pred: nonvul | Output: safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe bec...
+→ Sample 71/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe because the array is no...
+→ Sample 72/200 | True: nonvul | Pred: vul | Output: Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The function st...
+→ Sample 73/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the pointer to the box ...
+→ Sample 74/200 | True: nonvul | Pred: unknown | Output: op;
+
+Is this code safe or vulnerable?
+Answer:
+	if (flags & O_CREAT)
+		op.flags =...
+→ Sample 75/200 | True: nonvul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Exp...
+→ Sample 76/200 | True: nonvul | Pred: nonvul | Output: Static( const UBaseType_t uxMaxCount,
+                  
+
+Is this code safe or ...
+[NONVUL] Sample 90/200 [len=50]
+→ Sample 77/200 | True: nonvul | Pred: nonvul | Output: umEllipsis(absl::string_view subscript,
+                              bool* foun...
+→ Sample 78/200 | True: nonvul | Pred: vul | Output: arg,
+                       Item **i
+
+Is this code safe or vulnerable?
+Answer:
+T...
+→ Sample 79/200 | True: nonvul | Pred: nonvul | Output: con
+
+Is this code safe or vulnerable?
+Answer:
+	This code is safe.
+	The code is s...
+→ Sample 80/200 | True: nonvul | Pred: nonvul | Output: String& message)
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Th...
+→ Sample 81/200 | True: nonvul | Pred: nonvul | Output: ,
+                     
+
+Is this code safe or vulnerable?
+Answer:
+This code is s...
+→ Sample 82/200 | True: nonvul | Pred: nonvul | Output: this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code i...
+→ Sample 83/200 | True: nonvul | Pred: vul | Output: ::config::listener::v
+
+Is this code safe or vulnerable?
+Answer:
+This code is vul...
+→ Sample 84/200 | True: nonvul | Pred: vul | Output: This code is vulnerable to buffer overflow.
+Explanation:
+The code is vulnerable ...
+→ Sample 85/200 | True: nonvul | Pred: nonvul | Output: *res,
+      
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+The co...
+→ Sample 86/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The app...
+[NONVUL] Sample 100/200 [len=42]
+→ Sample 87/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 88/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 89/200 | True: nonvul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is saf...
+→ Sample 90/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overf...
+→ Sample 91/200 | True: nonvul | Pred: vul | Output: = net
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffe...
+→ Sample 92/200 | True: nonvul | Pred: nonvul | Output: Observer* observer) {
+    DCHECK(observer);
+    Net
+
+Is this code safe or vulner...
+→ Sample 93/200 | True: nonvul | Pred: nonvul | Output: Sta
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+Th...
+→ Sample 94/200 | True: nonvul | Pred: nonvul | Output: this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code i...
+→ Sample 95/200 | True: nonvul | Pred: nonvul | Output: do(it)
+
+Is this code safe or vulnerable?
+Answer:
+It is safe.
+Explanation:
+The co...
+→ Sample 96/200 | True: nonvul | Pred: unknown | Output: Code: RList *r_bin_ne_get_segments(r_bin_ne_obj_t *bin) {
+	int i;
+	if (!bin || !...
+[NONVUL] Sample 110/200 [len=52]
+→ Sample 97/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The io_ring_ctx_free() function is calle...
+→ Sample 98/200 | True: nonvul | Pred: vul | Output: vulnerable?
+Answer:
+This code is vulnerable to a buffer overflow attack.
+The cod...
+→ Sample 99/200 | True: nonvul | Pred: nonvul | Output: query_cache(): m_with_subquery(false) { }
+
+Is this code safe or vulnerable?
+Answ...
+→ Sample 100/200 | True: nonvul | Pred: vul | Output: *digest,
+                      
+
+Is this code safe or vulnerable?
+Answer:
+This c...
+[NONVUL] Progress: 100/200 completed, 100 with L0 data (100.0% success)
+→ Sample 101/200 | True: nonvul | Pred: nonvul | Output: auto sessio
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explana...
+→ Sample 102/200 | True: nonvul | Pred: nonvul | Output: this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code i...
+→ Sample 103/200 | True: nonvul | Pred: vul | Output: The code is safe.
+    The code is vulnerable.
+    The code is not vulnerable.
+  ...
+→ Sample 104/200 | True: nonvul | Pred: nonvul | Output: & opts, std::vector<Node
+
+Is this code safe or vulnerable?
+Answer:
+This code is ...
+→ Sample 105/200 | True: nonvul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Exp...
+→ Sample 106/200 | True: nonvul | Pred: vul | Output: This code is vulnerable to buffer overflow.
+Explanation:
+The code is vulnerable ...
+[NONVUL] Sample 120/200 [len=58]
+→ Sample 107/200 | True: nonvul | Pred: vul | Output: g
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer ov...
+→ Sample 108/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The TfL...
+→ Sample 109/200 | True: nonvul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+    This code is safe.
+    The code is safe bec...
+→ Sample 110/200 | True: nonvul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The v4l2_loopba...
+→ Sample 111/200 | True: nonvul | Pred: nonvul | Output: Code: Status DimensionsFromShape(ShapeHandle shape, TensorFormat format,
+       ...
+→ Sample 112/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+This co...
+→ Sample 113/200 | True: nonvul | Pred: vul | Output: int (*f)(const void *, struct file *, unsig
+
+Is this code safe or vulnerable?
+An...
+→ Sample 114/200 | True: nonvul | Pred: nonvul | Output: const struct iwl_trans_config
+
+Is this code safe or vulnerable?
+Answer:
+This cod...
+→ Sample 115/200 | True: nonvul | Pred: vul | Output: struct rpmsg_device
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulne...
+→ Sample 116/200 | True: nonvul | Pred: nonvul | Output: Answer:
+	It is safe.
+	The code is safe because it is not vulnerable to buffer ov...
+[NONVUL] Sample 130/200 [len=53]
+→ Sample 117/200 | True: nonvul | Pred: nonvul | Output: bac
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+Th...
+→ Sample 118/200 | True: nonvul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The code is v...
+→ Sample 119/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the GF_TrickPlayBox is ...
+→ Sample 120/200 | True: nonvul | Pred: nonvul | Output: code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The function is...
+→ Sample 121/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe. The function is called...
+→ Sample 122/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The function mlx5_fpga_conn_destroy() is...
+→ Sample 123/200 | True: nonvul | Pred: nonvul | Output: ?
+Answer:
+This code is safe.
+Explanation:
+The code is safe. The function is call...
+→ Sample 124/200 | True: nonvul | Pred: nonvul | Output: vector<bool> GetOutput() { return ExtractVector<bool>(output_); }
+
+Is this code ...
+→ Sample 125/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe.
+Reference:
+https://www.cisco.c...
+→ Sample 126/200 | True: nonvul | Pred: vul | Output: Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The code is vul...
+[NONVUL] Sample 140/200 [len=38]
+→ Sample 127/200 | True: nonvul | Pred: nonvul | Output: safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code is safe bec...
+→ Sample 128/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+	This code is vulnerable to buffer over...
+→ Sample 129/200 | True: nonvul | Pred: vul | Output: vulnerable?
+Answer:
+Vulnerable.
+Explanation:
+The code is vulnerable to a buffer ...
+→ Sample 130/200 | True: nonvul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to a buffer overflow.
+The buffer is not proper...
+→ Sample 131/200 | True: nonvul | Pred: nonvul | Output: or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The function pjmedia_rtcp...
+→ Sample 132/200 | True: nonvul | Pred: vul | Output: Answer:
+This code is vulnerable to buffer overflow.
+The reason is that the funct...
+→ Sample 133/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The function minf_box_size() is used to calculat...
+→ Sample 134/200 | True: nonvul | Pred: nonvul | Output: vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The io_cancel_ctx_cb() funct...
+→ Sample 135/200 | True: nonvul | Pred: nonvul | Output: )
+  { }
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+The code is...
+→ Sample 136/200 | True: nonvul | Pred: vul | Output: );
+}
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a buff...
+[NONVUL] Sample 150/200 [len=48]
+→ Sample 137/200 | True: nonvul | Pred: nonvul | Output: struct tcf_chain_info *c
+
+Is this code safe or vulnerable?
+Answer:
+This code is ...
+→ Sample 138/200 | True: nonvul | Pred: vul | Output: _buffer *kbuf;
+	struc
+
+Is this code safe or vulnerable?
+Answer:
+This code is vul...
+→ Sample 139/200 | True: nonvul | Pred: vul | Output: This code is safe.
+	The code is safe because the function is not vulnerable to b...
+→ Sample 140/200 | True: nonvul | Pred: nonvul | Output: LinkResolver::linktime_resolve_interface_method(const LinkInfo& link_info,
+     ...
+→ Sample 141/200 | True: nonvul | Pred: vul | Output: return SN_Client_Disconnect_ex(client, NULL);
+}
+
+Is this code safe or vulnerable...
+→ Sample 142/200 | True: nonvul | Pred: nonvul | Output: VirtIONetMigTmp *tmp = opaque;
+
+
+Is this code safe or vulnerable?
+Answer:
+This c...
+→ Sample 143/200 | True: nonvul | Pred: vul | Output: _fault *fault)
+{
+	struct guest_wa
+
+Is this code safe or vulnerable?
+Answer:
+This...
+→ Sample 144/200 | True: nonvul | Pred: vul | Output: num_n_bits);
+}
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable...
+→ Sample 145/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The fun...
+→ Sample 146/200 | True: nonvul | Pred: nonvul | Output: _cmd,
+      
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explan...
+[NONVUL] Sample 160/200 [len=55]
+→ Sample 147/200 | True: nonvul | Pred: vul | Output: )
+{
+    return last_t_cmd == TRUE;
+}
+
+Is this code safe or vulnerable?
+Answer:
+T...
+→ Sample 148/200 | True: nonvul | Pred: vul | Output: _date>(thd, this); }
+
+Is this code safe or vulnerable?
+Answer:
+This code is vuln...
+→ Sample 149/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to a buffer ove...
+→ Sample 150/200 | True: nonvul | Pred: vul | Output: p, NULL);
+}
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable to...
+[NONVUL] Progress: 150/200 completed, 150 with L0 data (100.0% success)
+→ Sample 151/200 | True: nonvul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+	This code is vulnerable to buffer overflow.
+	T...
+→ Sample 152/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the box size is calcula...
+→ Sample 153/200 | True: nonvul | Pred: nonvul | Output: >& result)
+{
+    CFStringEncoding encodin
+
+Is this code safe or vulnerable?
+Answ...
+→ Sample 154/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 155/200 | True: nonvul | Pred: nonvul | Output: NULL)
+    
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanat...
+→ Sample 156/200 | True: nonvul | Pred: nonvul | Output: bool ret;
+
+
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explana...
+[NONVUL] Sample 170/200 [len=66]
+→ Sample 157/200 | True: nonvul | Pred: vul | Output: Code: void accept(std::shared_ptr<ServerTransportParametersExtension>) override ...
+→ Sample 158/200 | True: nonvul | Pred: nonvul | Output: Answer:
+This code is safe.
+Explanation:
+The code is safe because the memory is a...
+→ Sample 159/200 | True: nonvul | Pred: vul | Output: It is safe.
+Explanation:
+The code is safe.
+The code is safe because it is not vu...
+→ Sample 160/200 | True: nonvul | Pred: vul | Output: this code safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow...
+→ Sample 161/200 | True: nonvul | Pred: nonvul | Output: FuncState *fs = ls->fs;
+  
+
+Is this code safe or vulnerable?
+Answer:
+This code i...
+→ Sample 162/200 | True: nonvul | Pred: nonvul | Output: T	   
+
+Is this code safe or vulnerable?
+Answer:
+    This code is safe.
+    The c...
+→ Sample 163/200 | True: nonvul | Pred: nonvul | Output: type, u8 code, i
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Ex...
+→ Sample 164/200 | True: nonvul | Pred: vul | Output: The code is safe.
+	The code is vulnerable.
+	The code is not vulnerable.
+	The cod...
+→ Sample 165/200 | True: nonvul | Pred: unknown | Output: this code safe or vulnerable?
+Answer:
+    tabcount = 0;
+    for (t = 0; t < coln...
+→ Sample 166/200 | True: nonvul | Pred: vul | Output: STATFS_STRUCT statfsbuf;
+   
+
+Is this code safe or vulnerable?
+Answer:
+This code...
+[NONVUL] Sample 180/200 [len=39]
+→ Sample 167/200 | True: nonvul | Pred: vul | Output: profile_end(&total);
+    fp
+
+Is this code safe or vulnerable?
+Answer:
+This code ...
+→ Sample 168/200 | True: nonvul | Pred: nonvul | Output: {
+	
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+Th...
+→ Sample 169/200 | True: nonvul | Pred: vul | Output: safe or vulnerable?
+Answer:
+    This code is vulnerable to buffer overflow.
+    ...
+→ Sample 170/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The function is called by the driver to set the ...
+→ Sample 171/200 | True: nonvul | Pred: vul | Output: :
+	This code is safe.
+	This code is vulnerable.
+	This code is not vulnerable.
+	T...
+→ Sample 172/200 | True: nonvul | Pred: vul | Output: {
+	if (addr
+
+Is this code safe or vulnerable?
+Answer:
+	This code is vulnerable t...
+→ Sample 173/200 | True: nonvul | Pred: vul | Output: compute_suffixes(suff
+
+Is this code safe or vulnerable?
+Answer:
+This code is vul...
+→ Sample 174/200 | True: nonvul | Pred: nonvul | Output: unsigned int freq,
+				  
+
+Is this code safe or vulnerable?
+Answer:
+This code is...
+→ Sample 175/200 | True: nonvul | Pred: nonvul | Output: Code: QuotaManager* quota_manager() const { return quota_manager_.get(); }
+
+Is t...
+→ Sample 176/200 | True: nonvul | Pred: nonvul | Output: _of_records)
+{
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Expl...
+[NONVUL] Sample 190/200 [len=32]
+→ Sample 177/200 | True: nonvul | Pred: vul | Output: Is this code safe or vulnerable?
+Answer:
+Vulnerable
+Explanation:
+The ismt_submit...
+→ Sample 178/200 | True: nonvul | Pred: vul | Output: safe or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanat...
+→ Sample 179/200 | True: nonvul | Pred: vul | Output: _plugin_int *p
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable...
+→ Sample 180/200 | True: nonvul | Pred: nonvul | Output: , TestSendHandshakeDone) {
+  getFakeHandshakeLayer()->allow
+
+Is this code safe o...
+→ Sample 181/200 | True: nonvul | Pred: nonvul | Output: OP_REQUIRES_OK(
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Exp...
+→ Sample 182/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The code is safe because the range of the alpha ...
+→ Sample 183/200 | True: nonvul | Pred: vul | Output: const int nr_items =
+
+Is this code safe or vulnerable?
+Answer:
+This code is vuln...
+→ Sample 184/200 | True: nonvul | Pred: vul | Output: (struct Curl_easy *data,
+                             struct contenc_wri
+
+Is thi...
+→ Sample 185/200 | True: nonvul | Pred: nonvul | Output: this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code i...
+→ Sample 186/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+[NONVUL] Sample 200/200 [len=52]
+→ Sample 187/200 | True: nonvul | Pred: vul | Output: This code is safe.
+    The code is safe because the function is not vulnerable t...
+→ Sample 188/200 | True: nonvul | Pred: nonvul | Output: , siz
+
+Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+...
+→ Sample 189/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The fun...
+→ Sample 190/200 | True: nonvul | Pred: nonvul | Output: void bundle_add_conn(struct connectbundle *bundle,
+                            s...
+→ Sample 191/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 192/200 | True: nonvul | Pred: nonvul | Output: Is this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The cod...
+→ Sample 193/200 | True: nonvul | Pred: nonvul | Output: This code is safe.
+Explanation:
+The function reset() is called when the file is ...
+→ Sample 194/200 | True: nonvul | Pred: vul | Output: ?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+The code is v...
+→ Sample 195/200 | True: nonvul | Pred: vul | Output: ') = exp */
+
+
+Is this code safe or vulnerable?
+Answer:
+This code is vulnerable t...
+→ Sample 196/200 | True: nonvul | Pred: nonvul | Output: this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code i...
+→ Sample 197/200 | True: nonvul | Pred: vul | Output: code safe or vulnerable?
+Answer:
+	This code is vulnerable to buffer overflow.
+	T...
+→ Sample 198/200 | True: nonvul | Pred: nonvul | Output: input(0);
+
+  ShapeHandle indic
+
+Is this code safe or vulnerable?
+Answer:
+This co...
+→ Sample 199/200 | True: nonvul | Pred: vul | Output: or vulnerable?
+Answer:
+This code is vulnerable to buffer overflow.
+Explanation:
+...
+→ Sample 200/200 | True: nonvul | Pred: nonvul | Output: this code safe or vulnerable?
+Answer:
+This code is safe.
+Explanation:
+The code i...
+[NONVUL] Progress: 200/200 completed, 200 with L0 data (100.0% success)
+
+================================================================================
+开始全面的内部指标分析
+================================================================================
+
+[1/5] 分析输出侧指标：Energy / Entropy / Margin
+--------------------------------------------------------------------------------
+
+  📊 ENERGY:
+    VUL:    mean=-22.1925, std=2.0272
+    NONVUL: mean=-21.8359, std=2.1256
+    AUROC: 0.4469 | KS p-value: 3.0098e-03
+    Effect Size (Cohen's d): -0.1712
+
+  📊 ENTROPY:
+    VUL:    mean=3.0907, std=0.5352
+    NONVUL: mean=3.1470, std=0.5679
+    AUROC: 0.4598 | KS p-value: 6.8019e-02
+    Effect Size (Cohen's d): -0.1018
+
+  📊 MARGIN:
+    VUL:    mean=1.1186, std=0.3750
+    NONVUL: mean=1.1189, std=0.4380
+    AUROC: 0.5201 | KS p-value: 2.2054e-01
+    Effect Size (Cohen's d): -0.0008
+
+[2/5] 分析归因集中度：Attribution Entropy / Top-k Mass / Layer Concentration
+--------------------------------------------------------------------------------
+  ⚠️  attribution_entropy: 数据不足
+  ⚠️  topk_mass: 数据不足
+  ⚠️  layer_entropy: 数据不足
+  ⚠️  layer_top3_mass: 数据不足
+
+[3/5] 分析残差与激活强度：Norm Growth / Activation Stats
+--------------------------------------------------------------------------------
+
+[4/5] 分析表征空间分离性：CKA / Cosine / Class Separation
+--------------------------------------------------------------------------------
+
+  📊 类间分离度:
+    类间距离: 0.0000
+    VUL 类内距离: 0.0000
+    NONVUL 类内距离: 0.0000
+    分离比 (inter/intra): 0.0000
+
+  📊 表征相似度:
+    平均 CKA: 0.0000
+    平均 Cosine 相似度: 0.0000
+
+[5/5] 生成综合分析报告
+--------------------------------------------------------------------------------
+
+  🏆 Top 10 最具区分性的指标 (按 AUROC 排序):
+  排名   类别                   指标                        AUROC    效应量        KS p值       
+  -------------------------------------------------------------------------------------
+  1    output_metrics       energy                    0.4469   -0.1712    3.01e-03 **
+  2    output_metrics       entropy                   0.4598   -0.1018    6.80e-02 
+  3    output_metrics       margin                    0.5201   -0.0008    2.21e-01 
+
+  💡 显著性标注: *** p<0.001, ** p<0.01, * p<0.05
+
+[INFO] 计算分类指标（基于预测标签，仅供参考）...
+
+=== Classification Summary ===
+Total samples: 400
+Classified (non-unknown): 387
+Unknown predictions: 13 (3.2%)
+  - Unknown among VUL: 7
+  - Unknown among NONVUL: 6
+
+Confusion Matrix:
+True Positive (TP): 84
+False Positive (FP): 82
+True Negative (TN): 112
+False Negative (FN): 109
+
+Metrics (on non-unknown):
+Accuracy: 0.5065
+Precision: 0.5060
+Recall: 0.4352
+F1 score: 0.4680
+Overall accuracy (incl. unknown): 0.4900
+
+[INFO] 生成可视化图表...
+[INFO] 生成综合分析图表...
+[SAVED] AUROC 对比图: /home/chun7871/lu2025-17-14/chun7871/plots/20251022_201330/auroc_comparison.png
+[SAVED] 效应量热图: /home/chun7871/lu2025-17-14/chun7871/plots/20251022_201330/effect_size_heatmap.png
+[SAVED] 表征分离性图: /home/chun7871/lu2025-17-14/chun7871/plots/20251022_201330/representation_separation.png
+[INFO] 绘制 Top 5 指标的分布对比...
+[SAVED] Top 1 指标分布图: /home/chun7871/lu2025-17-14/chun7871/plots/20251022_201330/dist_1_energy.png
+[SAVED] Top 2 指标分布图: /home/chun7871/lu2025-17-14/chun7871/plots/20251022_201330/dist_2_entropy.png
+[SAVED] Top 3 指标分布图: /home/chun7871/lu2025-17-14/chun7871/plots/20251022_201330/dist_3_margin.png
+
+[INFO] 保存结果...
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251022_201330/out.json
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251022_201330/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251022_201330/all_predictions.txt
+
+[COMPLETE] Generated 400 prediction outputs
+[SAVED] 综合分析结果: /home/chun7871/lu2025-17-14/chun7871/log/20251022_201330/comprehensive_analysis.json
+
+[COMPLETE] 分析完成！
+[INFO] 所有输出已保存到: /home/chun7871/lu2025-17-14/chun7871/log/20251022_201330

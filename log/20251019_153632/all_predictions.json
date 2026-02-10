@@ -1,0 +1,5602 @@
+[
+  {
+    "idx": 90117,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90163,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "char* path,\n    \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe NetworkStatusChangedHandler",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90225,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Security analysis: virtual bool wifi_available() const { return false; }\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90798,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe QuotaManager::Notify",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90810,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 96955,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe CFDateGetAbsolute",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 139242,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "PictureControlInfo>& c\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe PictureInPictureCustom",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219034,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "GraphDef* optimized_graph,\n                                        const GraphPr\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219039,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219920,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220111,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nC) Critical - contains security flaws that",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220188,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe node is vulnerable because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220200,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{\n  return props_->output_types;\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe output_types property",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220229,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "string& Node::type_string() const { return props_->node_def.op(); }\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe node_def.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220411,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function mrb_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220416,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe mrb_ary",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220432,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220816,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220929,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "NULL;\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 221507,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe pulse_clientconfig",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 221691,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ");\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe peer_adr.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222499,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222538,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe `AddLibrary`",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222550,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "rets,\n                                         bool allow_\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function ConsumeRetvals",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222595,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222835,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222915,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "OutputShapesUsingAnnotatedInformation(const NodeDef& node,\n                                                \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe node is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 223090,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function PCLPackbits",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 223432,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224246,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe bank is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224248,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function r_io",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224454,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe following security flaws are",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224531,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Handle i\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225445,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225544,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "a); }\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nSelect the correct classification:\nA)",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225723,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function GF_Err",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225735,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe GF_Err st",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225752,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe RSSR box is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225770,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function tsro_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225866,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe GF_Err t",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225945,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\n\t\n\tif (bs->is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225975,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe box contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226027,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226130,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nB",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226174,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe box is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226241,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe video sample entry box",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226270,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 228436,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function add_var",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 229159,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe class is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 230984,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231018,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function prvInitialise",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231670,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "->\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nC) Critical - contains security flaws that",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231705,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231755,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231765,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 232831,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ": OpK\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe OpKernelConstruction::",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233847,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233853,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233881,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: A\n*/\n\tif (obj == NULL",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233891,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nC) Critical - contains security flaws that",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234737,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234747,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe btrfs_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234858,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe btrfs_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236130,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236167,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236174,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe GF_Err b",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236180,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe box is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238413,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function reg_set",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238502,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238580,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238776,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nC) Unsafe - contains security flaws",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242956,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe SSL_check_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242965,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe mbedtls_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242984,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "int\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function ssl_buffer",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 243989,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244049,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe function GF_Err",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244102,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244116,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe ssix_box",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244123,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244179,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function st3d",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244336,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244337,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe box is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 245188,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 245707,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\n*/\n        return 0;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246449,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe custom name entry is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246491,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe binary contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246738,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe mp4box_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247127,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247569,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe SSLv3_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247633,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\n)",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247641,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "return expect_no_cert_chain_; }\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function expectNoCert",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247672,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe certificate contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247723,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\n\"",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247750,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "CALL(s\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nC) Unsafe - contains security flaws",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 248293,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 252442,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe file is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253546,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe SMB2_READ",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253590,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe SMB2_IS",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253633,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe smb3_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254062,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function qs_parse",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254736,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe njs_data",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254879,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254887,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{\n\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe document source group contains",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254894,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 256950,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259183,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe mov_read_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259188,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe mov_read_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259251,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe mov_read_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259536,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe curl_url()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259545,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B) Vulnerable - contains security flaws\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261429,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "tctx,\n                                              int cI\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261730,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe buffer is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261752,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe C1_HAND",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261904,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261966,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261998,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "connc,\n               \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe Curl_conncache",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 262080,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "OP_REQUIRES\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nC) Critical - contains security flaws that",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 262723,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe njs_array",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 264237,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "void audio_capture_destroy(void *opaque)\n{\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nAudio_capture_destroy",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 265420,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 267961,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 267974,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe R_API R",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 270361,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "const ok_in\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe ok_inflater_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 270768,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "globalvar_add_simple_int(\"login.timeout\", \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function login_global",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 272334,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe context-specific security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 273874,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function handle_NL",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 273911,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function handle_ML",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274642,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe GtkTreeSelection object",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274665,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "= ((GtkAdjustment *)scre\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274724,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe button is clicked,",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274725,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nC) Critical - contains security flaws that are",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274756,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe ntfs_attr",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274861,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe model contains a comparison",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274873,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 275499,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 275931,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function int uECC",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 276904,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 276987,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 279926,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe shell command is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281058,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe xfrm_sk",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281093,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function xfrm_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281117,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function xfrm_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 282878,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nB",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 283744,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe device is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 286742,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "uint16_t tag_ive\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 289286,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe snd_pcm_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 291764,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function destroy_con",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 291804,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe query_fast_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292140,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe method is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292209,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292229,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe server is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293522,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293534,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293551,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe scanner is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294453,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294517,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function div_df",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294557,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 300828,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function tipc_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 301421,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function vfswrap",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 301502,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\n \nThe word \"keepcap\"",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 307846,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe Java Virtual Machine (",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 307867,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309814,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe driver is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309859,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe mcprint() function",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309965,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe file is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310000,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nC) Unsafe - contains security flaws",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310038,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe test_tparm",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310059,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "._outchar\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310089,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function _nc_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310146,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310154,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310321,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "A\nExplanation:\nThe dirserv_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312439,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe buffer is not sanitized",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312522,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312524,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313737,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313759,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313775,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\n\n    if (nchar == 1",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313808,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314472,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function FNAME(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314496,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe function pjmedia_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314505,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function parse_media",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314744,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 316957,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317011,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function may_rename",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317033,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe selinux_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317042,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe selinux_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317087,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe skb->secm",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317211,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe selinux_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317357,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 318777,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe file contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326102,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326112,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326616,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function archive_write",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326637,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 328853,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "- contains security flaws\nAnswer: \");\n\t\tscanf (\"%d\", &answer);",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 328997,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "Answer:\nC) Unsafe - contains security flaws\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 333038,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 333523,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 335089,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe skcipher_alloc",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336527,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336538,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336584,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "mask,\n               \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 337803,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe sctp_make",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338107,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe writeHeapType()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338108,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe loop is vulnerable because",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338151,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338223,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe readDataCount()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338240,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 339732,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function nrv_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343148,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343290,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343311,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function doport3",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 344228,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function luaV_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 344819,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function format_absolute",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 346453,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function estack_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349263,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function salloc_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349867,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function aq_fw",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349868,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 352976,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function int slap_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353120,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353185,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353195,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353240,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 355642,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359216,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe bpf_ring",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359260,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe NO_NEIGH",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359331,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359345,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359375,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "- contains security flaws\nAnswer: A\nExplanation:\nThe BGP bestpath",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359482,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "A\nExplanation:\nThe clear ip bgp",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359516,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359519,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe bgp_show",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359529,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe BGP capability send",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359566,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359635,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 360828,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe io_cancel_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 362313,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe USB Audio Device Driver",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 364760,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function set_ref",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 364784,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is called with",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 365613,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366188,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366191,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function clone_mnt",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366245,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366327,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function mount_subtree",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369119,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369150,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe io_kbuf",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369152,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function __io_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369161,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function io_queue",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369168,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\n*/\n\tret = __release_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369179,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function io_fill",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369293,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function loop_rw",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369356,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nC) Critical - contains security flaws that",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369358,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe io_req_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369368,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function __io_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369382,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe io_file_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 372349,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 379650,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 383347,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function gdImageColor",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 383373,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe gdImageBrushApply",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384127,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe XML writer is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384798,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384818,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe function skiptodigit",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384864,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ");\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385860,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function build_open",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385868,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function walk_component",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385881,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385893,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe open() system call",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385896,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vfs_rename",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385940,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe atomic_open()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 386526,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe Spline knots are",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387587,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function compute_user",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387600,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe snd_kcontrol",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387764,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function print_v",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387776,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "::release_C_heap_structures() {\n  // Can't release the constant pool here because the constant pool ca\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387813,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "matches(const Method* m,\n                           const Symbol* signature,\n                        \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe method_matches()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387828,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "con\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe class is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 389550,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe XML parser is vulnerable",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393463,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function array_reduce",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393499,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe function thread_get",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393533,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function array_extend",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 398530,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 400721,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function __wsum",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 401561,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function extract_cr",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409425,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "shellsize(0, 0, FALSE);\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe shell_resized()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409465,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409505,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\n*/\n    if (busy)",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 411920,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 412121,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 412129,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 413653,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function contains a security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 413848,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Code cod\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe method() method is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 415215,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 417082,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe player is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 417097,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 427229,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function int luaY",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 427742,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function check_f",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 430342,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe bprintf function is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 430412,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function parse_vlan",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432150,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "D::buildInnerQueryExecutorGeoNear(const CollectionPtr& collection,\n                                          con\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432153,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "OperationContext* opCtx,\n                                          const Colle\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432161,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432194,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432218,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*plen,\n               \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432300,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 434905,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe threshold_16",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436046,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe io_free_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436103,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe io_req_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436105,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function __io_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437333,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe swap_node function",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437363,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nC) Critical - contains security flaws that",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437701,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe control_rx_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 439494,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 441806,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 442570,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function memslot",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 442792,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function ftpfilemethod",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 444909,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "st_\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 445872,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 445923,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function fr_window",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 446107,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function atusb_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450377,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{\n    static \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vnc_dpy",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450378,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function send_gradient",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450381,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe VNC protocol is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450407,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe VNC protocol is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 452250,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function PHP_FUNCTION",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 453014,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function nft_off",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 453034,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function nft_immediate",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 455299,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 455358,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe bash_vi_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459212,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe skb->tcf",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459218,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe tcf_chain",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459513,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function get_call",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 462314,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nC) Critical - contains security flaws that are",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 462425,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 463116,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function annotate_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 463212,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "mai\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 466163,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nC) Unsafe - contains security flaws\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 466174,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function em_s",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 468328,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function g_socket",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 468347,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "priv->family;\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe g_socket_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 473895,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 473945,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 474046,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function CLOSE_BRACKET",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 474065,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe st_insert()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 476133,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe USB device is vulnerable",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477290,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function tipc_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477356,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "char *va\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe method is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477816,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe rtas_token",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 481275,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 482645,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function xt_write",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 482687,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function gst_fl",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 484715,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 486784,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function tx_desc",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 486830,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe gem_read()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 487644,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 488343,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function vmtruncate()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 488361,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function int in_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 489210,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 492681,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe VteTerminal::",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 500092,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nSelect the correct classification:\nA)",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 502699,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe SSL_check_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 502710,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe SSL_CTX_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 503865,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Answer: A\nExplanation:\nThe scm_init",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 507764,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "PKPARAM\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe ECDSA signature algorithm",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508331,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe table is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508772,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function rr_unpack",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508810,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "LEX_STRING\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe body_utf8",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508861,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{ return 0; }\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508910,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508922,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe function add_to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509482,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ":\nA) Safe - no security vulnerabilities\n*/",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509495,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe index_init()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509520,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe index_read_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512243,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe Item_cache_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512245,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function nullif()",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512267,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function compare_e",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512310,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is_top",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512331,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "/*\n    Here we will store po\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\n*/\n  DBUG_PRINT(\"",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512348,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe set_recursion_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512372,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function fix_fields",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512448,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512543,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function convert_to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512600,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function compare_e",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512601,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Sp_rcontext_handler *rh,\n                         const \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512664,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is used to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512676,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nQuestion 2:\nWhich of the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512765,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe swap method is not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512840,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "item_row();\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512930,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512957,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513059,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function cmp_item",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513073,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513174,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513226,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "; }\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513241,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513257,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513292,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513293,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nDBUG_EXIT;\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 514308,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\n*/\n  if ( !m_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 517452,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe ICMP protocol is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 194989,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe image is not safe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194996,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "{\n\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe MetaGraphDef is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194998,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe node is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195017,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe track box contains a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195019,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "std::vector\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe node is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195026,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe nfs4_file",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195028,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195029,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe node is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195038,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe mrb_ary",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195039,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "c\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195040,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Runtime* flr,\n                                const X\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195055,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const Tensor& value\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195056,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "bias_size,\n                         const float* bias_dat\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195059,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe node is not an",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195067,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe op_def is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195069,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\n*/\n\tif (avc->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195074,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function reads the size",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195082,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195083,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195091,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ValueR\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195092,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195095,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195216,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ctio\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195218,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe node tree is a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195220,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nC) Unsafe - contains security flaws",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195231,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195233,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195234,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "def, AttrSlice attr_values,\n                            const Functio\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195246,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195261,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195274,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195289,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195291,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195293,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195294,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195295,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe node tree is a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195296,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195302,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function r_io",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195328,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195331,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195334,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195338,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195341,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_info,\n                                               \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195385,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "*file,\n\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe FlatpakDirEnsure",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195389,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195391,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195398,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe v4l2",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195399,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "node) {\n  if\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe graph view is vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195402,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function TfLiteIntArray",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195403,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe TfLiteIntArrayCreate",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195404,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195409,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nC) Critical - contains security flaws that",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195410,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Op::\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe dataset is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195471,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe IRC_PROTOCOL_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195565,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe string_number_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195626,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe send_control_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195629,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "& op, const EagerContext& ctx,\n                         TensorHandle* tenso\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195665,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe splice method is vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195668,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195670,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195692,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function xQueueGeneric",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195720,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "after chlo is proces\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195752,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe dataset is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195768,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ". Report status f\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195800,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function fmtutil",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195801,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe vulnerability is caused by",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195908,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe btrfs_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195954,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195984,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196231,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe LoadShard() method",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196276,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "size, unsigned \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196316,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe digest_generic_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196578,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196587,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196611,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196620,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196621,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe method is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196689,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196698,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "::DoneCallback done\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe SparseFillEmptyRows",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196705,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Tensor *a_shape, cons\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196790,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe model is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196817,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196829,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe Compute() method is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196834,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196846,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe tflite_model",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196860,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe box is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196885,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196889,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196893,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe default certificate validation is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196894,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function CalculateInverse()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197015,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197024,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197057,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe save() method is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197095,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const ArithmeticParams& unswitched_params,\n                                    const\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe BinaryBroadcastFiveFold",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197110,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197128,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197142,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197185,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function adts_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197223,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197247,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197262,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe Compute method is called",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197305,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197318,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197326,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "OperandLabels* input_labels,\n         \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe equation is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197359,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197395,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe Compute method is called",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197466,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "::OpenTableFunction open_fu\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197499,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe GF_Err BD",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197511,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197518,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197593,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe function frame_save",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197615,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe GetTensor() method",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197632,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197666,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197719,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "OpInputList ragged_nested_splits\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197748,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe shape is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197760,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "context, const TfLiteTensor* params,\n                          const TfLiteTens\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197796,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe VNC protocol is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197801,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const TensorSlice& slice\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe TensorSliceReader::",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197808,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197824,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function GF_Parse",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197826,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function isConstantFold",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197893,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe TfLiteStatus Gather",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197898,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197973,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int first\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe command line arguments are",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197998,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "in\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198003,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe Compute method is called",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198004,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198116,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198169,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe tflite_tensor",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198198,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198239,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function check_passwd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198259,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_in;\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function Compute() is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198282,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198350,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198399,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function handle_PORT",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198449,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198452,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "LiteTensor* input2,\n                         TfLiteTensor* \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198476,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198499,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "message_hash,\n       \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198523,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198545,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198552,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198556,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198566,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198588,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198662,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function ex_copy",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198692,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198703,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function jpeg_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198736,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function rsi_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198743,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198927,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198983,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199159,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function snd_pcm",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199681,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe fd_locked_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199712,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe rtrs_cl",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199767,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199834,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199836,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199841,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200163,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200287,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function __tipc",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200305,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\n*/\n\t/*\n\t *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200379,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200695,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe fastrpc_dma",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200781,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ";\n\n \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function cvtchar()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200831,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe routerinfo_t",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200895,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200934,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe testBackingParse function",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200976,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201006,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201007,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function print_media",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201343,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe selinux_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201353,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe USB device driver is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201384,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function ga_concat",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201872,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ": B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201913,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "set, unsigned\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe set_fflags",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201925,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202082,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202125,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202276,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202304,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe function find_match",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202392,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function _gdContributions",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202600,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe command is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202659,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe IP6GRE error",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202677,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202688,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe lprn_is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202708,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function fname_match",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202719,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe sctp_make",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202783,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "security flaws\nAnswer: A\nExplanation:\nThe function is safe because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202810,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202822,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202888,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202889,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202943,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203614,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203622,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203902,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "C) Unknown - not enough information to classify",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203980,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe mkiss_close",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204016,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe squashfs_open",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204017,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe squashfs_open",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204019,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe squashfs_open",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204032,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe Bluetooth stack is vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204036,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204101,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204115,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204138,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204195,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function parse_rt",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204278,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function build_dirs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204351,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function SQClass::",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204412,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function __bpf_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204425,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe bgp_capability",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204495,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe io_uring_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204534,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe STL file contains a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204535,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\n*/\n  for (j =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204711,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204814,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function sixpack_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204830,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function clone_private",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205570,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205630,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function io_rw",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205734,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function get_complex",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205736,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe fuse_make_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205747,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function sixpack_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205806,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function sdb_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205823,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe dp_packet_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205838,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\n#endif\n    if (sp->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205870,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206025,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function gpg_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206044,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206510,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function int udf_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206555,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206588,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function gdImageFill",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206639,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function nft_ver",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206665,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206736,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe ftp_genlist",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206771,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe LWPolyline class is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206781,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function int udf_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206845,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe get_ctl_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206942,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206946,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207068,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function remove_slot",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207069,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe add_slot_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207071,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe file is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207150,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207280,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function win_red",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207520,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207700,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207703,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207719,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207753,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe copy_page_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207754,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe push_pipe()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207755,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function openssl_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207780,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207803,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function add_interrupt",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207804,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: A\nExplanation:\nThe function void update_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207826,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe nci_request",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207990,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208076,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208107,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe xfrm_expand",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208115,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe xemaclite_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208370,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208430,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe hid_debug_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208464,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function packet_set",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208522,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208525,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": B\n#endif\n    for (i =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208533,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe XML parser is vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208535,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208654,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208987,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe player is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209026,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "dev_types\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe virNodeDeviceGet",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209106,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe ax25_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209801,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209927,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nVulnerable - contains security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209931,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "BYTE PresentationId,\n                    \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe presentation context is a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209968,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function formatIPTC",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210050,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe function singlevar()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210090,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe property info is a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210091,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function get_password",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210161,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function gdImageRotate",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210203,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ");\n}\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function seq_buf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210204,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function reserve_s",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210223,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vrend_renderer",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210271,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210278,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function qemu_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210282,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210283,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\n\nExplanation:\nThe vhost_user",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210284,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\n\nExplanation:\nThe vhost_user",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210420,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe buffer overflow vulnerability is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210453,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210484,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe io_read()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210520,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210527,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function mcba_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210551,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210555,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210570,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210571,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210619,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210620,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function rpmsg_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210636,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe mkiss_close",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210700,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe squashfs_open",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210701,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe squashfs_open",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210702,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe squashfs_open",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210814,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe ins_compl_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210834,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210866,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe xkbSelectEvents",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210887,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210896,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe QXLPHYSICAL addr",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210904,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe function warnf()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210910,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe function win_red",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210928,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "\");\n\tif (ji->jfs_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210961,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function nft_set",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211090,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211103,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211113,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe USB specification defines a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211136,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe function get_re",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211181,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nB",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211461,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211471,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function bgp_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211473,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe read_bitmap_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211522,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Answer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211563,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211567,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function getsistring",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211650,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe dev_config()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211695,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "flaws\nAnswer: B\nExplanation:\nThe reg_match_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211700,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211773,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211868,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212095,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe MOBI_RET",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212144,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212152,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "contains security flaws\nAnswer: \");\n      return;\n    }",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212165,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe kvm_vcpu_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212339,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe handle_returned_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212347,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212403,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function find_start",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212407,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe HTTP protocol is vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212436,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe function prealloc_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212688,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\n*/\n\tif (conn->link",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212810,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212818,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212822,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe pcl_status",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212829,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212834,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212857,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe qf_fill",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212871,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe controller::bookmark()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212927,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe SunGEMState structure",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212934,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "unsigned int uid,\n                       const ch\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe write_entry()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212955,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe ax25_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213037,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe function mbfl",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213075,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function nfcmr",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213370,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe g_socket_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213482,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe nbd_internal",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213513,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function ConvertLuvTo",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213528,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function cgroup_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213589,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213998,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function FindEmptyObject",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214003,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\n \nThe HandleCoRREBPP",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214124,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214272,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214276,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214282,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214336,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function pfkey_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214339,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214364,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214909,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe function mlx5",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214948,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "contains security flaws\nAnswer: B\nExplanation:\nThe cgroup_release",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215122,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B\nExplanation:\nThe getvcol()",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215142,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "UA_SecureChannel\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe UA_SecureChannel",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215188,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe buffer overflow vulnerability is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215312,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe sys_setr",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215342,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe get_user_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215374,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe sctp_sets",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215391,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "sct\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe sctp_sf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215399,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215400,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function int hfsp",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215549,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function int unl",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215921,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer:\nA) Safe - no security vulnerabilities\nExplanation",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215948,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "A\nExplanation:\nThe ECC_2",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215976,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216027,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security flaws\nAnswer: B\nExplanation:\nThe function pax_decode",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216126,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe kssl_key",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216202,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe sftp_mkdir",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216515,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": B\nExplanation:\nThe function ssl3_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216637,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ":\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216654,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function auth_request",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216726,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe chacha20",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216767,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function smtp_command",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216800,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe buffer overflow vulnerability is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216812,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function call_run",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216903,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216905,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216906,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "- contains security flaws\nAnswer: B\nExplanation:\nThe function is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216945,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Select the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code is vulnerable to",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216946,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: B\nExplanation:\nThe function fix_dl",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216949,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe vulnerability is in the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216973,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe function create_worker",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217176,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "error(r\nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B\nExplanation:\nThe code contains a security",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217459,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "{\r\n    auto* zei = \nSelect the correct classification:\nA) Safe - no security vulnerabilities\nB) Vulnerable - contains security flaws\nAnswer: B",
+    "sample_type": "vul"
+  }
+]

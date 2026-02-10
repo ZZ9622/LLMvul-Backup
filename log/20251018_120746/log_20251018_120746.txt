@@ -1,0 +1,3026 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:03,  7.48it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 42.08it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 52.22it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 56.10it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 51.83it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:06<00:12,  6.29s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:15<00:08,  8.26s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:16<00:00,  4.93s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:16<00:00,  5.63s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=62]
+→ Sample 1/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is th...
+[VUL] Sample 10/400 [len=68]
+→ Sample 2/400 | True: vul | Pred: vul | Output: (const EagerOperation& op, const EagerContext& ctx,
+                        ...
+...
+→ Sample 3/400 | True: vul | Pred: vul | Output: _max, int bias_size,
+                         c...
+Choose one: A) vulnerable  B)...
+→ Sample 4/400 | True: vul | Pred: vul | Output: Code: ecc_256_modp (const struct ecc_modulo *p, mp_limb_t *rp)
+{
+  mp_limb_t u1,...
+→ Sample 5/400 | True: vul | Pred: vul | Output: 8_t *m...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+Th...
+→ Sample 6/400 | True: vul | Pred: vul | Output: run_error_t...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanatio...
+[VUL] Sample 20/400 [len=63]
+→ Sample 7/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is v...
+→ Sample 8/400 | True: vul | Pred: vul | Output: dyn_t...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The...
+→ Sample 9/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+→ Sample 10/400 | True: vul | Pred: vul | Output: A
+→ Sample 11/400 | True: vul | Pred: vul | Output: in...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explana...
+→ Sample 12/400 | True: vul | Pred: vul | Output: co...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explana...
+→ Sample 13/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is i...
+→ Sample 14/400 | True: vul | Pred: vul | Output: ,
+                                  GFile ...
+Choose one: A) vulnerable  B) not-...
+→ Sample 15/400 | True: vul | Pred: vul | Output: **i...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The f...
+→ Sample 16/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+[VUL] Sample 30/400 [len=53]
+→ Sample 17/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 18/400 | True: vul | Pred: unknown | Output: A
+*/
+	if (avc->pps_id == 0) {
+		pps_id = 0;
+	} else {
+		pps_id = avc->pps_id;
+	}...
+→ Sample 19/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerabi...
+→ Sample 20/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Code: njs_function_frame_save(njs_vm_t *vm, njs...
+→ Sample 21/400 | True: vul | Pred: unknown | Output: Data(const string& name,
+                                      cons...
+Choose on...
+→ Sample 22/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+int main() {
+  ...
+→ Sample 23/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulner...
+→ Sample 24/400 | True: vul | Pred: unknown | Output: Identity(node) ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explan...
+→ Sample 25/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vhost_user_set_inflight_fd() function is ...
+→ Sample 26/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+ ...
+[VUL] Sample 40/400 [len=55]
+→ Sample 27/400 | True: vul | Pred: unknown | Output: vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+	if (qh->help_func(qh,...
+→ Sample 28/400 | True: vul | Pred: vul | Output: A) vulnerable
+Explanation:
+The kvm_vcpu_hv_synic_set_irq() function is vulnerabl...
+→ Sample 29/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The vulnerable code is vulnerable to a buffer overflow attack.
+Th...
+→ Sample 30/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the way the Cha...
+→ Sample 31/400 | True: vul | Pred: vul | Output: nerable
+Answer: A
+Explanation:
+The vulnerability is in the io_uring_task_cancel(...
+→ Sample 32/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vul...
+→ Sample 33/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the gp...
+→ Sample 34/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The fun...
+→ Sample 35/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+→ Sample 36/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A
+Code: u32 GetHintFormat(GF_TrackBox *trak)
+{
+	GF_HintMediaH...
+[VUL] Sample 50/400 [len=57]
+→ Sample 37/400 | True: vul | Pred: vul | Output: context,
+                            const ModelW...
+Choose one: A) vulnerable  ...
+→ Sample 38/400 | True: vul | Pred: vul | Output: Answer: A
+Code: HandleCoRREBPP (rfbClient* client, int rx, int ry, int rw, int r...
+→ Sample 39/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The SSL_get_new_session_ticket() function is vulnerable to a buff...
+→ Sample 40/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The function rsi_init_usb_interface() is...
+→ Sample 41/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The vulnerability is in the way the driver handles the
+cq_size pa...
+→ Sample 42/400 | True: vul | Pred: vul | Output: ,
+                               AsyncOpKerne...
+Choose one: A) vulnerable  B) n...
+→ Sample 43/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code...
+→ Sample 44/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Code: static int print_media_desc(const pjm...
+→ Sample 45/400 | True: vul | Pred: vul | Output: nerable
+Answer: A
+Explanation:
+The vulnerable code is:
+    if (ssl_ctx->cert_ctx...
+→ Sample 46/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The function pax_decode_header() ...
+[VUL] Sample 60/400 [len=59]
+→ Sample 47/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is the one that i...
+→ Sample 48/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: int TfLiteIntAr...
+→ Sample 49/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability i...
+→ Sample 50/400 | True: vul | Pred: vul | Output: A
+</code>
+
+I'm not sure if this is a bug or not, but I'm not sure how to fix it....
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The function warnf() is called with the argum...
+→ Sample 52/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a buffe...
+→ Sample 53/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a man-in-the-middle...
+→ Sample 54/400 | True: vul | Pred: vul | Output: A
+Code: static void parse_relocation_info(struct MACH0_(obj_t) *bin, RSkipList *...
+→ Sample 55/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A
+Explanation:
+The agent_connect() function is called when a ...
+→ Sample 56/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the...
+[VUL] Sample 70/400 [len=63]
+→ Sample 57/400 | True: vul | Pred: vul | Output: A) vulnerable
+Code: int esp_output_head(struct xfrm_state *x, struct sk_buff *sk...
+→ Sample 58/400 | True: vul | Pred: vul | Output: en...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The co...
+→ Sample 59/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the ...
+→ Sample 60/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Code: static int rsi_send_beacon(struct rsi_common *common...
+→ Sample 61/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Code: parse_cmd_address(exarg_T *eap, char **error...
+→ Sample 62/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerability is in the way the rebase_infos is initi...
+→ Sample 63/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to the followi...
+→ Sample 64/400 | True: vul | Pred: vul | Output: A
+→ Sample 65/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the...
+→ Sample 66/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability i...
+[VUL] Sample 80/400 [len=41]
+→ Sample 67/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 68/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: Status TransposeShapeFn(Inferen...
+→ Sample 69/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the xf...
+→ Sample 70/400 | True: vul | Pred: vul | Output: A) vulnerable
+→ Sample 71/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The function...
+→ Sample 72/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability i...
+→ Sample 73/400 | True: vul | Pred: vul | Output: ,double ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+...
+→ Sample 74/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 75/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+static int dyna...
+→ Sample 76/400 | True: vul | Pred: vul | Output: options, int flags,
+                         ...
+Choose one: A) vulnerable  B) n...
+[VUL] Sample 90/400 [len=44]
+→ Sample 77/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 78/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerabi...
+→ Sample 79/400 | True: vul | Pred: vul | Output: Code: block_insert(
+    oparg_T		*oap,
+    char_u		*s,
+    int			b_insert,
+    s...
+→ Sample 80/400 | True: vul | Pred: vul | Output: checkpoint::TensorSliceReader::OpenT...
+Choose one: A) vulnerable  B) not-vulner...
+→ Sample 81/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The function handle_PORT() is vulnerable to b...
+→ Sample 82/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+int *p = (int *)...
+→ Sample 83/400 | True: vul | Pred: vul | Output: Answer: ");
+	if (jfs_get_answer(1, 2) == 1) {
+		jfs_info("...
+Choose one: A) vul...
+→ Sample 84/400 | True: vul | Pred: vul | Output: Index...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The...
+→ Sample 85/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a buffer...
+→ Sample 86/400 | True: vul | Pred: vul | Output: ,
+                                            Li...
+Choose one: A) vulnerable  B...
+[VUL] Sample 100/400 [len=47]
+→ Sample 87/400 | True: vul | Pred: vul | Output: A
+→ Sample 88/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Code: ftp_genlist(ftpbuf_t *ftp, const char *c...
+→ Sample 89/400 | True: vul | Pred: unknown | Output: const File& targetDirectory, bool shouldOverwriteFiles)...
+Choose one: A) vulne...
+→ Sample 90/400 | True: vul | Pred: vul | Output: 1, const TfLiteTensor* input2,
+                   ...
+Choose one: A) vulnerable ...
+→ Sample 91/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is ...
+→ Sample 92/400 | True: vul | Pred: vul | Output: A
+}
+→ Sample 93/400 | True: vul | Pred: vul | Output: */
+{
+    unsigned char c ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer...
+→ Sample 94/400 | True: vul | Pred: vul | Output: def, AttrSlice attr_values,
+                     ...
+Choose one: A) vulnerable  ...
+→ Sample 95/400 | True: vul | Pred: vul | Output: Context* context, const TfLiteTensor* params,
+                      ...
+Choose o...
+→ Sample 96/400 | True: vul | Pred: vul | Output: message status...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer:
+A) vulner...
+[VUL] Sample 110/400 [len=58]
+→ Sample 97/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function is...
+→ Sample 98/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: static char ** spli...
+→ Sample 99/400 | True: vul | Pred: vul | Output: A
+→ Sample 100/400 | True: vul | Pred: unknown | Output: //...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A) vulnerable
+Code: GF_Err BD_DecMFFieldVec(GF_BifsDeco...
+→ Sample 102/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerable code is:
+int main()
+{
+int i;
+for (i = 0; i...
+→ Sample 103/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The func...
+→ Sample 104/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The function is vulnerable to a buffer ...
+→ Sample 105/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the...
+→ Sample 106/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The func...
+[VUL] Sample 120/400 [len=55]
+→ Sample 107/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is...
+→ Sample 108/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+→ Sample 109/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The vulnerability is in the way the ax25_release() function handl...
+→ Sample 110/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+A) vulnerable
+B) not-vulnerable
+Explanat...
+→ Sample 111/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vuln...
+→ Sample 112/400 | True: vul | Pred: vul | Output: : A) vulnerable
+Explanation:
+The vulnerability is in the function hfsplus_find_c...
+→ Sample 113/400 | True: vul | Pred: vul | Output: BYTE PresentationId,
+...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+...
+→ Sample 114/400 | True: vul | Pred: vul | Output: Tensor &input_indi...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vu...
+→ Sample 115/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The function clone_privat...
+→ Sample 116/400 | True: vul | Pred: vul | Output: A
+[VUL] Sample 130/400 [len=61]
+→ Sample 117/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+static int prealloc_e...
+→ Sample 118/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a SQL injectio...
+→ Sample 119/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer over...
+→ Sample 120/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The xfrm_expand_policies() ...
+→ Sample 121/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The vulnerability is in the function push_pipe() in the kernel.
+T...
+→ Sample 122/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability i...
+→ Sample 123/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+int *p = malloc(sizeof...
+→ Sample 124/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to buffer overflo...
+→ Sample 125/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+ ...
+→ Sample 126/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerable code is in the function kvmppc...
+[VUL] Sample 140/400 [len=43]
+→ Sample 127/400 | True: vul | Pred: vul | Output: : A
+Code: R_API RBinJavaAttrInfo *r_bin_java_inner_classes_attr_new(RBinJavaObj ...
+→ Sample 128/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 129/400 | True: vul | Pred: vul | Output: : A
+Explanation:
+The vulnerability is in the code that inserts a unicode charact...
+→ Sample 130/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A
+Code: l_noret luaG_runerror (lua_State *L, const char *fmt,...
+→ Sample 131/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function get_ctl_id_hash...
+→ Sample 132/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in ...
+→ Sample 133/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function nfs4_file_open...
+→ Sample 134/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The vulnerable code is the one that uses the array prototype.
+The...
+→ Sample 135/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the pe...
+→ Sample 136/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function tipc_crypto_ke...
+[VUL] Sample 150/400 [len=59]
+→ Sample 137/400 | True: vul | Pred: vul | Output: req)) {
+        ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Expla...
+→ Sample 138/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerab...
+→ Sample 139/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+sta...
+→ Sample 140/400 | True: vul | Pred: vul | Output: Tensor *a_values,
+                      const T...
+Choose one: A) vulnerable  B)...
+→ Sample 141/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerable code is:
+    if (reg_match_visual(wp, "reg...
+→ Sample 142/400 | True: vul | Pred: vul | Output: _def,
+                 stri...
+Choose one: A) vulnerable  B) not-vulnerable
+Answ...
+→ Sample 143/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The code is vulnerable to a buffer overflow attack.
+The attacker ...
+→ Sample 144/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+*/
+	if (p->st...
+→ Sample 145/400 | True: vul | Pred: vul | Output: : A
+Code: GF_Err SetupWriters(MovieWriter *mw, GF_List *writers, u8 interleaving...
+→ Sample 146/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the Compute method of...
+[VUL] Sample 160/400 [len=69]
+→ Sample 147/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+*/
+  lastBorder = border;
+  border = 0;
+  /* Se...
+Choose ...
+→ Sample 148/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: Status SetUnknownShape...
+→ Sample 149/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the code t...
+→ Sample 150/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The function load_buffer() is vulnerable to buffer overflow.
+The ...
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+   ...
+→ Sample 152/400 | True: vul | Pred: vul | Output: A
+Code: stl_remove_degenerate(stl_file *stl, int facet) {
+  int edge1;
+  int edg...
+→ Sample 153/400 | True: vul | Pred: unknown | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+*/
+	int i;
+	for (i = 0; i...
+→ Sample 154/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+RList *bins = r...
+→ Sample 155/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 156/400 | True: vul | Pred: unknown | Output: InBytes(siz...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanatio...
+[VUL] Sample 170/400 [len=39]
+→ Sample 157/400 | True: vul | Pred: vul | Output: : A
+Explanation:
+The function is vulnerable to buffer overflow.
+The function is ...
+→ Sample 158/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+A) vulnerable:
+The vul...
+→ Sample 159/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The player is vulnerable...
+→ Sample 160/400 | True: vul | Pred: vul | Output: A) vulnerable
+→ Sample 161/400 | True: vul | Pred: vul | Output: A
+→ Sample 162/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The mkiss_close() function ...
+→ Sample 163/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function...
+→ Sample 164/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerabili...
+→ Sample 165/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The buffer i...
+→ Sample 166/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+[VUL] Sample 180/400 [len=52]
+→ Sample 167/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability i...
+→ Sample 168/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerable code is the one that uses the ...
+→ Sample 169/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A
+→ Sample 170/400 | True: vul | Pred: vul | Output: node,
+                                   ...
+Choose one: A) vulnerable  B) not-v...
+→ Sample 171/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+   ...
+→ Sample 172/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+   ...
+→ Sample 173/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The function sixpack_close() is c...
+→ Sample 174/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The function __bpf_ringbuf_reserv...
+→ Sample 175/400 | True: vul | Pred: vul | Output: A
+Code: R_API RBinJavaAttrInfo *r_bin_java_constant_value_attr_new(RBinJavaObj *...
+→ Sample 176/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vhost_user_get_inflight_fd() function is ...
+[VUL] Sample 190/400 [len=66]
+→ Sample 177/400 | True: vul | Pred: vul | Output: Length,
+                               ...
+Choose one: A) vulnerable  B) not-vu...
+→ Sample 178/400 | True: vul | Pred: vul | Output: co...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: S...
+→ Sample 179/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The fuse_make_bad() function is vulne...
+→ Sample 180/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the...
+→ Sample 181/400 | True: vul | Pred: vul | Output: ComponentAnalysis& analysis,
+                          ...
+Choose one: A) vulner...
+→ Sample 182/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The cod...
+→ Sample 183/400 | True: vul | Pred: unknown | Output: A
+Code: lprn_is_black(gx_device_printer * pdev, int r, int h, int bx)
+{
+    gx_d...
+→ Sample 184/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnera...
+→ Sample 185/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+</code>
+
+I'm not sure what the question ...
+→ Sample 186/400 | True: vul | Pred: vul | Output: A
+#endif
+#ifndef GPAC_DISABLE_AV_PARS...
+Choose one: A) vulnerable  B) not-vulne...
+[VUL] Sample 200/400 [len=62]
+→ Sample 187/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+→ Sample 188/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Code: dnsc_load_local_data(struct dnsc_env* dn...
+→ Sample 189/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerability is caused by the fact that ...
+→ Sample 190/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerability is in the way the socket is...
+→ Sample 191/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+cha...
+→ Sample 192/400 | True: vul | Pred: vul | Output: : A) vulnerable
+Code: call_qftf_func(qf_list_T *qfl, int qf_winid, long start_id...
+→ Sample 193/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the parsing of the gl...
+→ Sample 194/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The function fix_dl_name() is vulnerable to a...
+→ Sample 195/400 | True: vul | Pred: vul | Output: A
+Code: static void naludmx_queue_param_set(GF_NALUDmxCtx *ctx, char *data, u32 ...
+→ Sample 196/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The vulnerability is in the btrfs_rm_device() function.
+The funct...
+[VUL] Sample 210/400 [len=65]
+→ Sample 197/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is ...
+→ Sample 198/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a stack overflow at...
+→ Sample 199/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerab...
+→ Sample 200/400 | True: vul | Pred: vul | Output: Answer: A
+Code: IRC_PROTOCOL_CALLBACK(353)
+{
+    char *pos_attr, *pos_hopcount, ...
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: vul | Output: A
+→ Sample 202/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to buff...
+→ Sample 203/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The function dev_config() is vulnerab...
+→ Sample 204/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerability is in the code that registers the devic...
+→ Sample 205/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The rule is vulnerable to the attack.
+Th...
+→ Sample 206/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The code is vulnerable to SQL injection.
+The code is not ...
+[VUL] Sample 220/400 [len=50]
+→ Sample 207/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The function lzw_decode() is vulnerable to a ...
+→ Sample 208/400 | True: vul | Pred: unknown | Output: : A
+Explanation:
+The vulnerability is in the way the RTP packet is parsed.
+The R...
+→ Sample 209/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 210/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Code: e1000_send_packet(E1000State *s, const uint8_t...
+→ Sample 211/400 | True: vul | Pred: vul | Output: ,
+				 const ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnera...
+→ Sample 212/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+...
+→ Sample 213/400 | True: vul | Pred: vul | Output: NULL;
+	unsigned ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Expla...
+→ Sample 214/400 | True: vul | Pred: vul | Output: ragged_splits inputs.
+    OpInputList ...
+Choose one: A) vulnerable  B) not-vuln...
+→ Sample 215/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vuln...
+→ Sample 216/400 | True: vul | Pred: vul | Output: A
+[VUL] Sample 230/400 [len=54]
+→ Sample 217/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function hid_debug_even...
+→ Sample 218/400 | True: vul | Pred: vul | Output: A
+→ Sample 219/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerability is in the code that reads t...
+→ Sample 220/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 221/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The code is vulnerable to buffer overflow.
+The code is no...
+→ Sample 222/400 | True: vul | Pred: vul | Output: * stam...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+Th...
+→ Sample 223/400 | True: vul | Pred: nonvul | Output: Answer: B
+#endif
+    for (i = 0; i < 100; i++)
+    {
+        c = i;
+        if (...
+→ Sample 224/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+Code: R_API RBinJavaAttrInfo *r_bin_java_bootstrap_methods...
+→ Sample 225/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 226/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Code: bmexec_trans (kwset_t kwset, ...
+[VUL] Sample 240/400 [len=59]
+→ Sample 227/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in t...
+→ Sample 228/400 | True: vul | Pred: vul | Output: A) vulnerable
+→ Sample 229/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is the ...
+→ Sample 230/400 | True: vul | Pred: vul | Output: signe...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The...
+→ Sample 231/400 | True: vul | Pred: vul | Output: , &keySizes);
+...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explana...
+→ Sample 232/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A
+→ Sample 233/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overflo...
+→ Sample 234/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Explanation:
+The selinux_ptrace_traceme() funct...
+→ Sample 235/400 | True: vul | Pred: vul | Output: nerable
+Answer: A
+Code: void DoCompute(OpKernelContext* c) {
+    core::RefCountP...
+→ Sample 236/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The vulnerability is in the function xml_parse_node.
+The function...
+[VUL] Sample 250/400 [len=62]
+→ Sample 237/400 | True: vul | Pred: vul | Output: A
+→ Sample 238/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The USB device driver is vu...
+→ Sample 239/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function...
+→ Sample 240/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The function udf_expand_file_adinicb() is vul...
+→ Sample 241/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The mkiss_close() function ...
+→ Sample 242/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Code: get_lisp_indent(void)
+{
+    pos_T	*pos, realpos, par...
+→ Sample 243/400 | True: vul | Pred: vul | Output: A
+→ Sample 244/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+}
+→ Sample 245/400 | True: vul | Pred: vul | Output: Zero RTT read cipher is available ...
+Choose one: A) vulnerable  B) not-vulnerab...
+→ Sample 246/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the rtrs_clt_de...
+[VUL] Sample 260/400 [len=61]
+→ Sample 247/400 | True: vul | Pred: unknown | Output: Equation(const string& equation,
+                              OperandLabels* in...
+→ Sample 248/400 | True: vul | Pred: unknown | Output: const MutableGraphView& graph,
+                               const N...
+Choose ...
+→ Sample 249/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a buffe...
+→ Sample 250/400 | True: vul | Pred: vul | Output: A
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Code: static int pfkey_register(struct s...
+→ Sample 252/400 | True: vul | Pred: unknown | Output: {...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The fun...
+→ Sample 253/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The functi...
+→ Sample 254/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+int main() {
+  ...
+→ Sample 255/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+Code: MOBI_RET mobi_reconstruct_infl(char *outstring, cons...
+→ Sample 256/400 | True: vul | Pred: vul | Output: : A) vulnerable
+Explanation:
+The function is vulnerable to a buffer overflow att...
+[VUL] Sample 270/400 [len=62]
+→ Sample 257/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+→ Sample 258/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the...
+→ Sample 259/400 | True: vul | Pred: unknown | Output: const st...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+...
+→ Sample 260/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overf...
+→ Sample 261/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The buffer is not prop...
+→ Sample 262/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+→ Sample 263/400 | True: vul | Pred: vul | Output: flags, uint...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerabl...
+→ Sample 264/400 | True: vul | Pred: vul | Output: A
+→ Sample 265/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The vulnerable code is the one that calls ha_...
+→ Sample 266/400 | True: vul | Pred: vul | Output: A
+[VUL] Sample 280/400 [len=59]
+→ Sample 267/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The server i...
+→ Sample 268/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Code: cdf_read_property_info(const cdf_stream_t *sst, cons...
+→ Sample 269/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Code: static const ut8 *parse_die(const ut8...
+→ Sample 270/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerability is in the protocol_client_m...
+→ Sample 271/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer:
+    save_col = col;
+    col = col - 1;
+    if (col < 0)
+	col...
+→ Sample 272/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: bool Tensor::FromProto(Allocato...
+→ Sample 273/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The code is vulnerable to a race condition.
+The code is vulnerabl...
+→ Sample 274/400 | True: vul | Pred: vul | Output: A
+Code: *vidtv_s302m_encoder_init(struct vidtv_s302m_encoder_init_args args)
+{
+	...
+→ Sample 275/400 | True: vul | Pred: vul | Output: Answer:
+A) vulnerable
+Explanation:
+The vulnerability is in the function ljpeg_st...
+→ Sample 276/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: void Hierarchical...
+[VUL] Sample 290/400 [len=60]
+→ Sample 277/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The seq_buf_alloc() fu...
+→ Sample 278/400 | True: vul | Pred: vul | Output: nerable
+Answer: A
+Explanation:
+The vulnerable code is:
+	for (i = 0; i < n; i++)
+...
+→ Sample 279/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is...
+→ Sample 280/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Code: add_mtab(char *devname, char *mountpo...
+→ Sample 281/400 | True: vul | Pred: vul | Output: A
+→ Sample 282/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 283/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The packet_set_ring...
+→ Sample 284/400 | True: vul | Pred: vul | Output: ->input(0);
+   ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explan...
+→ Sample 285/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is...
+→ Sample 286/400 | True: vul | Pred: vul | Output: .
+    OpInputList para...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A...
+[VUL] Sample 300/400 [len=47]
+→ Sample 287/400 | True: vul | Pred: vul | Output: dst_handle, ui...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulner...
+→ Sample 288/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 289/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+    if (tag->ty...
+→ Sample 290/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a...
+→ Sample 291/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The function io_rw_init_file() is...
+→ Sample 292/400 | True: vul | Pred: vul | Output: A
+→ Sample 293/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A
+→ Sample 294/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The node is ...
+→ Sample 295/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function fname_match() ...
+→ Sample 296/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vuln...
+[VUL] Sample 310/400 [len=66]
+→ Sample 297/400 | True: vul | Pred: vul | Output: A) vulnerable
+Explanation:
+The vulnerability is in the code that is used to send...
+→ Sample 298/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The sctp_setsockopt_auth_key() functi...
+→ Sample 299/400 | True: vul | Pred: vul | Output: A
+→ Sample 300/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: Status ShapeRefiner:...
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: vul | Output: A
+→ Sample 302/400 | True: vul | Pred: vul | Output: : A) vulnerable
+Code: parse_cmd_address(exarg_T *eap, char **errormsg, int silen...
+→ Sample 303/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+→ Sample 304/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is i...
+→ Sample 305/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is...
+→ Sample 306/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The DMA bu...
+[VUL] Sample 320/400 [len=61]
+→ Sample 307/400 | True: vul | Pred: vul | Output: t *...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explan...
+→ Sample 308/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: http_isfiltered(c...
+→ Sample 309/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function udf_expand_file_a...
+→ Sample 310/400 | True: vul | Pred: unknown | Output: A
+Explanation:
+The vulnerable code is:
+	if (qo->type == QNX_OBJ_TYPE_BIN) {
+		Rz...
+→ Sample 311/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable t...
+→ Sample 312/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: void publish(Topi...
+→ Sample 313/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the handl...
+→ Sample 314/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 315/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+    v = v->v;
+  ...
+→ Sample 316/400 | True: vul | Pred: vul | Output: A
+[VUL] Sample 330/400 [len=49]
+→ Sample 317/400 | True: vul | Pred: unknown | Output: Answer:
+→ Sample 318/400 | True: vul | Pred: vul | Output: vulnerable
+Answer: A
+Code: MOBI_RET mobi_parse_huffdic(const MOBIData *m, MOBIHu...
+→ Sample 319/400 | True: vul | Pred: vul | Output: A) vulnerable
+→ Sample 320/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Code: static int snd_pcm_oss_sync(struct snd_pcm_o...
+→ Sample 321/400 | True: vul | Pred: vul | Output: Li...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vu...
+→ Sample 322/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function ...
+→ Sample 323/400 | True: vul | Pred: vul | Output: , if one does not exist alre...
+Choose one: A) vulnerable  B) not-vulnerable
+Ans...
+→ Sample 324/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerable tree is the one that has the most children...
+→ Sample 325/400 | True: vul | Pred: vul | Output: A
+→ Sample 326/400 | True: vul | Pred: unknown | Output: const std:...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable...
+[VUL] Sample 340/400 [len=58]
+→ Sample 327/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in t...
+→ Sample 328/400 | True: vul | Pred: vul | Output: , FunctionLibraryRuntime* flr,
+                   ...
+Choose one: A) vulnerable ...
+→ Sample 329/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerable code is the one that uses the function han...
+→ Sample 330/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The user terminal router is vulnerable t...
+→ Sample 331/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is...
+→ Sample 332/400 | True: vul | Pred: vul | Output: nerable
+Answer: A
+Explanation:
+The vulnerable code is:
+auto x = ctx->input(0);
+a...
+→ Sample 333/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in ...
+→ Sample 334/400 | True: vul | Pred: vul | Output: A
+Explanation:
+The vulnerability is in the way the NFC stack handles the NFC_EVE...
+→ Sample 335/400 | True: vul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in ...
+→ Sample 336/400 | True: vul | Pred: vul | Output: : A
+Explanation:
+The code is vulnerable to a buffer overflow.
+The buffer overflo...
+[VUL] Sample 350/400 [len=71]
+→ Sample 337/400 | True: vul | Pred: vul | Output: _l...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explana...
+→ Sample 338/400 | True: vul | Pred: vul | Output: A) vulnerable
+→ Sample 339/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Choose one: A) vulnerable...
+→ Sample 340/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 341/400 | True: vul | Pred: vul | Output: not-vulnerable
+Answer: A
+→ Sample 342/400 | True: vul | Pred: vul | Output: ep,
+				 ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:...
+→ Sample 343/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a...
+→ Sample 344/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: bgp_capability_msg_p...
+→ Sample 345/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Code: fiber_switch(mrb_state *mrb, mrb_value self, m...
+→ Sample 346/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+    if (s...
+[VUL] Sample 360/400 [len=51]
+→ Sample 347/400 | True: vul | Pred: unknown | Output: const proto...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanatio...
+→ Sample 348/400 | True: vul | Pred: vul | Output: gpoi...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Expla...
+→ Sample 349/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+<?ph...
+→ Sample 350/400 | True: vul | Pred: vul | Output: A
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vuln...
+→ Sample 352/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Code: n_start_visual_mode(int c)
+{
+#ifdef FEAT_CONCEA...
+→ Sample 353/400 | True: vul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is...
+→ Sample 354/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The code is vulnerable to a buffer overflow attack.
+The c...
+→ Sample 355/400 | True: vul | Pred: vul | Output: A
+→ Sample 356/400 | True: vul | Pred: vul | Output: A
+[VUL] Sample 370/400 [len=69]
+→ Sample 357/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 358/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a...
+→ Sample 359/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The buf...
+→ Sample 360/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerabi...
+→ Sample 361/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerabili...
+→ Sample 362/400 | True: vul | Pred: vul | Output: A
+Code: gen_values(codegen_scope *s, node *t, int val, int limit)
+{
+  int n = 0;...
+→ Sample 363/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code...
+→ Sample 364/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a ...
+→ Sample 365/400 | True: vul | Pred: vul | Output: Answer: A
+Code: gen_hash(codegen_scope *s, node *tree, int val, int limit)
+{
+  i...
+→ Sample 366/400 | True: vul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code...
+[VUL] Sample 380/400 [len=43]
+→ Sample 367/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The packet is not encrypted, so it is...
+→ Sample 368/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the...
+→ Sample 369/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function openssl_encryp...
+→ Sample 370/400 | True: vul | Pred: vul | Output: A
+→ Sample 371/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 372/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in t...
+→ Sample 373/400 | True: vul | Pred: vul | Output: GraphProperties& prope...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A...
+→ Sample 374/400 | True: vul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+    if (sp->c...
+→ Sample 375/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is in t...
+→ Sample 376/400 | True: vul | Pred: unknown | Output: const Tensor& filter, i...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: ...
+[VUL] Sample 390/400 [len=67]
+→ Sample 377/400 | True: vul | Pred: nonvul | Output: nerable
+Answer: B) not-vulnerable
+}
+→ Sample 378/400 | True: vul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in t...
+→ Sample 379/400 | True: vul | Pred: vul | Output: (...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+}
+→ Sample 380/400 | True: vul | Pred: vul | Output: ,
+                              virMediatedDevice...
+Choose one: A) vulnerable  ...
+→ Sample 381/400 | True: vul | Pred: vul | Output: a new SparseTe...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explana...
+→ Sample 382/400 | True: vul | Pred: vul | Output: A
+→ Sample 383/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vul...
+→ Sample 384/400 | True: vul | Pred: vul | Output: _info,
+                           ...
+Choose one: A) vulnerable  B) not-vulnerab...
+→ Sample 385/400 | True: vul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnera...
+→ Sample 386/400 | True: vul | Pred: vul | Output: ,
+                       unsigned int uid,
+           ...
+Choose one: A) vulnera...
+[VUL] Sample 400/400 [len=49]
+→ Sample 387/400 | True: vul | Pred: unknown | Output: vulnerable
+Answer: A) vulnerable
+*/
+	if (conn->link_mode == HCI_LINK_MODE_SECURE...
+→ Sample 388/400 | True: vul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerability is in the function r_io_bank_map_add_to...
+→ Sample 389/400 | True: vul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: LogFilePrep(const c...
+→ Sample 390/400 | True: vul | Pred: vul | Output: A
+→ Sample 391/400 | True: vul | Pred: vul | Output: Answer: A) vulnerable
+Code: get_lisp_indent(void)
+{
+    pos_T	*pos, realpos, par...
+→ Sample 392/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function req() is calle...
+→ Sample 393/400 | True: vul | Pred: vul | Output: std::vector<Partial...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Ex...
+→ Sample 394/400 | True: vul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The function is vulnerable to a buffer o...
+→ Sample 395/400 | True: vul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+	int *p = mallo...
+→ Sample 396/400 | True: vul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+    if (w...
+→ Sample 397/400 | True: vul | Pred: vul | Output: A
+→ Sample 398/400 | True: vul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+    if (c == 0)
+    {
+      ...
+→ Sample 399/400 | True: vul | Pred: unknown | Output: BinaryBroadcastFiveFold(const ArithmeticParams& unswitched_params,
+             ...
+→ Sample 400/400 | True: vul | Pred: vul | Output: <std::recursive_mut...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Ex...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=68]
+→ Sample 1/400 | True: nonvul | Pred: vul | Output: Answer: A
+[NONVUL] Sample 10/400 [len=58]
+→ Sample 2/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+i...
+→ Sample 3/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in t...
+→ Sample 4/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: DEFUN (no_ip_community...
+→ Sample 5/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overflow a...
+→ Sample 6/400 | True: nonvul | Pred: unknown | Output: ShapesUsingAnnotatedInformation(const NodeDef& node,
+                           ...
+[NONVUL] Sample 20/400 [len=68]
+→ Sample 7/400 | True: nonvul | Pred: vul | Output: Code: virtual bool wifi_available() const { return false; }...
+Choose one: A) vu...
+→ Sample 8/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+Explanation:
+The function is vulnerable to a stack-based buffer ov...
+→ Sample 9/400 | True: nonvul | Pred: vul | Output: secu...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Expla...
+→ Sample 10/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code...
+→ Sample 11/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 12/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is i...
+→ Sample 13/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+A) vulnerabl...
+→ Sample 14/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerabili...
+→ Sample 15/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 16/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: set_ref_in_tagfunc(int copyID U...
+[NONVUL] Sample 30/400 [len=68]
+→ Sample 17/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The function ftpfil...
+→ Sample 18/400 | True: nonvul | Pred: vul | Output: AbsoluteT...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:...
+→ Sample 19/400 | True: nonvul | Pred: unknown | Output: Op(
+      OpKernelConstruction* const ...
+Choose one: A) vulnerable  B) not-vuln...
+→ Sample 20/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 21/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer over...
+→ Sample 22/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Code: void trgr_box_del(GF_Box *s)
+{
+	GF_TrackG...
+→ Sample 23/400 | True: nonvul | Pred: vul | Output: Answer: A
+Code: threshold_16_SSE(byte *contone_ptr, byte *thresh_ptr, byte *ht_d...
+→ Sample 24/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Code: flatpak_run_get_pulseaudio_serve...
+→ Sample 25/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: static bool reds_...
+→ Sample 26/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+#if defined (JOB_CONTROL)
+  old_job_cont...
+[NONVUL] Sample 40/400 [len=40]
+→ Sample 27/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+→ Sample 28/400 | True: nonvul | Pred: vul | Output: size_t...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+Th...
+→ Sample 29/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function vfsmount_put()...
+→ Sample 30/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 31/400 | True: nonvul | Pred: vul | Output: _sha...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code:...
+→ Sample 32/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is the one that uses t...
+→ Sample 33/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is in the ...
+→ Sample 34/400 | True: nonvul | Pred: unknown | Output: {
+  // Clo...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation...
+→ Sample 35/400 | True: nonvul | Pred: vul | Output: A
+*/
+	return NULL;
+}
+→ Sample 36/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerability is in the mov_r...
+[NONVUL] Sample 50/400 [len=44]
+→ Sample 37/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Code: void swap(PValue &other)
+    {
+   ...
+→ Sample 38/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: TEST(ComparisonsTest, Quantized...
+→ Sample 39/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The code is vulnerable to a buffer overflow attack.
+The c...
+→ Sample 40/400 | True: nonvul | Pred: vul | Output: _t uxQueueLength,
+                               ...
+Choose one: A) vulnerable ...
+→ Sample 41/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+	b = (ut8 *)mal...
+→ Sample 42/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is i...
+→ Sample 43/400 | True: nonvul | Pred: vul | Output: double lly...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation...
+→ Sample 44/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function tipc_crypto_ke...
+→ Sample 45/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 46/400 | True: nonvul | Pred: unknown | Output: with_tree(ok_inflater *inflater,
+                                  ...
+Choose on...
+[NONVUL] Sample 60/400 [len=54]
+→ Sample 47/400 | True: nonvul | Pred: vul | Output: _SUPPORT
+ ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+#endif
+}
+→ Sample 48/400 | True: nonvul | Pred: vul | Output: <std::vector<...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanat...
+→ Sample 49/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: DEFUN (no_neighbor_...
+→ Sample 50/400 | True: nonvul | Pred: vul | Output: _->output_types;
+}...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Exp...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: vul | Output: ::ConnectionEvent::LocalClose)...
+Choose one: A) vulnerable  B) not-vulnerable
+A...
+→ Sample 52/400 | True: nonvul | Pred: vul | Output: A
+#undef DUMP
+
+	for (i = 0; i < h->num_files; i++) {
+		DUMP(h->files[i].name, h-...
+→ Sample 53/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The function bpf_ringbuf...
+→ Sample 54/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The function is vulnerable to stack ove...
+→ Sample 55/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A
+Explanation:
+The function ntfs_attr_open() is vulnerable to a ...
+→ Sample 56/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vul...
+[NONVUL] Sample 70/400 [len=63]
+→ Sample 57/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 58/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is th...
+→ Sample 59/400 | True: nonvul | Pred: vul | Output: serve...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code...
+→ Sample 60/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+v...
+→ Sample 61/400 | True: nonvul | Pred: vul | Output: , const FunctionD...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Expl...
+→ Sample 62/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The function snd_ctl_find_id() is...
+→ Sample 63/400 | True: nonvul | Pred: vul | Output: : A
+Explanation:
+The vulnerable code is:
+    njs_str_t *src = NULL;
+    size_t o...
+→ Sample 64/400 | True: nonvul | Pred: vul | Output: spilled, and not s...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Exp...
+→ Sample 65/400 | True: nonvul | Pred: unknown | Output: Answer: A
+    if (*p == NUL)
+        return 0;
+    p++;
+    return 1;
+}
+
+Code: s...
+→ Sample 66/400 | True: nonvul | Pred: vul | Output: A
+[NONVUL] Sample 80/400 [len=51]
+→ Sample 67/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+#in...
+→ Sample 68/400 | True: nonvul | Pred: unknown | Output: audio_capture_destroy(void *opaque)
+{
+}...
+Choose one: A) vulnerable  B) not-vul...
+→ Sample 69/400 | True: nonvul | Pred: vul | Output: ,
+                            struct conncache *co...
+Choose one: A) vulnerable ...
+→ Sample 70/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Explanation:
+The function nfs4_file_llseek() i...
+→ Sample 71/400 | True: nonvul | Pred: vul | Output: *thd,
+                                           ...
+Choose one: A) vulnerable  ...
+→ Sample 72/400 | True: nonvul | Pred: unknown | Output: : A
+Explanation:
+The vulnerability is in the SMB2_IO_TIMEOUT_STATUS_IO_TIMEOUT_S...
+→ Sample 73/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 74/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+    // ...we need to wait for the message t...
+→ Sample 75/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overflow a...
+→ Sample 76/400 | True: nonvul | Pred: vul | Output: A
+[NONVUL] Sample 90/400 [len=62]
+→ Sample 77/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Code: PJ_DEF(int) pj_scan_peek( pj_scanner *scanne...
+→ Sample 78/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Code: archive_write_disk_vtable(void)
+{
+...
+→ Sample 79/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the function hf...
+→ Sample 80/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 81/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The function is vulnerable to a buffe...
+→ Sample 82/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a...
+→ Sample 83/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in t...
+→ Sample 84/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 85/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+→ Sample 86/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+*/
+	wddx_packet_write_object(packet, obj);
+}
+
+...
+[NONVUL] Sample 100/400 [len=48]
+→ Sample 87/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The net->....
+→ Sample 88/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The test is vulnera...
+→ Sample 89/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function...
+→ Sample 90/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Code: static int rsi_program_bb_rf(struct rsi_common *comm...
+→ Sample 91/400 | True: nonvul | Pred: vul | Output: }...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The pee...
+→ Sample 92/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is...
+→ Sample 93/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the way the appl...
+→ Sample 94/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+→ Sample 95/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a buffer...
+→ Sample 96/400 | True: nonvul | Pred: vul | Output: A
+[NONVUL] Sample 110/400 [len=54]
+→ Sample 97/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The function io_fill_cqe_req() is called b...
+→ Sample 98/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+→ Sample 99/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The nonc...
+→ Sample 100/400 | True: nonvul | Pred: vul | Output: packet_sta...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The ESP output ...
+→ Sample 102/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is v...
+→ Sample 103/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 104/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable ...
+→ Sample 105/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 106/400 | True: nonvul | Pred: unknown | Output: Answer: B
+	 */
+	ret = __releases(ctx->uring_lock);
+	if (ret)
+		return ret;
+
+	/*
+...
+[NONVUL] Sample 120/400 [len=62]
+→ Sample 107/400 | True: nonvul | Pred: unknown | Output: Handler(void* object,
+                                            co...
+Choose o...
+→ Sample 108/400 | True: nonvul | Pred: vul | Output: Answer: A
+Code: vreader_slot (int vrdr)
+{
+  if (vrdr == -1 || !(vrdr >= 0 && vrd...
+→ Sample 109/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vuln...
+→ Sample 110/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to buffer overfl...
+→ Sample 111/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 112/400 | True: nonvul | Pred: vul | Output: Answer:
+A) vulnerable
+Explanation:
+The function qs_parse() is vulnerable to a bu...
+→ Sample 113/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 114/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The function __mnt_is_readonly() is called...
+→ Sample 115/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+→ Sample 116/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+if (pushed_idx_con...
+[NONVUL] Sample 130/400 [len=61]
+→ Sample 117/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The function FNAME() is vulnerable to a race ...
+→ Sample 118/400 | True: nonvul | Pred: vul | Output: A
+Explanation:
+The vulnerability is caused by the fact that the kernel does not ...
+→ Sample 119/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+	 */
+	if (eat_newline_glitch) {
+	    eat_newlin...
+→ Sample 120/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A
+Explanation:
+The vulnerable code is the one that is vulnerable...
+→ Sample 121/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The hole chec...
+→ Sample 122/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 123/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+*/
+    if (busy)
+        return;...
+→ Sample 124/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 125/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is ...
+→ Sample 126/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerable code is:
+    int	*p = (int*)malloc(sizeof(...
+[NONVUL] Sample 140/400 [len=57]
+→ Sample 127/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is the ...
+→ Sample 128/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The code is vulnerable to buffer overflow.
+The code is no...
+→ Sample 129/400 | True: nonvul | Pred: unknown | Output: ) not-vulnerable
+Answer:
+  if (error)
+    return error;
+  if (table->type==TABLE...
+→ Sample 130/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: static struct sk_buff ...
+→ Sample 131/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The cod...
+→ Sample 132/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 133/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Code: smb2_read_data_offset(char *buf)
+{
+	s...
+→ Sample 134/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The BGP...
+→ Sample 135/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The index_re...
+→ Sample 136/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+[NONVUL] Sample 150/400 [len=56]
+→ Sample 137/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A
+Explanation:
+The function compare_e_json_str() is vulnerabl...
+→ Sample 138/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: TEST_P(SslSocketT...
+→ Sample 139/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 140/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The USB device driver is vulnerable t...
+→ Sample 141/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 142/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is ...
+→ Sample 143/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerability is in the io_async_wake() function.
+The...
+→ Sample 144/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer over...
+→ Sample 145/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a bu...
+→ Sample 146/400 | True: nonvul | Pred: vul | Output: Answer: A
+Code: rb_rational_new2(VALUE n, VALUE d)
+{
+    if (FIXNUM_P(n))
+	retur...
+[NONVUL] Sample 160/400 [len=55]
+→ Sample 147/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The mov_read_covr() function reads the ...
+→ Sample 148/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The function clone_mnt() is...
+→ Sample 149/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 150/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+GSo...
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 152/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 153/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerable code is:
+int fd = open(filename, flags, mo...
+→ Sample 154/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+→ Sample 155/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerable code is in the io_uring_add_tc...
+→ Sample 156/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The code is vulnerable to a buffer overflow attack.
+The c...
+[NONVUL] Sample 170/400 [len=56]
+→ Sample 157/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The function curl_url() i...
+→ Sample 158/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable ...
+→ Sample 159/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The code is vulnerable to a buffer overflow attack.
+The c...
+→ Sample 160/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The filter is vulnerable to the attack.
+The f...
+→ Sample 161/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the function rr...
+→ Sample 162/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 163/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer:
+→ Sample 164/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A
+Explanation:
+The function is vulnerable to a buffer overflo...
+→ Sample 165/400 | True: nonvul | Pred: vul | Output: Answer: A
+Code: int ha_maria::reset(void)
+{
+  ma_set_index_cond_func(file, NULL,...
+→ Sample 166/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in t...
+[NONVUL] Sample 180/400 [len=58]
+→ Sample 167/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to...
+→ Sample 168/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 169/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to buffer overfl...
+→ Sample 170/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the RBinClass *...
+→ Sample 171/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to SQL injection...
+→ Sample 172/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: ",
+	"Usage: test_tparm [options] [capability] [value.....
+→ Sample 173/400 | True: nonvul | Pred: vul | Output: A
+Explanation:
+The code is vulnerable to a heap-based buffer overflow.
+The attac...
+→ Sample 174/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The document...
+→ Sample 175/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The SSL_check_record_type() fu...
+→ Sample 176/400 | True: nonvul | Pred: unknown | Output: : A
+Code: void Node::AddEdge(Edge edge) {
+  in_edges_.push_back(edge);
+  out_edg...
+[NONVUL] Sample 190/400 [len=58]
+→ Sample 177/400 | True: nonvul | Pred: vul | Output: nclass, BOOL in...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explan...
+→ Sample 178/400 | True: nonvul | Pred: vul | Output: GtkLi...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code...
+→ Sample 179/400 | True: nonvul | Pred: unknown | Output: * fd) const {
+...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explana...
+→ Sample 180/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnera...
+→ Sample 181/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 182/400 | True: nonvul | Pred: vul | Output: Answer: A
+Code: gdImageBrushApply (gdImagePtr im, int x, int y)
+{
+	int lx, ly;
+	...
+→ Sample 183/400 | True: nonvul | Pred: vul | Output: ip community-list ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vu...
+→ Sample 184/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The buffer i...
+→ Sample 185/400 | True: nonvul | Pred: vul | Output: ,
+                           DisplaySurface *su...
+Choose one: A) vulnerable  B)...
+→ Sample 186/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulner...
+[NONVUL] Sample 200/400 [len=47]
+→ Sample 187/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to SQL injection.
+The ...
+→ Sample 188/400 | True: nonvul | Pred: vul | Output: A
+Explanation:
+The function rv_alloc() allocates memory for a string and returns...
+→ Sample 189/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerable code is the one that uses the ...
+→ Sample 190/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function aq_fw1x_set_po...
+→ Sample 191/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The function handle_ML...
+→ Sample 192/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+   ...
+→ Sample 193/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+Explanation:
+The vulnerable table is the one that is not auto-repa...
+→ Sample 194/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overflo...
+→ Sample 195/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the way the quo...
+→ Sample 196/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+  auto streamId = ...
+[NONVUL] Sample 210/400 [len=56]
+→ Sample 197/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+Explanation:
+The function io_cancel_cb() is called when the io_wq_...
+→ Sample 198/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The buffer is not copied, so the buffer is...
+→ Sample 199/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The server is vulnerable to the attack....
+→ Sample 200/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable table is the one that is...
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: vul | Output: link_info,
+                                    ...
+Choose one: A) vulnerable  B)...
+→ Sample 202/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: static inline int bu...
+→ Sample 203/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 204/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the code that r...
+→ Sample 205/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+```
+float32_t...
+→ Sample 206/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The btrfs_check_rw_degradab...
+[NONVUL] Sample 220/400 [len=67]
+→ Sample 207/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Code: raptor_xml_writer_indent(raptor_xml_writer *xml_w...
+→ Sample 208/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Explanation:
+The function is vulnerable to a st...
+→ Sample 209/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable component is the one tha...
+→ Sample 210/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The function compare_e_json_str_basic() is vulnerable to ...
+→ Sample 211/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The function is vulnerable to a stack-ba...
+→ Sample 212/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A
+Code: SProcXkbGetNamedIndicator(ClientPtr client)
+{
+    RE...
+→ Sample 213/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+*/
+    if (s->status...
+→ Sample 214/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 215/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The function io_file_supports_nowait() is vul...
+→ Sample 216/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a buffer overflow a...
+[NONVUL] Sample 230/400 [len=54]
+→ Sample 217/400 | True: nonvul | Pred: vul | Output: FALSE);
+}...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:...
+→ Sample 218/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The USB au...
+→ Sample 219/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The io_req_need...
+→ Sample 220/400 | True: nonvul | Pred: unknown | Output: ", i+1);
+  char ans;
+  scanf("%c",&ans);
+  if (ans=='A')
+    sdb_lines[i] = -1;
+...
+→ Sample 221/400 | True: nonvul | Pred: vul | Output: : A
+Explanation:
+The vulnerability is in the code that creates the box.
+The code...
+→ Sample 222/400 | True: nonvul | Pred: unknown | Output: const Symbol* signature,
+    ...
+Choose one: A) vulnerable  B) not-vulnerable
+An...
+→ Sample 223/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The function is vulnerable to the stack-based buffer over...
+→ Sample 224/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer:
+→ Sample 225/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+Code: callbacks_change_layer_color_clicked  (G...
+→ Sample 226/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to...
+[NONVUL] Sample 240/400 [len=46]
+→ Sample 227/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 228/400 | True: nonvul | Pred: unknown | Output: not-vulnerable
+Answer: A
+Code: bool PlayerGeneric::isVulnerable() const
+{
+	if (p...
+→ Sample 229/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 230/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A) vulnerable
+*/
+	if (addend)
+		xt_write_seqcount_e(addend);
+}
+→ Sample 231/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerability is in the function make_context_specifi...
+→ Sample 232/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+  if (cp_info.meth...
+→ Sample 233/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the...
+→ Sample 234/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a buffer overflow a...
+→ Sample 235/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 236/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+int main() {
+	i...
+[NONVUL] Sample 250/400 [len=51]
+→ Sample 237/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overf...
+→ Sample 238/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 239/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanati...
+→ Sample 240/400 | True: nonvul | Pred: vul | Output: addr,
+                              hwaddr *p...
+Choose one: A) vulnerable  B) n...
+→ Sample 241/400 | True: nonvul | Pred: vul | Output: Answer: A
+Code: GF_Err url_box_size(GF_Box *s)
+{
+	GF_DataEntryURLBox *ptr = (GF_...
+→ Sample 242/400 | True: nonvul | Pred: vul | Output: Answer: A
+→ Sample 243/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Code: GF_Err pasp_box_write(GF_Box *s, GF_BitStream *...
+→ Sample 244/400 | True: nonvul | Pred: vul | Output: "";...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The c...
+→ Sample 245/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code...
+→ Sample 246/400 | True: nonvul | Pred: vul | Output: *plugin, const char *name,
+                            ...
+Choose one: A) vulner...
+[NONVUL] Sample 260/400 [len=55]
+→ Sample 247/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 248/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+*/
+  if (url[0] == '/')...
+→ Sample 249/400 | True: nonvul | Pred: vul | Output: }...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: void TfLiteFlo...
+→ Sample 250/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the function zl...
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Code: bool SplashFunctionPattern::getColor(int x, in...
+→ Sample 252/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 253/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overflow attac...
+→ Sample 254/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function at...
+→ Sample 255/400 | True: nonvul | Pred: vul | Output: Answer: A
+Code: DEFUN (bgp_bestpath_aspath_ignore,
+       bgp_bestpath_aspath_ig...
+→ Sample 256/400 | True: nonvul | Pred: vul | Output: A
+Explanation:
+The vulnerability is in the way the kernel handles the
+video_form...
+[NONVUL] Sample 270/400 [len=61]
+→ Sample 257/400 | True: nonvul | Pred: vul | Output: so...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explana...
+→ Sample 258/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The neighbor-list-source command is use...
+→ Sample 259/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a ...
+→ Sample 260/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A
+Code: bash_vi_complete (count, key)
+     int count, key;
+{
+...
+→ Sample 261/400 | True: nonvul | Pred: vul | Output: return this; }...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explana...
+→ Sample 262/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is ...
+→ Sample 263/400 | True: nonvul | Pred: vul | Output: A
+Code: static bool send_gradient_rect(VncState *vs, int x, int y, int w, int h)...
+→ Sample 264/400 | True: nonvul | Pred: vul | Output: Answer: A
+Explanation:
+The vulnerable code is the one that uses the function poi...
+→ Sample 265/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The XML parser is vulnerabl...
+→ Sample 266/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vul...
+[NONVUL] Sample 280/400 [len=52]
+→ Sample 267/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+    set_time(fd, 2, n...
+→ Sample 268/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The function vfswrap_get_rea...
+→ Sample 269/400 | True: nonvul | Pred: vul | Output: A
+Code: int luaV_tointegerns (const TValue *obj, lua_Integer *p, F2Imod mode) {
+...
+→ Sample 270/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+Clear ip bgp (A.B....
+Clear ip bgp (A.B....
+Clear ip bgp (A.B....
+...
+→ Sample 271/400 | True: nonvul | Pred: vul | Output: ,
+                                 ...
+Choose one: A) vulnerable  B) not-vulnera...
+→ Sample 272/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Explanation:
+The function io_free_file_tables()...
+→ Sample 273/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vuln...
+→ Sample 274/400 | True: nonvul | Pred: vul | Output: A
+Explanation:
+The vulnerable code is in the function njs_string_prototype_match...
+→ Sample 275/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The vulnerability is in the dwarf_line_hea...
+→ Sample 276/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+    if (len < 1 + C1_H...
+[NONVUL] Sample 290/400 [len=61]
+→ Sample 277/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerability is caused by the fact that ...
+→ Sample 278/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerability is in the code that handles...
+→ Sample 279/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overf...
+→ Sample 280/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable...
+→ Sample 281/400 | True: nonvul | Pred: vul | Output: vo...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The fu...
+→ Sample 282/400 | True: nonvul | Pred: vul | Output: u...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanat...
+→ Sample 283/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a...
+→ Sample 284/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer over...
+→ Sample 285/400 | True: nonvul | Pred: vul | Output: SplashColorPtr ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explan...
+→ Sample 286/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+[NONVUL] Sample 300/400 [len=60]
+→ Sample 287/400 | True: nonvul | Pred: vul | Output: Allocate Spline ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Expla...
+→ Sample 288/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 289/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vul...
+→ Sample 290/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+	len = sprintf(...
+→ Sample 291/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A) vulnerable
+→ Sample 292/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Code: format_absolute_time(uint64_t t, char *bu...
+→ Sample 293/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vuln...
+→ Sample 294/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The code is v...
+→ Sample 295/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 296/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+[NONVUL] Sample 310/400 [len=57]
+→ Sample 297/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A) vulnerable
+Code: GF_Err video_sample_entry_box_read(GF...
+→ Sample 298/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+→ Sample 299/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to a buffer overf...
+→ Sample 300/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+sta...
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: vul | Output: }...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The cod...
+→ Sample 302/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+→ Sample 303/400 | True: nonvul | Pred: vul | Output: A
+Explanation:
+The vulnerability is in the way the bank is initialized.
+The bank...
+→ Sample 304/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to...
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: () ||...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The...
+→ Sample 306/400 | True: nonvul | Pred: vul | Output: A
+[NONVUL] Sample 320/400 [len=45]
+→ Sample 307/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vul...
+→ Sample 308/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Code: gdImageColorClosestHWB (gdImagePtr im, int r, ...
+→ Sample 309/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+   ...
+→ Sample 310/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The skb->secmark is...
+→ Sample 311/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: PJ_DEF(int) pj_sc...
+→ Sample 312/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Code: DEFUN (clear_ip_bgp_peer_ipv4_soft...
+→ Sample 313/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 314/400 | True: nonvul | Pred: unknown | Output: Answer: A
+Code: GF_Err padb_box_read(GF_Box *s,GF_BitStream *bs)
+{
+	u32 i;
+	GF_P...
+→ Sample 315/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 316/400 | True: nonvul | Pred: vul | Output: ::SimplifyReduction(GraphDef* optimized_graph,
+                                 ...
+[NONVUL] Sample 330/400 [len=68]
+→ Sample 317/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+A) vulnerabl...
+→ Sample 318/400 | True: nonvul | Pred: vul | Output: _inferenc...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+...
+→ Sample 319/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 320/400 | True: nonvul | Pred: vul | Output: : OpKernel(contex...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Code...
+→ Sample 321/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is in the SSL_...
+→ Sample 322/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 323/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A
+Code: scm_init_filesys ()
+{
+#ifdef HAVE_POSIX
+  scm_tc16_di...
+→ Sample 324/400 | True: nonvul | Pred: vul | Output: (std::vector<Tensor>* rets,
+                                ...
+Choose one: A) v...
+→ Sample 325/400 | True: nonvul | Pred: vul | Output: ;
+}...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The v...
+→ Sample 326/400 | True: nonvul | Pred: vul | Output: INT...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: ...
+[NONVUL] Sample 340/400 [len=53]
+→ Sample 327/400 | True: nonvul | Pred: unknown | Output: if (_idFi...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:...
+→ Sample 328/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The vulnerability is in the way the file is o...
+→ Sample 329/400 | True: nonvul | Pred: vul | Output: size = 255, con...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explan...
+→ Sample 330/400 | True: nonvul | Pred: unknown | Output: while (ptr-...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanatio...
+→ Sample 331/400 | True: nonvul | Pred: vul | Output: = xstrdup("boot");
+
+	globalvar_add_simple_i...
+Choose one: A) vulnerable  B) not...
+→ Sample 332/400 | True: nonvul | Pred: vul | Output: _B...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: GF_Box *ftab_...
+→ Sample 333/400 | True: nonvul | Pred: vul | Output: : void InstanceKlass::release_C_heap_structures() {
+  // Can't release the const...
+→ Sample 334/400 | True: nonvul | Pred: vul | Output: fix_left");
+  /*
+    H...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A...
+→ Sample 335/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 336/400 | True: nonvul | Pred: vul | Output: return errno;
+	else i...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+...
+[NONVUL] Sample 350/400 [len=64]
+→ Sample 337/400 | True: nonvul | Pred: vul | Output: thread_context* tctx,
+                                ...
+Choose one: A) vulnera...
+→ Sample 338/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+...
+→ Sample 339/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+*/
+  // A...
+→ Sample 340/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: Fragmen...
+→ Sample 341/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code...
+→ Sample 342/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+→ Sample 343/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+*/
+	int ret;
+	int sr...
+→ Sample 344/400 | True: nonvul | Pred: vul | Output: }...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vul...
+→ Sample 345/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+Explanation:
+The function is vulnerable to a buffer overflow.
+The ...
+→ Sample 346/400 | True: nonvul | Pred: nonvul | Output: b ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vu...
+[NONVUL] Sample 360/400 [len=53]
+→ Sample 347/400 | True: nonvul | Pred: vul | Output: chars : _n...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: NCURS...
+→ Sample 348/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Code: PHP_FUNCTION(xsl_xsl...
+→ Sample 349/400 | True: nonvul | Pred: unknown | Output: _string() const { return props_->node_def.op(); }...
+Choose one: A) vulnerable  ...
+→ Sample 350/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is v...
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The function...
+→ Sample 352/400 | True: nonvul | Pred: vul | Output: _rcontext_handler *rh,
+           ...
+Choose one: A) vulnerable  B) not-vulnerab...
+→ Sample 353/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The sctp_mak...
+→ Sample 354/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 355/400 | True: nonvul | Pred: vul | Output: A) vulnerable
+Explanation:
+The code is vulnerable to a stack-based buffer overfl...
+→ Sample 356/400 | True: nonvul | Pred: vul | Output: Answer: A
+Code: GF_Err metx_on_child_box(GF_Box *s, GF_Box *a, Bool is_rem)
+{
+	G...
+[NONVUL] Sample 370/400 [len=52]
+→ Sample 357/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+static void tcf...
+→ Sample 358/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code is vulnerable t...
+→ Sample 359/400 | True: nonvul | Pred: vul | Output: nerable
+Answer: A
+Explanation:
+The vulnerable code is:
+    gst_flxdec_dispose (f...
+→ Sample 360/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The fun...
+→ Sample 361/400 | True: nonvul | Pred: unknown | Output: ", &a, &b) {
+    if (mrb_obj_equal(mrb, a, mrb_obj_class(mrb, b))) {
+      mrb_o...
+→ Sample 362/400 | True: nonvul | Pred: vul | Output: not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is the one that is not...
+→ Sample 363/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The code is vulnerable to buffer overflow.
+Th...
+→ Sample 364/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerab...
+→ Sample 365/400 | True: nonvul | Pred: vul | Output: : A
+Explanation:
+The function annotate_putdb() is vulnerable to a buffer overflo...
+→ Sample 366/400 | True: nonvul | Pred: vul | Output: Answer: A) vulnerable
+Explanation:
+The code is vulnerable to a buffer overflow a...
+[NONVUL] Sample 380/400 [len=58]
+→ Sample 367/400 | True: nonvul | Pred: unknown | Output: : A
+→ Sample 368/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A
+Code: gen_hash(codegen_scope *s, node *tree, int val, int l...
+→ Sample 369/400 | True: nonvul | Pred: vul | Output: -vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+    double d = read_d...
+→ Sample 370/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The mountpoint is /...
+→ Sample 371/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerabl...
+→ Sample 372/400 | True: nonvul | Pred: vul | Output: 0; }...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Code: List<Item>*...
+→ Sample 373/400 | True: nonvul | Pred: vul | Output: event_m...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+T...
+→ Sample 374/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 375/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 376/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+    kssl_ctx_new...
+[NONVUL] Sample 390/400 [len=52]
+→ Sample 377/400 | True: nonvul | Pred: unknown | Output: int ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Expla...
+→ Sample 378/400 | True: nonvul | Pred: vul | Output: blink::PictureInPi...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Exp...
+→ Sample 379/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable scenario i...
+→ Sample 380/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerable code is:
+sta...
+→ Sample 381/400 | True: nonvul | Pred: vul | Output: E...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanat...
+→ Sample 382/400 | True: nonvul | Pred: vul | Output: one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The mou...
+→ Sample 383/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 384/400 | True: nonvul | Pred: vul | Output: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The vulnerab...
+→ Sample 385/400 | True: nonvul | Pred: vul | Output: : A) vulnerable
+Explanation:
+The function buf_init_chartab() is called by the fu...
+→ Sample 386/400 | True: nonvul | Pred: vul | Output: A
+[NONVUL] Sample 400/400 [len=50]
+→ Sample 387/400 | True: nonvul | Pred: vul | Output: ) not-vulnerable
+Answer: A
+Explanation:
+The io_kbuf_recycle() function is called...
+→ Sample 388/400 | True: nonvul | Pred: vul | Output: no_cert_chain_; }...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Code...
+→ Sample 389/400 | True: nonvul | Pred: vul | Output: vulnerable  B) not-vulnerable
+Answer: A
+Code: bool PlayerGeneric::grabChannelInf...
+→ Sample 390/400 | True: nonvul | Pred: vul | Output: ) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The SSL_CTX_set_client_ce...
+→ Sample 391/400 | True: nonvul | Pred: nonvul | Output: B) not-vulnerable
+Answer: A) vulnerable
+Explanation:
+The snd_pcm_hw_param_set() ...
+→ Sample 392/400 | True: nonvul | Pred: vul | Output: vulnerable
+Answer: A
+Explanation:
+The vulnerable code is:
+st_insert(table, key, ...
+→ Sample 393/400 | True: nonvul | Pred: vul | Output: D::buildInnerQueryExecutorGeoNear(const CollectionPtr& collection,
+             ...
+→ Sample 394/400 | True: nonvul | Pred: vul | Output: : A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The vulnerable code is...
+→ Sample 395/400 | True: nonvul | Pred: nonvul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: B) not-vulnerable
+*/
+	struc...
+→ Sample 396/400 | True: nonvul | Pred: vul | Output: ...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanation:
+The code...
+→ Sample 397/400 | True: nonvul | Pred: vul | Output: Choose one: A) vulnerable  B) not-vulnerable
+Answer: A) vulnerable
+→ Sample 398/400 | True: nonvul | Pred: unknown | Output: GlobalIvec(tlv_data *td,
+                                         ...
+Choose one...
+→ Sample 399/400 | True: nonvul | Pred: vul | Output: A
+→ Sample 400/400 | True: nonvul | Pred: vul | Output: .last_x = ((...
+Choose one: A) vulnerable  B) not-vulnerable
+Answer: A
+Explanati...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 756
+Unknown predictions: 44 (5.5%)
+  - Unknown among VUL: 21
+  - Unknown among NONVUL: 23
+
+Confusion Matrix:
+True Positive (TP): 345
+False Positive (FP): 337
+True Negative (TN): 40
+False Negative (FN): 34
+
+Metrics (on non-unknown):
+Accuracy: 0.5093
+Precision: 0.5059
+Recall: 0.9103
+F1 score: 0.6503
+Overall accuracy (incl. unknown): 0.4813
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251018_120746/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251018_120746/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251018_120746/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251018_120746/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251018_120746/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

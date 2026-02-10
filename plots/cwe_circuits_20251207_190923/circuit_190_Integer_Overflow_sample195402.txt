@@ -1,0 +1,64 @@
+================================================================================
+Circuit Analysis Report
+================================================================================
+
+Input: <bos>Code: int TfLiteIntArrayGetSizeInBytes(int size) {
+  static TfLiteIntArray dummy;
+
+  int computed_size = sizeof(dummy) + sizeof(dummy.data[0]) * size;
+#if defined(_MSC_VER)
+  // Context for why t...
+
+Node Statistics:
+  Total nodes: 8270
+  Active nodes after pruning: 1491 (18.0%)
+    - Feature nodes: 1063
+    - Error nodes: 304
+      [Note: Error nodes represent unexplained residual stream]
+    - Embedding nodes: 121
+    - Logit nodes: 3
+
+Edge Statistics:
+  Active edges: 29558
+
+Layer Distribution of Active Features:
+  Layer 0: 402 nodes
+  Layer 1: 112 nodes
+  Layer 2: 76 nodes
+  Layer 3: 68 nodes
+  Layer 4: 76 nodes
+  Layer 5: 32 nodes
+  Layer 6: 44 nodes
+  Layer 7: 16 nodes
+  Layer 8: 25 nodes
+  Layer 9: 19 nodes
+  Layer 10: 12 nodes
+  Layer 11: 6 nodes
+  Layer 12: 7 nodes
+  Layer 13: 7 nodes
+  Layer 14: 14 nodes
+  Layer 15: 11 nodes
+  Layer 16: 13 nodes
+  Layer 17: 14 nodes
+  Layer 18: 15 nodes
+  Layer 19: 12 nodes
+  Layer 20: 9 nodes
+  Layer 21: 7 nodes
+  Layer 22: 10 nodes
+  Layer 23: 19 nodes
+  Layer 24: 18 nodes
+  Layer 25: 19 nodes
+
+Top Influential Feature Nodes:
+[Note: Showing feature nodes only, excluding Error nodes]
+
+  1. Feature L11 P115 F8746 (score: 0.7000)
+  2. Feature L6 P109 F13919 (score: 0.6999)
+  3. Feature L1 P115 F10223 (score: 0.6998)
+  4. Feature L1 P109 F7933 (score: 0.6997)
+  5. Feature L4 P13 F2385 (score: 0.6995)
+  6. Feature L0 P6 F15508 (score: 0.6994)
+  7. Feature L14 P119 F8222 (score: 0.6993)
+  8. Feature L15 P116 F3626 (score: 0.6992)
+  9. Feature L1 P115 F10392 (score: 0.6991)
+  10. Feature L1 P114 F13841 (score: 0.6988)

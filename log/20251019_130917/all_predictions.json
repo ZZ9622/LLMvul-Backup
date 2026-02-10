@@ -1,0 +1,5602 @@
+[
+  {
+    "idx": 90117,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n    if (wifi_)",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90163,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "void NetworkStatusChangedHandler(void* object,\n                                            co... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                            Explanation: The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90225,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code vulnerable? virtual bool wifi_available() const { return false; }... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90798,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 90810,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "type,... Choose A(Vulnerable) or B(Safe). Answer: A.\n      const GURL& url,",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 96955,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(CFDateGetAbsoluteT... Choose A(Vulnerable) or B(Safe). Answer: A.\n    void encode(ArgumentEncoder*",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 139242,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "std::vector<blink::PictureInPi... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable because it",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219034,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "? bool ConstantFolding::SimplifyReduction(GraphDef* optimized_graph,\n                                 ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                 ...\n                                 ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219039,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ";\n}... Choose A(Vulnerable) or B(Safe). Answer: A.\nbool PackedValuesNotEqual(T",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 219920,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n\tThe code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220111,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220188,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n  // A.\n  //",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220200,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "return props_->output_types;\n}... Choose A(Vulnerable) or B(Safe). Answer: A.\n\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220229,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "& Node::type_string() const { return props_->node_def.op(); }... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220411,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n  struct RArray *new_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220416,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n  mrb->c->ci->",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220432,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n  mrb_ary_concat_m",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220816,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n  return indexes[1] *",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 220929,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "return NULL;\n}... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 221507,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n  pulse_clientconfig = \"",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 221691,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_port);\n}... Choose A(Vulnerable) or B(Safe). Answer: A.\nI think it's vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222499,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "int arg_index, const FunctionD... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The function is vulnerable because it",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222538,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Definition& other) {\n  // Clo... Choose A(Vulnerable) or B(Safe). Answer: B.\n  // Clo... Choose A(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222550,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "::ConsumeRetvals(std::vector<Tensor>* rets,\n                                ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                ...\n                                ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222595,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n  if ... Choose A(Vul",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222835,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "TopoQueue* new_sha... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable because the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 222915,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "? Status UpdateOutputShapesUsingAnnotatedInformation(const NodeDef& node,\n                            ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                            ...\n                            ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 223090,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",unsigned c... Choose A(Vulnerable) or B(Safe). Answer: A.\n  const unsigned char *pixels,",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 223432,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*bits, BOOL nclass, BOOL in... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224246,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tThe code is vulnerable because the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224248,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A(Vulnerable)\n\tExplanation: The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224454,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 224531,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",\n    shape_inferenc... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable because the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225445,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225544,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "free(a); }... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225723,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n\t\n\tif (s->box",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225735,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225752,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tThe code is vulnerable because the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225770,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225866,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A)\n\t{\n\t\treturn GF_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225945,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 225975,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\tGF_Err err = GF",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226027,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226130,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A(Vulnerable)\n\tif ( !(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226174,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226241,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 226270,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n\tif (ptr->name_len",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 228436,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n  bool is_vulnerable =",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 229159,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n    static void virtser_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 230984,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "\", &a, &b) != 2",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231018,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "( const UBaseType_t uxQueueLength,\r\n                               ... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231670,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "timeoutExpired();\n\n  E... Choose A(Vulnerable) or B(Safe). Answer: A.\n  A. The code is vulnerable",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231705,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n  auto stream = server->create",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231755,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "auto& conn = serve... Choose A(Vulnerable) or B(Safe). Answer: A.\n  auto& conn = serve...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 231765,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n  // A.\n  //",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 232831,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "ResourceGetBucketBoundariesOp(\n      OpKernelConstruction* const ... Choose A(Vulnerable) or B(Safe). Answer: A.\n      )\n      )",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233847,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n\tx2 = dbuf_get",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233853,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233881,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n\twddx_packet *",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 233891,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "wddx_packet_sta... Choose A(Vulnerable) or B(Safe). Answer: A.\nPHP_FUNCTION(wddx",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234737,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\tconst int index = btr",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234747,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A. The code is vulnerable. The function b",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 234858,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236130,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "return (GF_B... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tA. Choose A(Vul",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236167,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236174,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 236180,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238413,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "reg,... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic void reg_set_min",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238502,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238580,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 238776,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242956,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242965,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n    int i;\n    for",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 242984,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",\n                                  size_t... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                  Explanation: The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 243989,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244049,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244102,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*)s;\n\twhile (ptr-... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244116,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244123,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244179,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tThe code is vulnerable because the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244336,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 244337,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n\treturn GF_Box_new(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 245188,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(!selec... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t}\n\telse {",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 245707,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "#ifndef UPSTREAM_SUPPORT\n ... Choose A(Vulnerable) or B(Safe). Answer: A\n#endif\nif (connptr->",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246449,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "RBuffer *b ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tRBuffer *b = R",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246491,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\n\tThe code is vulnerable because it",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 246738,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n\t}\n\tif (mp",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247127,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\nI think it's vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247569,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n  The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247633,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n  const std::string server_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247641,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{ return expect_no_cert_chain_; }... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247672,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "const std::vector<std::vector<... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247723,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "s... Choose A(Vulnerable) or B(Safe). Answer: A.\n  const std::string s =",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 247750,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "onEvent(Network::ConnectionEvent::LocalClose)... Choose A(Vulnerable) or B(Safe). Answer: A.\n    EXPECT_CALL(client_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 248293,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 252442,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*pZip,\n                                      ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                      mz_zip_reader",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253546,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253590,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n\tif (shdr->...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 253633,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable because the",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254062,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n    if (parse_url)",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254736,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n    njs_data_view",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254879,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "in a document... Choose A(Vulnerable) or B(Safe). Answer: B.\n    return val.value;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254887,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "() const {\n    if (_idFi... Choose A(Vulnerable) or B(Safe). Answer: A.\n    if (_idFi... Choose",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 254894,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "// Not spilled, and not s... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // Not spilled, and not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 256950,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",\n                         Tenso... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259183,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n    uint8... Choose A(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259188,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "nerable) or B(Safe). Answer: B.\n    if (type == MOV_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259251,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "extr... Choose A(Vulnerable) or B(Safe). Answer: A.\n    static int mov_read_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259536,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 259545,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: B */\n  if (url[0]",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261429,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "block_flag(thread_context* tctx,\n                                ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                ...\n                                ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261730,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n    }\n    void BufferPartial",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261752,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n    The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261904,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n    njs_string_prototype",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261966,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n    njs_str_t",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 261998,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_easy *data,\n                            struct conncache *co... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 262080,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "const context)\n      : OpKernel(contex... Choose A(Vulnerable) or B(Safe). Answer: A.\n      : OpKernel(contex",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 262723,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n    njs_array_iterator",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 264237,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "vulnerable? static void audio_capture_destroy(void *opaque)\n{\n}... Choose A(Vulnerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 265420,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "1) return \"\";... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tif (line > 1",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 267961,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n\tr_return_val_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 267974,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A. The code is vulnerable. The function r",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 270361,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "inflater_distance_with_tree(ok_inflater *inflater,\n                                  ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                  ...\n                                  ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 270768,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_fail_command = xstrdup(\"boot\");\n\n\tglobalvar_add_simple_i... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tstatic int login_global_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 272334,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\tvoid *r = make_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 273874,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "}... Choose A(Vulnerable) or B(Safe). Answer: A.\nA.\nB.\nC",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 273911,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nA.\nB.\nC",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274642,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "iter;\n\tGtkLi... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274665,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "//screen.last_x = ((... Choose A(Vulnerable) or B(Safe). Answer: A)\n\t//screen.last_y",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274724,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274725,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "POINTER_TO_INT... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274756,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n\tntfs_attr *attr",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274861,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n  The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 274873,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n  const float kMax =",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 275499,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 275931,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "uEC... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 276904,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 276987,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_FragmentRea... Choose A(Vulnerable) or B(Safe). Answer: A.\n    public void run() {",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 279926,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\t}\n}\n\nI'",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281058,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n}\nint __xfrm_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281093,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic inline int xfrm_by",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 281117,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 282878,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\nIs this code vulnerable? static int",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 283744,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "CLAS... Choose A(Vulnerable) or B(Safe). Answer: A.\n    static void zynq_sl",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 286742,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "PM_RollAndSetGlobalIvec(tlv_data *td,\n                                         ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                         ...\n                                         ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 289286,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 291764,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 291804,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292140,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n  // A.\n  //",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292209,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "B(Safe). Answer: B(Safe) ] == '\\0')",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 292229,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293522,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293534,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n}\n}\n}\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 293551,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n    The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294453,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n    str = rb_str_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294517,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n}\n\nI'm not sure if",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 294557,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    if (FIXNUM_P",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 300828,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\nIs this code vulnerable? static struct",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 301421,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\nstatic int vfswrap_get",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 301502,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\"\n    char_u\t*p",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 307846,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "int ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                   int index = 0",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 307867,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n  }\n  return _name",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309814,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n    if (sp->flags &",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309859,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\nI think it's vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 309965,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A\n    use_init = is_init",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310000,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A] == 0) {",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310038,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "nerable) or B(Safe). Answer: \",\n\t\"A(Vulnerable) or",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310059,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_SCREEN->_outchars : _n... Choose A(Vulnerable) or B(Safe). Answer: A.\n    return CURRENT_SCREEN ? CURRENT",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310089,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n    ... Choose A(Vulnerable",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310146,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A(Vulnerable)\n    if (par",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310154,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n\t *\n\t * ... bugs",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 310321,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n  char *fp = malloc(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312439,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "opened a window on ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // If any autocommand opened",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312522,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n    The code is vulnerable to buffer",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 312524,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313737,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n    int i, j, k",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313759,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Vulnerable) or B(Safe). Answer: B.\n    long ... Choose A(Vul",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313775,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n    int\t\ti, j, k",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 313808,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "or B(Safe). Answer: B.\n    // In Visual mode and with",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314472,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314496,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314505,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "context *ctx)... Choose A(Vulnerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 314744,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "\", a)\n\tDUMP(\"a\", \"",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 316957,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "*tunsec = secu... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317011,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "struc... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t     The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317033,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "const s... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tstatic int selinux_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317042,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "unsigned long prot, u... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t     Explanation: The selin",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317087,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "==... Choose A(Vulnerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317211,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",\n\t\t\t\tunsigned int ... Choose A(Vulnerable) or B(Safe). Answer: A.\nExplanation: The selinux_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 317357,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n\tcase IPC_RMID:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 318777,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n    The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326102,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n    char_u\t*scan",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326112,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tsave->rs_u.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326616,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 326637,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    Explanation: The set_time",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 328853,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\t}\n\tif (!obj",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 328997,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n\t*/\n\tRList *cp",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 333038,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "A(Vulnerable)\n    Explanation:",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 333523,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Res, unsigned ... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 335089,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\nIs this code vulnerable? static int",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336527,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "auto &c... Choose A(Vulnerable) or B(Safe). Answer: A.\n    static void reds_mig_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336538,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: B\n        uint32_t error;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 336584,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "int fd, int event_m... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 337803,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t\t   The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338107,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "type.isStruct() ||... Choose A(Vulnerable) or B(Safe). Answer: A.\n  }\n  }",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338108,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(c... Choose A(Vulnerable) or B(Safe). Answer: A.\n  The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338151,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n  void WasmBinaryWriter::",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338223,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n  void WasmBinaryBuilder::",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 338240,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Index ... Choose A(Vulnerable) or B(Safe). Answer: A.\n  Index ... Choose A(Vul",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 339732,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A)\n\t{\n\t\tif (rv",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343148,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\nstatic struct ip_esp_hdr",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343290,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ";\n\n    (vo... Choose A(Vulnerable) or B(Safe). Answer: A.\n    static struct passwd *fakeget",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 343311,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n    static int doport3(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 344228,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n  if (ttisinteger(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 344819,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n\tif (t > SSH_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 346453,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n    if (exestack.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349263,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "static i... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tif (alloc_table ==",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349867,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 349868,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 352976,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\nThe code is vulnerable because the function",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353120,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Ptr dest,\n\t\t\t\t    SplashColorPtr ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t    The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353185,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t\t       The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353195,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "double llx, double lly... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t      The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 353240,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n  double... Choose A(Vul",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 355642,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n    if (deep == 0",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359216,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n\tstruct bpf_ringbuf",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359260,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n       A(Vulnerable) or",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359331,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",\n       \"ip community-list ... Choose A(Vulnerable) or B(Safe). Answer: A\")\nDEFUN (ip_community_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359345,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n  struct timestamp_control... Choose",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359375,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "). Answer: \");\n    if (answer == 'A')",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359482,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\")\n       if (answer ==",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359516,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n       Is this code vulnerable? DE",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359519,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359529,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "acti... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t     Explanation: The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359566,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A\")\n#\n#\n#\n#",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 359635,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n       The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 360828,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\nIs this code vulnerable? static bool",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 362313,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic void usb_audio_make",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 364760,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 364784,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n    char_u\t*...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 365613,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n  return node;\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366188,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nvoid dissolve_on_fput",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366191,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\nstruct vfsmount *mnt_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366245,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n\treturn (mnt->mnt_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 366327,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "mount... Choose A(Vulnerable) or B(Safe). Answer: A.\nstruct dentry *mount_subtree",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369119,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n\t\t\t      unsigned nr_b...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369150,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n\tstruct io_ring_ctx",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369152,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "flushed, pos... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tstatic bool __io_cq",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369161,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369168,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "). Answer:\n\t * B(Safe)\n\t */",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369179,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369293,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\nIs this code vulnerable? static s",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369356,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n\tcase -EAGAIN... Choose A",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369358,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n\tstatic __cold void __io",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369368,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\nIs this code vulnerable? static int",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 369382,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 372349,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": "\", i);\n    else\n      Print(\"",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 379650,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\tst64 of... Choose",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 383347,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n  gdImageColorClosestHWB",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 383373,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\tgdImageBrushApply (gd",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384127,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384798,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n    int\t\ti;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384818,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n        p++;\n\n    return p",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 384864,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(c);\n}... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385860,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385868,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385881,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "op->... Choose A(Vulnerable) or B(Safe). Answer: A */\n\tif (f_op->",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385893,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A(Vulnerable)\n\tif (force",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385896,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ", stru... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable to buffer",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 385940,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 386526,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{\n    // Allocate Spline ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // Allocate Spline ... Choose",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387587,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "user_e... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387600,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n\tstruct snd_ctl_elem",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387764,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n  The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387776,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Is this code vulnerable? void InstanceKlass::release_C_heap_structures() {\n  // Can't release the constant pool here because ... Choose A(Vulnerable) or B(Safe). Answer: A.\n  // ... we're not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387813,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "* m,\n                           const Symbol* signature,\n    ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    ... Choose A(Vulnerable",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 387828,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "static, fieldDescriptor* fd) const {\n... Choose A(Vulnerable) or B(Safe). Answer: A.\n}\n}\n}\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 389550,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n        }\n        if (xml",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393463,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    SQInteger i = 0",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393499,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n    SQInteger status = 0",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 393533,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 398530,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 400721,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n\t\t\t      The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 401561,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409425,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ", 0, FALSE);\n}... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409465,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A\n    for (i = 0;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 409505,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "Avo... Choose A(Vulnerable) or B(Safe). Answer: B.\n     *\n     * The code",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 411920,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_t *ou... Choose A(Vulnerable) or B(Safe). Answer: A.\n                The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 412121,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n\tThe code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 412129,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "BYTES],\n                         ... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable. The nonce",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 413653,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n\tR_API void r_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 413848,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "const LinkInfo& link_info,\n                                    ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                    LinkResolver::resolve_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 415215,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n  return vreader_table[",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 417082,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 417097,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 427229,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\nI think it's vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 427742,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n...\n...\n...\n...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 430342,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\tif (m->count <",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 430412,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\nstatic int parse_vlan_from",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432150,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "code vulnerable? PipelineD::buildInnerQueryExecutorGeoNear(const CollectionPtr& collection,\n                         ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                         ...\n                         ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432153,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Context* opCtx,\n                                 ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                 ...\n                                 ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432161,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "auto docSourceCursor ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    The code is vulnerable to a",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432194,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ".m... Choose A(Vulnerable) or B(Safe). Answer: A.\n        .m_size = fr",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432218,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "as, hwaddr addr,\n                              hwaddr *p... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 432300,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n    uc->flat_views =",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 434905,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    __m128i",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436046,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n\tif (table->nr_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436103,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n}\nstatic inline bool io_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 436105,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\t   Explanation: The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437333,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n  if (NODE_TYPE(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437363,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n  case NODE_TYPE_FUNCTION",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 437701,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic inline void control_rx_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 439494,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A(Vulnerable)",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 441806,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n    The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 442570,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 442792,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "\", ... Choose A(Vulnerable) or B(Safe). Answer: A.\n  if(curlx_st",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 444909,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "&mstat))\n\t\treturn errno;\n\telse i... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\n\tif(lstat",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 445872,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n\n\t\t       GtkTreeIter *c",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 445923,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 446107,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\nIs this code vulnerable? static int",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450377,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "ChangeListener *dcl,\n                           DisplaySurface *su... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic void vnc_dpy_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450378,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n    static bool send_gradient_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450381,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "= y ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    int x1, x2",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 450407,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n    if (vs->auth_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 452250,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 453014,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ", void *... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t    static int nft_off",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 453034,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\tvoid nft_immediate_eval",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 455299,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A\n  int sourced_login, ... Choose",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 455358,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n     int i;\n     char",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459212,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "const st... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459218,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\tstruct tcf_proto *",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 459513,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "stru... Choose A(Vulnerable) or B(Safe). Answer: A.\n#endif\n\treturn 0",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 462314,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "asi... Choose A(Vulnerable) or B(Safe). Answer: A. */\n    if (v <",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 462425,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 463116,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n    if (!dbp || !(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 463212,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ",\n                      st... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 466163,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "AX ... Choose A(Vulnerable) or B(Safe). Answer: A */\n\tint src = ctxt->",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 466174,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n\temulate_2op_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 468328,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 468347,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "priv->family;\n}... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 473895,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "case)... Choose A(Vulnerable) or B(Safe). Answer: A.\n  if (mb_len >",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 473945,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 474046,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n  if (onig_warn",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 474065,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n    st_index_t hash",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 476133,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\nint usb_string_ids_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477290,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\tvoid tipc_crypto_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477356,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "ut32 size = 255, con... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tut32 size =",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 477816,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "definition... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tstruct rtas_token_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 481275,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 482645,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A */\n\tunsigned int i;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 482687,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 484715,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n    }\n    return buf->",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 486784,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\nI think it's vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 486830,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n    static uint64_t",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 487644,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 488343,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "unsigned long... Choose A(Vulnerable) or B(Safe). Answer: A\n\t\treturn 0;\n\t}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 488361,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 489210,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A)\n\tif (cnid ==",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 492681,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n}",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 500092,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 502699,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n    int ssl3_check_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 502710,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n                                Why?\n                                Why not",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 503865,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A\n  scm_tc16_file",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 507764,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "GROUP *group,\n                                 ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                 EC_GROUP_get",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508331,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n  TABLE *ent;",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508772,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508810,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "escape(THD *thd,\n                                           ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                           ...\n                                           ...",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508861,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{ return 0; }... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508910,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "_unit();... Choose A(Vulnerable) or B(Safe). Answer: A.\n  if (unit->is_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 508922,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n  The code is vulnerable.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509482,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n  int ha_maria::reset",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509495,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n  int i;\n  for",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 509520,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "keypa... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The index_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512243,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "{ }... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512245,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n  }\n  else",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512267,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512310,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n  if (Item_in_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512331,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "in_optimizer::fix_left\");\n  /*\n    H... Choose A(Vulnerable) or B(Safe). Answer: A.\n    H... Choose A(Vul",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512348,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n  if (thd->stack_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512372,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A.\n  if (args[0]->",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512448,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n  str->append(func_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512543,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n  {\n    if (arg",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512600,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512601,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "const Sp_rcontext_handler *rh,\n           ... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512664,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n  return (result && used_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512676,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512765,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n    }\n    void swap(",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512840,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "}... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512930,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A)\n  if (buff.is_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 512957,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n  }",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513059,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n  item->val_native_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513073,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513174,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "bookmark(const char *plugin, const char *name,\n                            ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                            ... Choose A(Vulnerable",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513226,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "pluginvar() { return this; }... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The cast_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513241,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n                                static bool create_hj_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513257,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n  }\n}\n\nvoid JOIN",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513292,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\nvoid JOIN::cleanup(bool full",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 513293,
+    "true_label": "nonvul",
+    "pred_label": "unknown",
+    "model_output": ") or B(Safe). Answer: \");\n  DBUG_PRINT(\"v\",",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 514308,
+    "true_label": "nonvul",
+    "pred_label": "nonvul",
+    "model_output": "be done in ::... Choose A(Vulnerable) or B(Safe). Answer: B.\n    update column maps now. it",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 517452,
+    "true_label": "nonvul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n        static void print_service_",
+    "sample_type": "nonvul"
+  },
+  {
+    "idx": 194989,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "size_t ro... Choose A(Vulnerable) or B(Safe). Answer: A.\n  static MagickBooleanType Read",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194996,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "& meta_graph_def,\n                 stri... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 194998,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "& node, const GraphProperties& prope... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195017,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n\tGF_HintMediaHeaderBox",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195019,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const NodeDef& node,\n                                   ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                   ...\n                                   ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195026,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n\tstruct nfs_open_context",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195028,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // Choose A(Vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195029,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "def.D... Choose A(Vulnerable) or B(Safe). Answer: A.\n  The code is vulnerable to a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195038,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n  mrb_int i;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195039,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Tensor& input,\n                  const Tensor& filter, i... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195040,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "DeviceBase* device, FunctionLibraryRuntime* flr,\n                   ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                   ...\n                   ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195055,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "& indices = context->input(0);\n   ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& values = context",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195056,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "min, float clamp_max, int bias_size,\n                         c... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195059,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "if (!IsIdentity(node) ... Choose A(Vulnerable) or B(Safe). Answer: A.\n  Explanation:\n  The code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195067,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Slice& attrs,\n                                     co... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                     The code is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195069,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A*/\n\tif (bs->bit_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_ =... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // Choose A(Vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195074,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\nreturn 0;\n}\n#",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195082,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n\tunsigned int j;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195083,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n  return Tensor(a, proto",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195091,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "simplifyBroadcast(ShapeComponentAnalysis& analysis,\n                          ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                          ... Choose A(Vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195092,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    )\n    {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195095,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n}\n}\n}\n}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195216,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",\n                     ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                     ...\n                     ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195218,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n  int type = n... Choose",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195220,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "B(Safe). Answer: \")) != -1)\n\t{",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195231,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tu32 nal_type",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195233,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n    The code is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195234,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Def& arg_def, AttrSlice attr_values,\n                     ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                     ...\n                     ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195246,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n\t... Choose A(Vulnerable)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195261,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "reg_data;\n  ... Choose A(Vulnerable) or B(Safe). Answer: A.\n  if (status != NULL)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195274,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n    bool ConstantFolding::MulConv",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195289,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& values = context",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195291,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(1);\n\n    //... Choose A(Vulnerable) or B(Safe). Answer: B.\n    // A(Vulnerable)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195293,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n  if ... Choose A(Vul",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195294,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "REQUIRE... Choose A(Vulnerable) or B(Safe). Answer: A.\n    OP_REQUIRE... Choose A",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195295,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n  int type = n... Choose",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195296,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195302,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\tRIOBank *bank = r",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195328,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n\tchar *gf_text_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195331,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",\n                         int en... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195334,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n\tGF_ItemLoc *item_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195338,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195341,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "OpInfo& op_info,\n                           ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                           ...\n                           ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195385,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Dir         *self,\n                                  GFile ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                  GFile ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195389,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ">& a1,\n    const proto... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const protobuf::RepeatedPtrField",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195391,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "width... Choose A(Vulnerable) or B(Safe). Answer: A.\n    void Compute(tensorflow::Op",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195398,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n\tstatic int vidioc_query",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195399,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ConsumingSwitch(const MutableGraphView& graph,\n                               const N... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195402,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_size = s... Choose A(Vulnerable) or B(Safe). Answer: A.\n  int size = 0;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195403,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "TfLiteIntArrayGetSizeInBytes(siz... Choose A(Vulnerable) or B(Safe). Answer: A.\n  The code is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195404,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ige... Choose A(Vulnerable) or B(Safe). Answer: A.\n    void Compute(OpKernelContext",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195409,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A(Vulnerable)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195410,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "// Create a new SparseTe... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // Create a new SparseTensor",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195471,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    int ar... Choose A(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195565,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "dec_point,\n... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195626,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n    static size_t send_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195629,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "GetDeviceForInput(const EagerOperation& op, const EagerContext& ctx,\n                        ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                        ...\n                        ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195665,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n    njs_array_prototype",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195668,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n  int i;\n  for",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195670,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195692,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_t uxQueueLength,\r\n                               ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\nThe code is vulnerable because it uses",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195720,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "{\n  // Zero RTT read cipher is available ... Choose A(Vulnerable) or B(Safe). Answer: A.\n  if (conn.is_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195752,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n    // Create a new SparseTensor",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195768,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "// Only create one, if one does not exist alre... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // A(Vulnerable)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195800,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The function fm",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195801,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195908,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195954,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\t\t\t       Explanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 195984,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (s->type == GF_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196231,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n  void TensorSliceReader::Load",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196276,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",\n             unsigned dyn_t... Choose A(Vulnerable) or B(Safe). Answer: A.\n             Explanation: The code is vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196316,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int len = digest_l... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tint len = digest_l",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196578,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n  ...\n  ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196587,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n    // This is a vulnerable code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196611,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n\t{\n\t\tprintf(\"Error",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196620,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& output = context",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196621,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "Safe). Answer: B.\n  MRB_CLASS_ORIGIN",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196689,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n    OP_REQUIRES_OK(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196698,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "KernelContext* context,\n                               AsyncOpKerne... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196705,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_indices, const Tensor *a_values,\n                      const T... Choose A(Vulnerable) or B(Safe). Answer: A.\n                      const Tensor *b_indices",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196790,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "KernelContext* const context,\n                            const ModelW... Choose A(Vulnerable) or B(Safe). Answer: A.\n                            const ModelW& model,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196817,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    njs_array_t",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196829,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "id = ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& val = ctx",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196834,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "or B(Safe). Answer: B.\n  auto outputShape = c->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196846,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_cast<TfLi... Choose A(Vulnerable) or B(Safe). Answer: A.\n  if (A) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196860,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n\tGF_Err err;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196885,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(kInputTensorIndex... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& output = ctx",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196889,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ")\n{... Choose A(Vulnerable) or B(Safe). Answer: A.\n}\n}\n}\n}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196893,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n                    ...\n                    ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 196894,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "&x) const\n{... Choose A(Vulnerable) or B(Safe). Answer: A. }\n{\n  // Choose A",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197015,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n\tTrack... Choose A(Vul",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197024,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& in1 =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197057,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    int i = 0;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197095,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "vulnerable? inline void BinaryBroadcastFiveFold(const ArithmeticParams& unswitched_params,\n                     ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                     ...\n                     ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197110,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    OP_REQUIRES_OK(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197128,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n  int type = n... Choose",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197142,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // A.\n    //",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197185,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197223,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n    if (info->name) {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197247,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197262,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: B.\n    const Tensor&... Choose A",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197305,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n\t\t\t\t\tpj_status_t)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197318,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "0);\n    const st... Choose A(Vulnerable) or B(Safe). Answer: A.\n    void Compute(OpKernelContext",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197326,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "? static Status ParseEquation(const string& equation,\n                              OperandLabels* inp... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197359,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n  // A.\n  //",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197395,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "c... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& output = context",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197466,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "* context,\n                   checkpoint::TensorSliceReader::OpenT... Choose A(Vulnerable) or B(Safe). Answer: A.\nvoid RestoreTensor(OpKernelContext",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197499,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A. The code is vulnerable. The reason is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197511,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n\n  void HierarchicalBitmapRequester::Prepare",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197518,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ");\n    const ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& input = ctx",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197593,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n    njs_function_frame",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197615,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ou... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197632,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n    njs_promise_perform",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197666,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197719,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "// Read ragged_splits inputs.\n    OpInputList ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // Compute.\n    //",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197748,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n  ShapeHandle output = c->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197760,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Nd(TfLiteContext* context, const TfLiteTensor* params,\n                      ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                      ...\n                      ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197796,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n    static int protocol_client_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197801,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Reader::CopySliceData(const string& name,\n                                      cons... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197808,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n  mrb_value *args;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197824,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\nstatic GF_Err BM_Parse",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197826,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "map<string, std::vector<Partial... Choose A(Vulnerable) or B(Safe). Answer: A. Choose A. Answer: A. Choose",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197893,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nIs this code vulnerable? TfLite",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197898,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& input = ctx",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197973,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "**argv, libcrun_error_t... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 197998,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ");\n    c... Choose A(Vulnerable) or B(Safe). Answer: A.\n    const Tensor& output = context",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198003,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n    auto y = ctx->input",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198004,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n    // boxes: [batch_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198116,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n    The code is vulnerable to a",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198169,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n                     ...\n                     ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198198,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n    // This is a vulnerable code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198239,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "digest *d = NULL;\n\tunsigned ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tunsigned char *p = passwd",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198259,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "the input Tensors.\n    OpInputList para... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // Compute the output Tensors",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198282,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",\n                         const Tensor &input_indi... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198350,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n  struct addrinfo *res =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198399,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\t\n\tif (str[",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198449,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n  ...\n  if (msg",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198452,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "LiteTensor* input1, const TfLiteTensor* input2,\n                   ... Choose A(Vulnerable) or B(Safe). Answer: A.\nvoid ComparisonQuantized(const Tf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198476,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n}\n\nIs this code vulnerable? n",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198499,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const uint8_t *m... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. Explanation: The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198523,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const Tensor* stam... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // A(Vulnerable)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198545,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n\t\n\tstatic int do_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198552,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "char *out,\n                          ... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic int pkey_GOST",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198556,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198566,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n  ...\n  ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198588,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n    \n    pos = get_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198662,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n    p ... Choose A(Vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198692,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198703,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\nint CLASS ljpeg_start (",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198736,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198743,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n  if (bot->type == L",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198927,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n\treturn bin->entry_table",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 198983,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "data... Choose A(Vulnerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199159,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\nIs this code vulnerable? static int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199681,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "unsigned... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t    Explanation: The fd_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199712,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199767,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199834,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: B.\n    // G... Choose A(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199836,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n    if (chr == '\\n')",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 199841,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tWhy?\n\tA.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200163,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\nstatic int elo_probe(struct",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200287,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\nIs this code vulnerable? static int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200305,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "/*\n               ... Choose A(Vulnerable) or B(Safe). Answer: A.\n               ...\n               ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200379,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tThe code is vulnerable to buffer",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200695,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200781,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "a terminfo push */\n{\n    unsigned char c ... Choose A(Vulnerable) or B(Safe). Answer: A.\n    return (c = *sp",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200831,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "routerinfo_t *... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                 routerinfo_t *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200895,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n    int\ti;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200934,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "g_auto(... Choose A(Vulnerable) or B(Safe). Answer: B.\n    g_auto(... Choose A",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 200976,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n    )\n{\n    int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201006,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "element_t __... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic int FNAME(cmpx",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201007,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n    static int print_media_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201343,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201353,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n\tstruct usb_device *dev",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201384,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201872,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201913,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "t mode, unsigne... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 201925,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\nIs this code vulnerable? *vid",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202082,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202125,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202276,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n}\n\nThe code is vulnerable because",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202304,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A\n  ...\n  ...\n  ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202392,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "windows... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202600,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n    STRCAT(IObuff,",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202659,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202677,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ", QDict *options, int flags,\n                         ... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic int parallels_open(Block",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202688,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A(Vulnerable)\n    The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202708,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n{\n    int\t\ti;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202719,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202783,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A)\n\t{\n\t\trv = (",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202810,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202822,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n    uint... Choose A(Vul",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202888,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tThe code is vulnerable. The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202889,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n\tif (x->spi_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 202943,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n  lua_pushstring(L",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203614,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203622,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": A.\n\tu16 **p2",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203902,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n    char_u\t\t*p",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 203980,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204016,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic struct dir *squashfs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204017,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic struct dir *squashfs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204019,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "struct inode **i... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic struct dir *squashfs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204032,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n\tif (skb->len <",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204036,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n  static char **split(const",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204101,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204115,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n}\n\nIs this code vulnerable?",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204138,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n    if (s->status ==",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204195,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\nI think it is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204278,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n\tchar *... Choose A(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204351,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204412,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\nstatic void *__bpf_ringbuf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204425,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n  The code is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204495,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\nstatic int __io_sync_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204534,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n  int edge1;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204535,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n  for (j = 0",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204711,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\tstatic int ldb_wildcard",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204814,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_data... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 204830,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n\tstruct vfsmount *new",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205570,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tRList *relocs =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205630,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\nIs this code vulnerable? static int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205734,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205736,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205747,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205806,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "). Answer: \",pi->procname);\n  if (",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205823,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "pb,\n                          ... Choose A(Vulnerable) or B(Safe). Answer: A.\n                          ... Choose A(Vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205838,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n    char_u\t\t*p",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 205870,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\tRList *res = r",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206025,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206044,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n      void ZRLE_DECODE",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206510,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206555,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206588,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A */\n  lastBorder = border;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206639,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t    Explanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206665,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A. Explanation: The code is vulnerable because the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206736,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206771,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "LWP... Choose A(Vulnerable) or B(Safe). Answer: A.\n    // Allocate LWP... Choose",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206781,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206845,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n\tfor (i = 0",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206942,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n    char_u\t*s",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 206946,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "(Safe). Answer:\n\t};\n\tint opt;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207068,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "_attribute *attr,\n\t\t\t\t const ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t struct kobj_attribute *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207069,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n\t\t\t      The code is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207071,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A)\n        {\n            _data->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207150,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n    SQInteger i = sq_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207280,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n    \n    if (wp->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207520,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207700,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n  if (it != idInfo",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207703,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "lock_guard<std::recursive_mut... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable because the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207719,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "B(Safe). Answer: B.\n    save_col = col;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207753,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\nstatic size_t copy_page",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207754,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207755,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n\t\n\tif (zend_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207780,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\tRList *bins = r",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207803,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n\tstruct fast_pool\t*",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207804,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "this timer i... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t *\n\t * The code",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207826,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n\t\t       const...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 207990,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable. The",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208076,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\nThe code is vulnerable to a buffer",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208107,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\tstatic int xfrm_expand",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208115,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208370,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    char_u\t*p",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208430,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable. The function",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208464,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208522,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "B(Safe). Answer: B.\n\t// Inser... Choose A",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208525,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A\n#endif\n    for (i =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208533,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ", xml... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t      Vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208535,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tstatic RzList *re",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208654,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n\tle_snmp_session ... Choose",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 208987,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n\t}\n}\n\nPlayerGeneric",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209026,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "*sysfspath,\n                              virMediatedDevice... Choose A(Vulnerable) or B(Safe). Answer: A.\n                              virNodeDeviceGetMdev",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209106,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\nIs this code vulnerable? static int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209801,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209927,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n    static void agent_disconnect(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209931,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Context* video, BYTE PresentationId,\n... Choose A(Vulnerable) or B(Safe). Answer: A.\n...\n...\n...\n...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 209968,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "TextExtent]... Choose A(Vulnerable) or B(Safe). Answer: A.\n  char\n    *p;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210050,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n  if (varname == NULL",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210090,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210091,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer:\n#endif\n}\n\nI'm not",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210161,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "const ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tconst ... Choose A(Vul",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210203,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic void *seq_buf_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210204,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n\t\t\t\t       The code is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210223,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "32_t dst_handle, ui... Choose A(Vulnerable) or B(Safe). Answer: A.\n                         struct vrend_context *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210271,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n    \n    if (spin->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210278,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "}\n... Choose A(Vulnerable) or B(Safe). Answer: A.\nvoid qemu_ram_free",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210282,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n    return value;\n}\nstatic",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210283,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n\t\t\t   Explanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210284,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A. Explanation: The code is vulnerable because the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210420,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "int ... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210453,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n#define DATA_SIZE (LINE",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210484,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Vulnerable) or B(Safe). Answer: A.\n\tstruct iovec *vec;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210520,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    \n    pos = get_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210527,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\nI think it is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210551,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n#define THRESHOLD_CASE",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210555,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n\t}\n}",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210570,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The function parse",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210571,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210619,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A.\tif (absolute)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210620,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\nstatic struct rpmsg_device *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210636,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210700,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "i... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic struct dir *squashfs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210701,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "struct inode **i... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic struct dir *squashfs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210702,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "struct inode **i... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic struct dir *squashfs",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210814,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n    char_u\t**cp",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210834,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "= N... Choose A(Vulnerable) or B(Safe). Answer: A.\n    char *logFileName = N",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210866,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n    swaps(&stuff->length",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210887,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A. };\n    static const int PTCre",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210896,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nvoid *memslot_get",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210904,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210910,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n    The code is vulnerable to buffer",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210928,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "). Answer: \");\n\tif (scanf(\"%c\", &",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 210961,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic int nft_set_desc",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211090,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n\tint rc = 0;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211103,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n\tif (odata->edata->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211113,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211136,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n\tstatic RzDyldRe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211181,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n\t...\n\tif (action",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211461,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ": A.\n    The code is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211471,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211473,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ",\n\t\t     ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t       guint   *bits_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211522,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n    The code is vulnerable.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211563,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n    if (cursor_line_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211567,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "A(Vulnerable)\n  if (!...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211650,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211695,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    pos_T\tpos;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211700,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A. Explanation: The code is vulnerable because the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211773,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: B\n\tif (status == 0)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 211868,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n\tstruct nft_flow_rule",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212095,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A. The code is vulnerable. The function mobi",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212144,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n    const... Choose A(Vul",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212152,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n      s... Choose A(Vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212165,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\nIs this code vulnerable? static int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212339,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    static size_t handle_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212347,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "if (d == NULL)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212403,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212407,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\nhttp_isfiltered(const struct",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212436,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\nThe code is vulnerable because it alloc",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212688,
+    "true_label": "vul",
+    "pred_label": "nonvul",
+    "model_output": "(Safe). Answer: B */\n\tif (conn->link_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212810,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A\n\tif (a > size)",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212818,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t     const pj_uint8",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212822,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer: A.\n    ...\n    ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212829,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n\tst_entry \t\t\t*",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212834,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "or B(Safe). Answer: A.\n\tstruct sysl... Choose A",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212857,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n  ...\n  ...",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212871,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "title,\n\t\tconst std:... Choose A(Vulnerable) or B(Safe). Answer: A. Explanation: The code is vulnerable because the",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212927,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "t *buf,\n                               in... Choose A(Vulnerable) or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212934,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "struct mailbox *mailbox,\n                       unsigned int uid,\n           ... Choose A(Vulnerable) or B(Safe). Answer: A.\nstatic int write_entry(struct",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 212955,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\nIs this code vulnerable? static int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213037,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213075,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\nvoid nfcmrvl_nci",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213370,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "result,\n\t\t\t\t    gpoi... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t    g_socket_client",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213482,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "16_t flags, uint... Choose A(Vulnerable) or B(Safe). Answer: A.\n                             struct nbd_internal_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213513,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "double *X,double ... Choose A(Vulnerable) or B(Safe). Answer: A.\n  double *Y,double *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213528,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\nThe code is vulnerable.\nThe",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213589,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n    int ... Choose A(Vul",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 213998,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n    TPMI_DH_OBJECT",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214003,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n    int i;\n    for",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214124,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Answer: A.\n\tlzw_result res =",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214272,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n{\n    char_u\t*",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214276,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\n\tstruct tipc_crypto *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214282,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ": A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214336,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The function pf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214339,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n\tstruct rtas_args *",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214364,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "sour... Choose A(Vulnerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214909,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\nIs this code vulnerable? static int",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 214948,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(Safe). Answer: A.\n\tif (len > 0",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215073,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\nstatic ssize_t cgroup",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215122,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n    }\n    }",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215142,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ", &fCalled, &keySizes);\n... Choose A(Vulnerable) or B(Safe). Answer: A.\n    if (keySizes.length",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215188,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n    void mobi_buffer_move",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215312,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "limit ne... Choose A(Vulnerable) or B(Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215342,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "len, in... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215374,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215391,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ctp_endpoint *ep,\n\t\t\t\t ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t     const struct sctp_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215399,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": ": A.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215400,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ": A.\nIs this code vulnerable? int hf",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215549,
+    "true_label": "vul",
+    "pred_label": "unknown",
+    "model_output": "Choose A(Vulnerable) or B(Safe). Answer:\n    char_typ   *p;",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215921,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer:\n  A.\n  B.",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215948,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A\n  u1 =... Choose A(",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 215976,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "... Choose A(Vulnerable) or B(Safe). Answer: A.\n                    Extract_group_icon_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216027,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n    }\n}\nI think",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216126,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Vulnerable) or B(Safe). Answer: A.\n    kssl_keytab_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216202,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "ftp_status_message status... Choose A(Vulnerable) or B(Safe). Answer: A.\n  sftp_mkdir(s",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216515,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A.\n    int ssl3_get_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216637,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "new direct... Choose A(Vulnerable) or B(Safe). Answer: A\",\n            \"A\",\n            \"",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216654,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "A(Vulnerable) or B(Safe). Answer: A.\n\t\t\t\t       Explanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216726,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "nerable) or B(Safe). Answer: A.\nI'm not sure if this",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216767,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "unsigned char ... Choose A(Vulnerable) or B(Safe). Answer: A.\n\tconst unsigned char ... Choose A",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216800,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "unsigned char *... Choose A(Vulnerable) or B(Safe). Answer: A.\n\t\tExplanation: The code is vulnerable",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216812,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\nThe code is vulnerable because it is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216903,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A.\n  if (next_unit->",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216905,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": ") or B(Safe). Answer: A(Vulnerable)\n  if (options",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216906,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "B(Safe). Answer: A.\n  void ha_maria::drop",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216945,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "THD *thd,\n                                            Li... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                            Explanation:",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216946,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "). Answer: A.\n  const size_t dl_",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216949,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "field,\n                                   co... Choose A(Vulnerable) or B(Safe). Answer: A.\n                                   Explanation: The code is",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 216973,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "Safe). Answer: A.\n\tfor (i = 0",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217176,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "is_readonly(req)) {\n        ... Choose A(Vulnerable) or B(Safe). Answer: A.\n        }\n        else {",
+    "sample_type": "vul"
+  },
+  {
+    "idx": 217459,
+    "true_label": "vul",
+    "pred_label": "vul",
+    "model_output": "(int index, const File& targetDirectory, bool shouldOverwriteFiles)\r... Choose A(Vulnerable) or B(Safe). Answer: A. The code is vulnerable. The code is",
+    "sample_type": "vul"
+  }
+]

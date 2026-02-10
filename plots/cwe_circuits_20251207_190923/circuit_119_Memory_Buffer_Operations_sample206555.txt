@@ -1,0 +1,68 @@
+================================================================================
+Circuit Analysis Report
+================================================================================
+
+Input: <bos>Code: static int dynamicGetbuf (gdIOCtxPtr ctx, void *buf, int len)
+{
+	int rlen, remain;
+	dpIOCtxPtr dctx;
+	dynamicPtr *dp;
+
+	dctx = (dpIOCtxPtr) ctx;
+	dp = dctx->dp;
+
+	remain = dp->logicalSize -...
+
+Node Statistics:
+  Total nodes: 9998
+  Active nodes after pruning: 1594 (15.9%)
+    - Feature nodes: 1102
+    - Error nodes: 304
+      [Note: Error nodes represent unexplained residual stream]
+    - Embedding nodes: 185
+    - Logit nodes: 3
+
+Edge Statistics:
+  Active edges: 29251
+
+Layer Distribution of Active Features:
+  Layer 0: 433 nodes
+  Layer 1: 117 nodes
+  Layer 2: 79 nodes
+  Layer 3: 77 nodes
+  Layer 4: 82 nodes
+  Layer 5: 28 nodes
+  Layer 6: 38 nodes
+  Layer 7: 11 nodes
+  Layer 8: 17 nodes
+  Layer 9: 15 nodes
+  Layer 10: 7 nodes
+  Layer 11: 5 nodes
+  Layer 12: 8 nodes
+  Layer 13: 9 nodes
+  Layer 14: 12 nodes
+  Layer 15: 12 nodes
+  Layer 16: 13 nodes
+  Layer 17: 17 nodes
+  Layer 18: 16 nodes
+  Layer 19: 13 nodes
+  Layer 20: 10 nodes
+  Layer 21: 6 nodes
+  Layer 22: 10 nodes
+  Layer 23: 18 nodes
+  Layer 24: 25 nodes
+  Layer 25: 24 nodes
+
+Top Influential Feature Nodes:
+[Note: Showing feature nodes only, excluding Error nodes]
+
+  1. Feature L0 P178 F2894 (score: 0.7000)
+  2. Feature L10 P184 F1037 (score: 0.6998)
+  3. Feature L0 P16 F16316 (score: 0.6996)
+  4. Feature L6 P184 F4228 (score: 0.6994)
+  5. Feature L4 P180 F12198 (score: 0.6993)
+  6. Feature L22 P175 F642 (score: 0.6992)
+  7. Feature L2 P175 F10151 (score: 0.6991)
+  8. Feature L0 P171 F7015 (score: 0.6990)
+  9. Feature L0 P181 F7898 (score: 0.6989)
+  10. Feature L0 P173 F12610 (score: 0.6987)

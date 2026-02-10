@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "prompt": "France's capital city is called",
+    "timestamp": "2025-08-26T02:09:03.853658"
+  },
+  "decision_trace": {
+    "input_processing": [
+      {
+        "position": 0,
+        "token": "<bos>",
+        "interpretation": "Token 0: '<bos>' - Subject identification"
+      },
+      {
+        "position": 1,
+        "token": "France",
+        "interpretation": "Token 1: 'France' - Context word"
+      },
+      {
+        "position": 2,
+        "token": "'",
+        "interpretation": "Token 2: ''' - Relationship/attribute"
+      },
+      {
+        "position": 3,
+        "token": "s",
+        "interpretation": "Token 3: 's' - Context word"
+      },
+      {
+        "position": 4,
+        "token": " capital",
+        "interpretation": "Token 4: ' capital' - Context word"
+      },
+      {
+        "position": 5,
+        "token": " city",
+        "interpretation": "Token 5: ' city' - Context word"
+      },
+      {
+        "position": 6,
+        "token": " is",
+        "interpretation": "Token 6: ' is' - Context word"
+      },
+      {
+        "position": 7,
+        "token": " called",
+        "interpretation": "Token 7: ' called' - Context word"
+      }
+    ],
+    "layer_by_layer_reasoning": [
+      {
+        "layer": "unknown",
+        "features_activated": 6695,
+        "max_activation": 0,
+        "reasoning_type": "unknown_processing",
+        "evidence": [],
+        "description": "Layer unknown: Processing information"
+      }
+    ],
+    "final_decision": {
+      "chosen_answer": {
+        "token": " Paris",
+        "probability": 0.7509765625,
+        "rank": 1
+      },
+      "rejected_alternatives": [
+        {
+          "token": " \"",
+          "probability": 0.03857421875,
+          "rank": 2
+        },
+        {
+          "token": " ",
+          "probability": 0.037994384765625,
+          "rank": 3
+        },
+        {
+          "token": " the",
+          "probability": 0.032989501953125,
+          "rank": 4
+        },
+        {
+          "token": " a",
+          "probability": 0.01739501953125,
+          "rank": 5
+        }
+      ],
+      "decision_margin": 0.71240234375
+    },
+    "decision_confidence": {
+      "level": "high",
+      "probability": 0.7509765625,
+      "certainty_explanation": "Model is high confident in answer ' Paris'"
+    },
+    "reasoning_chain": []
+  },
+  "reasoning_chain": [
+    {
+      "step": 1,
+      "stage": "input_analysis",
+      "description": "AI reads input: '<bos>' + 'France' + ''' + 's' + ' capital' + ' city' + ' is' + ' called'",
+      "details": [
+        "Token 0: '<bos>' - Subject identification",
+        "Token 1: 'France' - Context word",
+        "Token 2: ''' - Relationship/attribute",
+        "Token 3: 's' - Context word",
+        "Token 4: ' capital' - Context word",
+        "Token 5: ' city' - Context word",
+        "Token 6: ' is' - Context word",
+        "Token 7: ' called' - Context word"
+      ]
+    },
+    {
+      "step": 2,
+      "stage": "unknown_processing",
+      "description": "Layer unknown: Processing information",
+      "evidence": "6695 features activated, max strength: 0.000"
+    },
+    {
+      "step": 3,
+      "stage": "final_decision",
+      "description": "AI decides on ' Paris' with 0.751 confidence",
+      "alternatives_considered": [
+        "' \"' (0.039)",
+        "' ' (0.038)"
+      ]
+    }
+  ],
+  "decision_summary": {
+    "query": "France's capital city is called",
+    "decision_process": "For the query 'France's capital city is called', the AI decided on ' Paris' through a 3-step reasoning process with 75.1% confidence.",
+    "key_reasoning_steps": [
+      "Step 1: AI reads input: '<bos>' + 'France' + ''' + 's' + ' capital' + ' city' + ' is' + ' called'",
+      "Step 2: Layer unknown: Processing information",
+      "Step 3: AI decides on ' Paris' with 0.751 confidence"
+    ],
+    "confidence_assessment": "Model is high confident in answer ' Paris'",
+    "decision_factors": [
+      "Unknown Processing: 6695 features"
+    ]
+  }
+}

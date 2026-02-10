@@ -1,0 +1,152 @@
+{
+  "baseline": {
+    "tp_correct": 37,
+    "tp_total": 71,
+    "tn_correct": 91,
+    "tn_total": 100,
+    "tp_accuracy": 0.5211267605633803,
+    "tn_accuracy": 0.91,
+    "overall_accuracy": 0.7485380116959064
+  },
+  "layer_ablation": {
+    "layer_6": {
+      "tp_correct": 4,
+      "tp_total": 71,
+      "tn_correct": 96,
+      "tn_total": 100,
+      "tp_accuracy": 0.056338028169014086,
+      "tn_accuracy": 0.96,
+      "overall_accuracy": 0.5847953216374269
+    },
+    "layer_7": {
+      "tp_correct": 1,
+      "tp_total": 71,
+      "tn_correct": 52,
+      "tn_total": 100,
+      "tp_accuracy": 0.014084507042253521,
+      "tn_accuracy": 0.52,
+      "overall_accuracy": 0.30994152046783624
+    },
+    "layer_10": {
+      "tp_correct": 7,
+      "tp_total": 71,
+      "tn_correct": 79,
+      "tn_total": 100,
+      "tp_accuracy": 0.09859154929577464,
+      "tn_accuracy": 0.79,
+      "overall_accuracy": 0.5029239766081871
+    },
+    "layer_11": {
+      "tp_correct": 1,
+      "tp_total": 71,
+      "tn_correct": 48,
+      "tn_total": 100,
+      "tp_accuracy": 0.014084507042253521,
+      "tn_accuracy": 0.48,
+      "overall_accuracy": 0.28654970760233917
+    },
+    "layer_1_control": {
+      "tp_correct": 23,
+      "tp_total": 71,
+      "tn_correct": 47,
+      "tn_total": 100,
+      "tp_accuracy": 0.323943661971831,
+      "tn_accuracy": 0.47,
+      "overall_accuracy": 0.4093567251461988
+    },
+    "layer_2_control": {
+      "tp_correct": 3,
+      "tp_total": 71,
+      "tn_correct": 62,
+      "tn_total": 100,
+      "tp_accuracy": 0.04225352112676056,
+      "tn_accuracy": 0.62,
+      "overall_accuracy": 0.38011695906432746
+    },
+    "layer_15_control": {
+      "tp_correct": 0,
+      "tp_total": 71,
+      "tn_correct": 97,
+      "tn_total": 100,
+      "tp_accuracy": 0.0,
+      "tn_accuracy": 0.97,
+      "overall_accuracy": 0.5672514619883041
+    },
+    "layer_16_control": {
+      "tp_correct": 4,
+      "tp_total": 71,
+      "tn_correct": 76,
+      "tn_total": 100,
+      "tp_accuracy": 0.056338028169014086,
+      "tn_accuracy": 0.76,
+      "overall_accuracy": 0.4678362573099415
+    }
+  },
+  "head_ablation": {
+    "L0H2": {
+      "tp_correct": 37,
+      "tp_total": 71,
+      "tn_correct": 91,
+      "tn_total": 100,
+      "tp_accuracy": 0.5211267605633803,
+      "tn_accuracy": 0.91,
+      "overall_accuracy": 0.7485380116959064
+    },
+    "L5H2": {
+      "tp_correct": 37,
+      "tp_total": 71,
+      "tn_correct": 91,
+      "tn_total": 100,
+      "tp_accuracy": 0.5211267605633803,
+      "tn_accuracy": 0.91,
+      "overall_accuracy": 0.7485380116959064
+    },
+    "L2H2": {
+      "tp_correct": 37,
+      "tp_total": 71,
+      "tn_correct": 91,
+      "tn_total": 100,
+      "tp_accuracy": 0.5211267605633803,
+      "tn_accuracy": 0.91,
+      "overall_accuracy": 0.7485380116959064
+    }
+  },
+  "neuron_ablation": {
+    "layer_6_neurons": {
+      "tp_correct": 39,
+      "tp_total": 71,
+      "tn_correct": 92,
+      "tn_total": 100,
+      "tp_accuracy": 0.5492957746478874,
+      "tn_accuracy": 0.92,
+      "overall_accuracy": 0.7660818713450293
+    },
+    "layer_7_neurons": {
+      "tp_correct": 37,
+      "tp_total": 71,
+      "tn_correct": 91,
+      "tn_total": 100,
+      "tp_accuracy": 0.5211267605633803,
+      "tn_accuracy": 0.91,
+      "overall_accuracy": 0.7485380116959064
+    },
+    "layer_10_neurons": {
+      "tp_correct": 36,
+      "tp_total": 71,
+      "tn_correct": 91,
+      "tn_total": 100,
+      "tp_accuracy": 0.5070422535211268,
+      "tn_accuracy": 0.91,
+      "overall_accuracy": 0.7426900584795322
+    },
+    "layer_11_neurons": {
+      "tp_correct": 37,
+      "tp_total": 71,
+      "tn_correct": 91,
+      "tn_total": 100,
+      "tp_accuracy": 0.5211267605633803,
+      "tn_accuracy": 0.91,
+      "overall_accuracy": 0.7485380116959064
+    }
+  }
+}

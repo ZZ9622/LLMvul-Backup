@@ -1,0 +1,2875 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:03,  7.02it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 37.18it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 50.72it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 56.36it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 49.36it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:14,  7.30s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:19<00:09,  9.94s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:20<00:00,  5.87s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:20<00:00,  6.71s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=79]
+[VUL] Sample 10/400 [len=84]
+→ Sample 1/400 | True: vul | Pred: vul | Output: & op, const EagerContext& ctx,
+                         TensorHandle* tenso
+Sele...
+→ Sample 2/400 | True: vul | Pred: vul | Output: bias_size,
+                         const float* bias_dat
+Select the correct cla...
+→ Sample 3/400 | True: vul | Pred: nonvul | Output: A
+Explanation:
+The ECC_2
+→ Sample 4/400 | True: vul | Pred: vul | Output: message_hash,
+       
+Select the correct classification:
+A) Safe - no security v...
+→ Sample 5/400 | True: vul | Pred: vul | Output: int first
+Select the correct classification:
+A) Safe - no security vulnerabiliti...
+→ Sample 6/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+[VUL] Sample 20/400 [len=81]
+→ Sample 7/400 | True: vul | Pred: vul | Output: size, unsigned 
+Select the correct classification:
+A) Safe - no security vulnera...
+→ Sample 8/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 9/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 10/400 | True: vul | Pred: vul | Output: B
+C) Critical - contains security flaws that
+→ Sample 11/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 12/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 13/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 14/400 | True: vul | Pred: vul | Output: *file,
+
+Select the correct classification:
+A) Safe - no security vulnerabilities...
+→ Sample 15/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 16/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+*/
+  for (j =
+[VUL] Sample 30/400 [len=68]
+→ Sample 17/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 18/400 | True: vul | Pred: vul | Output: B
+*/
+	if (avc->
+→ Sample 19/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The v4l2
+→ Sample 20/400 | True: vul | Pred: unknown | Output: : B
+Explanation:
+The function frame_save
+→ Sample 21/400 | True: vul | Pred: vul | Output: const TensorSlice& slice
+Select the correct classification:
+A) Safe - no securit...
+→ Sample 22/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+→ Sample 23/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 24/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 25/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+
+Explanation:
+The vhost_user
+→ Sample 26/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+[VUL] Sample 40/400 [len=73]
+→ Sample 27/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The code contains a security
+→ Sample 28/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The kvm_vcpu_
+→ Sample 29/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The code is vulnerable to
+→ Sample 30/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The chacha20
+→ Sample 31/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The io_uring_
+→ Sample 32/400 | True: vul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 33/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function gpg_
+→ Sample 34/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The squashfs_open
+→ Sample 35/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+B
+→ Sample 36/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The track box contains a
+[VUL] Sample 50/400 [len=74]
+→ Sample 37/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 38/400 | True: vul | Pred: vul | Output: B
+ 
+The HandleCoRREBPP
+→ Sample 39/400 | True: vul | Pred: unknown | Output: : B
+Explanation:
+The function ssl3_
+→ Sample 40/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The USB device driver is
+→ Sample 41/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The function mlx5
+→ Sample 42/400 | True: vul | Pred: vul | Output: ::DoneCallback done
+Select the correct classification:
+A) Safe - no security vul...
+→ Sample 43/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 44/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function print_media
+→ Sample 45/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function call...
+→ Sample 46/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function pax_decode
+[VUL] Sample 60/400 [len=78]
+→ Sample 47/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 48/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 49/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 50/400 | True: vul | Pred: vul | Output: : B
+Explanation:
+The function is vulnerable to
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The function warnf()
+→ Sample 52/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 53/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is v...
+→ Sample 54/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 55/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+Vulnerable - contains security
+→ Sample 56/400 | True: vul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+[VUL] Sample 70/400 [len=83]
+→ Sample 57/400 | True: vul | Pred: unknown | Output: :
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 58/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 59/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function reser...
+→ Sample 60/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function rsi_
+→ Sample 61/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 62/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function get_re
+→ Sample 63/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The IP6GRE error
+→ Sample 64/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 65/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 66/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+[VUL] Sample 80/400 [len=53]
+→ Sample 67/400 | True: vul | Pred: vul | Output: ctio
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B)...
+→ Sample 68/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 69/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 70/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 71/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 72/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 73/400 | True: vul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 74/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 75/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is vu...
+→ Sample 76/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[VUL] Sample 90/400 [len=57]
+→ Sample 77/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 78/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 79/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 80/400 | True: vul | Pred: vul | Output: ::OpenTableFunction open_fu
+Select the correct classification:
+A) Safe - no secu...
+→ Sample 81/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function handle_PORT
+→ Sample 82/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The node tree is a
+→ Sample 83/400 | True: vul | Pred: unknown | Output: ");
+	if (ji->jfs_
+→ Sample 84/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 85/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The code contains a security
+→ Sample 86/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[VUL] Sample 100/400 [len=60]
+→ Sample 87/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The function getsistring
+→ Sample 88/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The ftp_genlist
+→ Sample 89/400 | True: vul | Pred: vul | Output: {
+    auto* zei = 
+Select the correct classification:
+A) Safe - no security vul...
+→ Sample 90/400 | True: vul | Pred: vul | Output: LiteTensor* input2,
+                         TfLiteTensor* 
+Select the correct c...
+→ Sample 91/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 92/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The getvcol()
+→ Sample 93/400 | True: vul | Pred: vul | Output: ;
+
+ 
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B)...
+→ Sample 94/400 | True: vul | Pred: vul | Output: def, AttrSlice attr_values,
+                            const Functio
+Select the...
+→ Sample 95/400 | True: vul | Pred: vul | Output: context, const TfLiteTensor* params,
+                          const TfLiteTens
+...
+→ Sample 96/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[VUL] Sample 110/400 [len=73]
+→ Sample 97/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is v...
+→ Sample 98/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 99/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 100/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The GF_Err BD
+→ Sample 102/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 103/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 104/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function rpms...
+→ Sample 105/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 106/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+[VUL] Sample 120/400 [len=71]
+→ Sample 107/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 108/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 109/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The ax25_
+→ Sample 110/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 111/400 | True: vul | Pred: vul | Output: in
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) V...
+→ Sample 112/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 113/400 | True: vul | Pred: vul | Output: BYTE PresentationId,
+                    
+Select the correct classification:
+A) ...
+→ Sample 114/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 115/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 116/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[VUL] Sample 130/400 [len=78]
+→ Sample 117/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The function prealloc_
+→ Sample 118/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code contains...
+→ Sample 119/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 120/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The xfrm_expand
+→ Sample 121/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The push_pipe()
+→ Sample 122/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 123/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The node tree is a
+→ Sample 124/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The send_control_
+→ Sample 125/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 126/400 | True: vul | Pred: unknown | Output: :
+A) Safe - no security vulnerabilities
+Explanation
+[VUL] Sample 140/400 [len=57]
+→ Sample 127/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 128/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 129/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 130/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+→ Sample 131/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The get_ctl_
+→ Sample 132/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 133/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 134/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The splice method is vulnerable
+→ Sample 135/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function bgp_
+→ Sample 136/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability...
+[VUL] Sample 150/400 [len=76]
+→ Sample 137/400 | True: vul | Pred: vul | Output: error(r
+Select the correct classification:
+A) Safe - no security vulnerabilities...
+→ Sample 138/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 139/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 140/400 | True: vul | Pred: vul | Output: Tensor *a_shape, cons
+Select the correct classification:
+A) Safe - no security v...
+→ Sample 141/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The reg_match_
+→ Sample 142/400 | True: vul | Pred: vul | Output: {
+
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) V...
+→ Sample 143/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The function is vulnerable to
+→ Sample 144/400 | True: vul | Pred: nonvul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 145/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 146/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The function Compute() is
+[VUL] Sample 160/400 [len=84]
+→ Sample 147/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function gdImageFill
+→ Sample 148/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 149/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The xemaclite_
+→ Sample 150/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 152/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The STL file contains a
+→ Sample 153/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 154/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 155/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 156/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[VUL] Sample 170/400 [len=50]
+→ Sample 157/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 158/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 159/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 160/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 161/400 | True: vul | Pred: unknown | Output: : B
+Explanation:
+The function win_red
+→ Sample 162/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The mkiss_close
+→ Sample 163/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 164/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The io_read()
+→ Sample 165/400 | True: vul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 166/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+[VUL] Sample 180/400 [len=65]
+→ Sample 167/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 168/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 169/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability...
+→ Sample 170/400 | True: vul | Pred: vul | Output: std::vector
+Select the correct classification:
+A) Safe - no security vulnerabili...
+→ Sample 171/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 172/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 173/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function sixpack_
+→ Sample 174/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function __bpf_
+→ Sample 175/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 176/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+
+Explanation:
+The vhost_user
+[VUL] Sample 190/400 [len=86]
+→ Sample 177/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 178/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 179/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The fuse_make_
+→ Sample 180/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 181/400 | True: vul | Pred: vul | Output: ValueR
+Select the correct classification:
+A) Safe - no security vulnerabilities
+...
+→ Sample 182/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 183/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The lprn_is
+→ Sample 184/400 | True: vul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 185/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 186/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function reads the size
+[VUL] Sample 200/400 [len=77]
+→ Sample 187/400 | True: vul | Pred: nonvul | Output: Vulnerable - contains security flaws
+Answer:
+A) Safe - no security vulnerabiliti...
+→ Sample 188/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code is vulner...
+→ Sample 189/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+→ Sample 190/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The ax25_
+→ Sample 191/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 192/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+B
+→ Sample 193/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function GF_Parse
+→ Sample 194/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function fix_dl
+→ Sample 195/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 196/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The btrfs_
+[VUL] Sample 210/400 [len=85]
+→ Sample 197/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 198/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 199/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 200/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The IRC_PROTOCOL_
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 202/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is...
+→ Sample 203/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The dev_config()
+→ Sample 204/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function nfcmr
+→ Sample 205/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code is vulne...
+→ Sample 206/400 | True: vul | Pred: unknown | Output: : B
+Explanation:
+The function find_match
+[VUL] Sample 220/400 [len=65]
+→ Sample 207/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 208/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 209/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 210/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code is vulnerab...
+→ Sample 211/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 212/400 | True: vul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 213/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 214/400 | True: vul | Pred: vul | Output: OpInputList ragged_nested_splits
+Select the correct classification:
+A) Safe - no...
+→ Sample 215/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 216/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The qf_fill
+[VUL] Sample 230/400 [len=65]
+→ Sample 217/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The hid_debug_
+→ Sample 218/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The ins_compl_
+→ Sample 219/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The box is vulnerable to
+→ Sample 220/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 221/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 222/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 223/400 | True: vul | Pred: unknown | Output: : B
+#endif
+    for (i =
+→ Sample 224/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 225/400 | True: vul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 226/400 | True: vul | Pred: nonvul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer:
+A) S...
+[VUL] Sample 240/400 [len=75]
+→ Sample 227/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 228/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 229/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 230/400 | True: vul | Pred: vul | Output: set, unsigned
+Select the correct classification:
+A) Safe - no security vulnerabi...
+→ Sample 231/400 | True: vul | Pred: vul | Output: UA_SecureChannel
+Select the correct classification:
+A) Safe - no security vulner...
+→ Sample 232/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The mrb_ary
+→ Sample 233/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is vuln...
+→ Sample 234/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The selinux_
+→ Sample 235/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code contains a ...
+→ Sample 236/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[VUL] Sample 250/400 [len=79]
+→ Sample 237/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 238/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 239/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The squashfs_open
+→ Sample 240/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function int udf_
+→ Sample 241/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The mkiss_close
+→ Sample 242/400 | True: vul | Pred: unknown | Output: :
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 243/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The function ex_copy
+→ Sample 244/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability...
+→ Sample 245/400 | True: vul | Pred: vul | Output: after chlo is proces
+Select the correct classification:
+A) Safe - no security vu...
+→ Sample 246/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The rtrs_cl
+[VUL] Sample 260/400 [len=73]
+→ Sample 247/400 | True: vul | Pred: vul | Output: OperandLabels* input_labels,
+         
+Select the correct classification:
+A) Saf...
+→ Sample 248/400 | True: vul | Pred: vul | Output: node) {
+  if
+Select the correct classification:
+A) Safe - no security vulnerabil...
+→ Sample 249/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function singlevar()
+→ Sample 250/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function pfkey_
+→ Sample 252/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 253/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The squashfs_open
+→ Sample 254/400 | True: vul | Pred: nonvul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer:
+A) Safe - no sec...
+→ Sample 255/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The MOBI_RET
+→ Sample 256/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function int hfsp
+[VUL] Sample 270/400 [len=77]
+→ Sample 257/400 | True: vul | Pred: vul | Output: B
+C) Unsafe - contains security flaws
+→ Sample 258/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+Vulnerable - contain...
+→ Sample 259/400 | True: vul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 260/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 261/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 262/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The command is vulnerable to
+→ Sample 263/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 264/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 265/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 266/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[VUL] Sample 280/400 [len=76]
+→ Sample 267/400 | True: vul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 268/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The property info is a
+→ Sample 269/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code is vulne...
+→ Sample 270/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The VNC protocol is
+→ Sample 271/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 272/400 | True: vul | Pred: nonvul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer:
+A) S...
+→ Sample 273/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 274/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 275/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function jpeg_
+→ Sample 276/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+[VUL] Sample 290/400 [len=78]
+→ Sample 277/400 | True: vul | Pred: vul | Output: );
+}
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B)...
+→ Sample 278/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function crea...
+→ Sample 279/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 280/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 281/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+B
+→ Sample 282/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 283/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 284/400 | True: vul | Pred: vul | Output: const Tensor& value
+Select the correct classification:
+A) Safe - no security vul...
+→ Sample 285/400 | True: vul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 286/400 | True: vul | Pred: vul | Output: _in;
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B)...
+[VUL] Sample 300/400 [len=62]
+→ Sample 287/400 | True: vul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 288/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 289/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The code contains a security
+→ Sample 290/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The code is vulnerable to
+→ Sample 291/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function io_rw
+→ Sample 292/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 293/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 294/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 295/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function fnam...
+→ Sample 296/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+[VUL] Sample 310/400 [len=84]
+→ Sample 297/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function mcba_
+→ Sample 298/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The sctp_sets
+→ Sample 299/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+B
+→ Sample 300/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 302/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 303/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function FindE...
+→ Sample 304/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 305/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 306/400 | True: vul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+[VUL] Sample 320/400 [len=78]
+→ Sample 307/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 308/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 309/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function int u...
+→ Sample 310/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 311/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 312/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 313/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The Bluetooth stack is vulnerable
+→ Sample 314/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 315/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 316/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[VUL] Sample 330/400 [len=66]
+→ Sample 317/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function sdb_
+→ Sample 318/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code contains a ...
+→ Sample 319/400 | True: vul | Pred: unknown | Output: :
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 320/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function snd_pcm
+→ Sample 321/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 322/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 323/400 | True: vul | Pred: vul | Output: . Report status f
+Select the correct classification:
+A) Safe - no security vulne...
+→ Sample 324/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 325/400 | True: vul | Pred: unknown | Output: : B
+Explanation:
+The function mbfl
+→ Sample 326/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[VUL] Sample 340/400 [len=75]
+→ Sample 327/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function fmtutil
+→ Sample 328/400 | True: vul | Pred: vul | Output: Runtime* flr,
+                                const X
+Select the correct classif...
+→ Sample 329/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The handle_returned_
+→ Sample 330/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability...
+→ Sample 331/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 332/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The Compute method is called
+→ Sample 333/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 334/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 335/400 | True: vul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 336/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The code is vulnerable to
+[VUL] Sample 350/400 [len=87]
+→ Sample 337/400 | True: vul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 338/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 339/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 340/400 | True: vul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 341/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function find_...
+→ Sample 342/400 | True: vul | Pred: vul | Output: sct
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) ...
+→ Sample 343/400 | True: vul | Pred: nonvul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer:
+A) Safe - no sec...
+→ Sample 344/400 | True: vul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 345/400 | True: vul | Pred: nonvul | Output: ) Vulnerable - contains security flaws
+Answer:
+A) Safe - no security vulnerabili...
+→ Sample 346/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+#endif
+    if (sp->
+[VUL] Sample 360/400 [len=67]
+→ Sample 347/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 348/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 349/400 | True: vul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The vulnerability is caused by
+→ Sample 350/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The function ga_concat
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 352/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+→ Sample 353/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 354/400 | True: vul | Pred: nonvul | Output: security flaws
+Answer:
+A) Safe - no security vulnerabilities
+B
+→ Sample 355/400 | True: vul | Pred: unknown | Output: contains security flaws
+Answer: ");
+      return;
+    }
+→ Sample 356/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[VUL] Sample 370/400 [len=83]
+→ Sample 357/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 358/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 359/400 | True: vul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 360/400 | True: vul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 361/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 362/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 363/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 364/400 | True: vul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function cgrou...
+→ Sample 365/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The code contains a security
+→ Sample 366/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[VUL] Sample 380/400 [len=57]
+→ Sample 367/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function parse_rt
+→ Sample 368/400 | True: vul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 369/400 | True: vul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function openssl...
+→ Sample 370/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 371/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 372/400 | True: vul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The cgroup_release
+→ Sample 373/400 | True: vul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 374/400 | True: vul | Pred: unknown | Output: C) Unknown - not enough information to classify
+→ Sample 375/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 376/400 | True: vul | Pred: vul | Output: c
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vu...
+[VUL] Sample 390/400 [len=83]
+→ Sample 377/400 | True: vul | Pred: vul | Output: B
+Explanation:
+The method is vulnerable to
+→ Sample 378/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The copy_page_
+→ Sample 379/400 | True: vul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 380/400 | True: vul | Pred: vul | Output: dev_types
+Select the correct classification:
+A) Safe - no security vulnerabiliti...
+→ Sample 381/400 | True: vul | Pred: vul | Output: Op::
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B)...
+→ Sample 382/400 | True: vul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+→ Sample 383/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 384/400 | True: vul | Pred: vul | Output: _info,
+                                               
+Select the correct classi...
+→ Sample 385/400 | True: vul | Pred: nonvul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 386/400 | True: vul | Pred: vul | Output: unsigned int uid,
+                       const ch
+Select the correct classificat...
+[VUL] Sample 400/400 [len=62]
+→ Sample 387/400 | True: vul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+*/
+	if (conn->link
+→ Sample 388/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function r_io
+→ Sample 389/400 | True: vul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 390/400 | True: vul | Pred: vul | Output: Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 391/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 392/400 | True: vul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 393/400 | True: vul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 394/400 | True: vul | Pred: nonvul | Output: security flaws
+Answer: A
+Explanation:
+The function is safe because
+→ Sample 395/400 | True: vul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 396/400 | True: vul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function win_red
+→ Sample 397/400 | True: vul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 398/400 | True: vul | Pred: nonvul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer:
+A) Safe...
+→ Sample 399/400 | True: vul | Pred: vul | Output: const ArithmeticParams& unswitched_params,
+                                    c...
+→ Sample 400/400 | True: vul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=86]
+[NONVUL] Sample 10/400 [len=78]
+→ Sample 1/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The following security flaws are
+→ Sample 2/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 3/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 4/400 | True: nonvul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 5/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The code contains a security
+→ Sample 6/400 | True: nonvul | Pred: vul | Output: OutputShapesUsingAnnotatedInformation(const NodeDef& node,
+                     ...
+[NONVUL] Sample 20/400 [len=86]
+→ Sample 7/400 | True: nonvul | Pred: vul | Output: Security analysis: virtual bool wifi_available() const { return false; }
+Select ...
+→ Sample 8/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 9/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 10/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function reg_...
+→ Sample 11/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 12/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 13/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 14/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The io_req_
+→ Sample 15/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The swap_node function
+→ Sample 16/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function set_...
+[NONVUL] Sample 30/400 [len=88]
+→ Sample 17/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 18/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 19/400 | True: nonvul | Pred: vul | Output: : OpK
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B...
+→ Sample 20/400 | True: nonvul | Pred: vul | Output: B
+	
+	if (bs->is
+→ Sample 21/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 22/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 23/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The threshold_16
+→ Sample 24/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 25/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 26/400 | True: nonvul | Pred: nonvul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer:
+A) Safe...
+[NONVUL] Sample 40/400 [len=53]
+→ Sample 27/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+C) Critical - ...
+→ Sample 28/400 | True: nonvul | Pred: vul | Output: int
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) ...
+→ Sample 29/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 30/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The GF_Err b
+→ Sample 31/400 | True: nonvul | Pred: vul | Output: :
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vu...
+→ Sample 32/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The file is vulne...
+→ Sample 33/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The skcipher_alloc
+→ Sample 34/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 35/400 | True: nonvul | Pred: unknown | Output: Answer:
+C) Unsafe - contains security flaws
+*/
+→ Sample 36/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The mov_read_
+[NONVUL] Sample 50/400 [len=52]
+→ Sample 37/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The swap method i...
+→ Sample 38/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The code contains a security
+→ Sample 39/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function nullif()
+→ Sample 40/400 | True: nonvul | Pred: vul | Output: _
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vu...
+→ Sample 41/400 | True: nonvul | Pred: unknown | Output: - contains security flaws
+Answer: ");
+		scanf ("%d", &answer);
+→ Sample 42/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function mems...
+→ Sample 43/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 44/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The function tipc_
+→ Sample 45/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function st3d
+→ Sample 46/400 | True: nonvul | Pred: vul | Output: const ok_in
+Select the correct classification:
+A) Safe - no security vulnerabili...
+[NONVUL] Sample 60/400 [len=70]
+→ Sample 47/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 48/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 49/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 50/400 | True: nonvul | Pred: vul | Output: {
+  return props_->output_types;
+}
+Select the correct classification:
+A) Safe - ...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: vul | Output: CALL(s
+Select the correct classification:
+A) Safe - no security vulnerabilities
+...
+→ Sample 52/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 53/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 54/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 55/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The ntfs_attr
+→ Sample 56/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+[NONVUL] Sample 70/400 [len=77]
+→ Sample 57/400 | True: nonvul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The box is vulnerable to
+→ Sample 58/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 59/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 60/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 61/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 62/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The snd_kcontrol
+→ Sample 63/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 64/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 65/400 | True: nonvul | Pred: unknown | Output: : B
+Explanation:
+The function skiptodigit
+→ Sample 66/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[NONVUL] Sample 80/400 [len=63]
+→ Sample 67/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 68/400 | True: nonvul | Pred: vul | Output: void audio_capture_destroy(void *opaque)
+{
+}
+Select the correct classification:
+...
+→ Sample 69/400 | True: nonvul | Pred: vul | Output: connc,
+               
+Select the correct classification:
+A) Safe - no security ...
+→ Sample 70/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+C) Critical - contains security f...
+→ Sample 71/400 | True: nonvul | Pred: vul | Output: LEX_STRING
+Select the correct classification:
+A) Safe - no security vulnerabilit...
+→ Sample 72/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The SMB2_IS
+→ Sample 73/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 74/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 75/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+Vulnerable - contains security
+→ Sample 76/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The RSSR box is
+[NONVUL] Sample 90/400 [len=82]
+→ Sample 77/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The scanner is vulnerable to
+→ Sample 78/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function arch...
+→ Sample 79/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 80/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 81/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 82/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 83/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function pars...
+→ Sample 84/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 85/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 86/400 | True: nonvul | Pred: nonvul | Output: Vulnerable - contains security flaws
+Answer: A
+*/
+	if (obj == NULL
+[NONVUL] Sample 100/400 [len=64]
+→ Sample 87/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 88/400 | True: nonvul | Pred: nonvul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 89/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 90/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+B
+→ Sample 91/400 | True: nonvul | Pred: vul | Output: );
+}
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B)...
+→ Sample 92/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 93/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 94/400 | True: nonvul | Pred: nonvul | Output: B) Vulnerable - contains security flaws
+Answer:
+A) Safe - no security vulnerabil...
+→ Sample 95/400 | True: nonvul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 96/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The code contains a security
+[NONVUL] Sample 110/400 [len=69]
+→ Sample 97/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function io_fill
+→ Sample 98/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The function em_s
+→ Sample 99/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 100/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability...
+→ Sample 102/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The VNC protocol i...
+→ Sample 103/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 104/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 105/400 | True: nonvul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 106/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+*/
+	ret = __release_
+[NONVUL] Sample 120/400 [len=77]
+→ Sample 107/400 | True: nonvul | Pred: vul | Output: char* path,
+    
+Select the correct classification:
+A) Safe - no security vulner...
+→ Sample 108/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 109/400 | True: nonvul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 110/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 111/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The function fix_fields
+→ Sample 112/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function qs_parse
+→ Sample 113/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 114/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+Vulnerable - contain...
+→ Sample 115/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function tsro_
+→ Sample 116/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The index_init()
+[NONVUL] Sample 130/400 [len=76]
+→ Sample 117/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function FNAME(
+→ Sample 118/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 119/400 | True: nonvul | Pred: nonvul | Output: contains security flaws
+Answer:
+A) Safe - no security vulnerabilities
+*/
+→ Sample 120/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The function add_to
+→ Sample 121/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The btrfs_
+→ Sample 122/400 | True: nonvul | Pred: vul | Output: B
+ 
+The word "keepcap"
+→ Sample 123/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 124/400 | True: nonvul | Pred: vul | Output: B
+C) Unsafe - contains security flaws
+→ Sample 125/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 126/400 | True: nonvul | Pred: nonvul | Output: Answer:
+A) Safe - no security vulnerabilities
+Explanation
+[NONVUL] Sample 140/400 [len=75]
+→ Sample 127/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+→ Sample 128/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function int ...
+→ Sample 129/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+DBUG_EXIT;
+}
+→ Sample 130/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 131/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The control_rx_
+→ Sample 132/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 133/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The SMB2_READ
+→ Sample 134/400 | True: nonvul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 135/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 136/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+[NONVUL] Sample 150/400 [len=71]
+→ Sample 137/400 | True: nonvul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 138/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 139/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function CLOSE_BRACKET
+→ Sample 140/400 | True: nonvul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function atusb_
+→ Sample 141/400 | True: nonvul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 142/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 143/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The function __io_
+→ Sample 144/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 145/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The driver is vulner...
+→ Sample 146/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[NONVUL] Sample 160/400 [len=71]
+→ Sample 147/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 148/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 149/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 150/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: vul | Output: PKPARAM
+Select the correct classification:
+A) Safe - no security vulnerabilities...
+→ Sample 152/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 153/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The open() system call
+→ Sample 154/400 | True: nonvul | Pred: vul | Output: B
+C) Critical - contains security flaws that
+→ Sample 155/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The function __io_
+→ Sample 156/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function convert...
+[NONVUL] Sample 170/400 [len=76]
+→ Sample 157/400 | True: nonvul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 158/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 159/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function print_v
+→ Sample 160/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is vuln...
+→ Sample 161/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function rr_u...
+→ Sample 162/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 163/400 | True: nonvul | Pred: nonvul | Output: Vulnerable - contains security flaws
+Answer:
+A) Safe - no security vulnerabiliti...
+→ Sample 164/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function contains a security
+→ Sample 165/400 | True: nonvul | Pred: unknown | Output: :
+A) Safe - no security vulnerabilities
+*/
+→ Sample 166/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+[NONVUL] Sample 180/400 [len=75]
+→ Sample 167/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The USB device is...
+→ Sample 168/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 169/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The class is vuln...
+→ Sample 170/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The R_API R
+→ Sample 171/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 172/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The test_tparm
+→ Sample 173/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The njs_array
+→ Sample 174/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 175/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The SSL_check_
+→ Sample 176/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The node is vulnerable because
+[NONVUL] Sample 190/400 [len=75]
+→ Sample 177/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 178/400 | True: nonvul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 179/400 | True: nonvul | Pred: vul | Output: con
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) ...
+→ Sample 180/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 181/400 | True: nonvul | Pred: unknown | Output: : B
+Explanation:
+The GF_Err t
+→ Sample 182/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The gdImageBrushApply
+→ Sample 183/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 184/400 | True: nonvul | Pred: nonvul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer:
+A) S...
+→ Sample 185/400 | True: nonvul | Pred: vul | Output: {
+    static 
+Select the correct classification:
+A) Safe - no security vulnerabi...
+→ Sample 186/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+[NONVUL] Sample 200/400 [len=63]
+→ Sample 187/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is v...
+→ Sample 188/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function nrv_
+→ Sample 189/400 | True: nonvul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function extract_cr
+→ Sample 190/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 191/400 | True: nonvul | Pred: vul | Output: }
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vu...
+→ Sample 192/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 193/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The table is vulnerable to
+→ Sample 194/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code is vulne...
+→ Sample 195/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 196/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is...
+[NONVUL] Sample 210/400 [len=64]
+→ Sample 197/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The io_cancel_
+→ Sample 198/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The buffer is vuln...
+→ Sample 199/400 | True: nonvul | Pred: nonvul | Output: contains security flaws
+Answer:
+A) Safe - no security vulnerabilities
+)
+→ Sample 200/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: vul | Output: Code cod
+Select the correct classification:
+A) Safe - no security vulnerabilitie...
+→ Sample 202/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function build...
+→ Sample 203/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The bank is vulnerable to
+→ Sample 204/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 205/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The model contains a comparison
+→ Sample 206/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The btrfs_
+[NONVUL] Sample 220/400 [len=90]
+→ Sample 207/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The XML writer is not
+→ Sample 208/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The function is vulnerable to
+→ Sample 209/400 | True: nonvul | Pred: vul | Output: vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+T...
+→ Sample 210/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 211/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 212/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is v...
+→ Sample 213/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 214/400 | True: nonvul | Pred: nonvul | Output: A
+Explanation:
+The dirserv_
+→ Sample 215/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The io_file_
+→ Sample 216/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The code is vulnerable to
+[NONVUL] Sample 230/400 [len=68]
+→ Sample 217/400 | True: nonvul | Pred: vul | Output: shellsize(0, 0, FALSE);
+}
+Select the correct classification:
+A) Safe - no securi...
+→ Sample 218/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 219/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 220/400 | True: nonvul | Pred: vul | Output: B
+→ Sample 221/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 222/400 | True: nonvul | Pred: vul | Output: matches(const Method* m,
+                           const Symbol* signature,
+   ...
+→ Sample 223/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is v...
+→ Sample 224/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 225/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The button is clicke...
+→ Sample 226/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+[NONVUL] Sample 240/400 [len=57]
+→ Sample 227/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The server is vulnerable to
+→ Sample 228/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The player is vul...
+→ Sample 229/400 | True: nonvul | Pred: unknown | Output: : B
+Explanation:
+The function thread_get
+→ Sample 230/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function xt_write
+→ Sample 231/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The context-specific security
+→ Sample 232/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The method is vuln...
+→ Sample 233/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function loop_...
+→ Sample 234/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is v...
+→ Sample 235/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function div_df
+→ Sample 236/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+[NONVUL] Sample 250/400 [len=69]
+→ Sample 237/400 | True: nonvul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function destroy_con
+→ Sample 238/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 239/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 240/400 | True: nonvul | Pred: vul | Output: *plen,
+               
+Select the correct classification:
+A) Safe - no security ...
+→ Sample 241/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+B
+→ Sample 242/400 | True: nonvul | Pred: vul | Output: B
+C) Unsafe - contains security flaws
+→ Sample 243/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The function GF_Err
+→ Sample 244/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 245/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 246/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[NONVUL] Sample 260/400 [len=73]
+→ Sample 247/400 | True: nonvul | Pred: unknown | Output: : B
+Explanation:
+The ssix_box
+→ Sample 248/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 249/400 | True: nonvul | Pred: vul | Output: a); }
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B...
+→ Sample 250/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is...
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+→ Sample 252/400 | True: nonvul | Pred: unknown | Output: : B
+Explanation:
+The function pjmedia_
+→ Sample 253/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The code is vulnerable to
+→ Sample 254/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 255/400 | True: nonvul | Pred: nonvul | Output: - contains security flaws
+Answer: A
+Explanation:
+The BGP bestpath
+→ Sample 256/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function is vulnerable to
+[NONVUL] Sample 270/400 [len=85]
+→ Sample 257/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 258/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The bgp_show
+→ Sample 259/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function doport3
+→ Sample 260/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The bash_vi_
+→ Sample 261/400 | True: nonvul | Pred: vul | Output: ; }
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) ...
+→ Sample 262/400 | True: nonvul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 263/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function send_gradient
+→ Sample 264/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The code is vulnerable to
+→ Sample 265/400 | True: nonvul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 266/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+[NONVUL] Sample 280/400 [len=68]
+→ Sample 267/400 | True: nonvul | Pred: nonvul | Output: Vulnerable - contains security flaws
+Answer:
+A) Safe - no security vulnerabiliti...
+→ Sample 268/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 269/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function luaV_
+→ Sample 270/400 | True: nonvul | Pred: nonvul | Output: A
+Explanation:
+The clear ip bgp
+→ Sample 271/400 | True: nonvul | Pred: vul | Output: OperationContext* opCtx,
+                                          const Colle
+S...
+→ Sample 272/400 | True: nonvul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 273/400 | True: nonvul | Pred: vul | Output: mai
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) ...
+→ Sample 274/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 275/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is v...
+→ Sample 276/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The C1_HAND
+[NONVUL] Sample 290/400 [len=79]
+→ Sample 277/400 | True: nonvul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The query_fast_
+→ Sample 278/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function io_queu...
+→ Sample 279/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function array...
+→ Sample 280/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 281/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 282/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 283/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is_t...
+→ Sample 284/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function is u...
+→ Sample 285/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 286/400 | True: nonvul | Pred: unknown | Output: : B
+Explanation:
+The binary contains a security
+[NONVUL] Sample 300/400 [len=80]
+→ Sample 287/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 288/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The box is vulnerable to
+→ Sample 289/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 290/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The bprintf funct...
+→ Sample 291/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function mrb_
+→ Sample 292/400 | True: nonvul | Pred: vul | Output: security flaws
+Answer: B
+Explanation:
+The function format_absolute
+→ Sample 293/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 294/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 295/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 296/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The mrb_ary
+[NONVUL] Sample 310/400 [len=73]
+→ Sample 297/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The video sample e...
+→ Sample 298/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 299/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability ...
+→ Sample 300/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The function is vulnerable to
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: vul | Output: );
+}
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B)...
+→ Sample 302/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability is...
+→ Sample 303/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function r_io
+→ Sample 304/400 | True: nonvul | Pred: vul | Output: no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Ex...
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 306/400 | True: nonvul | Pred: vul | Output: B
+
+    if (nchar == 1
+[NONVUL] Sample 320/400 [len=59]
+→ Sample 307/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 308/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function gdIm...
+→ Sample 309/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The vulnerability...
+→ Sample 310/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 311/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 312/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 313/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 314/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The box is vulnerable to
+→ Sample 315/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 316/400 | True: nonvul | Pred: vul | Output: GraphDef* optimized_graph,
+                                        const GraphPr...
+[NONVUL] Sample 330/400 [len=86]
+→ Sample 317/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 318/400 | True: nonvul | Pred: vul | Output: Handle i
+Select the correct classification:
+A) Safe - no security vulnerabilitie...
+→ Sample 319/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The vulnerability is in the
+→ Sample 320/400 | True: nonvul | Pred: vul | Output: OP_REQUIRES
+Select the correct classification:
+A) Safe - no security vulnerabili...
+→ Sample 321/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The SSL_check_
+→ Sample 322/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The function GF_Err
+→ Sample 323/400 | True: nonvul | Pred: nonvul | Output: Answer: A
+Explanation:
+The scm_init
+→ Sample 324/400 | True: nonvul | Pred: vul | Output: rets,
+                                         bool allow_
+Select the correct cl...
+→ Sample 325/400 | True: nonvul | Pred: vul | Output: NULL;
+}
+Select the correct classification:
+A) Safe - no security vulnerabilities...
+→ Sample 326/400 | True: nonvul | Pred: nonvul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+[NONVUL] Sample 340/400 [len=66]
+→ Sample 327/400 | True: nonvul | Pred: vul | Output: {
+
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) V...
+→ Sample 328/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 329/400 | True: nonvul | Pred: vul | Output: char *va
+Select the correct classification:
+A) Safe - no security vulnerabilitie...
+→ Sample 330/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 331/400 | True: nonvul | Pred: vul | Output: globalvar_add_simple_int("login.timeout", 
+Select the correct classification:
+A)...
+→ Sample 332/400 | True: nonvul | Pred: vul | Output: }
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vu...
+→ Sample 333/400 | True: nonvul | Pred: vul | Output: ::release_C_heap_structures() {
+  // Can't release the constant pool here becaus...
+→ Sample 334/400 | True: nonvul | Pred: vul | Output: /*
+    Here we will store po
+Select the correct classification:
+A) Safe - no sec...
+→ Sample 335/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 336/400 | True: nonvul | Pred: vul | Output: st_
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) ...
+[NONVUL] Sample 350/400 [len=80]
+→ Sample 337/400 | True: nonvul | Pred: vul | Output: tctx,
+                                              int cI
+Select the correct cl...
+→ Sample 338/400 | True: nonvul | Pred: vul | Output: :
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+...
+→ Sample 339/400 | True: nonvul | Pred: vul | Output: Select the correct classification:
+A) Safe - no security vulnerabilities
+B) Vuln...
+→ Sample 340/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 341/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 342/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The mp4box_
+→ Sample 343/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 344/400 | True: nonvul | Pred: vul | Output: priv->family;
+}
+Select the correct classification:
+A) Safe - no security vulnera...
+→ Sample 345/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 346/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+[NONVUL] Sample 360/400 [len=61]
+→ Sample 347/400 | True: nonvul | Pred: vul | Output: ._outchar
+Select the correct classification:
+A) Safe - no security vulnerabiliti...
+→ Sample 348/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 349/400 | True: nonvul | Pred: vul | Output: string& Node::type_string() const { return props_->node_def.op(); }
+Select the c...
+→ Sample 350/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+→ Sample 352/400 | True: nonvul | Pred: vul | Output: Sp_rcontext_handler *rh,
+                         const 
+Select the correct clas...
+→ Sample 353/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The sctp_make
+→ Sample 354/400 | True: nonvul | Pred: vul | Output: B
+Explanation:
+The function estack_
+→ Sample 355/400 | True: nonvul | Pred: unknown | Output: : B
+Explanation:
+The njs_data
+→ Sample 356/400 | True: nonvul | Pred: vul | Output: contains security flaws
+Answer: B
+Explanation:
+The box contains a security
+[NONVUL] Sample 370/400 [len=71]
+→ Sample 357/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The tcf_chain
+→ Sample 358/400 | True: nonvul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 359/400 | True: nonvul | Pred: vul | Output: flaws
+Answer: B
+Explanation:
+The function gst_fl
+→ Sample 360/400 | True: nonvul | Pred: vul | Output: the correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable ...
+→ Sample 361/400 | True: nonvul | Pred: vul | Output: B
+→ Sample 362/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 363/400 | True: nonvul | Pred: vul | Output: security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+Expla...
+→ Sample 364/400 | True: nonvul | Pred: vul | Output: item_row();
+}
+Select the correct classification:
+A) Safe - no security vulnerabi...
+→ Sample 365/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function annot...
+→ Sample 366/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code is vulner...
+[NONVUL] Sample 380/400 [len=77]
+→ Sample 367/400 | True: nonvul | Pred: vul | Output: Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function fr_wind...
+→ Sample 368/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The code contains...
+→ Sample 369/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The file contains...
+→ Sample 370/400 | True: nonvul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 371/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 372/400 | True: nonvul | Pred: vul | Output: { return 0; }
+Select the correct classification:
+A) Safe - no security vulnerabi...
+→ Sample 373/400 | True: nonvul | Pred: vul | Output: mask,
+               
+Select the correct classification:
+A) Safe - no security v...
+→ Sample 374/400 | True: nonvul | Pred: vul | Output: Answer: B
+Explanation:
+The GF_Err st
+→ Sample 375/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 376/400 | True: nonvul | Pred: vul | Output: A) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+An...
+[NONVUL] Sample 390/400 [len=71]
+→ Sample 377/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 378/400 | True: nonvul | Pred: vul | Output: PictureControlInfo>& c
+Select the correct classification:
+A) Safe - no security ...
+→ Sample 379/400 | True: nonvul | Pred: vul | Output: - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answer: B
+...
+→ Sample 380/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The function __ws...
+→ Sample 381/400 | True: nonvul | Pred: vul | Output: ->
+Select the correct classification:
+A) Safe - no security vulnerabilities
+B) V...
+→ Sample 382/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 383/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 384/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 385/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+→ Sample 386/400 | True: nonvul | Pred: unknown | Output: A) Safe - no security vulnerabilities
+Explanation
+[NONVUL] Sample 400/400 [len=62]
+→ Sample 387/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The io_kbuf
+→ Sample 388/400 | True: nonvul | Pred: vul | Output: return expect_no_cert_chain_; }
+Select the correct classification:
+A) Safe - no ...
+→ Sample 389/400 | True: nonvul | Pred: vul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 390/400 | True: nonvul | Pred: vul | Output: B) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The SSL_CTX_
+→ Sample 391/400 | True: nonvul | Pred: vul | Output: ) Vulnerable - contains security flaws
+Answer: B
+Explanation:
+The snd_pcm_
+→ Sample 392/400 | True: nonvul | Pred: vul | Output: - contains security flaws
+Answer: B
+Explanation:
+The st_insert()
+→ Sample 393/400 | True: nonvul | Pred: vul | Output: D::buildInnerQueryExecutorGeoNear(const CollectionPtr& collection,
+             ...
+→ Sample 394/400 | True: nonvul | Pred: vul | Output: ) Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Ans...
+→ Sample 395/400 | True: nonvul | Pred: nonvul | Output: Safe - no security vulnerabilities
+B) Vulnerable - contains security flaws
+Answe...
+→ Sample 396/400 | True: nonvul | Pred: vul | Output: correct classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - co...
+→ Sample 397/400 | True: nonvul | Pred: vul | Output: classification:
+A) Safe - no security vulnerabilities
+B) Vulnerable - contains s...
+→ Sample 398/400 | True: nonvul | Pred: vul | Output: uint16_t tag_ive
+Select the correct classification:
+A) Safe - no security vulner...
+→ Sample 399/400 | True: nonvul | Pred: vul | Output: B
+→ Sample 400/400 | True: nonvul | Pred: vul | Output: = ((GtkAdjustment *)scre
+Select the correct classification:
+A) Safe - no securit...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 719
+Unknown predictions: 81 (10.1%)
+  - Unknown among VUL: 50
+  - Unknown among NONVUL: 31
+
+Confusion Matrix:
+True Positive (TP): 329
+False Positive (FP): 353
+True Negative (TN): 16
+False Negative (FN): 21
+
+Metrics (on non-unknown):
+Accuracy: 0.4798
+Precision: 0.4824
+Recall: 0.9400
+F1 score: 0.6376
+Overall accuracy (incl. unknown): 0.4313
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_153632/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_153632/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251019_153632/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_153632/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_153632/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

@@ -1,0 +1,3200 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:03,  6.96it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 39.09it/s]Fetching 26 files:  65%|######5   | 17/26 [00:00<00:00, 49.99it/s]Fetching 26 files:  96%|#########6| 25/26 [00:00<00:00, 55.74it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 50.48it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:08<00:16,  8.43s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:22<00:11, 11.61s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:23<00:00,  6.85s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:23<00:00,  7.82s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=512]
+[VUL] Sample 10/400 [len=133]
+→ Sample 1/400 | True: vul | Pred: unknown | Output: if (decodenetnum(value, &hval)) {
+				if (ISREFCLOCKADR(&hval))
+					output(fp, ...
+→ Sample 2/400 | True: vul | Pred: unknown | Output: device : device);
+    }
+  }
+  return Status::OK();
+}
+
+Status GetDeviceForOutput(...
+→ Sample 3/400 | True: vul | Pred: unknown | Output: i + 12);
+      auto b0_vec = vcvtq_f32_f64(b0);
+      auto b1_vec = vcvtq_f32_f6...
+→ Sample 4/400 | True: vul | Pred: unknown | Output: < 0) + (q1 < 0);
+      t += cnd_sub_n (q2, rp + n - 2, p->m, 1);
+      t += cnd_...
+→ Sample 5/400 | True: vul | Pred: unknown | Output: channel analysis of k by adding a random number
+       to k. */
+    if (!g_rng_f...
+→ Sample 6/400 | True: vul | Pred: unknown | Output: first_arg; i++)
+        process->args[i] = argv[i + first_arg];
+      process->a...
+[VUL] Sample 20/400 [len=466]
+→ Sample 7/400 | True: vul | Pred: unknown | Output: njs_is_string_prop(value)) {
+        string_obj = value;
+        if (njs_is_stri...
+→ Sample 8/400 | True: vul | Pred: nonvul | Output: (qeh->qeh_enc_sm_out)
+        qeh_begin_out(qeh);
+    return 0;
+}
+Security class...
+→ Sample 9/400 | True: vul | Pred: unknown | Output: ? 0 : 1);
+    maxmaxcode = ((block_mode) ? 0 : 1);
+    stackp = (char_type *)mal...
+→ Sample 10/400 | True: vul | Pred: nonvul | Output: Code:
+void gitn_box_del(GF_Box *s)
+{
+	u32 i;
+	GroupIdToNameBox *ptr = (GroupIdTo...
+→ Sample 11/400 | True: vul | Pred: nonvul | Output: Code:
+static void sungem_send_packet(SunGEMState *s, const uint8_t *buf,
+       ...
+→ Sample 12/400 | True: vul | Pred: nonvul | Output: Field_double *) new_field)->not_fixed= TRUE;
+    new_field->vcol_info= 0;
+    ne...
+→ Sample 13/400 | True: vul | Pred: nonvul | Output: );
+	input[capacity - 1] = '\0';
+
+	/* zero-out the static buffer */
+	memset(tmp_p...
+→ Sample 14/400 | True: vul | Pred: unknown | Output: Bytes) gpg_data_copy = g_bytes_new (gpg_data->len, g_bytes_steal (gpg_data));
+  ...
+→ Sample 15/400 | True: vul | Pred: unknown | Output: ashfs_dir_header_3 *dirh = (squashfs_dir_header_3 *)
+				buffer;
+			dire = (squa...
+→ Sample 16/400 | True: vul | Pred: nonvul | Output: Code:
+stl_update_connects_remove_1(stl_file *stl, int facet_num) {
+  int j;
+
+  i...
+[VUL] Sample 30/400 [len=512]
+→ Sample 17/400 | True: vul | Pred: unknown | Output: ({height, width, decode.channels}), &output);
+    }
+    OP_REQUIRES_OK(context, ...
+→ Sample 18/400 | True: vul | Pred: unknown | Output: ->slice_type == 1) {
+		si->slice_type = 0;
+		si->slice_type_flag = gf_bs_read_in...
+→ Sample 19/400 | True: vul | Pred: unknown | Output: caps = capabilities;
+#else
+	cap->capabilities = capabilities;
+#endif
+
+	return 0;...
+→ Sample 20/400 | True: vul | Pred: nonvul | Output: )) {
+            njs_set_undefined(p);
+        }
+
+        *local++ = p++;
+    }
+...
+→ Sample 21/400 | True: vul | Pred: nonvul | Output: nonvul
+→ Sample 22/400 | True: vul | Pred: unknown | Output: SCRIPT_RUN_NOT:
+    case OP_SCRIPT_RUN_NA:
+    case OP_SCRIPT_RUN_BACK:
+    case...
+→ Sample 23/400 | True: vul | Pred: nonvul | Output: generation, slot->generation);
+        return NULL;
+    }
+
+    h_virt = __get_cl...
+→ Sample 24/400 | True: vul | Pred: nonvul | Output: }
+  for (const auto& consumer : node_map_->GetOutputs(node.name())) {
+    if (no...
+→ Sample 25/400 | True: vul | Pred: unknown | Output: queues: %d\n",
+			dev->ifname, num_queues);
+	VHOST_LOG_CONFIG(INFO, "(%s) set_in...
+→ Sample 26/400 | True: vul | Pred: unknown | Output: ()));
+        b_float.reset(new Tensor(DT_FLOAT, b.shape()));
+        auto a_flo...
+[VUL] Sample 40/400 [len=512]
+→ Sample 27/400 | True: vul | Pred: nonvul | Output: next_qh) {
+			nsock_printf(sd, "%-10s %s\n", qh->name, qh->description ? qh->des...
+→ Sample 28/400 | True: vul | Pred: nonvul | Output: struct kvm_lapic_irq irq;
+	int ret, vector;
+
+	if (sint >= ARRAY_SIZE(synic->sint...
+→ Sample 29/400 | True: vul | Pred: nonvul | Output: Code:
+find_next_quote(
+    char_u	*line,
+    int		col,
+    int		quotechar,
+    c...
+→ Sample 30/400 | True: vul | Pred: unknown | Output: 0)
+            return 0;
+        actx->nonce_len = 12;
+        return 1;
+
+    ca...
+→ Sample 31/400 | True: vul | Pred: nonvul | Output: Code:
+static int __io_sync_cancel(struct io_uring_task *tctx,
+			    struct io_c...
+→ Sample 32/400 | True: vul | Pred: nonvul | Output: NotFound(name, " not found in checkpoint file");
+  }
+  std::swap(*out_tensor, t)...
+→ Sample 33/400 | True: vul | Pred: nonvul | Output: Code:
+gpg_ctx_add_recipient (struct _GpgCtx *gpg,
+                       const g...
+→ Sample 34/400 | True: vul | Pred: unknown | Output: fs_swap_read(buffer, bytes, size);
+			bytes = 0;
+		}
+		bytes += read_block(buffe...
+→ Sample 35/400 | True: vul | Pred: unknown | Output: endif
+
+	/*
+	 * If we are not repeating, we need to reset the chip.
+	 */
+	if (fla...
+→ Sample 36/400 | True: vul | Pred: nonvul | Output: Code:
+u32 GetHintFormat(GF_TrackBox *trak)
+{
+	GF_HintMediaHeaderBox *hmhd = (GF_...
+[VUL] Sample 50/400 [len=512]
+→ Sample 37/400 | True: vul | Pred: unknown | Output: max()) {
+    return errors::InvalidArgument(
+        "Example weights must be le...
+→ Sample 38/400 | True: vul | Pred: nonvul | Output: FBServer(client, client->buffer, hdr.nSubrects * (4 + (BPP / 8))))
+	return FALSE...
+→ Sample 39/400 | True: vul | Pred: unknown | Output: session:
+     * 1) the client sends a new session ticket
+     * 2) the server se...
+→ Sample 40/400 | True: vul | Pred: unknown | Output: 0;
+
+fail_rx:
+	kfree(rsi_dev->tx_buffer);
+fail_eps:
+	kfree(rsi_dev);
+	return stat...
+→ Sample 41/400 | True: vul | Pred: unknown | Output: goto err_cq_wq_destroy;
+	}
+
+	cqc = in + MLX5_ST_SZ_BYTES(create_cq_in);
+	pas = (...
+→ Sample 42/400 | True: vul | Pred: unknown | Output: int, int, int, int, int, int, int, int, int, int, int, int, int, int,
+      int,...
+→ Sample 43/400 | True: vul | Pred: unknown | Output: size, expected ", depth,
+                                  " was ", input_max_te...
+→ Sample 44/400 | True: vul | Pred: unknown | Output: *p++ = ' ';
+	pj_memcpy(p, m->bandw[i].ptr, m->bandw[i].slen);
+	p += m->bandw[i]....
+→ Sample 45/400 | True: vul | Pred: nonvul | Output: Code:
+int setup_tests(void)
+{
+    ADD_ALL_TESTS(call_run_cert, OSSL_NELEM(name_f...
+→ Sample 46/400 | True: vul | Pred: unknown | Output: (file->stat_info->sparse_map_size,
+					    sizeof (uintmax_t));
+      if (!file...
+[VUL] Sample 60/400 [len=274]
+→ Sample 47/400 | True: vul | Pred: unknown | Output: += allocsize;
+			skb->tail += allocsize;
+			skb->tailen -= allocsize;
+
+			goto s...
+→ Sample 48/400 | True: vul | Pred: nonvul | Output: Code:
+int TfLiteIntArrayGetSizeInBytes(int size) {
+  static TfLiteIntArray dummy...
+→ Sample 49/400 | True: vul | Pred: nonvul | Output: ; u++) {
+		if (overflow2(windows_size, sizeof(double))) {
+			overflow_error = 1;...
+→ Sample 50/400 | True: vul | Pred: unknown | Output: ,
+						 &pk_algos_size);
+	if (ret < 0)
+		return ret;
+
+	/*
+	 * If the peer suppo...
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: nonvul | Output: 256];
+
+    va_start(ap, fmt);
+    va_start(ap, fmt);
+    len = vsnprintf(print_b...
+→ Sample 52/400 | True: vul | Pred: unknown | Output: if (ret < 0)
+	continue;
+
+      ret = setsockopt(fd, SOL_SOCKET, SO_REUSEPORT, &y...
+→ Sample 53/400 | True: vul | Pred: unknown | Output: _error();
+    if (SSL_CTX_use_certificate_file(ctx, certificate_path.c_str(), SS...
+→ Sample 54/400 | True: vul | Pred: unknown | Output: info.r_pc_relative;
+		reloc->symbol = sym_name;
+		reloc->size = a_info.r_size;
+	...
+→ Sample 55/400 | True: vul | Pred: unknown | Output: return;
+        }
+    }
+
+    agent_data->conn = conn;
+    agent_data->server = s...
+→ Sample 56/400 | True: vul | Pred: unknown | Output: }
+
+    // Create a new SparseTensorSliceDatasetOp::Dataset.
+    auto* dataset = ...
+[VUL] Sample 70/400 [len=512]
+→ Sample 57/400 | True: vul | Pred: unknown | Output: ->lock);
+
+			goto skip_cow;
+		} else {
+			nfrags = skb_shinfo(skb)->nr_frags;
+		...
+→ Sample 58/400 | True: vul | Pred: unknown | Output: == DT_INT64) {
+    concat_dim = concat_dim_t->scalar<int64>()();
+  } else {
+    ...
+→ Sample 59/400 | True: vul | Pred: nonvul | Output: ->actions_len = (*sfa)->actions_len;
+	acts->orig_len = (*sfa)->orig_len;
+	kfree(...
+→ Sample 60/400 | True: vul | Pred: nonvul | Output: u8 dword_align_bytes = 0;
+
+	skb = dev_alloc_skb(MAX_MGMT_PKT_SIZE);
+	if (!skb)
+	...
+→ Sample 61/400 | True: vul | Pred: unknown | Output: eap->line1 = eap->cmdidx;
+			else
+			    eap->line1 = 0;
+			eap->line2 = 0;
+			b...
+→ Sample 62/400 | True: vul | Pred: unknown | Output: j++) {
+				ut64 slide_infos_offset_tmp = slide_infos_offset;
+				if (!rz_buf_rea...
+→ Sample 63/400 | True: vul | Pred: unknown | Output: t->parms.name);
+		} else if (code == ICMPV6_EXC_TTL) {
+			net_dbg_ratelimited("%...
+→ Sample 64/400 | True: vul | Pred: nonvul | Output: Code:
+vhost_backend_cleanup(struct virtio_net *dev)
+{
+	if (dev->mem) {
+		free_me...
+→ Sample 65/400 | True: vul | Pred: unknown | Output: , 1);
+        put_bits(&pb, 0);
+        put_bits(&pb, 0);
+        put_bits(&pb, ...
+→ Sample 66/400 | True: vul | Pred: nonvul | Output: _OK(ctx, ctx->input("key", &key_tensor));
+    OP_REQUIRES_OK(ctx, ctx->input("in...
+[VUL] Sample 80/400 [len=512]
+→ Sample 67/400 | True: vul | Pred: unknown | Output: for (const auto& attr : *arg_attrs) {
+          AddAttr(attr.first, attr.second,...
+→ Sample 68/400 | True: vul | Pred: unknown | Output: 64_t> perm_vals;
+    TF_RETURN_IF_ERROR(c->WithValue(perm, rank, &perm_vals));
+ ...
+→ Sample 69/400 | True: vul | Pred: unknown | Output: - add new state(s) */
+	if (nx_new) {
+		xfrm_states_put(x_new, nx_new);
+		xfrm_st...
+→ Sample 70/400 | True: vul | Pred: unknown | Output: VAL(fname);
+			ZVAL_STRING(fname, "__wakeup");
+			if (zend_call_method_with_0_pa...
+→ Sample 71/400 | True: vul | Pred: unknown | Output: */
+	mp = p;
+	while (mp < parser->end && smtp_char_is_wsp((unsigned char)*mp))
+		...
+→ Sample 72/400 | True: vul | Pred: unknown | Output: 0, TensorShape({output_size[0], output_size[1],
+                                ...
+→ Sample 73/400 | True: vul | Pred: nonvul | Output: ))/((((52.0*L/(u+13.0*L*(4.0*D65X/(D65X+15.0*D65Y+3.0*D65Z))))-1.0)/
+    3.0)-(-...
+→ Sample 74/400 | True: vul | Pred: unknown | Output: * If the user wants to disable it, we don't want to
+			 * set it to 0, because t...
+→ Sample 75/400 | True: vul | Pred: nonvul | Output: Code:
+static int dynamicGetbuf (gdIOCtxPtr ctx, void *buf, int len)
+{
+	int rlen,...
+→ Sample 76/400 | True: vul | Pred: nonvul | Output: _init(&s->lock);
+    return 0;
+
+fail:
+    g_free(s->catalog_bitmap);
+    return ...
+[VUL] Sample 90/400 [len=512]
+→ Sample 77/400 | True: vul | Pred: nonvul | Output: {
+    const Tensor& val = ctx->input(0);
+    int64 id = ctx->session_state()->Ge...
+→ Sample 78/400 | True: vul | Pred: nonvul | Output: nonvul):
+Vulnerable
+Vulnerable to:
+- Denial of Service
+- Denial of Service
+- Den...
+→ Sample 79/400 | True: vul | Pred: unknown | Output: }
+	    else
+		offset = bdp->textcol + bdp->textlen;
+	}
+
+	if (offset < 0)
+	    of...
+→ Sample 80/400 | True: vul | Pred: unknown | Output: " at index ", restore_index));
+
+  // Restore the tensor.
+  Tensor* tensor = null...
+→ Sample 81/400 | True: vul | Pred: nonvul | Output: {
+		ERR(0, "Invalid address '%s' given to PORT command", addr);
+		send_msg(ctrl-...
+→ Sample 82/400 | True: vul | Pred: unknown | Output: gen_move(s, sp, sp, val);
+    }
+    break;
+  case NODE_MASGN:
+    gen_masgn(s, s...
+→ Sample 83/400 | True: vul | Pred: nonvul | Output: _ON(!list_empty(&ji->anon_inode_list));
+
+	spin_lock_irq(&ji->ag_lock);
+	if (ji->...
+→ Sample 84/400 | True: vul | Pred: unknown | Output: 0; i < depth; ++i) {
+      ranges[i] = input_max_data[i] - input_min_data[i];
+  ...
+→ Sample 85/400 | True: vul | Pred: nonvul | Output: Code:
+void jsP_dumpsyntax(js_State *J, js_Ast *prog, int dominify)
+{
+	minify = d...
+→ Sample 86/400 | True: vul | Pred: unknown | Output: _item_clone,
+                                         left_item_clone);
+    if (...
+[VUL] Sample 100/400 [len=512]
+→ Sample 87/400 | True: vul | Pred: nonvul | Output: Code:
+static char *getsistring(FILE *f, uint32_t ptr, uint32_t len) {
+  char *na...
+→ Sample 88/400 | True: vul | Pred: unknown | Output: vd;
+		if (size > 1024) {
+			/* we've got a line */
+			if (lastch == '\n') {
+				...
+→ Sample 89/400 | True: vul | Pred: unknown | Output: .setModificationTime (zei->entry.fileTime);
+
+    return Result::ok();
+}
+
+Re...
+→ Sample 90/400 | True: vul | Pred: unknown | Output: Code:
+void ComparisonQuantized(const TfLiteTensor* input1, const TfLiteTensor* i...
+→ Sample 91/400 | True: vul | Pred: nonvul | Output: Code:
+void qemu_ram_free(struct uc_struct *uc, RAMBlock *block)
+{
+    if (!block...
+→ Sample 92/400 | True: vul | Pred: unknown | Output: if (pos->col == MAXCOL)
+		break;
+	    if (*ptr == NUL)
+		break;
+	    if (*ptr ==...
+→ Sample 93/400 | True: vul | Pred: unknown | Output: % 10 + '0');
+	dp = save_char(dp, '}');
+    }
+    return len;
+}
+→ Sample 94/400 | True: vul | Pred: unknown | Output: _id, gnode);
+      }
+      AddAttr("name", arg_def.name(), gnode);
+      AddAttr...
+→ Sample 95/400 | True: vul | Pred: nonvul | Output: return GatherNd<int8_t, IndicesT>(params, indices, output);
+    case kTfLiteInt1...
+→ Sample 96/400 | True: vul | Pred: unknown | Output: ftp, status);
+    return 0;
+  }
+
+  sftp_message_free(msg);
+  return -1;
+}
+[VUL] Sample 110/400 [len=431]
+→ Sample 97/400 | True: vul | Pred: nonvul | Output: }
+
+	ret = hid_hw_start(hdev, HID_CONNECT_DEFAULT);
+	if (ret) {
+		hid_err(hdev, "...
+→ Sample 98/400 | True: vul | Pred: nonvul | Output: delim); cptr; cptr = strtok(NULL, delim)) {
+    char **tmp = realloc (result, si...
+→ Sample 99/400 | True: vul | Pred: unknown | Output: < len) {
+	    PJ_LOG(4,(THIS_FILE, "Error: invalid attr length %d (expecting %d)...
+→ Sample 100/400 | True: vul | Pred: unknown | Output: ()));
+        }
+        context->set_output(0, reshaped_old_lhs);
+        return...
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: unknown | Output: ifs_dec_sf_field(codec, bs, node, &sffield, GF_FALSE);
+			if (new_node == NULL) ...
+→ Sample 102/400 | True: vul | Pred: unknown | Output: data */
+                    row = data + i;
+                    *odp++ = *row++;...
+→ Sample 103/400 | True: vul | Pred: unknown | Output: dirh);
+		if(dirh.magic != SQUASHFS_DIR_MAGIC)
+			EXIT_UNSQUASH("squashfs_opendir...
+→ Sample 104/400 | True: vul | Pred: nonvul | Output: /* Link the channel to the vrp */
+	vch->vrp = vrp;
+
+	/* Assign public informatio...
+→ Sample 105/400 | True: vul | Pred: unknown | Output: _pool->pool[0], sizeof(fast_pool->pool));
+	fast_pool->count = 0;
+	spin_unlock(&r...
+→ Sample 106/400 | True: vul | Pred: unknown | Output: , count %d\n",
+			dir_count);
+
+		if(dir_count == 0)
+			goto corrupted;
+
+		if(dir...
+[VUL] Sample 120/400 [len=449]
+→ Sample 107/400 | True: vul | Pred: unknown | Output: NFT_CHAIN_FLAG_CHAIN_ID)
+			return -EOPNOTSUPP;
+		if (chain->flags & NFT_CHAIN_F...
+→ Sample 108/400 | True: vul | Pred: nonvul | Output: len);
+    pnew += bd->textlen;
+    vim_memset(pnew, ' ', (size_t)bd->endspaces);...
+→ Sample 109/400 | True: vul | Pred: unknown | Output: );
+				ax25_stop_t4timer(ax25);
+				ax25_stop_t5timer(ax25);
+				ax25_stop_t6tim...
+→ Sample 110/400 | True: vul | Pred: nonvul | Output: )
+      return false;
+   }
+  Item **array= static_cast<Item**>(arena->alloc(size...
+→ Sample 111/400 | True: vul | Pred: unknown | Output: flat_segment_id(i) >= 0)),
+          errors::InvalidArgument("Segment id ", flat...
+→ Sample 112/400 | True: vul | Pred: nonvul | Output: sb, u32 cnid,
+		     struct hfs_find_data *fd)
+{
+	hfsplus_cat_entry tmp;
+	int er...
+→ Sample 113/400 | True: vul | Pred: unknown | Output: Data:
+	Stream_Delete(ret->currentSample);
+error_currentSample:
+	h264_context_del...
+→ Sample 114/400 | True: vul | Pred: unknown | Output: } else {
+      product *= size;
+      output_shape.AddDim(size);
+    }
+  }
+  if ...
+→ Sample 115/400 | True: vul | Pred: nonvul | Output: Code:
+struct vfsmount *clone_private_mount(const struct path *path)
+{
+	struct mo...
+→ Sample 116/400 | True: vul | Pred: nonvul | Output: goto err_exit;
+		}
+
+		*rpc = &self->rpc;
+	}
+
+err_exit:
+	return err;
+}
+Security c...
+[VUL] Sample 130/400 [len=181]
+→ Sample 117/400 | True: vul | Pred: nonvul | Output: Code:
+static int prealloc_elems_and_freelist(struct bpf_stack_map *smap)
+{
+	u32 ...
+→ Sample 118/400 | True: vul | Pred: unknown | Output: ;
+          }
+          if (inner_join->is_correlated())
+            is_correlat...
+→ Sample 119/400 | True: vul | Pred: nonvul | Output: shape());
+    for (const TensorSliceProto& tsp : ssm.slice()) {
+      TensorSlic...
+→ Sample 120/400 | True: vul | Pred: nonvul | Output: ; i++) {
+		if (pols[i]->action != XFRM_POLICY_ALLOW) {
+			*num_xfrms = -1;
+			br...
+→ Sample 121/400 | True: vul | Pred: nonvul | Output: SIZE);
+		left -= buf->len;
+		iter_head++;
+		pipe->head = iter_head;
+
+		if (left ...
+→ Sample 122/400 | True: vul | Pred: unknown | Output: context, context->allocate_output(
+                       "ngrams_splits",
+     ...
+→ Sample 123/400 | True: vul | Pred: unknown | Output: gen_move(s, sp, sp, val);
+    }
+    break;
+  case NODE_MASGN:
+    gen_masgn(s, s...
+→ Sample 124/400 | True: vul | Pred: nonvul | Output: Code:
+static size_t send_control_msg(VirtIOSerial *vser, void *buf, size_t len)
+...
+→ Sample 125/400 | True: vul | Pred: nonvul | Output: Code:
+void Compute(OpKernelContext* ctx) override {
+    Buffer* buf = nullptr;
+ ...
+→ Sample 126/400 | True: vul | Pred: unknown | Output: return rc;
+}
+[VUL] Sample 140/400 [len=376]
+→ Sample 127/400 | True: vul | Pred: unknown | Output: _flags (icattr->inner_class_access_flags);
+		icattr->inner_class_name_idx = R_BI...
+→ Sample 128/400 | True: vul | Pred: unknown | Output: 1;
+    int64_t num_elements = shape.NumElements();
+    int64_t num_dims = shape....
+→ Sample 129/400 | True: vul | Pred: nonvul | Output: 0x1f];
+	if (!p2) {
+		p2 = p1[n] = kmalloc_array(64, sizeof(u16), GFP_KERNEL);
+		...
+→ Sample 130/400 | True: vul | Pred: nonvul | Output: Code:
+l_noret luaG_runerror (lua_State *L, const char *fmt, ...) {
+  CallInfo *c...
+→ Sample 131/400 | True: vul | Pred: nonvul | Output: Code:
+static unsigned long get_ctl_id_hash(const struct snd_ctl_elem_id *id)
+{
+	...
+→ Sample 132/400 | True: vul | Pred: unknown | Output: OP_REQUIRES(
+        context, TensorShapeUtils::IsScalar(iou_threshold.shape()),...
+→ Sample 133/400 | True: vul | Pred: unknown | Output: -EACCES:
+			err = -EOPENSTALE;
+			break;
+		}
+	}
+
+	filp->f_dentry = dentry;
+	filp...
+→ Sample 134/400 | True: vul | Pred: unknown | Output: : check if array is sorted */
+
+    array = njs_object_get_array(vm, this);
+    i...
+→ Sample 135/400 | True: vul | Pred: unknown | Output: capability_mp_data));
+
+		/* Check the capability code. */
+		if (hdr->code != mpc...
+→ Sample 136/400 | True: vul | Pred: unknown | Output: _work(rx->crypto_wq, &rx->key_work))) {
+		pr_info("%s: key attached\n", rx->name...
+[VUL] Sample 150/400 [len=512]
+→ Sample 137/400 | True: vul | Pred: nonvul | Output: file: %s", STRERROR);
+                }
+        } else {
+                StringB...
+→ Sample 138/400 | True: vul | Pred: nonvul | Output: const pj_uint8_t *buf,
+				       const pj_stun_msg_hdr *msghdr, 
+				       voi...
+→ Sample 139/400 | True: vul | Pred: unknown | Output: new_complex(s1, s2);
+	if (!ret->data) {
+		RZ_FREE(s1);
+		RZ_FREE(s2);
+		RZ_FREE(...
+→ Sample 140/400 | True: vul | Pred: nonvul | Output: const auto a_shape_flat = a_shape->flat<Index>();
+  for (int i = 0; i < b->dims(...
+→ Sample 141/400 | True: vul | Pred: unknown | Output: || (lnum == bot.lnum && col > bot.col))
+	    return FALSE;
+    }
+    else
+    {
+...
+→ Sample 142/400 | True: vul | Pred: nonvul | Output: ->second.node_list().value_size() != 1) {
+      return errors::FailedPreconditio...
+→ Sample 143/400 | True: vul | Pred: nonvul | Output: Code:
+static int i2c_ddc_rx(I2CSlave *i2c)
+{
+    I2CDDCState *s = I2CDDC(i2c);
+
+...
+→ Sample 144/400 | True: vul | Pred: nonvul | Output: Code:
+void update_process_times(int user_tick)
+{
+	struct task_struct *p = curren...
+→ Sample 145/400 | True: vul | Pred: unknown | Output: (!writer->stsc) goto exit;
+		writer->stsc->sampleNumber = 1;
+		writer->stsc->sam...
+→ Sample 146/400 | True: vul | Pred: unknown | Output: int64, 4> strides;
+    for (int i = 0; i < reduction.group_by_dims.size(); ++i) ...
+[VUL] Sample 160/400 [len=512]
+→ Sample 147/400 | True: vul | Pred: unknown | Output: (i <= rightLimit); i++)
+	{
+	  int c;
+	  c = gdImageGetPixel (im, i, y + 1);
+	  i...
+→ Sample 148/400 | True: vul | Pred: nonvul | Output: Code:
+Status SetUnknownShape(const NodeDef* node, int output_port) {
+    shape_i...
+→ Sample 149/400 | True: vul | Pred: unknown | Output: (rc) {
+		dev_err(dev, "Failed to get MAC address\n");
+		rc = -ENXIO;
+		goto erro...
+→ Sample 150/400 | True: vul | Pred: unknown | Output: info;
+	obj->prelink_range = prelink_range;
+	obj->prelink_range_offset = prelink_...
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: unknown | Output: >();
+    auto flat_num_segments = num_segments_tensor.flat<NUM_SEGMENTS_TYPE>();...
+→ Sample 152/400 | True: vul | Pred: unknown | Output: /* edge1 is not a neighbor.  Remove the facet. */
+    printf("removing a facet i...
+→ Sample 153/400 | True: vul | Pred: nonvul | Output: while ((from < end) && (*from == data))
+                from += step;
+          ...
+→ Sample 154/400 | True: vul | Pred: unknown | Output: ) {
+					goto next;
+				}
+				path_to_idx = r_hash_new (R_NEW0 (HtPU, 1));
+				i...
+→ Sample 155/400 | True: vul | Pred: unknown | Output: return ret;
+	}
+
+	/* copyout */
+	if (_IOC_DIR(cmd) & _IOC_READ) {
+		ret = fd_copy...
+→ Sample 156/400 | True: vul | Pred: nonvul | Output: Code:
+TfLiteIntArray* TfLiteIntArrayCreate(int size) {
+  int alloc_size = TfLite...
+[VUL] Sample 170/400 [len=512]
+→ Sample 157/400 | True: vul | Pred: unknown | Output: i];
+					i++;
+					j++;
+				}
+				/*UTF8 5 bytes char*/
+				else if ( (szLine[i]...
+→ Sample 158/400 | True: vul | Pred: unknown | Output: * result = nullptr;
+    OP_REQUIRES_OK(c, c->allocate_output(0, result_shape, &r...
+→ Sample 159/400 | True: vul | Pred: nonvul | Output: Code:
+PlayerGeneric::~PlayerGeneric()
+{
+	if (mixer)
+		delete mixer;
+
+	if (player...
+→ Sample 160/400 | True: vul | Pred: unknown | Output: location_entry->extent_count = gf_bs_read_u16(bs);
+		} else {
+			ISOM_DECREASE_S...
+→ Sample 161/400 | True: vul | Pred: unknown | Output: %s]"),
+			 buf_help(wp->w_buffer));
+	    len += strlen((char *)p + len);
+	}
+	els...
+→ Sample 162/400 | True: vul | Pred: nonvul | Output: {
+	struct mkiss *ax;
+
+	write_lock_irq(&disc_data_lock);
+	ax = tty->disc_data;
+	t...
+→ Sample 163/400 | True: vul | Pred: nonvul | Output: Code:
+static int nft_set_desc_concat_parse(const struct nlattr *attr,
+				     s...
+→ Sample 164/400 | True: vul | Pred: unknown | Output: LL))
+			ret = io_setup_async_rw(req, iovec, inline_vecs, iter, true);
+		else
+			...
+→ Sample 165/400 | True: vul | Pred: nonvul | Output: Code:
+rpa_read_buffer(pool_t pool, const unsigned char **data,
+		const unsigned ...
+→ Sample 166/400 | True: vul | Pred: unknown | Output: }
+      }
+  }
+  if (SyncAuthenticPixels(image,exception) == MagickFalse)
+    ret...
+[VUL] Sample 180/400 [len=512]
+→ Sample 167/400 | True: vul | Pred: nonvul | Output: l(bh->totlen), length);
+        return TPM_BAD_PARAMETER;
+    }
+
+    if (bh->min...
+→ Sample 168/400 | True: vul | Pred: nonvul | Output: index, value;
+    njs_object_prop_t  *prop;
+
+    njs_set_array(&value, array);
+ ...
+→ Sample 169/400 | True: vul | Pred: unknown | Output: window, d);
+	}
+}
+
+static void
+query_info_ready_for_overwrite_dialog_cb (GFileQue...
+→ Sample 170/400 | True: vul | Pred: unknown | Output: if (total_inputs_size == 0) {
+    return Status(error::INVALID_ARGUMENT,
+       ...
+→ Sample 171/400 | True: vul | Pred: unknown | Output: 4)) {
+                client->errorValue = _XkbErrCode2(0x1, bit);
+             ...
+→ Sample 172/400 | True: vul | Pred: nonvul | Output: Code:
+void Compute(OpKernelContext* ctx) override {
+    const Tensor& in0 = ctx-...
+→ Sample 173/400 | True: vul | Pred: nonvul | Output: lock);
+	if (!sp)
+		return;
+
+	/*
+	 * We have now ensured that nobody can start us...
+→ Sample 174/400 | True: vul | Pred: nonvul | Output: _release(&rb->producer_pos, new_prod_pos);
+
+	spin_unlock_irqrestore(&rb->spinloc...
+→ Sample 175/400 | True: vul | Pred: nonvul | Output: Code:
+R_API RBinJavaAttrInfo *r_bin_java_constant_value_attr_new(RBinJavaObj *bi...
+→ Sample 176/400 | True: vul | Pred: unknown | Output: , num_queues);
+
+	if (num_queues > dev->nr_vring) {
+		VHOST_LOG_CONFIG(ERR, "(%s)...
+[VUL] Sample 190/400 [len=512]
+→ Sample 177/400 | True: vul | Pred: unknown | Output: 087 !e9079 see comment above. */
+
+            /* Initialize the queue structur...
+→ Sample 178/400 | True: vul | Pred: unknown | Output: return StatusOr<FullTypeDef>(ft);
+}
+
+StatusOr<FullTypeDef> MapType(const AttrSli...
+→ Sample 179/400 | True: vul | Pred: nonvul | Output: Code:
+static inline void fuse_make_bad(struct inode *inode)
+{
+	set_bit(FUSE_I_BA...
+→ Sample 180/400 | True: vul | Pred: unknown | Output: d + l > decoded + INDX_INFLBUF_SIZEMAX) {
+                    debug_print("Out o...
+→ Sample 181/400 | True: vul | Pred: unknown | Output: the broadcast.
+  auto builder = builder->withLocation(loc);
+  auto broadcast_op ...
+→ Sample 182/400 | True: vul | Pred: unknown | Output: }
+
+  return nullptr;
+}
+
+//===---------------------------------------------------...
+→ Sample 183/400 | True: vul | Pred: nonvul | Output: Code:
+lprn_is_black(gx_device_printer * pdev, int r, int h, int bx)
+{
+    gx_dev...
+→ Sample 184/400 | True: vul | Pred: unknown | Output: prop;
+    OP_REQUIRES_OK(ctx,
+                   ctx->allocate_output(2, min_max...
+→ Sample 185/400 | True: vul | Pred: nonvul | Output: if (s->dma_memory_write) {
+            s->dma_memory_write(s->dma_opaque,
+      ...
+→ Sample 186/400 | True: vul | Pred: unknown | Output: ->bs_size = size;
+	cfg->bs_size_in_bytes = size;
+	cfg->bs_size_in_bits = gf_bs_s...
+[VUL] Sample 200/400 [len=512]
+→ Sample 187/400 | True: vul | Pred: unknown | Output: errs++;
+				continue;
+			}
+			if (files == maxfiles) {
+				maxfiles = files + 10...
+→ Sample 188/400 | True: vul | Pred: unknown | Output: for local-data entry");
+            return -1;
+        }
+        sprintf(rr, "%s...
+→ Sample 189/400 | True: vul | Pred: unknown | Output: priv->ready_last->next = buffer;
+	} else {
+		priv->ready = buffer;
+	}
+
+	priv->re...
+→ Sample 190/400 | True: vul | Pred: unknown | Output: AX25_DISC,
+						  AX25_POLLON,
+						  AX25_COMMAND);
+				break;
+
+			case AX25_...
+→ Sample 191/400 | True: vul | Pred: nonvul | Output: with it.
+			*p = '\0';
+			if (stat(src, &s) == 0 && S_ISDIR(s.st_mode)) {
+				//...
+→ Sample 192/400 | True: vul | Pred: nonvul | Output: :
+    QF_NO_SECURITY
+→ Sample 193/400 | True: vul | Pred: nonvul | Output: inf = gf_sg_command_field_new(com);
+	inf->new_node = node;
+	inf->field_ptr = &in...
+→ Sample 194/400 | True: vul | Pred: nonvul | Output: Code:
+static void fix_dl_name(MEM_ROOT *root, LEX_STRING *dl)
+{
+  const size_t s...
+→ Sample 195/400 | True: vul | Pred: unknown | Output: } else {
+		assert(0);
+		return;
+	}
+
+	if (list) {
+		for (i=0; i<size; i++) {
+			i...
+→ Sample 196/400 | True: vul | Pred: unknown | Output: test_bit(BTRFS_DEV_STATE_WRITEABLE, &device->dev_state)) {
+		ret = BTRFS_ERROR_D...
+[VUL] Sample 210/400 [len=221]
+→ Sample 197/400 | True: vul | Pred: nonvul | Output: (vertexIndex>=0 && vertexIndex<maxVertices) {
+                vertices[4*vertexI...
+→ Sample 198/400 | True: vul | Pred: nonvul | Output: Code:
+static SQInteger thread_call(HSQUIRRELVM v)
+{
+    SQObjectPtr o = stack_ge...
+→ Sample 199/400 | True: vul | Pred: unknown | Output: 2a1 0300 0000 1a2b b2a1| ................
+	0x00000188 |e055 0000 0000 0000 0000 ...
+→ Sample 200/400 | True: vul | Pred: unknown | Output: _host (ptr_nick, str_host);
+            free (str_host);
+        }
+    }
+
+    if...
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: unknown | Output: VERSION_1", SNMP_VERSION_1, CONST_CS | CONST_PERSISTENT);
+	REGISTER_LONG_CONSTAN...
+→ Sample 202/400 | True: vul | Pred: unknown | Output: ("TCP Message with octet-counter, size 0.\n");
+				errmsg.LogError(0, NO_ERRCODE...
+→ Sample 203/400 | True: vul | Pred: unknown | Output: (!is_valid_config(dev->hs_config, total) ||
+				total > length - USB_DT_DEVICE_S...
+→ Sample 204/400 | True: vul | Pred: nonvul | Output: Code:
+void nfcmrvl_nci_unregister_dev(struct nfcmrvl_private *priv)
+{
+	struct nc...
+→ Sample 205/400 | True: vul | Pred: nonvul | Output: err_out:
+	kfree(ctx);
+	nft_flow_rule_destroy(flow);
+
+	return ERR_PTR(err);
+}
+Sec...
+→ Sample 206/400 | True: vul | Pred: unknown | Output: 0L;
+}
+[VUL] Sample 220/400 [len=512]
+→ Sample 207/400 | True: vul | Pred: unknown | Output: entry->next_code      = code_new;
+		entry->next_code_first = ctx->previous_code_...
+→ Sample 208/400 | True: vul | Pred: nonvul | Output: OSMALL;
+
+    p = (pj_uint8_t*)hdr + sizeof(*hdr);
+    padlen = *p++;
+    rpsi->p...
+→ Sample 209/400 | True: vul | Pred: nonvul | Output: }
+
+	return (ret != orig_pte);
+}
+Security classification (vul/nonvul):
+vulnerable...
+→ Sample 210/400 | True: vul | Pred: nonvul | Output: Code:
+e1000_send_packet(E1000State *s, const uint8_t *buf, int size)
+{
+    stati...
+→ Sample 211/400 | True: vul | Pred: nonvul | Output: Code:
+static ssize_t remove_slot_store(struct kobject *kobj,
+				 struct kobj_at...
+→ Sample 212/400 | True: vul | Pred: nonvul | Output: Code:
+pcl_status_read(byte * data, uint max_data, pcl_state_t * pcs)
+{
+    uint ...
+→ Sample 213/400 | True: vul | Pred: unknown | Output: goto err;
+
+		if (memcmp(passwd1_sum, passwd2_sum, hash_len) == 0)
+			ret = 1;
+	}...
+→ Sample 214/400 | True: vul | Pred: unknown | Output: _input.size();
+    OP_REQUIRES_OK(context, context->allocate_output(0, TensorSha...
+→ Sample 215/400 | True: vul | Pred: nonvul | Output: ::make_shared<NodeProperties>(
+                                &op_reg_data->op_...
+→ Sample 216/400 | True: vul | Pred: unknown | Output: if (qftf_li != NULL)
+	    {
+		qftf_str = qftf_li->lv_data;
+		qftf_li = qftf_li->...
+[VUL] Sample 230/400 [len=512]
+→ Sample 217/400 | True: vul | Pred: unknown | Output: copy_to_user(buffer + ret, &list->hid_debug_buf[list->head], len)) {
+				ret = -...
+→ Sample 218/400 | True: vul | Pred: unknown | Output: _fname if the match is in the current file
+    // - compl_curr_fname_orig if the...
+→ Sample 219/400 | True: vul | Pred: unknown | Output: GF_AfraGlobalEntry *ae = gf_malloc(sizeof(GF_AfraGlobalEntry));
+			if (!ae) retu...
+→ Sample 220/400 | True: vul | Pred: unknown | Output: else {
+	    if (nbchars + 1 > buffer_size) {
+		growBuffer(buffer, buffer_size);
+...
+→ Sample 221/400 | True: vul | Pred: unknown | Output: {
+	    case paste_mode_T_append:
+		if (idx > 0)
+		    p_append(buf, idx);
+		brea...
+→ Sample 222/400 | True: vul | Pred: nonvul | Output: _serialized_t));
+    std::unique_ptr<BoostedTreesEnsembleResource> result(
+     ...
+→ Sample 223/400 | True: vul | Pred: unknown | Output: len)
+		new_cmdpos = ccline.cmdlen;
+	    if (new_cmdpos < 0)
+		new_cmdpos = 0;
+	 ...
+→ Sample 224/400 | True: vul | Pred: nonvul | Output: r_list_append (attr->info.bootstrap_methods_attr.bootstrap_methods, (void *) bsm...
+→ Sample 225/400 | True: vul | Pred: unknown | Output: len);
+        if (len < 0)
+          return(-1);
+        if (taglen > len)
+     ...
+→ Sample 226/400 | True: vul | Pred: unknown | Output: tp += d;
+                    d = d1[U(tp[-1])], tp += d;
+                    if ...
+[VUL] Sample 240/400 [len=512]
+→ Sample 227/400 | True: vul | Pred: nonvul | Output: ; i < MAX_INTERCEPT; i++)
+		c->intercepts[i] |= g->intercepts[i];
+
+	/* If SMI is...
+→ Sample 228/400 | True: vul | Pred: unknown | Output: l2_subdev_call(sd, ir, tx_s_parameters, &default_params);
+
+		mutex_init(&state->...
+→ Sample 229/400 | True: vul | Pred: unknown | Output: tab);
+    if (krb5context)    krb5_free_context(krb5context);
+    return(rc);
+}
+→ Sample 230/400 | True: vul | Pred: unknown | Output: FS_IOC_GETFLAGS
+#else
+	    EXT2_IOC_GETFLAGS
+#endif
+	    , &oldflags) < 0) {
+		r...
+→ Sample 231/400 | True: vul | Pred: nonvul | Output: Code:
+setup_secureChannel(void) {
+    TestingPolicy(&dummyPolicy, dummyCertifica...
+→ Sample 232/400 | True: vul | Pred: nonvul | Output: ARY_SET_LEN(a, 0);
+  }
+  else {
+    mrb_value *ptr = ARY_PTR(a);
+    mrb_int siz...
+→ Sample 233/400 | True: vul | Pred: nonvul | Output: Code:
+Status SparseCountSparseOutputShapeFn(InferenceContext *c) {
+  auto rank =...
+→ Sample 234/400 | True: vul | Pred: nonvul | Output: Code:
+static int selinux_ptrace_traceme(struct task_struct *parent)
+{
+	return av...
+→ Sample 235/400 | True: vul | Pred: unknown | Output: ctor<T, Index, Index, Index, Index, Index, Index, Index, Index, Index, Index, In...
+→ Sample 236/400 | True: vul | Pred: unknown | Output: _until_ch(scanner, '>', &end_name);
+    pj_scan_advance_n(scanner, 1, PJ_FALSE);...
+[VUL] Sample 250/400 [len=512]
+→ Sample 237/400 | True: vul | Pred: unknown | Output: buf = '\0';
+    else
+    {
+	if (uhp->uh_flags & UH_UNDO)
+	    *msgbuf = N_("undo...
+→ Sample 238/400 | True: vul | Pred: nonvul | Output: Code:
+static void atusb_disconnect(struct usb_interface *interface)
+{
+	struct at...
+→ Sample 239/400 | True: vul | Pred: unknown | Output: } else {
+			res = read_directory_data(&dirh, &start, &offset, sizeof(dirh));
+			...
+→ Sample 240/400 | True: vul | Pred: unknown | Output: _lenAlloc = PAGE_SIZE;
+	iinfo->i_lenEAttr = 0;
+	iinfo->i_len = iinfo->i_lenAlloc...
+→ Sample 241/400 | True: vul | Pred: nonvul | Output: iss *ax;
+
+	write_lock_irq(&disc_data_lock);
+	ax = tty->disc_data;
+	tty->disc_dat...
+→ Sample 242/400 | True: vul | Pred: unknown | Output: == NUL)
+				break;
+			}
+		    }
+		    if (*that == '"')
+			++that;
+		    continu...
+→ Sample 243/400 | True: vul | Pred: unknown | Output: = TRUE;
+    if (u_restore() == FAIL)
+	return;
+    return;
+}
+
+/*
+ * Copy a line f...
+→ Sample 244/400 | True: vul | Pred: unknown | Output: , we allow the issuer to be a
+			 * quoted string.  This is not a valid GSER for...
+→ Sample 245/400 | True: vul | Pred: unknown | Output: cipher");
+    conn.writeCodec->setOneRttWriteCipher(std::move(oneRttWriteCipher)...
+→ Sample 246/400 | True: vul | Pred: nonvul | Output: Code:
+static void rtrs_clt_dev_release(struct device *dev)
+{
+	struct rtrs_clt_se...
+[VUL] Sample 260/400 [len=278]
+→ Sample 247/400 | True: vul | Pred: unknown | Output: *output_has_ellipsis = true;
+    }
+
+    // Compute the dimension types for the i...
+→ Sample 248/400 | True: vul | Pred: nonvul | Output: Code:
+bool IsIdentityConsumingSwitch(const MutableGraphView& graph,
+            ...
+→ Sample 249/400 | True: vul | Pred: nonvul | Output: Code:
+static void singlevar (LexState *ls, expdesc *var) {
+  TString *varname = ...
+→ Sample 250/400 | True: vul | Pred: unknown | Output: 0;
+    }
+  }
+  return 0;
+}
+
+Code:
+static void cframe_errfunc(cframe_t *cf)
+{
+  l...
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: nonvul | Output: ->registered&(1<<hdr->sadb_msg_satype))
+			return -EEXIST;
+		pfk->registered |= ...
+→ Sample 252/400 | True: vul | Pred: nonvul | Output: p, m_u);
+	y = modn.Multiply(y, rInv);				// unblind
+	y = STDMIN(y, m_n-y);
+	if (...
+→ Sample 253/400 | True: vul | Pred: unknown | Output: sdirh);
+		} else {
+			res = read_directory_data(&dirh, &start, &offset, sizeof(d...
+→ Sample 254/400 | True: vul | Pred: unknown | Output: (
+      std::make_pair(div_const_node->name(), div_const_node));
+  VLOG(2) << "D...
+→ Sample 255/400 | True: vul | Pred: unknown | Output: );
+        if (group_cnt == 0 || !groups) {
+            debug_print("%s\n", "Inv...
+→ Sample 256/400 | True: vul | Pred: unknown | Output: 2; i++) {
+					if (!(n & mask))
+						goto found;
+					mask >>= 1;
+				}
+			}
+		...
+[VUL] Sample 270/400 [len=512]
+→ Sample 257/400 | True: vul | Pred: unknown | Output: ("Failed to create work directory");
+
+	if (tmate_settings->bind_addr)
+		tmate_se...
+→ Sample 258/400 | True: vul | Pred: unknown | Output: the RFC6979 algorithm.  */
+              abuf = hash->data;
+              abits ...
+→ Sample 259/400 | True: vul | Pred: nonvul | Output: Code:
+void Compute(OpKernelContext* ctx) override {
+    const Tensor& handle = c...
+→ Sample 260/400 | True: vul | Pred: nonvul | Output: /* large objects */
+	if(a > REGIONAL_LARGE_OBJECT_SIZE) {
+		s = malloc(ALIGNMENT...
+→ Sample 261/400 | True: vul | Pred: nonvul | Output: Code:
+void mobi_buffer_move(MOBIBuffer *buf, const int offset, const size_t len)...
+→ Sample 262/400 | True: vul | Pred: nonvul | Output: Code:
+append_command(char_u *cmd)
+{
+    char_u *s = cmd;
+    char_u *d;
+
+    STR...
+→ Sample 263/400 | True: vul | Pred: unknown | Output: if (count > UINT32_MAX) {
+      set_error (ERANGE, "request too large: maximum r...
+→ Sample 264/400 | True: vul | Pred: unknown | Output: entry->bits = 16;
+			ut32 entry_cs = *(ut32 *)(bin->entry_table + off);
+			RBinS...
+→ Sample 265/400 | True: vul | Pred: nonvul | Output: Code:
+void ha_maria::drop_table(const char *name)
+{
+  DBUG_ASSERT(file->s->tempo...
+→ Sample 266/400 | True: vul | Pred: nonvul | Output: Code:
+append_command(char_u *cmd)
+{
+    char_u *s = cmd;
+    char_u *d;
+
+    STR...
+[VUL] Sample 280/400 [len=512]
+→ Sample 267/400 | True: vul | Pred: unknown | Output: CAP REQ :userhost-in-names"
+		 * znc >= 1.0 uses "CAP REQ :userhost-in-names"
+		...
+→ Sample 268/400 | True: vul | Pred: unknown | Output: e)
+		goto out;
+	for (i = 0; i < sh.sh_properties; i++) {
+		inp->pi_name = CAST(c...
+→ Sample 269/400 | True: vul | Pred: unknown | Output: free(name);
+			}
+		}
+	}
+
+	return buf;
+}
+
+static const ut8 *parse_attr_value(cons...
+→ Sample 270/400 | True: vul | Pred: unknown | Output: ),
+                                   read_u8(data, 2),
+                        ...
+→ Sample 271/400 | True: vul | Pred: nonvul | Output: Code:
+display_dollar(colnr_T col)
+{
+    colnr_T save_col;
+
+    if (!redrawing())...
+→ Sample 272/400 | True: vul | Pred: nonvul | Output: }
+  shape_ = shape;
+  set_dtype(proto.dtype());
+  UnrefIfNonNull(buf_);
+  buf_ =...
+→ Sample 273/400 | True: vul | Pred: unknown | Output: queue_insert_tail(&data->reject_queue, &rejected_reaction->link);
+        data->...
+→ Sample 274/400 | True: vul | Pred: unknown | Output: e->head = args.head;
+		e->head->id = e->id;
+		e->head->encoder = e;
+	}
+
+	return ...
+→ Sample 275/400 | True: vul | Pred: unknown | Output: return 1;
+}
+→ Sample 276/400 | True: vul | Pred: nonvul | Output: (sx > 1 || sy > 1) {
+        m_ppUpsampler[i] = UpsamplerBase::CreateUpsampler(m...
+[VUL] Sample 290/400 [len=512]
+→ Sample 277/400 | True: vul | Pred: nonvul | Output: Code:
+static void *seq_buf_alloc(unsigned long size)
+{
+	return kvmalloc(size, GF...
+→ Sample 278/400 | True: vul | Pred: nonvul | Output: ;
+}
+Security classification (vul/nonvul):
+vulnerable
+Vulnerability description:
+...
+→ Sample 279/400 | True: vul | Pred: unknown | Output: 0, TensorShape({height, width, decode.channels}), &output));
+    }
+    const int...
+→ Sample 280/400 | True: vul | Pred: unknown | Output: *)fstype;
+	mountent.mnt_opts = NULL;
+	mountent.mnt_freq = 0;
+	mountent.mnt_freq_...
+→ Sample 281/400 | True: vul | Pred: nonvul | Output: Code:
+GF_Err diST_box_read(GF_Box *s, GF_BitStream *bs)
+{
+	u32 i;
+	char str[1024...
+→ Sample 282/400 | True: vul | Pred: unknown | Output: hy = value;
+			}
+		}
+	}
+
+	/* error cleanup and return macro */
+#define	RETURN(co...
+→ Sample 283/400 | True: vul | Pred: unknown | Output: V2)
+			min_frame_size += po->tp_hdrlen;
+		if (req->tp_block_size < min_frame_siz...
+→ Sample 284/400 | True: vul | Pred: unknown | Output: _batches, num_values);
+    auto per_batch_indices = BatchedMap<int64_t>(num_batc...
+→ Sample 285/400 | True: vul | Pred: unknown | Output: gen_move(s, sp, sp, val);
+    }
+    break;
+  case NODE_MASGN:
+    gen_masgn(s, s...
+→ Sample 286/400 | True: vul | Pred: nonvul | Output: out_splits.size(), num_values, context));
+  }
+Security classification (vul/nonvu...
+[VUL] Sample 300/400 [len=512]
+→ Sample 287/400 | True: vul | Pred: unknown | Output: _res->base.format),
+                                   util_format_name(info->ds...
+→ Sample 288/400 | True: vul | Pred: nonvul | Output: from now on, but
+	 * we have to wait for all existing users to finish.
+	 */
+	if ...
+→ Sample 289/400 | True: vul | Pred: nonvul | Output: (tmp, "<pre_int>"); */
+    Strcat(tmp, Sprintf("<input_alt hseq=\"%d\" fid=\"%d\...
+→ Sample 290/400 | True: vul | Pred: unknown | Output: if (IS_NULL(snode)) {
+        if (IS_NULL(root) && IS_NOT_NULL(prev_node)) {
+   ...
+→ Sample 291/400 | True: vul | Pred: nonvul | Output: }
+
+	return 0;
+}
+Security classification (vul/nonvul):
+vulnerable
+Vulnerability d...
+→ Sample 292/400 | True: vul | Pred: unknown | Output: vm->levels[NJS_LEVEL_CLOSURE] = cur_closures;
+    vm->levels[NJS_LEVEL_TEMP] = c...
+→ Sample 293/400 | True: vul | Pred: unknown | Output: {CMDOPT_DEBUG, "debug", 0},
+		{CMDOPT_CMPTNO, "cmptno", 0},
+		{CMDOPT_SRGB, "srg...
+→ Sample 294/400 | True: vul | Pred: unknown | Output: }
+    } else {
+      input_types.emplace_back(no_type);
+    }
+  }
+
+  // TODO(b/1...
+→ Sample 295/400 | True: vul | Pred: nonvul | Output: Code:
+fname_match(
+    regmatch_T	*rmp,
+    char_u	*name,
+    int		ignore_case) ...
+→ Sample 296/400 | True: vul | Pred: nonvul | Output: pkt))
+                          ||
+                          (dl_type == htons(E...
+[VUL] Sample 310/400 [len=80]
+→ Sample 297/400 | True: vul | Pred: unknown | Output: ) >> 4,
+				    &usb_msg.sid);
+		put_unaligned_be16(cf->can_id & 0x0f, &usb_msg....
+→ Sample 298/400 | True: vul | Pred: nonvul | Output: return -ENOMEM;
+
+	if (copy_from_user(authkey, optval, optlen)) {
+		ret = -EFAULT...
+→ Sample 299/400 | True: vul | Pred: nonvul | Output: Code:
+PJ_DEF(int) pj_scan_get_char( pj_scanner *scanner )
+{
+    int chr = *scann...
+→ Sample 300/400 | True: vul | Pred: unknown | Output: <= index) {
+      return errors::Internal(
+          "Function instantiation inc...
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: nonvul | Output: *lenp = 0;
+	if (has_mbyte && *lenp > 0)
+	    // Correct the length to include al...
+→ Sample 302/400 | True: vul | Pred: unknown | Output: LINES_WINDOWS:
+			eap->line1 = 1;
+			eap->line2 = curbuf->b_ml.ml_line_count;
+		...
+→ Sample 303/400 | True: vul | Pred: nonvul | Output: Code:
+FindEmptyObjectSlot(
+		    TPMI_DH_OBJECT  *handle         // OUT: (option...
+→ Sample 304/400 | True: vul | Pred: nonvul | Output: hash.size() *
+                              sizeof(std::remove_reference<decltyp...
+→ Sample 305/400 | True: vul | Pred: nonvul | Output: (fileName_.empty())
+        return -1;
+    filesystem::path fsPath(utils::toNati...
+→ Sample 306/400 | True: vul | Pred: nonvul | Output: (struct dma_buf *dmabuf,
+				  struct dma_buf_attachment *attachment)
+{
+	struct ...
+[VUL] Sample 320/400 [len=512]
+→ Sample 307/400 | True: vul | Pred: unknown | Output: time_since_last_update(ri->cache_info.identity_digest);
+    if (tk > 0) {
+      ...
+→ Sample 308/400 | True: vul | Pred: nonvul | Output: Code:
+http_isfiltered(const struct http *fm, unsigned u, unsigned how)
+{
+	const ...
+→ Sample 309/400 | True: vul | Pred: unknown | Output: iinfo->i_lenAlloc += iinfo->i_lenEAttr;
+	iinfo->i_lenAlloc = min(iinfo->i_lenAll...
+→ Sample 310/400 | True: vul | Pred: nonvul | Output: Code:
+static RzList *relocs(RzBinFile *bf) {
+	rz_return_val_if_fail(bf && bf->o,...
+→ Sample 311/400 | True: vul | Pred: unknown | Output: _idx(_members->GetCount())));
+    _members->Set(key,m);
+    return true;
+}
+
+bool...
+→ Sample 312/400 | True: vul | Pred: unknown | Output: ) {
+            triggeredTopics[numTriggeredTopics++] = iterator;
+            it...
+→ Sample 313/400 | True: vul | Pred: nonvul | Output: Code:
+static void virtbt_rx_handle(struct virtio_bluetooth *vbt, struct sk_buff ...
+→ Sample 314/400 | True: vul | Pred: nonvul | Output: _REVERSE(4);
+        HANDLE_REVERSE(5);
+        HANDLE_REVERSE(6);
+        HANDL...
+→ Sample 315/400 | True: vul | Pred: unknown | Output: ctor<T, Index, Index, Index, Index, Index, Index, Index, Index, Index, Index, In...
+→ Sample 316/400 | True: vul | Pred: unknown | Output: Entry *entry = r_list_find (entries, (void *)rel.entry);
+			if (!entry) {
+				re...
+[VUL] Sample 330/400 [len=84]
+→ Sample 317/400 | True: vul | Pred: unknown | Output: S("cannot open %s\n",filename);
+      omFree(filename);
+      return;
+    }
+    ...
+→ Sample 318/400 | True: vul | Pred: unknown | Output: /* copy symbols data from the next record */
+    for (size_t i = 1; i < huff_rec...
+→ Sample 319/400 | True: vul | Pred: unknown | Output: 0) {
+      regs[n] = mrb_hash_dup(mrb, regs[n]);
+    }
+    if (ci->kdict) {
+    ...
+→ Sample 320/400 | True: vul | Pred: unknown | Output: set_silence(format,
+						   runtime->oss.period + runtime->oss.period_ptr,
+				...
+→ Sample 321/400 | True: vul | Pred: nonvul | Output: input2, output);
+  } else if (output->type == kTfLiteUInt8) {
+    TF_LITE_ENSURE...
+→ Sample 322/400 | True: vul | Pred: unknown | Output: type;
+	}
+
+	if (atype == TIPC_SERVICE_ADDR) {
+		if (tsk->peer.family != AF_TIPC)
+...
+→ Sample 323/400 | True: vul | Pred: nonvul | Output: (kEpsilonName, &epsilon_t));
+    float epsilon = epsilon_t->scalar<float>()();
+ ...
+→ Sample 324/400 | True: vul | Pred: unknown | Output: ;
+		tsalword[depth] = NUL;
+		wordcount[depth] = 0;
+		wordcount[depth + 1] = 0;
+	...
+→ Sample 325/400 | True: vul | Pred: unknown | Output: cp950 */
+				w = w + 0x80;
+			}
+			CK((*filter->output_function)(w, filter->data...
+→ Sample 326/400 | True: vul | Pred: nonvul | Output: ] = const_cast<char *>(cmdline.c_str());
+			my_argv[3] = nullptr;
+			return util...
+[VUL] Sample 340/400 [len=323]
+→ Sample 327/400 | True: vul | Pred: unknown | Output: (bi->pdwidth%2)
+		bi->pdwidth++;
+	de_dbg(c, "pixel data width: %d", (int)bi->pdw...
+→ Sample 328/400 | True: vul | Pred: unknown | Output: RETURN(
+      std::vector<xla::Device> devices,
+      compiler_for_platform->Get...
+→ Sample 329/400 | True: vul | Pred: nonvul | Output: limit;
+        }
+        if (strncasecmp (ptr, "icecast-auth-message: ", 22) == ...
+→ Sample 330/400 | True: vul | Pred: nonvul | Output: Code:
+TerminalUserInfo UserTerminalRouter::getInfoForId(const string &id) {
+  au...
+→ Sample 331/400 | True: vul | Pred: nonvul | Output: Code:
+TfLiteStatus Gather(const TfLiteGatherParams& params, const TfLiteTensor* ...
+→ Sample 332/400 | True: vul | Pred: nonvul | Output: shape().DebugString()));
+
+    Tensor y = x;  // This creates an alias intentiona...
+→ Sample 333/400 | True: vul | Pred: nonvul | Output: Code:
+TfLiteTensor* GetVariableInput(TfLiteContext* context, const TfLiteNode* n...
+→ Sample 334/400 | True: vul | Pred: unknown | Output: }
+
+	return r;
+}
+→ Sample 335/400 | True: vul | Pred: unknown | Output: the output of the convolution.
+  NodeDef* conv_output =
+      conv_node->input(c...
+→ Sample 336/400 | True: vul | Pred: unknown | Output: ->u.composite.dst,
+				      x0 + r->u.composite.src_x,
+				      y + r->u.compo...
+[VUL] Sample 350/400 [len=373]
+→ Sample 337/400 | True: vul | Pred: nonvul | Output: Code:
+int digest_generic_verify(struct digest *d, const unsigned char *md)
+{
+	in...
+→ Sample 338/400 | True: vul | Pred: unknown | Output: AVC_NALU_SLICE:
+		ret = 1;
+		break;
+
+	case GF_AVC_NALU_SLICE_IDR:
+		ret = 1;
+		b...
+→ Sample 339/400 | True: vul | Pred: nonvul | Output: directory named by @var{path}.  If @var{mode} is omitted\n"
+	    "then the permi...
+→ Sample 340/400 | True: vul | Pred: nonvul | Output: if (digp == NULL) {
+	    if (pkttype && pkt.tag != pkttype) {
+		break;
+	    } el...
+→ Sample 341/400 | True: vul | Pred: nonvul | Output: pos_T	pos_copy;
+
+    cursor_save = curwin->w_cursor;
+    while ((trypos = findma...
+→ Sample 342/400 | True: vul | Pred: nonvul | Output: Code:
+static sctp_disposition_t sctp_sf_violation_paramlen(
+				     const struc...
+→ Sample 343/400 | True: vul | Pred: nonvul | Output: 0)
+		goto out;
+
+
+	/* Per default the PID file name is derived from the
+	 * confi...
+→ Sample 344/400 | True: vul | Pred: unknown | Output: BIT (peer->bgp->override_capability, afi, safi))
+            {
+              zlo...
+→ Sample 345/400 | True: vul | Pred: unknown | Output: = mrb_proc_new(mrb, c->cibase, c->cibase->n);
+    c->cibase->n = 0;
+    c->cibas...
+→ Sample 346/400 | True: vul | Pred: unknown | Output: #endif
+	// Ignore a trailing CTRL-Z, when in Unix mode.
+	if (sp->fileformat == E...
+[VUL] Sample 360/400 [len=512]
+→ Sample 347/400 | True: vul | Pred: nonvul | Output: PtrField<OpDef::AttrDef>& a1,
+    const protobuf::RepeatedPtrField<OpDef::AttrDe...
+→ Sample 348/400 | True: vul | Pred: unknown | Output: _unref (attempt);
+
+  /*
+   * The connection is now established.  We need to get ...
+→ Sample 349/400 | True: vul | Pred: unknown | Output: 0);
+
+			if (Z_TYPE(retval) == IS_UNDEF) {
+				efree(ent1);
+				return;
+			}
+
+			...
+→ Sample 350/400 | True: vul | Pred: nonvul | Output: (gap, (char_u *)"\\[");
+	    ga_concat_esc(gap, p, clen);
+	    ga_concat(gap, (c...
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: unknown | Output: hemeral = 0;
+        if (EVP_PKEY_verify(sec_key, key, key_len) <= 0) {
+        ...
+→ Sample 352/400 | True: vul | Pred: nonvul | Output: ->w_old_visual_lnum = curwin->w_cursor.lnum;
+    }
+}
+Security classification (vu...
+→ Sample 353/400 | True: vul | Pred: unknown | Output: *= input.dim_size(i);
+      post_dim *= input.dim_size(i + 1);
+    }
+    const i...
+→ Sample 354/400 | True: vul | Pred: unknown | Output: val.v_string == NULL)
+	return FAIL;
+    memcpy(rettv->vval.v_string, *arg, len);...
+→ Sample 355/400 | True: vul | Pred: nonvul | Output: Code:
+disable_priv_mode ()
+{
+  int e;
+
+  if (setuid (current_user.uid) < 0)
+    ...
+→ Sample 356/400 | True: vul | Pred: unknown | Output: idr_flag) {
+		si->slice_type = 0;
+		si->slice_type_flag = 1;
+		si->slice_type_fl...
+[VUL] Sample 370/400 [len=512]
+→ Sample 357/400 | True: vul | Pred: unknown | Output: lang);
+			return NULL;
+		}
+
+		/* get the icon resource data */
+		RETURN_IF_BAD_P...
+→ Sample 358/400 | True: vul | Pred: unknown | Output: for (int i = 0; i < palSize; i++) {
+            int bpp = bppp;
+            if (...
+→ Sample 359/400 | True: vul | Pred: nonvul | Output: int num_tiles,
+                       int right_width)
+{
+    byte *ptr_out_temp ...
+→ Sample 360/400 | True: vul | Pred: unknown | Output: func(auth_request->mech_password,
+					   auth_request);
+		tab[9].value = escape...
+→ Sample 361/400 | True: vul | Pred: nonvul | Output: Code:
+static ssize_t add_slot_store(struct kobject *kobj, struct kobj_attribute ...
+→ Sample 362/400 | True: vul | Pred: nonvul | Output: n;
+}
+Security classification (vul/nonvul):
+vulnerable
+Vulnerability description:...
+→ Sample 363/400 | True: vul | Pred: nonvul | Output: _BICUBIC_FIXED:
+			return gdImageRotateBicubicFixed(src, angle, bgcolor);
+			bre...
+→ Sample 364/400 | True: vul | Pred: unknown | Output: if (ctx->release_agent)
+			return invalfc(fc, "Multiple release agents not suppo...
+→ Sample 365/400 | True: vul | Pred: vul | Output: vul):
+vulnerable
+Vulnerability description:
+The codegen_hash() function is vulne...
+→ Sample 366/400 | True: vul | Pred: unknown | Output: calculate the length of the result string */
+  reslen = integral + 1 + (is_negat...
+[VUL] Sample 380/400 [len=226]
+→ Sample 367/400 | True: vul | Pred: nonvul | Output: Code:
+static void parse_rtcp_bye(pjmedia_rtcp_session *sess,
+			   const void *p...
+→ Sample 368/400 | True: vul | Pred: unknown | Output: .size(); i++)
+    {
+        _data->tileBuffers[i] = TileBuffer (_data->tileDesc....
+→ Sample 369/400 | True: vul | Pred: unknown | Output: len > 0) {
+		EVP_EncryptInit_ex(&cipher_ctx, cipher_type, NULL, key, NULL);
+	} e...
+→ Sample 370/400 | True: vul | Pred: unknown | Output: continue;
+			}
+			entry->bits = 16;
+			entry->paddr = bin->ne_header->ipEntryPoi...
+→ Sample 371/400 | True: vul | Pred: unknown | Output: page = pte_page(*pte);
+				if (page)
+					pages[i++] = page;
+			}
+			if (vmas) {...
+→ Sample 372/400 | True: vul | Pred: nonvul | Output: Code:
+static ssize_t cgroup_release_agent_write(struct kernfs_open_file *of,
+			...
+→ Sample 373/400 | True: vul | Pred: unknown | Output: defined");
+  }
+  if (shape.dims() != 2) {
+    return errors::Internal("Node ", n...
+→ Sample 374/400 | True: vul | Pred: unknown | Output: [len - 1] == CTRL_Z)
+	{
+	    len--;
+	    buf[len] = NUL;
+	}
+#endif
+	if (len > 0)...
+→ Sample 375/400 | True: vul | Pred: nonvul | Output: Get the type */
+    pj_memcpy(&q->type, p, 2);
+    q->type = pj_ntohs(q->type);
+...
+→ Sample 376/400 | True: vul | Pred: unknown | Output: >().transpose(shuffle).reshape(pre_shuffle(input));
+
+    // Shuffle filter into ...
+[VUL] Sample 390/400 [len=445]
+→ Sample 377/400 | True: vul | Pred: nonvul | Output: Code:
+mrb_remove_method(mrb_state *mrb, struct RClass *c, mrb_sym mid)
+{
+  mt_tb...
+→ Sample 378/400 | True: vul | Pred: nonvul | Output: ops;
+	get_page(page);
+	buf->page = page;
+	buf->offset = offset;
+	buf->len = byte...
+→ Sample 379/400 | True: vul | Pred: nonvul | Output: ");
+        return -1;
+    }
+
+    if (STRNEQ(xml, data->expect)) {
+        fprin...
+→ Sample 380/400 | True: vul | Pred: nonvul | Output: Code:
+virNodeDeviceGetMdevTypesCaps(const char *sysfspath,
+                     ...
+→ Sample 381/400 | True: vul | Pred: unknown | Output: t i = 0; i < num_indices; ++i) {
+      int64_t batch_index = indices->flat<int64...
+→ Sample 382/400 | True: vul | Pred: nonvul | Output: DECLINED;
+    }
+
+
+    info->file.start = (u_char *) &info->path[0];
+    info->fi...
+→ Sample 383/400 | True: vul | Pred: unknown | Output: chunk = tree->u.substring.chunks[c];
+		if (a->syntax->canonicalise_fn(ldb, ldb, ...
+→ Sample 384/400 | True: vul | Pred: nonvul | Output: _unknown_shapes) {
+  int64_t total_output_size = 0;
+  // Use float as default fo...
+→ Sample 385/400 | True: vul | Pred: nonvul | Output: {
+      if(!target->str) {
+         simplestring_init_str(target);
+      }
+     ...
+→ Sample 386/400 | True: vul | Pred: unknown | Output: if any */
+        if (mdata) {
+            r = annotate_get_modseq(d, key, keyle...
+[VUL] Sample 400/400 [len=285]
+→ Sample 387/400 | True: vul | Pred: nonvul | Output: Code:
+int hci_conn_check_link_mode(struct hci_conn *conn)
+{
+	BT_DBG("hcon %p", c...
+→ Sample 388/400 | True: vul | Pred: unknown | Output: bd) > r_io_submap_to (sm)) {
+		// bd is prior to sm, so we need to delete it
+		r...
+→ Sample 389/400 | True: vul | Pred: nonvul | Output: ) == -1) ||
+                (asprintf(&oldLog, "%s%s", logFileName, suffix) == -...
+→ Sample 390/400 | True: vul | Pred: nonvul | Output: .bytes);
+    op1->value.bytes = ptr + size;
+    r_set_size(op1, count + (!forwar...
+→ Sample 391/400 | True: vul | Pred: unknown | Output: == NUL)
+				break;
+			}
+		    }
+		    if (*that == '"')
+			++that;
+		    continu...
+→ Sample 392/400 | True: vul | Pred: nonvul | Output: Code:
+inline int nci_request(struct nci_dev *ndev,
+		       void (*req)(struct n...
+→ Sample 393/400 | True: vul | Pred: unknown | Output: folding is not supported for the following ops, we can
+  // skip them.
+  if (n->...
+→ Sample 394/400 | True: vul | Pred: nonvul | Output: Code:
+static Bigint * Balloc(int k)
+{
+	int x;
+	Bigint *rv;
+
+	_THREAD_PRIVATE_MUT...
+→ Sample 395/400 | True: vul | Pred: nonvul | Output: continue;
+			}
+			RBinSymbol *s = bin_symbol_from_symbol (element, sym);
+			if (...
+→ Sample 396/400 | True: vul | Pred: unknown | Output: STRLEN(_("[Help]"));
+	}
+	else if (wp->w_p_pvw)
+	{
+	    STRCPY(p + len, _("[Pvw]"...
+→ Sample 397/400 | True: vul | Pred: nonvul | Output: AllocSz ? se->minAllocSz : 64000;
+		bs->bits = R_SYS_BITS_16;
+		bs->is_data = se...
+→ Sample 398/400 | True: vul | Pred: unknown | Output: _col > 0)
+	    inc_cursor();
+    }
+
+    // If we're in CTRL-X mode, we're done.
+...
+→ Sample 399/400 | True: vul | Pred: unknown | Output: , y4 are the same as y1, y3, y5.
+  const T* input1_data_ptr_reset = input1_data;...
+→ Sample 400/400 | True: vul | Pred: nonvul | Output: pipePath) != pipeServerSockets.end()) {
+    throw runtime_error("Tried to listen...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=87]
+[NONVUL] Sample 10/400 [len=165]
+→ Sample 1/400 | True: nonvul | Pred: nonvul | Output: _iso_header);
+	}
+
+	ctx->do_suspend = GF_FALSE;
+	/*parse all tags*/
+	while (e == ...
+→ Sample 2/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool WddxPacket::add_var(const String& varName, bool hasVarTag) {
+  VarEnv...
+→ Sample 3/400 | True: nonvul | Pred: nonvul | Output: &= ~(s->regs_rtc[offset]);
+
+    /* Do not provide write only bits */
+    retval ...
+→ Sample 4/400 | True: nonvul | Pred: nonvul | Output: Code:
+DEFUN (no_ip_community_list_expanded_all,
+       no_ip_community_list_expa...
+→ Sample 5/400 | True: nonvul | Pred: nonvul | Output: Code:
+alert_match_word (char *word, char *masks)
+{
+	char *p = masks;
+	char endch...
+→ Sample 6/400 | True: nonvul | Pred: unknown | Output: << "shape_index=" << shape_index << ", output_size=" << output_size;
+        bre...
+[NONVUL] Sample 20/400 [len=512]
+→ Sample 7/400 | True: nonvul | Pred: nonvul | Output: Code:
+virtual bool wifi_available() const { return false; }
+Security classificat...
+→ Sample 8/400 | True: nonvul | Pred: nonvul | Output: Code:
+njs_vm_call(njs_vm_t *vm, njs_function_t *function, const njs_value_t *arg...
+→ Sample 9/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int selinux_tun_dev_attach_queue(void *security)
+{
+	struct tun_secu...
+→ Sample 10/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void reg_set_min_max_inv(struct bpf_reg_state *true_reg,
+				struct...
+→ Sample 11/400 | True: nonvul | Pred: vul | Output: Vulnerable
+Vulnerable
+Vulnerable
+Vulnerable
+Vulnerable
+Vulnerable
+Vulnerable
+Vul...
+→ Sample 12/400 | True: nonvul | Pred: nonvul | Output: &m[j].old_saddr,
+				    sizeof(m[i].old_saddr)) &&
+			    m[i].proto == m[j].pr...
+→ Sample 13/400 | True: nonvul | Pred: nonvul | Output: Code:
+select_history()
+{
+	if (opt_incremental_history_name || opt_incremental_hi...
+→ Sample 14/400 | True: nonvul | Pred: nonvul | Output: Code:
+static __cold void __io_free_req(struct io_kiocb *req)
+{
+	struct io_ring_c...
+→ Sample 15/400 | True: nonvul | Pred: nonvul | Output: Code:
+swap_node(Node* a, Node* b)
+{
+  Node c;
+
+  c = *a; *a = *b; *b = c;
+
+  if ...
+→ Sample 16/400 | True: nonvul | Pred: nonvul | Output: Code:
+set_ref_in_tagfunc(int copyID UNUSED)
+{
+    int	abort = FALSE;
+
+    abort ...
+[NONVUL] Sample 30/400 [len=141]
+→ Sample 17/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int ftpfilemethod(struct Configurable *config, char *str)
+{
+  if(cu...
+→ Sample 18/400 | True: nonvul | Pred: nonvul | Output: Code:
+void encode(ArgumentEncoder* encoder, CFDateRef date)
+{
+    encoder->encod...
+→ Sample 19/400 | True: nonvul | Pred: nonvul | Output: Code:
+explicit BoostedTreesQuantileStreamResourceGetBucketBoundariesOp(
+      Op...
+→ Sample 20/400 | True: nonvul | Pred: unknown | Output: , 31);
+		ptr->refs[i].SAP_delta_time_offset = gf_bs_read_int(bs, 31);
+		ptr->ref...
+→ Sample 21/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool is_longlong() const
+  {
+    return m_type == DYN_COL_UINT || m_type =...
+→ Sample 22/400 | True: nonvul | Pred: nonvul | Output: Code:
+void trgr_box_del(GF_Box *s)
+{
+	GF_TrackGroupBox *ptr = (GF_TrackGroupBox ...
+→ Sample 23/400 | True: nonvul | Pred: nonvul | Output: (input1, sign_fix);
+    input2 = _mm_xor_si128(input2, sign_fix);
+    /* Subtrac...
+→ Sample 24/400 | True: nonvul | Pred: nonvul | Output: g_autofree char *pulse_user_config = NULL;
+
+  pulse_server = g_strdup (g_getenv ...
+→ Sample 25/400 | True: nonvul | Pred: nonvul | Output: Code:
+static bool reds_send_link_error(RedLinkInfo *link, uint32_t error)
+{
+    ...
+→ Sample 26/400 | True: nonvul | Pred: unknown | Output: interactive_shell == 0 &&
+      argv[0][0] == '-' && !interactive_shell)
+    sou...
+[NONVUL] Sample 40/400 [len=467]
+→ Sample 27/400 | True: nonvul | Pred: unknown | Output: , IN_ZERO_REPEAT);
+      NODE_STATUS_ADD(NODE_BODY(node), IN_ZERO_REPEAT);
+    }...
+→ Sample 28/400 | True: nonvul | Pred: nonvul | Output: SSL_DEBUG_MSG( 2, ( "Enough space available after freeing buffered HS messages" ...
+→ Sample 29/400 | True: nonvul | Pred: nonvul | Output: Code:
+void dissolve_on_fput(struct vfsmount *mnt)
+{
+	struct mnt_namespace *ns;
+	...
+→ Sample 30/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err blnk_box_write(GF_Box *s, GF_BitStream *bs)
+{
+	GF_Err e;
+	GF_TextBl...
+→ Sample 31/400 | True: nonvul | Pred: unknown | Output: = resource_handles.find(n);
+          if (it != resource_handles.end()) {
+      ...
+→ Sample 32/400 | True: nonvul | Pred: nonvul | Output: Code:
+reset_start(FILE *fp, bool is_reset, bool is_init)
+{
+    my_file = fp;
+   ...
+→ Sample 33/400 | True: nonvul | Pred: nonvul | Output: return -ENOMEM;
+
+		sg_init_table(sgl->sg, MAX_SGL_ENTS + 1);
+		sgl->cur = 0;
+
+		...
+→ Sample 34/400 | True: nonvul | Pred: nonvul | Output: .push_back(grad.function_name());
+    }
+  }
+  return Status::OK();
+}
+Security cl...
+→ Sample 35/400 | True: nonvul | Pred: nonvul | Output: {
+		r_list_foreach (cp_list, iter, item) {
+			if (item && (item->tag == R_BIN_JA...
+→ Sample 36/400 | True: nonvul | Pred: nonvul | Output: Context *c, AVIOContext *pb, MOVAtom atom)
+{
+    AVStream *st;
+    uint8_t profi...
+[NONVUL] Sample 50/400 [len=36]
+→ Sample 37/400 | True: nonvul | Pred: nonvul | Output: Code:
+void swap(PValue &other)
+    {
+      Type_handler_hybrid_field_type::swap(...
+→ Sample 38/400 | True: nonvul | Pred: nonvul | Output: ComparisonOpModel model({TensorType_UINT8, test_shapes[i], kMin, kMax},
+        ...
+→ Sample 39/400 | True: nonvul | Pred: nonvul | Output: Code:
+Item_func_nullif::real_op()
+{
+  DBUG_ASSERT(fixed == 1);
+  double value;
+ ...
+→ Sample 40/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void prvInitialiseNewQueue( const UBaseType_t uxQueueLength,
+     ...
+→ Sample 41/400 | True: nonvul | Pred: nonvul | Output: ;
+	if (!obj) {
+		eprintf ("Attempting to print an invalid RBinJavaCPTypeObj*  Do...
+→ Sample 42/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void test_memslot_invalid_slot_id(void)
+{
+    RedMemSlotInfo mem_in...
+→ Sample 43/400 | True: nonvul | Pred: unknown | Output: > yMax) {
+    yMax = y1;
+  }
+  state->transform(urx, lly, &x1, &y1);
+  if (x1 < ...
+→ Sample 44/400 | True: nonvul | Pred: nonvul | Output: [k], 0);
+			/* Mark the point TX key users changed */
+			tx->timer1 = jiffies;
+	...
+→ Sample 45/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Box *st3d_box_new()
+{
+	ISOM_DECL_BOX_ALLOC(GF_Stereo3DBox, GF_ISOM_BOX_...
+→ Sample 46/400 | True: nonvul | Pred: unknown | Output: {
+            int n = min(inflater->state_count, BUFFER_SIZE - buffer_offset);
+ ...
+[NONVUL] Sample 60/400 [len=59]
+→ Sample 47/400 | True: nonvul | Pred: unknown | Output: request->host, cur_upstream->port);
+
+                request->path = combined_st...
+→ Sample 48/400 | True: nonvul | Pred: nonvul | Output: 509* cert, const std::vector<std::vector<uint8_t>>& expected_hashes) {
+  X509_PU...
+→ Sample 49/400 | True: nonvul | Pred: nonvul | Output: Code:
+DEFUN (no_neighbor_weight,
+       no_neighbor_weight_cmd,
+       NO_NEIGHB...
+→ Sample 50/400 | True: nonvul | Pred: nonvul | Output: Code:
+const DataTypeVector& Node::output_types() const {
+  return props_->output...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: nonvul | Output: Code:
+void disconnect() {
+    EXPECT_CALL(client_callbacks_, onEvent(Network::Co...
+→ Sample 52/400 | True: nonvul | Pred: nonvul | Output: __arraycount(h->h_master_sat); i++) {
+		if (h->h_master_sat[i] == CDF_SECID_FREE...
+→ Sample 53/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void bpf_ringbuf_notify(struct irq_work *work)
+{
+	struct bpf_ringbu...
+→ Sample 54/400 | True: nonvul | Pred: nonvul | Output: Code:
+void Regexp_processor_pcre::set_recursion_limit(THD *thd)
+{
+  long stack_u...
+→ Sample 55/400 | True: nonvul | Pred: unknown | Output: ->name_length);
+			if (!name)
+				goto err_out;
+		}
+		else
+			name = (ntfschar*)...
+→ Sample 56/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void zynq_slcr_class_init(ObjectClass *klass, void *data)
+{
+    Dev...
+[NONVUL] Sample 70/400 [len=140]
+→ Sample 57/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Box *proj_type_box_new()
+{
+	ISOM_DECL_BOX_ALLOC(GF_ProjectionTypeBox, G...
+→ Sample 58/400 | True: nonvul | Pred: nonvul | Output: ->outputbuffer, "</td></tr>");
+        }
+}
+Security classification (vul/nonvul):...
+→ Sample 59/400 | True: nonvul | Pred: nonvul | Output: _EQ(conn.peerConnectionIds.size(), 2);
+  EXPECT_THROW(deliverData(packetToBuf(pa...
+→ Sample 60/400 | True: nonvul | Pred: nonvul | Output: Code:
+void WasmBinaryBuilder::readDataCount() {
+  BYN_TRACE("== readDataCount\n"...
+→ Sample 61/400 | True: nonvul | Pred: vul | Output: vulnerable
+→ Sample 62/400 | True: nonvul | Pred: nonvul | Output: _matches(kctl, id))
+			return kctl;
+
+	return NULL;
+}
+Security classification (vu...
+→ Sample 63/400 | True: nonvul | Pred: nonvul | Output: Code:
+njs_decode_base64_length(const njs_str_t *src, size_t *out_size)
+{
+    ret...
+→ Sample 64/400 | True: nonvul | Pred: nonvul | Output: Code:
+DocumentSource::GetNextResult DocumentSourceGroup::getNextStandard() {
+   ...
+→ Sample 65/400 | True: nonvul | Pred: nonvul | Output: Code:
+skiptodigit(char_u *q)
+{
+    char_u	*p = q;
+
+    while (*p != NUL && !VIM_...
+→ Sample 66/400 | True: nonvul | Pred: unknown | Output: r->regmlen = 1;
+    else
+    {
+	len = 0;
+	while (OP(regnext(scan)) != END)
+	    ...
+[NONVUL] Sample 80/400 [len=512]
+→ Sample 67/400 | True: nonvul | Pred: nonvul | Output: Code:
+mcprint(char *data, int len)
+{
+    return NCURSES_SP_NAME(mcprint) (CURREN...
+→ Sample 68/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void audio_capture_destroy(void *opaque)
+{
+}
+Security classificatio...
+→ Sample 69/400 | True: nonvul | Pred: nonvul | Output: _hash_start_iterate(&connc->hash, &iter);
+
+  he = Curl_hash_next_element(&iter);...
+→ Sample 70/400 | True: nonvul | Pred: nonvul | Output: Code:
+static loff_t nfs4_file_llseek(struct file *filep, loff_t offset, int when...
+→ Sample 71/400 | True: nonvul | Pred: nonvul | Output: _wc,
+                                           &errors);
+  m_body_utf8_ptr+= cn...
+→ Sample 72/400 | True: nonvul | Pred: nonvul | Output: Code:
+smb2_is_status_io_timeout(char *buf)
+{
+	struct smb2_hdr *shdr = (struct sm...
+→ Sample 73/400 | True: nonvul | Pred: nonvul | Output: Code:
+static long long *salloc_index_table(int indexes)
+{
+	static long long *all...
+→ Sample 74/400 | True: nonvul | Pred: nonvul | Output: _silent == 0
+	    && !in_assert_fails
+	    && !did_wait_return
+	    && cap->oap-...
+→ Sample 75/400 | True: nonvul | Pred: nonvul | Output: Code:
+PJ_DEF(void) pj_cis_del_range( pj_cis_t *cis, int cstart, int cend)
+{
+    ...
+→ Sample 76/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Box *rssr_box_new()
+{
+	ISOM_DECL_BOX_ALLOC(GF_ReceivedSsrcBox, GF_ISOM_...
+[NONVUL] Sample 90/400 [len=480]
+→ Sample 77/400 | True: nonvul | Pred: nonvul | Output: Code:
+PJ_DEF(int) pj_scan_peek( pj_scanner *scanner,
+			  const pj_cis_t *spec, ...
+→ Sample 78/400 | True: nonvul | Pred: nonvul | Output: Code:
+archive_write_disk_vtable(void)
+{
+	static struct archive_vtable av;
+	stati...
+→ Sample 79/400 | True: nonvul | Pred: unknown | Output: _to_be32(inode->i_ino);
+			} else {
+				file->user_info.fdType = cpu_to_be32(HFS...
+→ Sample 80/400 | True: nonvul | Pred: unknown | Output: if (tok->tp < MIN_ANNOTATION || tok->tp > MAX_ANNOTATION) {
+        log_warn(LD_...
+→ Sample 81/400 | True: nonvul | Pred: nonvul | Output: Code:
+static u32 hw_atl_utils_get_mpi_mbox_tid(struct aq_hw_s *self)
+{
+	struct h...
+→ Sample 82/400 | True: nonvul | Pred: nonvul | Output: Code:
+longlong Item_func_equal::val_int()
+{
+  DBUG_ASSERT(fixed == 1);
+  return ...
+→ Sample 83/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int parse_vlan_from_nlattrs(struct sw_flow_match *match,
+				   u64...
+→ Sample 84/400 | True: nonvul | Pred: unknown | Output: else
+	    on_scanner_error(scanner);
+    }
+
+    /* Check for the end of the line...
+→ Sample 85/400 | True: nonvul | Pred: nonvul | Output: Code:
+mrb_ary_concat_m(mrb_state *mrb, mrb_value self)
+{
+  mrb_value ary;
+
+  mrb...
+→ Sample 86/400 | True: nonvul | Pred: unknown | Output: ;
+				}
+				idx = Z_LVAL_P(varname);
+				if (idx >= Z_NUM_STRINGS(objhash)) {
+		...
+[NONVUL] Sample 100/400 [len=194]
+→ Sample 87/400 | True: nonvul | Pred: nonvul | Output: Code:
+static inline int xfrm_byidx_should_resize(struct net *net, int total)
+{
+	...
+→ Sample 88/400 | True: nonvul | Pred: nonvul | Output: : "{{ test_rundir }}/test/extensions/transport_sockets/tls/ocsp/test_data/unknow...
+→ Sample 89/400 | True: nonvul | Pred: nonvul | Output: Code:
+void nft_immediate_eval(const struct nft_expr *expr,
+			struct nft_regs *r...
+→ Sample 90/400 | True: nonvul | Pred: nonvul | Output: }
+Security classification (vul/nonvul):
+vulnerable
+Vulnerability description:
+Th...
+→ Sample 91/400 | True: nonvul | Pred: nonvul | Output: Code:
+int Socket::getPeerSourcePort() {
+    return ntohs(peer_adr.sin_port);
+}
+S...
+→ Sample 92/400 | True: nonvul | Pred: nonvul | Output: );
+
+  auto tmp = std::move(qLogger->logs[indices[0]]);
+  auto event = dynamic_ca...
+→ Sample 93/400 | True: nonvul | Pred: nonvul | Output: message to the session buffer. */
+	pEnd = pData + iLen; /* this is one off, whic...
+→ Sample 94/400 | True: nonvul | Pred: unknown | Output: /*
+	 * This function is not security sensitive.
+	 */
+}
+
+static int io_ringfd_unr...
+→ Sample 95/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int smack_shm_shmctl(struct kern_ipc_perm *isp, int cmd)
+{
+	int may...
+→ Sample 96/400 | True: nonvul | Pred: nonvul | Output: vul/nonvul):
+vulnerable
+[NONVUL] Sample 110/400 [len=81]
+→ Sample 97/400 | True: nonvul | Pred: nonvul | Output: Code:
+static noinline void io_fill_cqe_req(struct io_kiocb *req, s32 res, u32 cf...
+→ Sample 98/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int em_sbb(struct x86_emulate_ctxt *ctxt)
+{
+	emulate_2op_SrcV(ctxt,...
+→ Sample 99/400 | True: nonvul | Pred: nonvul | Output: Code:
+dnsc_nonce_cache_key_hash(const uint8_t nonce[crypto_box_HALF_NONCEBYTES],...
+→ Sample 100/400 | True: nonvul | Pred: nonvul | Output: Code:
+Starts a WDDX packet with optional comment and returns the packet id */
+PH...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: nonvul | Output: * encryption.
+	 */
+	if ((x->props.flags & XFRM_STATE_ESN)) {
+		__u32 seqhi;
+		st...
+→ Sample 102/400 | True: nonvul | Pred: unknown | Output: _auth_fail(vs, vs->auth, "challenge response is wrong", "");
+        goto reject...
+→ Sample 103/400 | True: nonvul | Pred: nonvul | Output: Code:
+mz_bool mz_zip_reader_is_file_encrypted(mz_zip_archive *pZip,
+            ...
+→ Sample 104/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int do_i2c_nm(struct cmd_tbl *cmdtp, int flag, int argc,
+		     cha...
+→ Sample 105/400 | True: nonvul | Pred: unknown | Output: pixels+count+1)) && (count < x))
+          count++;
+        x-=count;
+        *q...
+→ Sample 106/400 | True: nonvul | Pred: unknown | Output: break;
+	case IORING_UNREGISTER_EVENTFD:
+		ret = -EINVAL;
+		if (arg || nr_args)
+	...
+[NONVUL] Sample 120/400 [len=63]
+→ Sample 107/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void NetworkStatusChangedHandler(void* object,
+                    ...
+→ Sample 108/400 | True: nonvul | Pred: nonvul | Output: Code:
+vreader_slot (int vrdr)
+{
+  if (vrdr == -1 || !(vrdr >= 0 && vrdr < DIM(vr...
+→ Sample 109/400 | True: nonvul | Pred: nonvul | Output: Code:
+BSONObj PipelineD::getPostBatchResumeToken(const Pipeline* pipeline) {
+   ...
+→ Sample 110/400 | True: nonvul | Pred: nonvul | Output: Code:
+void in_timestamp::value_to_item(uint pos, Item *item)
+{
+  const Timestamp...
+→ Sample 111/400 | True: nonvul | Pred: nonvul | Output: :
+bool Item_func_not::fix_fields(THD *thd, Item **ref)
+{
+  args[0]->under_not(th...
+→ Sample 112/400 | True: nonvul | Pred: nonvul | Output: _decode(++substr_ptr);
+    }
+
+#ifdef _qsSORTING
+// TODO: qsort qs_kv, using qs_s...
+→ Sample 113/400 | True: nonvul | Pred: nonvul | Output: CurSrc)));
+			a += (unsigned char)(contrib->ContribRow[y].Weights[i_iLeft] * (do...
+→ Sample 114/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool __mnt_is_readonly(struct vfsmount *mnt)
+{
+	return (mnt->mnt_flags & M...
+→ Sample 115/400 | True: nonvul | Pred: nonvul | Output: Code:
+void tsro_box_del(GF_Box *s)
+{
+	GF_TimeOffHintEntryBox *tsro = (GF_TimeOff...
+→ Sample 116/400 | True: nonvul | Pred: nonvul | Output: Code:
+int ha_maria::index_init(uint idx, bool sorted)
+{
+  active_index=idx;
+  if...
+[NONVUL] Sample 130/400 [len=317]
+→ Sample 117/400 | True: nonvul | Pred: nonvul | Output: Code:
+static bool FNAME(is_rsvd_bits_set)(struct kvm_mmu *mmu, u64 gpte, int lev...
+→ Sample 118/400 | True: nonvul | Pred: nonvul | Output: Code:
+void mlx5_fpga_conn_device_cleanup(struct mlx5_fpga_device *fdev)
+{
+	mlx5_...
+→ Sample 119/400 | True: nonvul | Pred: nonvul | Output: Security classification (vul/nonvul):
+Security classification (vul/nonvul):
+Secu...
+→ Sample 120/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool st_select_lex::add_group_to_list(THD *thd, Item *item, bool asc)
+{
+  ...
+→ Sample 121/400 | True: nonvul | Pred: nonvul | Output: fs_ensure_empty_zones(device, pos, num_bytes);
+
+		/* Range is ensured to be empt...
+→ Sample 122/400 | True: nonvul | Pred: unknown | Output: {
+		// The word is complete.
+		if (byts[arridx[depth]] == NUL)
+		{
+		    // The ...
+→ Sample 123/400 | True: nonvul | Pred: unknown | Output: the screen if we are not in a buffer that is
+	 * being updated.  This is because...
+→ Sample 124/400 | True: nonvul | Pred: nonvul | Output: Code:
+npop(void)
+{
+    int result = 0;
+    if (TPS(stack_ptr) > 0) {
+	TPS(stack_...
+→ Sample 125/400 | True: nonvul | Pred: nonvul | Output: Code:
+Item_cache_datetime(THD *thd)
+   :Item_cache_temporal(thd, &type_handler_d...
+→ Sample 126/400 | True: nonvul | Pred: unknown | Output: dict = NULL;
+	    else if (copyID != 0 && from->vval.v_dict->lv_copyID == copyID...
+[NONVUL] Sample 140/400 [len=308]
+→ Sample 127/400 | True: nonvul | Pred: nonvul | Output: Code:
+find_ident_under_cursor(char_u **text, int find_type)
+{
+    return find_id...
+→ Sample 128/400 | True: nonvul | Pred: nonvul | Output: Code:
+int slap_has64( int onoff )
+{
+	if ( onoff < 0 )
+		return 0;
+	else
+		return...
+→ Sample 129/400 | True: nonvul | Pred: nonvul | Output: read_record.record=table->record[0];
+  if (!table->file->inited)
+    error= tabl...
+→ Sample 130/400 | True: nonvul | Pred: nonvul | Output: own_node(tsk), peer_port,
+			      tsk->portid, TIPC_OK);
+	if (!skb)
+		return NU...
+→ Sample 131/400 | True: nonvul | Pred: nonvul | Output: Code:
+static inline void control_rx_s_edge_detection(struct cx23885_dev *dev,
+		...
+→ Sample 132/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err styl_box_write(GF_Box *s, GF_BitStream *bs)
+{
+	GF_Err e;
+	u32 i;
+	G...
+→ Sample 133/400 | True: nonvul | Pred: nonvul | Output: Code:
+smb2_read_data_offset(char *buf)
+{
+	struct smb2_read_rsp *rsp = (struct sm...
+→ Sample 134/400 | True: nonvul | Pred: vul | Output: Vulnerable
+→ Sample 135/400 | True: nonvul | Pred: nonvul | Output: Code:
+int ha_maria::index_read_idx_map(uchar * buf, uint index, const uchar * ke...
+→ Sample 136/400 | True: nonvul | Pred: nonvul | Output: auto start = expressionStack.size();
+  processExpressions();
+  size_t end = expr...
+[NONVUL] Sample 150/400 [len=86]
+→ Sample 137/400 | True: nonvul | Pred: nonvul | Output: Code:
+int Arg_comparator::compare_e_json_str()
+{
+  return compare_e_json_str_bas...
+→ Sample 138/400 | True: nonvul | Pred: nonvul | Output: negotiation(true);
+  testUtilV2(test_options);
+}
+Security classification (vul/no...
+→ Sample 139/400 | True: nonvul | Pred: nonvul | Output: Code:
+CLOSE_BRACKET_WITHOUT_ESC_WARN(ScanEnv* env, UChar* c)
+{
+  if (onig_warn =...
+→ Sample 140/400 | True: nonvul | Pred: nonvul | Output: ratelimited(&usb_dev->dev,
+					     "atusb_in: can't allocate skb\n");
+			retur...
+→ Sample 141/400 | True: nonvul | Pred: nonvul | Output: Code:
+ciKlass* ciEnv::get_klass_by_index(constantPoolHandle cpool,
+             ...
+→ Sample 142/400 | True: nonvul | Pred: unknown | Output: ->fill(maskColor);
+  maskSplash->setSoftMaskFromImageMask(state, ref, imgMaskDat...
+→ Sample 143/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int __io_async_wake(struct io_kiocb *req, struct io_poll_iocb *poll...
+→ Sample 144/400 | True: nonvul | Pred: nonvul | Output: Code:
+void ClearNetworks() {
+    if (ethernet_)
+      delete ethernet_;
+    ethe...
+→ Sample 145/400 | True: nonvul | Pred: nonvul | Output: Code:
+drv_hwlabelOnOff(TERMINAL_CONTROL_BLOCK * TCB, int OnFlag)
+{
+    SCREEN *s...
+→ Sample 146/400 | True: nonvul | Pred: nonvul | Output: Code:
+ns_to_day(VALUE n)
+{
+    if (FIXNUM_P(n))
+	return rb_rational_new2(n, day_...
+[NONVUL] Sample 160/400 [len=71]
+→ Sample 147/400 | True: nonvul | Pred: nonvul | Output: 89504e470d0a1a0a) {
+            id = AV_CODEC_ID_PNG;
+        } else {
+         ...
+→ Sample 148/400 | True: nonvul | Pred: nonvul | Output: Code:
+struct vfsmount *mnt_clone_internal(const struct path *path)
+{
+	struct mou...
+→ Sample 149/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int nft_offload_netdev_event(struct notifier_block *this,
+				    u...
+→ Sample 150/400 | True: nonvul | Pred: nonvul | Output: Code:
+g_socket_client_set_socket_type (GSocketClient *client,
+				 GSocketType  ...
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: unknown | Output: return ret;
+}
+
+Code:
+EC_GROUP *EC_GROUP_get_curve_by_name(const char *name)
+{
+  ...
+→ Sample 152/400 | True: nonvul | Pred: nonvul | Output: Code:
+qf_getprop_items(qf_info_T *qi, int qf_idx, int eidx, dict_T *retdict)
+{
+ ...
+→ Sample 153/400 | True: nonvul | Pred: nonvul | Output: Code:
+SYSCALL_DEFINE3(open, const char __user *, filename, int, flags, umode_t, ...
+→ Sample 154/400 | True: nonvul | Pred: nonvul | Output: Code:
+static inline void io_rw_done(struct kiocb *kiocb, ssize_t ret)
+{
+	switch ...
+→ Sample 155/400 | True: nonvul | Pred: vul | Output: vulnerable
+→ Sample 156/400 | True: nonvul | Pred: nonvul | Output: Code:
+Item *in_subq_field_transformer_for_where(THD *thd, uchar *arg)
+  { return...
+[NONVUL] Sample 170/400 [len=234]
+→ Sample 157/400 | True: nonvul | Pred: nonvul | Output: Code:
+CURLU *curl_url(void)
+{
+  return calloc(sizeof(struct Curl_URL), 1);
+}
+Sec...
+→ Sample 158/400 | True: nonvul | Pred: nonvul | Output: node.addr;
+		a->addrlen = raddr->node.addrlen;
+		a->net = raddr->node.net;
+		act...
+→ Sample 159/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void print_vtable(intptr_t* start, int len, outputStream* st) {
+  f...
+→ Sample 160/400 | True: nonvul | Pred: nonvul | Output: Code:
+void gf_filter_set_session_caps(GF_Filter *filter, GF_FilterSessionCaps *c...
+→ Sample 161/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int rr_unpack_from_tempfile(READ_RECORD *info)
+{
+  if (my_b_read(in...
+→ Sample 162/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err name_box_write(GF_Box *s, GF_BitStream *bs)
+{
+	GF_Err e;
+	GF_NameBo...
+→ Sample 163/400 | True: nonvul | Pred: nonvul | Output: Code:
+datetime_s_iso8601(int argc, VALUE *argv, VALUE klass)
+{
+    VALUE str, sg...
+→ Sample 164/400 | True: nonvul | Pred: nonvul | Output: AnalRef *ref;
+		RList *refs = r_anal_function_get_refs (fcn);
+		r_cons_printf ("...
+→ Sample 165/400 | True: nonvul | Pred: nonvul | Output: Code:
+int ha_maria::reset(void)
+{
+  ma_set_index_cond_func(file, NULL, 0);
+  ds_...
+→ Sample 166/400 | True: nonvul | Pred: nonvul | Output: Code:
+static inline unsigned tx_desc_get_length(uint32_t *desc)
+{
+    return des...
+[NONVUL] Sample 180/400 [len=375]
+→ Sample 167/400 | True: nonvul | Pred: nonvul | Output: Code:
+int usb_string_ids_n(struct usb_composite_dev *c, unsigned n)
+{
+	unsigned ...
+→ Sample 168/400 | True: nonvul | Pred: unknown | Output: DIR,
+			  av, &ad);
+	if (rc)
+		return rc;
+	rc = avc_has_perm(&selinux_state,
+			...
+→ Sample 169/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void virtser_bus_class_init(ObjectClass *klass, void *data)
+{
+    B...
+→ Sample 170/400 | True: nonvul | Pred: nonvul | Output: a list, the ht is iterable too
+		c->index = r_list_length (bf->o->classes);
+		r_...
+→ Sample 171/400 | True: nonvul | Pred: nonvul | Output: (str, query_type);
+    str->append(',');
+    args[i+count]->print(str, query_typ...
+→ Sample 172/400 | True: nonvul | Pred: nonvul | Output: -a       if capability is given, test all combinations of values",
+	" -r NUM   r...
+→ Sample 173/400 | True: nonvul | Pred: nonvul | Output: nonvul
+→ Sample 174/400 | True: nonvul | Pred: nonvul | Output: // _id is a multi-field document containing the elements of val
+    const vector...
+→ Sample 175/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int ssl_check_record_type( uint8_t record_type )
+{
+    if( record_t...
+→ Sample 176/400 | True: nonvul | Pred: nonvul | Output: Code:
+void Node::Clear() {
+  in_edges_.clear();
+  out_edges_.clear();
+  id_ = -1...
+[NONVUL] Sample 190/400 [len=375]
+→ Sample 177/400 | True: nonvul | Pred: unknown | Output: IMM, char_list[0]);
+
+if (char_list[1] == 0)
+  {
+  i++;
+  OP2U(SLJIT_SUB | SLJIT_...
+→ Sample 178/400 | True: nonvul | Pred: nonvul | Output: Code:
+callbacks_select_layer_row (gint rowIndex)
+{
+	GtkTreeSelection *selection;...
+→ Sample 179/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool InstanceKlass::find_field_from_offset(int offset, bool is_static, fie...
+→ Sample 180/400 | True: nonvul | Pred: nonvul | Output: 1:  op = OP_EXACTMB2N1; break;
+      case 2:  op = OP_EXACTMB2N2; break;
+      c...
+→ Sample 181/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err tpyl_box_read(GF_Box *s, GF_BitStream *bs)
+{
+	GF_NTYLBox *ptr = (GF...
+→ Sample 182/400 | True: nonvul | Pred: unknown | Output: gdImageSetPixel(im, lx, ly, p);
+					}
+				}
+				srcx++;
+			}
+			srcy++;
+		}
+	}
+...
+→ Sample 183/400 | True: nonvul | Pred: nonvul | Output: Code:
+DEFUN (ip_community_list_expanded,
+       ip_community_list_expanded_cmd,
+...
+→ Sample 184/400 | True: nonvul | Pred: nonvul | Output: Code:
+uint8_t mobi_buffer_get8(MOBIBuffer *buf) {
+    if (buf->offset + 1 > buf-...
+→ Sample 185/400 | True: nonvul | Pred: nonvul | Output: 0,
+                           vnc_width(vd),
+                           vnc_heig...
+→ Sample 186/400 | True: nonvul | Pred: nonvul | Output: _len + sizeof(struct smb2_transform_hdr)) {
+		cifs_server_dbg(VFS, "Transform me...
+[NONVUL] Sample 200/400 [len=512]
+→ Sample 187/400 | True: nonvul | Pred: nonvul | Output: Code:
+void JOIN::clear()
+{
+  clear_tables(this);
+  copy_fields(&tmp_table_param)...
+→ Sample 188/400 | True: nonvul | Pred: nonvul | Output: Code:
+static char * nrv_alloc(char *s, char **rve, int n)
+{
+	char *rv, *t;
+
+	t =...
+→ Sample 189/400 | True: nonvul | Pred: nonvul | Output: ] __aligned(4);
+	int large_request = (nbytes > 256);
+
+	while (nbytes) {
+		if (la...
+→ Sample 190/400 | True: nonvul | Pred: nonvul | Output: FW_MSG_ENABLE_WAKEUP;
+		prpc->msg_enable_wakeup.pattern_mask = 0x00000002;
+
+		er...
+→ Sample 191/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void handle_MLST(ctrl_t *ctrl, char *arg)
+{
+	list(ctrl, arg, 2);
+}
+...
+→ Sample 192/400 | True: nonvul | Pred: unknown | Output: EDTLS_SSL_DEBUG( ( "mbedtls_ssl_get_record_expansion: "
+                        ...
+→ Sample 193/400 | True: nonvul | Pred: nonvul | Output: thd, TDC_RT_REMOVE_ALL,
+                   table_list->db, table_list->table_nam...
+→ Sample 194/400 | True: nonvul | Pred: nonvul | Output: Code:
+const Type_handler *type_handler() const
+  {
+    return Type_handler_hybri...
+→ Sample 195/400 | True: nonvul | Pred: nonvul | Output: Code:
+void QuotaManager::NotifyStorageAccessedInternal(
+    QuotaClient::ID clie...
+→ Sample 196/400 | True: nonvul | Pred: nonvul | Output: Code:
+TEST_F(QuicServerTransportTest, TestAckRstStream) {
+  auto streamId = serv...
+[NONVUL] Sample 210/400 [len=48]
+→ Sample 197/400 | True: nonvul | Pred: nonvul | Output: Code:
+static bool io_cancel_cb(struct io_wq_work *work, void *data)
+{
+	struct io...
+→ Sample 198/400 | True: nonvul | Pred: nonvul | Output: Code:
+BufferPartial(const Buffer::Ptr &buffer, size_t offset, size_t size){
+    ...
+→ Sample 199/400 | True: nonvul | Pred: nonvul | Output: )EOF";
+
+  TestUtilOptions failing_test_options(failing_client_ctx_yaml, server_c...
+→ Sample 200/400 | True: nonvul | Pred: unknown | Output: RETURN(FALSE);
+  keyinfo->key_parts= key_parts;
+  keyinfo->key_part_info= key_pa...
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: unknown | Output: EXCEPTION(vmSymbols::java_lang_NoSuchMethodError())) {
+        // JSR 292:  see ...
+→ Sample 202/400 | True: nonvul | Pred: unknown | Output: lookup_flags |= O_CREAT;
+	}
+
+	if (flags & O_EXCL)
+		lookup_flags |= O_EXCL;
+
+	if...
+→ Sample 203/400 | True: nonvul | Pred: nonvul | Output: Code:
+R_API RIOBank *r_io_bank_get(RIO *io, const ut32 bankid) {
+	r_return_val_i...
+→ Sample 204/400 | True: nonvul | Pred: unknown | Output: ;
+		}
+
+		if(read_exports_from_disk(fd, &sBlk.s, no_exports, &table_start) == 0)
+...
+→ Sample 205/400 | True: nonvul | Pred: nonvul | Output: Code:
+TEST(ComparisonsTest, LessEqualFloat) {
+  ComparisonOpModel model({1, 1, 1...
+→ Sample 206/400 | True: nonvul | Pred: unknown | Output: (u64)-1);
+		read_unlock(&map_tree->lock);
+	}
+out:
+	return ret;
+}
+[NONVUL] Sample 220/400 [len=85]
+→ Sample 207/400 | True: nonvul | Pred: nonvul | Output: : num_spaces;
+
+    raptor_iostream_counted_string_write(spaces_buffer, count,
+  ...
+→ Sample 208/400 | True: nonvul | Pred: unknown | Output: */
+			if (class == BPF_CLASS_STX) {
+				if (insn.src[3] == BPF_REG_AX) {
+					if...
+→ Sample 209/400 | True: nonvul | Pred: vul | Output: vulnerable
+Vulnerability description:
+The walk_component() function in the kerne...
+→ Sample 210/400 | True: nonvul | Pred: nonvul | Output: Code:
+int Arg_comparator::compare_e_str_json()
+{
+  return compare_e_json_str_bas...
+→ Sample 211/400 | True: nonvul | Pred: nonvul | Output: Code:
+int luaY_nvarstack (FuncState *fs) {
+  return reglevel(fs, fs->nactvar);
+}...
+→ Sample 212/400 | True: nonvul | Pred: nonvul | Output: Code:
+SProcXkbGetNamedIndicator(ClientPtr client)
+{
+    REQUEST(xkbGetNamedIndic...
+→ Sample 213/400 | True: nonvul | Pred: nonvul | Output: Code:
+status_put_floating(stream * s, double v)
+{                               ...
+→ Sample 214/400 | True: nonvul | Pred: nonvul | Output: Code:
+dirserv_add_own_fingerprint(const char *nickname, crypto_pk_env_t *pk)
+{
+ ...
+→ Sample 215/400 | True: nonvul | Pred: nonvul | Output: Code:
+static inline bool io_file_supports_nowait(struct io_kiocb *req)
+{
+	return...
+→ Sample 216/400 | True: nonvul | Pred: nonvul | Output: Code:
+get_ctype_code_range(OnigCtype ctype, OnigCodePoint *sb_out,
+			  const On...
+[NONVUL] Sample 230/400 [len=85]
+→ Sample 217/400 | True: nonvul | Pred: nonvul | Output: Code:
+shell_resized(void)
+{
+    set_shellsize(0, 0, FALSE);
+}
+Security classific...
+→ Sample 218/400 | True: nonvul | Pred: nonvul | Output: _ID_VENDOR(chip->usb_id),
+			USB_ID_PRODUCT(chip->usb_id));
+	}
+
+	strim(card->sho...
+→ Sample 219/400 | True: nonvul | Pred: nonvul | Output: Code:
+static inline bool io_req_needs_clean(struct io_kiocb *req)
+{
+	return req-...
+→ Sample 220/400 | True: nonvul | Pred: nonvul | Output: Code:
+void sdb_show_bp()
+{
+  for(int i=0; i<7;i++)
+    if (sdb_lines[i]!= -1)
+  ...
+→ Sample 221/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Box *vwid_box_new()
+{
+	ISOM_DECL_BOX_ALLOC(GF_ViewIdentifierBox, GF_ISO...
+→ Sample 222/400 | True: nonvul | Pred: nonvul | Output: Code:
+static bool method_matches(const Method* m,
+                           con...
+→ Sample 223/400 | True: nonvul | Pred: vul | Output: Vulnerable
+Description:
+The function r_anal_function_get_var_stackptr_at() is vu...
+→ Sample 224/400 | True: nonvul | Pred: nonvul | Output: Code:
+check_restricted(void)
+{
+    if (restricted)
+    {
+	emsg(_(e_shell_command...
+→ Sample 225/400 | True: nonvul | Pred: nonvul | Output: _layer_color_clicked  (GtkButton *button, gpointer   user_data) {
+	gint index=ca...
+→ Sample 226/400 | True: nonvul | Pred: nonvul | Output: Code:
+int in_gate_area_no_task(unsigned long addr)
+{
+	return 0;
+}
+Security class...
+[NONVUL] Sample 240/400 [len=79]
+→ Sample 227/400 | True: nonvul | Pred: nonvul | Output: Code:
+inbound_uaway (server *serv, const message_tags_data *tags_data)
+{
+	serv->...
+→ Sample 228/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool PlayerGeneric::isRepeating() const
+{
+	if (player)
+		return player->is...
+→ Sample 229/400 | True: nonvul | Pred: vul | Output: vulnerable
+Description:
+The thread_getstatus() function is vulnerable to a stack...
+→ Sample 230/400 | True: nonvul | Pred: nonvul | Output: Code:
+static inline void xt_write_recseq_end(unsigned int addend)
+{
+	/* this is ...
+→ Sample 231/400 | True: nonvul | Pred: nonvul | Output: if (rv == NULL)
+		cnreterr(-1, cms, "could not encode context specific data");
+	...
+→ Sample 232/400 | True: nonvul | Pred: nonvul | Output: methods table.
+  return ik->lookup_method_in_all_interfaces(cp_info.name(), cp_i...
+→ Sample 233/400 | True: nonvul | Pred: unknown | Output: req->rw.len)
+				break;
+		}
+	}
+
+	return ret;
+}
+→ Sample 234/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err void_box_write(GF_Box *s, GF_BitStream *bs)
+{
+	gf_bs_write_u32(bs, ...
+→ Sample 235/400 | True: nonvul | Pred: nonvul | Output: Code:
+div_df(VALUE d, VALUE *f)
+{
+    VALUE s = day_to_sec(d);
+
+    if (f)
+	*f =...
+→ Sample 236/400 | True: nonvul | Pred: nonvul | Output: Code:
+R_IPI RBinClass *r_bin_class_new(const char *name, const char *super, int ...
+[NONVUL] Sample 250/400 [len=512]
+→ Sample 237/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void destroy_con(struct rtrs_clt_con *con)
+{
+	struct rtrs_clt_path ...
+→ Sample 238/400 | True: nonvul | Pred: nonvul | Output: EINVAL;
+		goto bad;
+	}
+	rcu_read_unlock();
+
+	if (!sid)
+		return 0;
+
+	error = sec...
+→ Sample 239/400 | True: nonvul | Pred: nonvul | Output: work when got_int is set.
+	enter_cleanup(&cs);
+#endif
+
+	wipe_buffer(buf, TRUE);
+...
+→ Sample 240/400 | True: nonvul | Pred: nonvul | Output: Code:
+void *cpu_physical_memory_map(AddressSpace *as, hwaddr addr,
+             ...
+→ Sample 241/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err url_box_size(GF_Box *s)
+{
+	GF_DataEntryURLBox *ptr = (GF_DataEntryU...
+→ Sample 242/400 | True: nonvul | Pred: nonvul | Output: Code:
+save_search_patterns(void)
+{
+    if (save_level++ == 0)
+    {
+	saved_spats...
+→ Sample 243/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err pasp_box_write(GF_Box *s, GF_BitStream *bs)
+{
+	GF_PixelAspectRatioB...
+→ Sample 244/400 | True: nonvul | Pred: nonvul | Output: <fulltext.length() ; ++start) {
+		if (line <= 1) break;
+		if (fulltext[start] ==...
+→ Sample 245/400 | True: nonvul | Pred: nonvul | Output: Code:
+void WasmBinaryBuilder::visitTableSet(TableSet* curr) {
+  BYN_TRACE("zz no...
+→ Sample 246/400 | True: nonvul | Pred: nonvul | Output: if (plugin)
+    pluginlen= strlen(plugin) + 1;
+  length= namelen + pluginlen + 2...
+[NONVUL] Sample 260/400 [len=464]
+→ Sample 247/400 | True: nonvul | Pred: unknown | Output: subseg->ranges[j].range_count = gf_bs_read_u32(bs);
+			//each range is 4 bytes, ...
+→ Sample 248/400 | True: nonvul | Pred: nonvul | Output: Code:
+static const char *find_host_sep(const char *url)
+{
+  const char *sep;
+  c...
+→ Sample 249/400 | True: nonvul | Pred: nonvul | Output: Code:
+void TfLiteFloatArrayFree(TfLiteFloatArray* a) { free(a); }
+Security class...
+→ Sample 250/400 | True: nonvul | Pred: unknown | Output: ]);
+      fprintf (stdout, "%s: ", zlog_proto_names[zl->protocol]);
+      va_cop...
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool SplashFunctionPattern::getColor(int x, int y, SplashColorPtr c) {
+  G...
+→ Sample 252/400 | True: nonvul | Pred: unknown | Output: validate_sdp_conn(m->conn);
+	    if (status != PJ_SUCCESS)
+		return status;
+	}
+
+...
+→ Sample 253/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void flatviews_init(struct uc_struct *uc)
+{
+    if (uc->flat_views)...
+→ Sample 254/400 | True: nonvul | Pred: unknown | Output: .
+			 */
+			if (need_lookup)
+				goto out;
+			else
+				error = -EACCES;
+			goto ...
+→ Sample 255/400 | True: nonvul | Pred: nonvul | Output: Code:
+DEFUN (bgp_bestpath_aspath_ignore,
+       bgp_bestpath_aspath_ignore_cmd,
+...
+→ Sample 256/400 | True: nonvul | Pred: nonvul | Output: fmt->name);
+
+		f->pixelformat = dev->pix_format.pixelformat;
+	} else {
+		/* fill...
+[NONVUL] Sample 270/400 [len=234]
+→ Sample 257/400 | True: nonvul | Pred: nonvul | Output: Code:
+static Status CopyFrom(const Tensor& input, const TensorShape& shape,
+    ...
+→ Sample 258/400 | True: nonvul | Pred: nonvul | Output: }
+    }
+
+  if (name)
+    {
+      bgp = bgp_lookup_by_name (name);
+      
+      i...
+→ Sample 259/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int doport3(const int protocol)
+{
+    if ((datafd = privsep_bindres...
+→ Sample 260/400 | True: nonvul | Pred: vul | Output: Vulnerable
+    Non-vulnerable
+    Non-vulnerable
+    Non-vulnerable
+    Non-vuln...
+→ Sample 261/400 | True: nonvul | Pred: nonvul | Output: Code:
+sys_var_pluginvar *cast_pluginvar() { return this; }
+Security classificati...
+→ Sample 262/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool PackedValuesNotEqual(T a, T b) {
+  return a != b;
+}
+Security classifi...
+→ Sample 263/400 | True: nonvul | Pred: nonvul | Output: offset = bytes;
+
+    bytes = tight_compress_data(vs, stream, bytes,
+            ...
+→ Sample 264/400 | True: nonvul | Pred: nonvul | Output: ->neededDynlibs.size());
+    for (auto& neededDynlib : wasm->dylinkSection->need...
+→ Sample 265/400 | True: nonvul | Pred: nonvul | Output: ioctx, const char *URL, const char *encoding, int options)
+{
+    xmlParserCtxtPt...
+→ Sample 266/400 | True: nonvul | Pred: nonvul | Output: Code:
+UpdateAccessTimeTask(
+      QuotaManager* manager,
+      const GURL& origi...
+[NONVUL] Sample 280/400 [len=103]
+→ Sample 267/400 | True: nonvul | Pred: unknown | Output: #endif
+#else
+	/*
+	 * The utimes()-family functions are not defined in POSIX.
+	 *...
+→ Sample 268/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int vfswrap_get_real_filename(struct vfs_handle_struct *handle,
+			...
+→ Sample 269/400 | True: nonvul | Pred: nonvul | Output: Code:
+int luaV_tointegerns (const TValue *obj, lua_Integer *p, F2Imod mode) {
+  ...
+→ Sample 270/400 | True: nonvul | Pred: nonvul | Output: Code:
+DEFUN (clear_ip_bgp_peer_rsclient,
+       clear_ip_bgp_peer_rsclient_cmd,
+...
+→ Sample 271/400 | True: nonvul | Pred: nonvul | Output: GEO_2DSPHERE) {
+            return elem.fieldNameStringData();
+        }
+    }
+ ...
+→ Sample 272/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void io_free_file_tables(struct io_file_table *table, unsigned nr_f...
+→ Sample 273/400 | True: nonvul | Pred: nonvul | Output: Code:
+EXPORTED int annotate_msg_copy(struct mailbox *oldmailbox, uint32_t olduid...
+→ Sample 274/400 | True: nonvul | Pred: unknown | Output: match(vm, &arguments[0], &string);
+}
+→ Sample 275/400 | True: nonvul | Pred: nonvul | Output: Code:
+RZ_API ut64 rz_bin_dwarf_line_header_get_spec_op_advance_pc(const RzBinDwa...
+→ Sample 276/400 | True: nonvul | Pred: nonvul | Output: len) {
+    if (len < 1 + C1_HANDSHARK_SIZE) {
+        //need more data!
+        ...
+[NONVUL] Sample 290/400 [len=135]
+→ Sample 277/400 | True: nonvul | Pred: nonvul | Output: page_size_cap) - 1);
+	max_pages_per_mr   = ib_dev->attrs.max_mr_size;
+	do_div(ma...
+→ Sample 278/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void io_queue_sqe_arm_apoll(struct io_kiocb *req)
+	__must_hold(&req...
+→ Sample 279/400 | True: nonvul | Pred: nonvul | Output: Code:
+static SQInteger array_extend(HSQUIRRELVM v)
+{
+    _array(stack_get(v,1))-...
+→ Sample 280/400 | True: nonvul | Pred: nonvul | Output: Code:
+inline int SubscriptToIndex(const NdArrayDesc<5>& desc, int indexes[5]) {
+...
+→ Sample 281/400 | True: nonvul | Pred: nonvul | Output: Code:
+static struct passwd *fakegetpwnam(const char * const name)
+{
+    static s...
+→ Sample 282/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int selinux_mmap_file(struct file *file, unsigned long reqprot,
+			...
+→ Sample 283/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool Item_in_optimizer::is_top_level_item()
+{
+  if (!invisible_mode())
+   ...
+→ Sample 284/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool in_vector::find(Item *item)
+{
+  uchar *result=get_value(item);
+  if (...
+→ Sample 285/400 | True: nonvul | Pred: nonvul | Output: }
+#endif
+}
+Security classification (vul/nonvul):
+vulnerable
+Vulnerability descri...
+→ Sample 286/400 | True: nonvul | Pred: nonvul | Output: r_bin_wasm_get_sections_by_id (bin->g_sections, R_BIN_WASM_SECTION_CUSTOM))) {
+	...
+[NONVUL] Sample 300/400 [len=425]
+→ Sample 287/400 | True: nonvul | Pred: unknown | Output: .0;
+                fitPoints[i*3+2] = 0.0;
+            }
+        }
+        fitP...
+→ Sample 288/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err tsel_box_read(GF_Box *s,GF_BitStream *bs)
+{
+	u32 i;
+	GF_TrackSelect...
+→ Sample 289/400 | True: nonvul | Pred: nonvul | Output: list_for_each_entry(d, &kvm->arch.rtas_tokens, list) {
+		if (d->token == token)
+...
+→ Sample 290/400 | True: nonvul | Pred: nonvul | Output: Code:
+void seq_bprintf(struct seq_file *m, const char *f, const u32 *binary)
+{
+	...
+→ Sample 291/400 | True: nonvul | Pred: nonvul | Output: Code:
+mrb_ary_resize(mrb_state *mrb, mrb_value ary, mrb_int new_len)
+{
+  mrb_int...
+→ Sample 292/400 | True: nonvul | Pred: nonvul | Output: Code:
+format_absolute_time(uint64_t t, char *buf, size_t len)
+{
+	time_t tt = t >...
+→ Sample 293/400 | True: nonvul | Pred: unknown | Output: TC_ACT_SHOT)
+→ Sample 294/400 | True: nonvul | Pred: nonvul | Output: sort_order;
+	int          result;
+
+	gtk_tree_sortable_get_sort_column_id (GTK_TR...
+→ Sample 295/400 | True: nonvul | Pred: nonvul | Output: Code:
+void SELECT_LEX::increase_derived_records(ha_rows records)
+{
+  SELECT_LEX_...
+→ Sample 296/400 | True: nonvul | Pred: nonvul | Output: Code:
+mrb_ary_eq(mrb_state *mrb, mrb_value ary1)
+{
+  mrb_value ary2 = mrb_get_ar...
+[NONVUL] Sample 310/400 [len=75]
+→ Sample 297/400 | True: nonvul | Pred: vul | Output: Vulnerable
+Vulnerability description:
+The AVC, HEVC, AV1, VP8-9, and VP9 sample ...
+→ Sample 298/400 | True: nonvul | Pred: nonvul | Output: && (column > 0)) {
+		column--;
+		cell = vte_terminal_find_charcell(terminal, col...
+→ Sample 299/400 | True: nonvul | Pred: nonvul | Output: Code:
+_asn1_set_right (asn1_node node, asn1_node right)
+{
+  if (node == NULL)
+  ...
+→ Sample 300/400 | True: nonvul | Pred: nonvul | Output: 2_min_value = 0;
+		dst_reg->u32_max_value = U32_MAX;
+	} else {
+		dst_reg->u32_mi...
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: nonvul | Output: Code:
+vim_isalpha(int c)
+{
+    return vim_islower(c) || vim_isupper(c);
+}
+Securi...
+→ Sample 302/400 | True: nonvul | Pred: nonvul | Output: Code:
+DLLIMPORT int cfg_parse_boolean(const char *s)
+{
+	if (!s) {
+		errno = EINV...
+→ Sample 303/400 | True: nonvul | Pred: nonvul | Output: Code:
+R_API bool r_io_bank_use(RIO *io, ut32 bankid) {
+	RIOBank *bank = r_io_ban...
+→ Sample 304/400 | True: nonvul | Pred: nonvul | Output: Code:
+int __xfrm_sk_clone_policy(struct sock *sk, const struct sock *osk)
+{
+	con...
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: vulnerable
+→ Sample 306/400 | True: nonvul | Pred: nonvul | Output: type == OP_NOP)
+	    foldOpenCursor();
+#endif
+	// clear any search statistics
+	i...
+[NONVUL] Sample 320/400 [len=113]
+→ Sample 307/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int mov_read_avid(MOVContext *c, AVIOContext *pb, MOVAtom atom)
+{
+ ...
+→ Sample 308/400 | True: nonvul | Pred: nonvul | Output: [i], r, g, b);
+      if (first || (dist < mindist))
+	{
+	  mindist = dist;
+	  ct ...
+→ Sample 309/400 | True: nonvul | Pred: nonvul | Output: != NUL)
+	AppendCharToRedobuff(cmd5);
+}
+Security classification (vul/nonvul):
+vul...
+→ Sample 310/400 | True: nonvul | Pred: nonvul | Output: Code:
+static struct smack_known *smack_from_skb(struct sk_buff *skb)
+{
+	if (skb ...
+→ Sample 311/400 | True: nonvul | Pred: nonvul | Output: int chr;
+
+    if (s >= scanner->end || !*s) {
+	pj_scan_syntax_err(scanner);
+	ret...
+→ Sample 312/400 | True: nonvul | Pred: nonvul | Output: , AFI_IP, SAFI_UNICAST, clear_peer,
+			BGP_CLEAR_SOFT_OUT, argv[0]);
+}
+Security ...
+→ Sample 313/400 | True: nonvul | Pred: nonvul | Output: _nativeToBytes(private_key, BITS_TO_BYTES(curve->num_n_bits), _private);
+       ...
+→ Sample 314/400 | True: nonvul | Pred: nonvul | Output: *)gf_malloc(sizeof(u8)*ptr->SampleCount);
+	if (!ptr->padbits) return GF_OUT_OF_M...
+→ Sample 315/400 | True: nonvul | Pred: nonvul | Output: Code:
+static size_t compute_user_elem_size(size_t size, unsigned int count)
+{
+	r...
+→ Sample 316/400 | True: nonvul | Pred: unknown | Output: int64_t* new_shape = tensor.flat<int64_t>().data();
+    for (int i = 0; i < new_...
+[NONVUL] Sample 330/400 [len=512]
+→ Sample 317/400 | True: nonvul | Pred: nonvul | Output: Code:
+section_from_flat_range(FlatRange *fr, FlatView *fv)
+{
+    return (MemoryR...
+→ Sample 318/400 | True: nonvul | Pred: unknown | Output: SAME:
+      TF_RETURN_IF_ERROR(c->Add(input_size, 1, &input_size));
+      TF_RET...
+→ Sample 319/400 | True: nonvul | Pred: nonvul | Output: Code:
+reg_save(regsave_T *save, garray_T *gap)
+{
+    if (REG_MULTI)
+    {
+	save-...
+→ Sample 320/400 | True: nonvul | Pred: nonvul | Output: Code:
+explicit BoostedTreesMakeStatsSummaryOp(OpKernelConstruction* const contex...
+→ Sample 321/400 | True: nonvul | Pred: unknown | Output: if (pkey_bits < 1024) {
+        SSLerr(SSL_F_SSL3_CHECK_CERT_AND_ALGORITHM, SSL_...
+→ Sample 322/400 | True: nonvul | Pred: nonvul | Output: _groups; i++) {
+		gf_bs_write_u8(bs, ptr->session_groups[i].nb_groups);
+		for (k...
+→ Sample 323/400 | True: nonvul | Pred: unknown | Output: FILE
+  scm_c_define ("O_LARGEFILE", scm_from_int (O_LARGEFILE));
+#endif 	       ...
+→ Sample 324/400 | True: nonvul | Pred: nonvul | Output: Code:
+Status FunctionCallFrame::ConsumeRetvals(std::vector<Tensor>* rets,
+      ...
+→ Sample 325/400 | True: nonvul | Pred: nonvul | Output: Code:
+const GF_FilterRegister *mpgviddmx_register(GF_FilterSession *session)
+{
+	...
+→ Sample 326/400 | True: nonvul | Pred: unknown | Output: break;
+		case MEASURE:
+			gtk_toggle_tool_button_set_active (GTK_TOGGLE_TOOL_BUT...
+[NONVUL] Sample 340/400 [len=76]
+→ Sample 327/400 | True: nonvul | Pred: nonvul | Output: Code:
+StringMap<boost::intrusive_ptr<Expression>> DocumentSourceGroup::getIdFiel...
+→ Sample 328/400 | True: nonvul | Pred: nonvul | Output: list_get(map->boxes, 0);
+	count = 0;
+	i = 0;
+	while ((payt = (GF_PAYTBox*)gf_lis...
+→ Sample 329/400 | True: nonvul | Pred: nonvul | Output: type_info)->name,
+			obj->info.cp_method_type.descriptor_index);
+		if (consumed ...
+→ Sample 330/400 | True: nonvul | Pred: unknown | Output: ] = 0;
+			if (prop_type == GF_PROP_TYPE_STRING) {
+				data2[prop_size+1] = 0;
+		...
+→ Sample 331/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int login_global_init(void)
+{
+	login_fail_command = xstrdup("boot")...
+→ Sample 332/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Box *ftab_box_new()
+{
+	ISOM_DECL_BOX_ALLOC(GF_FontTableBox, GF_ISOM_BOX...
+→ Sample 333/400 | True: nonvul | Pred: unknown | Output: NULL) {
+    _name->decrement_symbol_reference_count();
+  }
+
+  // Deallocate the ...
+→ Sample 334/400 | True: nonvul | Pred: unknown | Output: &&
+        !const_item())
+      args[0]->used_tables(used_tables_cache);
+  }
+  D...
+→ Sample 335/400 | True: nonvul | Pred: nonvul | Output: Code:
+i64 fmtutil_hlp_get_cul_p(dbuf *f, i64 *ppos)
+{
+	i64 x1, x2;
+	x1 = dbuf_ge...
+→ Sample 336/400 | True: nonvul | Pred: nonvul | Output: Code:
+mtab_unusable(void)
+{
+	struct stat mstat;
+
+	if(lstat(_PATH_MOUNTED, &mstat...
+[NONVUL] Sample 350/400 [len=512]
+→ Sample 337/400 | True: nonvul | Pred: nonvul | Output: Code:
+static inline int decode_coded_sub_block_flag(thread_context* tctx,
+      ...
+→ Sample 338/400 | True: nonvul | Pred: nonvul | Output: else
+		error = vfs_rename_other(old_dir,old_dentry,new_dir,new_dentry);
+	if (!er...
+→ Sample 339/400 | True: nonvul | Pred: nonvul | Output: Code:
+void multi_update::prepare_to_read_rows()
+{
+  /*
+    update column maps no...
+→ Sample 340/400 | True: nonvul | Pred: nonvul | Output: Code:
+FragmentedSampleReader(AP4_LinearReader& fragment_reader, AP4_UI32 track_i...
+→ Sample 341/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void reds_mig_remove_wait_disconnect_client(RedsState *reds, RedCli...
+→ Sample 342/400 | True: nonvul | Pred: unknown | Output: (brand_act) {
+		gf_free(brand_act);
+		brand_act = NULL;
+	}
+	if (brand_act_act) {...
+→ Sample 343/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int em_cmpxchg(struct x86_emulate_ctxt *ctxt)
+{
+	/* Save real sourc...
+→ Sample 344/400 | True: nonvul | Pred: nonvul | Output: Code:
+g_socket_client_get_family (GSocketClient *client)
+{
+  return client->priv...
+→ Sample 345/400 | True: nonvul | Pred: nonvul | Output: Code:
+double dbuf_fmtutil_read_fixed_16_16(dbuf *f, i64 pos)
+{
+	i64 n;
+	n = dbuf...
+→ Sample 346/400 | True: nonvul | Pred: unknown | Output: _custom_name_free (cust);
+	return NULL;
+}
+
+static RBinWasmCustomNameFunctionName...
+[NONVUL] Sample 360/400 [len=45]
+→ Sample 347/400 | True: nonvul | Pred: nonvul | Output: Code:
+NCURSES_PUBLIC_VAR(_nc_outchars) (void)
+{
+    return CURRENT_SCREEN ? CURR...
+→ Sample 348/400 | True: nonvul | Pred: nonvul | Output: xmlDoc *newdocp;
+	xsltStylesheetPtr sheetp;
+	int ret, uri_len;
+	char *uri;
+	xsl_...
+→ Sample 349/400 | True: nonvul | Pred: nonvul | Output: Code:
+const std::string& Node::type_string() const { return props_->node_def.op(...
+→ Sample 350/400 | True: nonvul | Pred: unknown | Output: ') * 10 + (UChar(*cp + 1) - '0');
+		if (i > 0 && i <= 31) {
+		    if (lastpop > ...
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: nonvul | Output: ACH(vs, &vd->clients, next) {
+        int j;
+
+        /* kernel send buffers are...
+→ Sample 352/400 | True: nonvul | Pred: nonvul | Output: Code:
+Item_splocal_row_field(THD *thd,
+                         const Sp_rcontex...
+→ Sample 353/400 | True: nonvul | Pred: nonvul | Output: Code:
+struct sctp_chunk *sctp_make_strreset_resp(const struct sctp_association *...
+→ Sample 354/400 | True: nonvul | Pred: nonvul | Output: Code:
+estack_top_is_ufunc(ufunc_T *ufunc, long lnum)
+{
+    estack_T *entry;
+
+   ...
+→ Sample 355/400 | True: nonvul | Pred: unknown | Output: array_buffer.data[index * njs_typed_array_element_size(type)];
+
+    if (njs_type...
+→ Sample 356/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err metx_on_child_box(GF_Box *s, GF_Box *a, Bool is_rem)
+{
+	GF_MetaData...
+[NONVUL] Sample 370/400 [len=352]
+→ Sample 357/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void tcf_chain_head_change_dflt(struct tcf_proto *tp_head, void *pr...
+→ Sample 358/400 | True: nonvul | Pred: nonvul | Output: Code:
+void cmp_item_timestamp::store_value(Item *item)
+{
+  item->val_native_with...
+→ Sample 359/400 | True: nonvul | Pred: nonvul | Output: Code:
+gst_flxdec_dispose (GstFlxDec * flxdec)
+{
+  if (flxdec->adapter) {
+    g_o...
+→ Sample 360/400 | True: nonvul | Pred: nonvul | Output: Code:
+static void handle_NLST(ctrl_t *ctrl, char *arg)
+{
+	list(ctrl, arg, 1);
+}
+...
+→ Sample 361/400 | True: nonvul | Pred: nonvul | Output: Code:
+mrb_obj_instance_eval(mrb_state *mrb, mrb_value self)
+{
+  mrb_value a, b;
+...
+→ Sample 362/400 | True: nonvul | Pred: unknown | Output: gr= NULL;
+          }
+        }
+      }
+    }
+    else
+    {
+      /*
+        Ca...
+→ Sample 363/400 | True: nonvul | Pred: nonvul | Output: Code:
+char *ciEnv::name_buffer(int req_len) {
+  if (_name_buffer_len < req_len) ...
+→ Sample 364/400 | True: nonvul | Pred: nonvul | Output: Code:
+cmp_item* cmp_item_row::make_same()
+{
+  return new cmp_item_row();
+}
+Secur...
+→ Sample 365/400 | True: nonvul | Pred: nonvul | Output: Code:
+HIDDEN void annotate_putdb(annotate_db_t **dbp)
+{
+    annotate_db_t *d;
+
+ ...
+→ Sample 366/400 | True: nonvul | Pred: nonvul | Output: Code:
+static u64 calc_data_stripes(u64 type, int num_stripes)
+{
+	const int index...
+[NONVUL] Sample 380/400 [len=94]
+→ Sample 367/400 | True: nonvul | Pred: nonvul | Output: Code:
+fr_window_get_file_list (FrWindow *window)
+{
+	GList *list;
+	int    i;
+
+	g_...
+→ Sample 368/400 | True: nonvul | Pred: unknown | Output: genop_2(s, OP_HASH, cursp(), len);
+    }
+    else {
+      pop();
+      genop_1(s...
+→ Sample 369/400 | True: nonvul | Pred: unknown | Output: case FMT_0000_00:
+	      wantdigits = 4;
+	      break;
+
+	    case FMT_00000_0:
+	...
+→ Sample 370/400 | True: nonvul | Pred: nonvul | Output: , devname)) {
+		fprintf(stderr, "%s: permission denied: no match for "
+			"%s fo...
+→ Sample 371/400 | True: nonvul | Pred: unknown | Output: ", find_tags_flags_to_string(flags));
+
+    args[1].vval.v_string = flagString;
+
+...
+→ Sample 372/400 | True: nonvul | Pred: nonvul | Output: Code:
+List<Item>* st_select_lex_node::get_item_list()      { return 0; }
+Securit...
+→ Sample 373/400 | True: nonvul | Pred: nonvul | Output: Code:
+SpiceWatch *reds_core_watch_add(RedsState *reds,
+                         ...
+→ Sample 374/400 | True: nonvul | Pred: nonvul | Output: _ERROR, GF_LOG_CONTAINER, ("[iso file] Invalid number of entries %d in stco\n", ...
+→ Sample 375/400 | True: nonvul | Pred: unknown | Output: *tp_g + *tp_b)
+				? (char *)malloc(sizeof(char) * 4)
+				: (char *)malloc(sizeo...
+→ Sample 376/400 | True: nonvul | Pred: nonvul | Output: Code:
+kssl_ctx_new(void)
+        {
+	return ((KSSL_CTX *) kssl_calloc(1, sizeof(K...
+[NONVUL] Sample 390/400 [len=79]
+→ Sample 377/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int selinux_task_prlimit(const struct cred *cred, const struct cred...
+→ Sample 378/400 | True: nonvul | Pred: nonvul | Output: Code:
+void OverlayWindowViews::SetPictureInPictureCustomControls(
+    const std:...
+→ Sample 379/400 | True: nonvul | Pred: nonvul | Output: {
+  int type;
+
+  type = bgp_str2route_type (AFI_IP, argv[0]);
+  if (! type)
+    ...
+→ Sample 380/400 | True: nonvul | Pred: nonvul | Output: Code:
+static __wsum csum_and_memcpy(void *to, const void *from, size_t len,
+			 ...
+→ Sample 381/400 | True: nonvul | Pred: nonvul | Output: Code:
+TEST_F(QuicServerTransportTest, IdleTimeoutExpired) {
+  server->idleTimeou...
+→ Sample 382/400 | True: nonvul | Pred: vul | Output: Vulnerable
+Vulnerable
+Vulnerable
+Vulnerable
+Vulnerable
+Vulnerable
+Vulnerable
+Vul...
+→ Sample 383/400 | True: nonvul | Pred: nonvul | Output: Code:
+log_subsexpr(regsubs_T *subs)
+{
+    log_subexpr(&subs->norm);
+# ifdef FEAT...
+→ Sample 384/400 | True: nonvul | Pred: nonvul | Output: Code:
+int raw_notifier_call_chain(struct raw_notifier_head *nh,
+		unsigned long ...
+→ Sample 385/400 | True: nonvul | Pred: unknown | Output: MB_BYTE2LEN(c) == 2) ||
+		(enc_dbcs == 0 && MB_BYTE2LEN(c) == 1))
+		g_chartab[c]...
+→ Sample 386/400 | True: nonvul | Pred: nonvul | Output: Code:
+GF_Err trgt_box_read(GF_Box *s, GF_BitStream *bs)
+{
+	GF_TrackGroupTypeBox ...
+[NONVUL] Sample 400/400 [len=71]
+→ Sample 387/400 | True: nonvul | Pred: nonvul | Output: = req->ctx;
+	struct io_buffer_list *bl;
+	struct io_buffer *buf;
+
+	if (likely(!(r...
+→ Sample 388/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool expectNoCertChain() const { return expect_no_cert_chain_; }
+Security ...
+→ Sample 389/400 | True: nonvul | Pred: nonvul | Output: Code:
+bool PlayerGeneric::grabChannelInfo(mp_sint32 chn, TPlayerChannelInfo& cha...
+→ Sample 390/400 | True: nonvul | Pred: nonvul | Output: Code:
+void SSL_CTX_set_client_cert_cb(SSL_CTX *ctx,
+                            ...
+→ Sample 391/400 | True: nonvul | Pred: nonvul | Output: Code:
+static int snd_pcm_hw_param_set(struct snd_pcm_substream *pcm,
+				struct ...
+→ Sample 392/400 | True: nonvul | Pred: nonvul | Output: table_entry*)key;
+            table->bins[i*2+1] = (struct st_table_entry*)value...
+→ Sample 393/400 | True: nonvul | Pred: unknown | Output: Pipeline* pipeline) {
+        auto geoNearStage = dynamic_cast<DocumentSourceGeo...
+→ Sample 394/400 | True: nonvul | Pred: nonvul | Output: } else {
+        a->Get(0,res);
+        iterStart = 1;
+    }
+    if (size > iter...
+→ Sample 395/400 | True: nonvul | Pred: nonvul | Output: Code:
+int open_check_o_direct(struct file *f)
+{
+	/* NB: we're sure to have corre...
+→ Sample 396/400 | True: nonvul | Pred: nonvul | Output: _overflow);
+		WRITE_ONCE(ctx->rings->sq_flags,
+			   ctx->rings->sq_flags & ~IOR...
+→ Sample 397/400 | True: nonvul | Pred: nonvul | Output: . For 32-bit systems, it is
+	 * necessary to fix this mismatch.
+	 */
+	if (__BITS...
+→ Sample 398/400 | True: nonvul | Pred: nonvul | Output: to the rescue */
+        SHA256(g_ivec, g_ivec_length, hashbuf);
+        SHA256(...
+→ Sample 399/400 | True: nonvul | Pred: nonvul | Output: Code:
+qf_id2nr(qf_info_T *qi, int_u qfid)
+{
+    int		qf_idx;
+
+    for (qf_idx = ...
+→ Sample 400/400 | True: nonvul | Pred: nonvul | Output: Code:
+callbacks_scrollbar_button_pressed (GtkWidget *widget, GdkEventButton *eve...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 513
+Unknown predictions: 287 (35.9%)
+  - Unknown among VUL: 226
+  - Unknown among NONVUL: 61
+
+Confusion Matrix:
+True Positive (TP): 1
+False Positive (FP): 11
+True Negative (TN): 328
+False Negative (FN): 173
+
+Metrics (on non-unknown):
+Accuracy: 0.6413
+Precision: 0.0833
+Recall: 0.0057
+F1 score: 0.0108
+Overall accuracy (incl. unknown): 0.4113
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251017_000934/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251017_000934/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251017_000934/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251017_000934/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251017_000934/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

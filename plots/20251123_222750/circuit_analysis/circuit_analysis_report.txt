@@ -1,0 +1,73 @@
+================================================================================
+COMPUTATIONAL CIRCUIT ANALYSIS FOR VULNERABILITY DETECTION
+================================================================================
+
+1. CIRCUIT OVERVIEW
+--------------------------------------------------------------------------------
+Total layers in circuit: 26
+Total feature activations: 417199.01
+
+2. LAYER IMPORTANCE RANKING
+--------------------------------------------------------------------------------
+Rank  Layer   Importance     Percentage     
+--------------------------------------------------------------------------------
+1     10      40878.87       9.8            %
+2     6       40836.38       9.8            %
+3     5       33824.31       8.1            %
+4     4       33424.00       8.0            %
+5     0       31304.93       7.5            %
+6     7       30016.36       7.2            %
+7     9       29212.41       7.0            %
+8     1       26557.77       6.4            %
+9     2       24243.42       5.8            %
+10    3       20530.89       4.9            %
+
+3. KEY LAYERS FOR VULNERABILITY DETECTION
+--------------------------------------------------------------------------------
+Top 5 most important layers: [10, 6, 5, 4, 0]
+
+
+5. CIRCUIT CHARACTERISTICS
+--------------------------------------------------------------------------------
+Circuit concentration: 27.7% of activations in top 3 layers
+This indicates a distributed circuit.
+
+6. LAYER SPECIALIZATION (VUL vs NONVUL)
+--------------------------------------------------------------------------------
+Layer   VUL Mean       NONVUL Mean    Ratio          Specialization 
+--------------------------------------------------------------------------------
+0       45589.68       17020.18       2.68           VUL-selective  
+1       38709.19       14406.35       2.69           VUL-selective  
+2       35430.73       13056.11       2.71           VUL-selective  
+3       30215.90       10845.87       2.79           VUL-selective  
+4       49250.30       17597.69       2.80           VUL-selective  
+5       49268.36       18380.25       2.68           VUL-selective  
+6       59685.69       21987.06       2.71           VUL-selective  
+7       43355.53       16677.18       2.60           VUL-selective  
+8       29482.12       11081.24       2.66           VUL-selective  
+9       42808.35       15616.47       2.74           VUL-selective  
+10      60430.79       21326.96       2.83           VUL-selective  
+11      3305.75        1158.13        2.85           VUL-selective  
+12      3521.49        1204.93        2.92           VUL-selective  
+13      4873.58        1686.56        2.89           VUL-selective  
+14      4834.08        1697.04        2.85           VUL-selective  
+15      5250.63        1892.14        2.77           VUL-selective  
+16      6462.63        2380.97        2.71           VUL-selective  
+17      7538.15        2810.11        2.68           VUL-selective  
+18      8365.03        3192.24        2.62           VUL-selective  
+19      6367.37        2546.23        2.50           VUL-selective  
+20      6077.02        2364.61        2.57           VUL-selective  
+21      5679.61        2173.28        2.61           VUL-selective  
+22      7602.99        2922.03        2.60           VUL-selective  
+23      12579.74       4711.06        2.67           VUL-selective  
+24      19298.83       7131.60        2.71           VUL-selective  
+25      23732.46       8815.70        2.69           VUL-selective  
+
+7. CIRCUIT INTERPRETATION
+--------------------------------------------------------------------------------
+The vulnerability detection circuit appears to:
+- Process information through 26 transformer layers
+- Concentrate computation in layers [10, 6, 5]
+- Utilize specialized MLP neurons for feature extraction
+- Show differential activation patterns
+

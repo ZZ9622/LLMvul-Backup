@@ -1,0 +1,2031 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:03,  7.27it/s]Fetching 26 files:  35%|###4      | 9/26 [00:00<00:00, 38.45it/s]Fetching 26 files:  62%|######1   | 16/26 [00:00<00:00, 45.46it/s]Fetching 26 files:  92%|#########2| 24/26 [00:00<00:00, 52.77it/s]Fetching 26 files: 100%|##########| 26/26 [00:00<00:00, 49.22it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:15,  7.98s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:20<00:10, 10.51s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:21<00:00,  6.21s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:21<00:00,  7.12s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=512]
+[VUL] Sample 10/400 [len=155]
+→ Sample 1/400 | True: vul | Pred: unknown | Output: name, value);
+			} else {
+				output(fp, name
+→ Sample 2/400 | True: vul | Pred: unknown | Output: ) {
+        *result = device;
+      } else {
+→ Sample 3/400 | True: vul | Pred: unknown | Output: 32(array_ptr + i + 8);
+      auto a
+→ Sample 4/400 | True: vul | Pred: unknown | Output: mpn_submul_1 (rp + n - 3, p
+→ Sample 5/400 | True: vul | Pred: unknown | Output: random_number(tmp, num_n_words)) {
+        return
+→ Sample 6/400 | True: vul | Pred: unknown | Output: args = argv;
+      process->args_len = argc - first_
+[VUL] Sample 20/400 [len=488]
+→ Sample 7/400 | True: vul | Pred: unknown | Output: }
+        }
+
+        return NJS_DONE;
+→ Sample 8/400 | True: vul | Pred: unknown | Output: qeh_begin_out(qeh);
+    return 0;
+}
+→ Sample 9/400 | True: vul | Pred: unknown | Output: 0;
+    code = 0;
+    stackp = &stack
+→ Sample 10/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 11/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 12/400 | True: vul | Pred: unknown | Output: ;
+    new_field->vcol_info= 0;
+    new_field->cond_selectivi...
+→ Sample 13/400 | True: vul | Pred: unknown | Output: ';
+
+	/* zero-out the static buffer */
+	memset(tmp_pass, 0, s...
+→ Sample 14/400 | True: vul | Pred: unknown | Output: metadata that was included in the deploy data. */
+      if (...
+→ Sample 15/400 | True: vul | Pred: unknown | Output: = bytes - start;
+
+	if(size < 0)
+→ Sample 16/400 | True: vul | Pred: unknown | Output: Code:
+stl_update_connects_remove_1(stl_file *stl, int facet_...
+[VUL] Sample 30/400 [len=512]
+→ Sample 17/400 | True: vul | Pred: unknown | Output: , width, channels_}), &output);
+    } else {
+→ Sample 18/400 | True: vul | Pred: unknown | Output: ->slice_type = 0;
+	else
+		si->slice
+→ Sample 19/400 | True: vul | Pred: unknown | Output: return capabilities;
+}
+→ Sample 20/400 | True: vul | Pred: unknown | Output: }
+
+        *local++ = p++;
+    }
+
+    return NJS_OK;
+}
+→ Sample 21/400 | True: vul | Pred: unknown | Output: ::kTensorType_FLOAT32, sts.data(),
+        data
+→ Sample 22/400 | True: vul | Pred: nonvul | Output: case OP_ASSERT_NA_NOT:
+    case OP_
+→ Sample 23/400 | True: vul | Pred: unknown | Output: }
+
+    h_virt = __get_clean_virt(info, addr);
+    h_virt += ...
+→ Sample 24/400 | True: vul | Pred: unknown | Output: map_->GetOutputs(node.name())) {
+    if (node.input_size() >...
+→ Sample 25/400 | True: vul | Pred: unknown | Output: ifname, mmap_offset);
+	VHOST_LOG_CONFIG
+→ Sample 26/400 | True: vul | Pred: unknown | Output: _same<float, Eigen::half>::value) {
+        auto left
+[VUL] Sample 40/400 [len=512]
+→ Sample 27/400 | True: vul | Pred: unknown | Output: , "%-10s %s\n", qh->name, qh->description ? qh->description ...
+→ Sample 28/400 | True: vul | Pred: unknown | Output: int ret, vector;
+
+	if (sint >= ARRAY_SIZE(synic->sint))
+		re...
+→ Sample 29/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 30/400 | True: vul | Pred: unknown | Output: = arg;
+        return 1;
+
+    case EVP_CTRL_
+→ Sample 31/400 | True: vul | Pred: unknown | Output: struct io_uring_task *tctx,
+			    struct io_cancel_data *cd...
+→ Sample 32/400 | True: vul | Pred: unknown | Output: }
+  std::swap(*out_tensor, t);
+
+  return Status::OK();
+}
+
+//...
+→ Sample 33/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 34/400 | True: vul | Pred: unknown | Output: if(bytes > SQUASHFS_DIR_ENTRIES)
+→ Sample 35/400 | True: vul | Pred: unknown | Output: en);
+	if (ret)
+		return CMD_RET_USAGE
+→ Sample 36/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[VUL] Sample 50/400 [len=512]
+→ Sample 37/400 | True: vul | Pred: unknown | Output: weights = example_weights_t->tensor<float, 1>();
+→ Sample 38/400 | True: vul | Pred: unknown | Output: rects * (4 + (BPP / 8))))
+	return FALSE;
+
+    ptr = (uint8_t...
+→ Sample 39/400 | True: vul | Pred: unknown | Output: len);
+    s->session->tlsext_ticklen = ticklen
+→ Sample 40/400 | True: vul | Pred: unknown | Output: 1);
+#endif
+
+	return 0;
+
+fail_rx:
+→ Sample 41/400 | True: vul | Pred: unknown | Output: ;
+	in = mlx5_cqwq_get_buf(&
+→ Sample 42/400 | True: vul | Pred: unknown | Output: ,
+                    errors::InvalidArgument("dense_shape m...
+→ Sample 43/400 | True: vul | Pred: unknown | Output: _REQUIRES(
+          ctx, input_max_tensor.dim_size
+→ Sample 44/400 | True: vul | Pred: unknown | Output: *p++ = '\r';
+    *p++ = '\n';
+→ Sample 45/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 46/400 | True: vul | Pred: unknown | Output: }
+      if (u > 0)
+	{
+[VUL] Sample 60/400 [len=296]
+→ Sample 47/400 | True: vul | Pred: unknown | Output: 0;
+			pfrag->page = NULL;
+
+			spin_
+→ Sample 48/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 49/400 | True: vul | Pred: unknown | Output: size, sizeof(double))) {
+			overflow_error = 1;
+		} else {
+	...
+→ Sample 50/400 | True: vul | Pred: unknown | Output: if (session->internals.priorities.sr != SR_DISABLED
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: unknown | Output: );
+    va_start(ap, fmt);
+    len = vsnprintf(print_buffer, ...
+→ Sample 52/400 | True: vul | Pred: unknown | Output: {
+	  DPRINTF(E_LOG, L_MISC
+→ Sample 53/400 | True: vul | Pred: unknown | Output: _free(ctx);
+        ctx = NULL;
+        return -2
+→ Sample 54/400 | True: vul | Pred: unknown | Output: reloc->sym_name = sym_name;
+		re
+→ Sample 55/400 | True: vul | Pred: unknown | Output: _uid);
+            agent_data_destroy(agent_data);
+→ Sample 56/400 | True: vul | Pred: unknown | Output: dimension."));
+      previous_batch_index = next_batch_index...
+[VUL] Sample 70/400 [len=512]
+→ Sample 57/400 | True: vul | Pred: unknown | Output: gs = nfrags;
+
+			spin_unlock_bh(&x->
+→ Sample 58/400 | True: vul | Pred: unknown | Output: the result.
+  std::vector<DimensionHandle> concat_dims;
+→ Sample 59/400 | True: vul | Pred: unknown | Output: acts->orig_len = (*sfa)->orig_len;
+	kfree(*sfa);
+	*sfa = act...
+→ Sample 60/400 | True: vul | Pred: unknown | Output: skb = dev_alloc_skb(MAX_MGMT_PKT_SIZE);
+	if (!skb)
+		return ...
+→ Sample 61/400 | True: vul | Pred: unknown | Output: _LINES_IN_FILE:
+			eap->line1 = curbuf
+→ Sample 62/400 | True: vul | Pred: unknown | Output: DyldRebaseInfosEntry *entry = &infos[k];
+→ Sample 63/400 | True: vul | Pred: unknown | Output: _TIME_EXCEED_MAX_TTL)
+			net_dbg_
+→ Sample 64/400 | True: vul | Pred: vul | Output: with exactly two lines:
+Answer: vul or nonvul
+Reason: <=15 w...
+→ Sample 65/400 | True: vul | Pred: unknown | Output: ;
+    }
+    if (get_bits(&gb, 1
+→ Sample 66/400 | True: vul | Pred: unknown | Output: _tensor));
+    OP_REQUIRES_OK(ctx, ctx->input("indices", &in...
+[VUL] Sample 80/400 [len=512]
+→ Sample 67/400 | True: vul | Pred: unknown | Output: _arg_unique_id", resource_arg_unique_id, g
+→ Sample 68/400 | True: vul | Pred: unknown | Output: only return the rank of the
+  // output.
+  if (c
+→ Sample 69/400 | True: vul | Pred: unknown | Output: , nx_cur);
+		xfrm_states_put(x_
+→ Sample 70/400 | True: vul | Pred: unknown | Output: P(ent1->data) == IS_OBJECT) {
+			obj
+→ Sample 71/400 | True: vul | Pred: unknown | Output: the end of the line.
+	 */
+	if (p < parser
+→ Sample 72/400 | True: vul | Pred: unknown | Output: Generate pooling sequence.
+    std::vector<int64_t>
+→ Sample 73/400 | True: vul | Pred: unknown | Output: .0*L*(4.0*D65X/(D65X+15.0*D65Y+3.0*D65Z))))-1.0)/
+    3.0)-(...
+→ Sample 74/400 | True: vul | Pred: unknown | Output: .rlim_cur;
+		unsigned long rlim_max = new
+→ Sample 75/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 76/400 | True: vul | Pred: unknown | Output: fail:
+    g_free(s->catalog_bitmap);
+    return ret;
+}
+
+stat...
+[VUL] Sample 90/400 [len=512]
+→ Sample 77/400 | True: vul | Pred: unknown | Output: );
+    int64 id = ctx->session_state()->GetNewId();
+    Tens...
+→ Sample 78/400 | True: vul | Pred: unknown | Output: , stream_len, stream_list);
+	}
+
+	return retval
+→ Sample 79/400 | True: vul | Pred: unknown | Output: we're cutting a TAB
+	    }
+	    offset = b
+→ Sample 80/400 | True: vul | Pred: unknown | Output: type ",
+                              context->expected_outp...
+→ Sample 81/400 | True: vul | Pred: unknown | Output: given to PORT command", addr);
+		send_msg(ctrl->sd, "500 Ill...
+→ Sample 82/400 | True: vul | Pred: unknown | Output: , sp, nsym(tree), val);
+    break;
+→ Sample 83/400 | True: vul | Pred: unknown | Output: list));
+
+	spin_lock_irq(&ji->ag_lock);
+	if (ji->active_ag !=...
+→ Sample 84/400 | True: vul | Pred: unknown | Output: // ENABLE_ONEDNN_OPENMP
+    for (int i =
+→ Sample 85/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 86/400 | True: vul | Pred: unknown | Output: _item_equal(NULL);
+    eq= new (thd->mem
+[VUL] Sample 100/400 [len=512]
+→ Sample 87/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 88/400 | True: vul | Pred: unknown | Output: goto bail;
+		}
+		size += rcvd;
+→ Sample 89/400 | True: vul | Pred: unknown | Output: setReadOnly();
+
+    return Result::ok();
+}
+→ Sample 90/400 | True: vul | Pred: unknown | Output: _dtype>(input2),
+          GetTensorShape(output), GetTensor
+→ Sample 91/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 92/400 | True: vul | Pred: unknown | Output: (wp) == 0
+#endif
+	    && !wp->
+→ Sample 93/400 | True: vul | Pred: unknown | Output: dp, c / 10 + '0');
+	if (c
+→ Sample 94/400 | True: vul | Pred: unknown | Output: (arg_def.is_ref()) {
+        AddAttr("ref
+→ Sample 95/400 | True: vul | Pred: unknown | Output: >(params, indices, output);
+    case kTfLiteInt16:
+      ret...
+→ Sample 96/400 | True: vul | Pred: unknown | Output: (msg);
+    if (status == NULL) {
+      ssh_
+[VUL] Sample 110/400 [len=453]
+→ Sample 97/400 | True: vul | Pred: unknown | Output: , HID_CONNECT_DEFAULT);
+	if (ret) {
+		hid_err(hdev, "hw star...
+→ Sample 98/400 | True: vul | Pred: unknown | Output: delim)) {
+    char **tmp = realloc (result, sizeof *result *...
+→ Sample 99/400 | True: vul | Pred: unknown | Output: - sizeof(pjstun_attr_hdr);
+	attr_type =
+→ Sample 100/400 | True: vul | Pred: unknown | Output: = old_lhs;
+        } else {
+          reshaped_old
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: unknown | Output: gf_bifs_dec_mf_get_last(codec, bs
+→ Sample 102/400 | True: vul | Pred: unknown | Output: data; i < line_size; i++ ) {
+                    row =
+→ Sample 103/400 | True: vul | Pred: unknown | Output: 1;
+
+	if(bytes > size)
+		EXIT_UNSQU
+→ Sample 104/400 | True: vul | Pred: unknown | Output: ->vrp = vrp;
+
+	/* Assign public information to the rpmsg_dev...
+→ Sample 105/400 | True: vul | Pred: unknown | Output: r->lock))
+		return;
+	fast_pool->count =
+→ Sample 106/400 | True: vul | Pred: unknown | Output: );
+
+		if(dirh.magic != SQUASHFS_DIR_
+[VUL] Sample 120/400 [len=471]
+→ Sample 107/400 | True: vul | Pred: unknown | Output: data->verdict.chain = chain;
+		break;
+→ Sample 108/400 | True: vul | Pred: unknown | Output: vim_memset(pnew, ' ', (size_t)bd->endspaces);
+    pnew += bd...
+→ Sample 109/400 | True: vul | Pred: unknown | Output: break;
+
+			case AX25_PROTO_STD_MULT
+→ Sample 110/400 | True: vul | Pred: unknown | Output: array= static_cast<Item**>(arena->alloc(sizeof(Item*) * n_el...
+→ Sample 111/400 | True: vul | Pred: unknown | Output: i++) {
+      auto segment_id_value = flat_segment_
+→ Sample 112/400 | True: vul | Pred: unknown | Output: fs_find_data *fd)
+{
+	hfsplus_cat_entry tmp;
+	int err;
+	u16 t...
+→ Sample 113/400 | True: vul | Pred: unknown | Output: , ret->surface);
+error_surface:
+	BufferPool_Return
+→ Sample 114/400 | True: vul | Pred: unknown | Output: unknown_index, " and ",
+                                  d)...
+→ Sample 115/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 116/400 | True: vul | Pred: unknown | Output: &self->rpc;
+	}
+
+err_exit:
+	return err;
+}
+[VUL] Sample 130/400 [len=203]
+→ Sample 117/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 118/400 | True: vul | Pred: unknown | Output: _plan_saved= true;
+            if (inner_join->is
+→ Sample 119/400 | True: vul | Pred: unknown | Output: ssm.slice()) {
+      TensorSlice ss_slice(tsp);
+      status...
+→ Sample 120/400 | True: vul | Pred: unknown | Output: action != XFRM_POLICY_ALLOW) {
+			*num_xfrms = -1;
+			break;...
+→ Sample 121/400 | True: vul | Pred: unknown | Output: _head++;
+		pipe->head = iter_head;
+
+		if (left == 0)
+			retu...
+→ Sample 122/400 | True: vul | Pred: unknown | Output: = 0;
+    int num_ngrams = 0;
+→ Sample 123/400 | True: vul | Pred: unknown | Output: , sp, nsym(tree), val);
+    break;
+→ Sample 124/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 125/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 126/400 | True: vul | Pred: unknown | Output: , &args, sizeof(args));
+	}
+
+fail:
+[VUL] Sample 140/400 [len=398]
+→ Sample 127/400 | True: vul | Pred: unknown | Output: _USHORT (buffer, offset);
+		offset += 2;
+→ Sample 128/400 | True: vul | Pred: unknown | Output: " Values shape: ", values.shape().DebugString()));
+    }
+→ Sample 129/400 | True: vul | Pred: unknown | Output: p2 = p1[n] = kmalloc_array(64, sizeof(u16), GFP_KERNEL);
+		i...
+→ Sample 130/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 131/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 132/400 | True: vul | Pred: unknown | Output: << ", max_total_size_per_batch: "
+                   <<
+→ Sample 133/400 | True: vul | Pred: unknown | Output: );
+		goto out;
+	}
+
+	filp->f_
+→ Sample 134/400 | True: vul | Pred: unknown | Output: {
+        return NJS_ERROR;
+    }
+
+    array =
+→ Sample 135/400 | True: vul | Pred: unknown | Output: Stop;
+		}
+
+		/* Capability code check. */
+		if
+→ Sample 136/400 | True: vul | Pred: unknown | Output: spin_unlock(&rx->lock);
+	return skey;
+[VUL] Sample 150/400 [len=512]
+→ Sample 137/400 | True: vul | Pred: unknown | Output: } else {
+                StringBuffer_append(res->outputbuff...
+→ Sample 138/400 | True: vul | Pred: unknown | Output: const pj_stun_msg_hdr *msghdr, 
+				       void **p_attr)
+{
+...
+→ Sample 139/400 | True: vul | Pred: unknown | Output: }
+	s2[n2] = '\0';
+
+	ret
+→ Sample 140/400 | True: vul | Pred: unknown | Output: ->flat<Index>();
+  for (int i = 0; i < b->dims(); ++i) {
+   ...
+→ Sample 141/400 | True: vul | Pred: unknown | Output: _T) (top.col - 1);
+	if (col
+→ Sample 142/400 | True: vul | Pred: unknown | Output: 1) {
+      return errors::FailedPrecondition(
+          stri...
+→ Sample 143/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 144/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 145/400 | True: vul | Pred: unknown | Output: writer->stbl->SampleSize->sampleSize==0) ? 0
+→ Sample 146/400 | True: vul | Pred: unknown | Output: Note that
+    // we use the same strides for both indices an...
+[VUL] Sample 160/400 [len=512]
+→ Sample 147/400 | True: vul | Pred: unknown | Output: y < im->sy - 1)
+    {
+      lastBorder
+→ Sample 148/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 149/400 | True: vul | Pred: unknown | Output: lp->tx_ping_pong_enabled = get_bool(
+→ Sample 150/400 | True: vul | Pred: unknown | Output: main_mach0;
+	obj->prelink_info = prelink
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: unknown | Output: _flat = output_tensor->flat<NUM_SEGMENTS_TYPE>();
+→ Sample 152/400 | True: vul | Pred: unknown | Output: neighbor2 = stl->neighbors_start[facet].neighbor[edge
+→ Sample 153/400 | True: vul | Pred: unknown | Output: from += step;
+            /* Now (from - start) / step + 1 i...
+→ Sample 154/400 | True: vul | Pred: unknown | Output: ,
+						    cache->accel->depListCount,
+						    cache
+→ Sample 155/400 | True: vul | Pred: unknown | Output: _READ)
+		inparam.g.geometry = bdev->bd
+→ Sample 156/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[VUL] Sample 170/400 [len=512]
+→ Sample 157/400 | True: vul | Pred: unknown | Output: LineConv[j] = szLine[i];
+					i++;
+→ Sample 158/400 | True: vul | Pred: unknown | Output: params.dims(); ++i) {
+      result_shape.AddDim
+→ Sample 159/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 160/400 | True: vul | Pred: unknown | Output: ptr->version < 2) {
+			ISOM_DECREASE
+→ Sample 161/400 | True: vul | Pred: unknown | Output: w_buffer))
+	    *(p + len++) = ' ';
+→ Sample 162/400 | True: vul | Pred: unknown | Output: _lock_irq(&disc_data_lock);
+	ax = tty->disc_data;
+	tty->disc...
+→ Sample 163/400 | True: vul | Pred: vul | Output: /C++ function vulnerable?
+Answer with exactly two lines:
+Ans...
+→ Sample 164/400 | True: vul | Pred: unknown | Output: */
+		ret = io_iter_do_read(req, iter
+→ Sample 165/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 166/400 | True: vul | Pred: unknown | Output: >> bit) & 0x01,q,indexes,x);
+[VUL] Sample 180/400 [len=512]
+→ Sample 167/400 | True: vul | Pred: unknown | Output: _BAD_PARAMETER;
+    }
+
+    if (bh->min_version > BLOB_HEADER...
+→ Sample 168/400 | True: vul | Pred: unknown | Output: t  *prop;
+
+    njs_set_array(&value, array);
+    array->obje...
+→ Sample 169/400 | True: vul | Pred: unknown | Output: _default_response (GTK_DIALOG (d), GTK_RESPONSE_OK
+→ Sample 170/400 | True: vul | Pred: unknown | Output: ());
+    }
+    inputs.push_back(value);
+→ Sample 171/400 | True: vul | Pred: unknown | Output: XkbBadValue;
+                return;
+            }
+         ...
+→ Sample 172/400 | True: vul | Pred: unknown | Output: Compute(OpKernelContext* ctx) override {
+    const Tensor& i...
+→ Sample 173/400 | True: vul | Pred: unknown | Output: /*
+	 * We have now ensured that nobody can start using ap fr...
+→ Sample 174/400 | True: vul | Pred: unknown | Output: pos);
+
+	spin_unlock_irqrestore(&rb->spinlock, flags);
+
+	retu...
+→ Sample 175/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 176/400 | True: vul | Pred: unknown | Output: LOG_CONFIG(DEBUG, "(%s) num_queues %d queue
+[VUL] Sample 190/400 [len=512]
+→ Sample 177/400 | True: vul | Pred: unknown | Output: Storage = ( uint8_t * ) ( ( ( uint8_t
+→ Sample 178/400 | True: vul | Pred: unknown | Output: String()));
+        }
+      }
+    }
+  }
+→ Sample 179/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 180/400 | True: vul | Pred: unknown | Output: unsigned char *d = decoded + pos;
+                const int ...
+→ Sample 181/400 | True: vul | Pred: unknown | Output: ].first == shape_and_rank_for_dim[1].first
+→ Sample 182/400 | True: vul | Pred: unknown | Output: case UnaryOperatorInst::OpKind::NotKind:
+→ Sample 183/400 | True: vul | Pred: vul | Output: :
+Answer: vul or nonvul
+Reason: <=15 words
+Code:
+lprn_is_bla...
+→ Sample 184/400 | True: vul | Pred: unknown | Output: ctx->allocate_output(2, min_max_shape, &input
+→ Sample 185/400 | True: vul | Pred: unknown | Output: s->dma_memory_write(s->dma_opaque,
+                         ...
+→ Sample 186/400 | True: vul | Pred: unknown | Output: cfg->version));
+		gf_odf_av1_cfg_
+[VUL] Sample 200/400 [len=512]
+→ Sample 187/400 | True: vul | Pred: unknown | Output: if (php_sys_stat(mfn, &st)
+→ Sample 188/400 | True: vul | Pred: unknown | Output: quote
+                         strlen(cert->data) + // worst...
+→ Sample 189/400 | True: vul | Pred: unknown | Output: buffer->next = priv->ready;
+	priv->ready =
+→ Sample 190/400 | True: vul | Pred: unknown | Output: :
+			case AX25_PROTO_STD_MULTIPLEX:
+→ Sample 191/400 | True: vul | Pred: unknown | Output: if (stat(src, &s) == 0 && S_ISDIR(s.st_mode)) {
+				// Null-...
+→ Sample 192/400 | True: vul | Pred: unknown | Output: (rettv);
+	}
+	dict_free_lock(d
+→ Sample 193/400 | True: vul | Pred: unknown | Output: com);
+	inf->new_node = node;
+	inf->field_ptr = &inf->new_nod...
+→ Sample 194/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 195/400 | True: vul | Pred: unknown | Output: = ctx->vvc_aps_pre;
+			break;
+→ Sample 196/400 | True: vul | Pred: unknown | Output: ) {
+		ret = BTRFS_ERROR_DEV_WRITEABLE
+[VUL] Sample 210/400 [len=243]
+→ Sample 197/400 | True: vul | Pred: unknown | Output: vertices[4*vertexIndex + (groupCode/10-1)] = toReal(groupVal...
+→ Sample 198/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 199/400 | True: vul | Pred: unknown | Output: 0| ................
+	0x00000178
+→ Sample 200/400 | True: vul | Pred: unknown | Output: sprintf (str_host, "%s%s%s", argv
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: unknown | Output: _SNMP_SET_PROPERTY(php_snmp_properties, "snmp_
+→ Sample 202/400 | True: vul | Pred: unknown | Output: OctetsRemain > 0) {
+				pThis->iO
+→ Sample 203/400 | True: vul | Pred: unknown | Output: (void *) kbuf;
+		total = le16_to_
+→ Sample 204/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 205/400 | True: vul | Pred: unknown | Output: nft_flow_rule_destroy(flow);
+
+	return ERR_PTR(err);
+}
+→ Sample 206/400 | True: vul | Pred: unknown | Output: if (col >= rex.lnum)
+	    break;
+[VUL] Sample 220/400 [len=512]
+→ Sample 207/400 | True: vul | Pred: unknown | Output: uint8_t *stack_pos_out = stack_pos;
+→ Sample 208/400 | True: vul | Pred: unknown | Output: _t*)hdr + sizeof(*hdr);
+    padlen = *p++;
+    rpsi->pt = (*...
+→ Sample 209/400 | True: vul | Pred: unknown | Output: }
+→ Sample 210/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 211/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 212/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 213/400 | True: vul | Pred: unknown | Output: ;
+		else
+			ret = 0;
+	} else {
+→ Sample 214/400 | True: vul | Pred: unknown | Output: Tensor.
+    Tensor* encoded_scalar;
+    OP_REQUIRES_
+→ Sample 215/400 | True: vul | Pred: unknown | Output: reg_data->op_def, std::move(node_def),
+                     ...
+→ Sample 216/400 | True: vul | Pred: unknown | Output: _u	*filename;
+	    char_u	*filename_
+[VUL] Sample 230/400 [len=512]
+→ Sample 217/400 | True: vul | Pred: unknown | Output: list->head++;
+			if (list->head == list->tail
+→ Sample 218/400 | True: vul | Pred: unknown | Output: vim_free(match);
+	return FAIL;
+    }
+→ Sample 219/400 | True: vul | Pred: unknown | Output: read_u32(bs);
+		if (ptr->global_
+→ Sample 220/400 | True: vul | Pred: unknown | Output: _SIZE > buffer_size) {
+		buffer_size = buffer_
+→ Sample 221/400 | True: vul | Pred: unknown | Output: the end sequence.
+	    else
+		idx++; // Skip the end
+→ Sample 222/400 | True: vul | Pred: unknown | Output: BoostedTreesEnsembleResource> result(
+        new BoostedTre...
+→ Sample 223/400 | True: vul | Pred: unknown | Output: 0)
+	{
+	    if (c == '=')
+→ Sample 224/400 | True: vul | Pred: unknown | Output: methods_attr.bootstrap_methods, (void *) bsm);
+			} else {
+	...
+→ Sample 225/400 | True: vul | Pred: unknown | Output: taglen = (ssize_t) (c & (unsigned char)
+→ Sample 226/400 | True: vul | Pred: unknown | Output: d = d1[U(tp[-1])], tp += d
+[VUL] Sample 240/400 [len=512]
+→ Sample 227/400 | True: vul | Pred: unknown | Output: ->intercepts[i] |= g->intercepts[i];
+
+	/* If SMI is not inte...
+→ Sample 228/400 | True: vul | Pred: unknown | Output: );
+		v4l2_subdev_call(sd, ir
+→ Sample 229/400 | True: vul | Pred: unknown | Output: 1;
+    goto exit;
+
+exit:
+    if (princ)
+→ Sample 230/400 | True: vul | Pred: unknown | Output: ;
+	oldflags = 0;
+	if (set) {
+→ Sample 231/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 232/400 | True: vul | Pred: unknown | Output: }
+  else {
+    mrb_value *ptr = ARY_PTR(a);
+    mrb_int size...
+→ Sample 233/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 234/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 235/400 | True: vul | Pred: unknown | Output: ShapeUtils::IsBroadcasted(indices.shape(), params->shape()))...
+→ Sample 236/400 | True: vul | Pred: unknown | Output: Handle PI construct (i.e. "<?") */
+    if (*scanner
+[VUL] Sample 250/400 [len=512]
+→ Sample 237/400 | True: vul | Pred: unknown | Output: else
+	uhp = curbuf->b_u_cur
+→ Sample 238/400 | True: vul | Pred: vul | Output: ++ function vulnerable?
+Answer with exactly two lines:
+Answe...
+→ Sample 239/400 | True: vul | Pred: unknown | Output: dirh));
+			if(res < 0)
+				return NULL
+→ Sample 240/400 | True: vul | Pred: unknown | Output: info->i_lenEAttr, 0x00,
+→ Sample 241/400 | True: vul | Pred: unknown | Output: _data_lock);
+	ax = tty->disc_data;
+	tty->disc_data = NULL;
+	...
+→ Sample 242/400 | True: vul | Pred: unknown | Output: that == '\\')
+			    ++that;
+		    }
+→ Sample 243/400 | True: vul | Pred: unknown | Output: > line1)
+	    break;
+    }
+    if (
+→ Sample 244/400 | True: vul | Pred: unknown | Output: _len; x.bv_val++, x.bv_len-- )
+→ Sample 245/400 | True: vul | Pred: unknown | Output: kDerivedOneRttWriteCipher);
+    }
+    QUIC_
+→ Sample 246/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[VUL] Sample 260/400 [len=300]
+→ Sample 247/400 | True: vul | Pred: unknown | Output: if (label != kEllipsisLabel)
+        output_label_
+→ Sample 248/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 249/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 250/400 | True: vul | Pred: unknown | Output: xpcall returns to caller. */
+      frame = frame_prevd(
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: unknown | Output: ype))
+			return -EEXIST;
+		pfk->registered |= (1<<hdr->sadb_...
+→ Sample 252/400 | True: vul | Pred: unknown | Output: Multiply(y, rInv);				// unblind
+	y = STDMIN(y, m_n-y);
+	if ...
+→ Sample 253/400 | True: vul | Pred: unknown | Output: ,
+				&size, &bytes);
+			if(res !=
+→ Sample 254/400 | True: vul | Pred: unknown | Output: i).name();
+    }
+  }
+
+  if (apply_
+→ Sample 255/400 | True: vul | Pred: unknown | Output: count;
+        size_t group_offset = infl->entries_
+→ Sample 256/400 | True: vul | Pred: unknown | Output: _to_cpu(val);
+				mask = (1U <<
+[VUL] Sample 270/400 [len=512]
+→ Sample 257/400 | True: vul | Pred: unknown | Output: (TMATE_WORKDIR "/sessions/tmp", 0703
+→ Sample 258/400 | True: vul | Pred: unknown | Output: , we must use the same hash algorithm
+                 for t...
+→ Sample 259/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 260/400 | True: vul | Pred: unknown | Output: _OBJECT_SIZE) {
+		s = malloc(ALIGNMENT + size);
+		if(!s) ret...
+→ Sample 261/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 262/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 263/400 | True: vul | Pred: unknown | Output: * larger commands. */
+  case NBD_CMD_FLUSH:
+→ Sample 264/400 | True: vul | Pred: unknown | Output: (RBinAddr);
+			if (!entry) {
+				r_
+→ Sample 265/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 266/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[VUL] Sample 280/400 [len=512]
+→ Sample 267/400 | True: vul | Pred: unknown | Output: }
+		if (!strcmp (extension, "userhost-in-names
+→ Sample 268/400 | True: vul | Pred: unknown | Output: e = p + sh.sh_len;
+	for (
+→ Sample 269/400 | True: vul | Pred: unknown | Output: RzBinDwarfCompUnitHdr *comp_unit_hdr = rz
+→ Sample 270/400 | True: vul | Pred: unknown | Output: )
+            return 2;
+
+        if (len == 4)
+→ Sample 271/400 | True: vul | Pred: nonvul | Output: nonvul
+Reason: <=15 words
+Code:
+display_dollar(colnr_T col)
+...
+→ Sample 272/400 | True: vul | Pred: unknown | Output: dtype(proto.dtype());
+  UnrefIfNonNull(buf_);
+  buf_ = p;
+  ...
+→ Sample 273/400 | True: vul | Pred: unknown | Output: {
+        ret = njs_promise_perform_then_internal(
+→ Sample 274/400 | True: vul | Pred: unknown | Output: _cb;
+	e->last_sample_cb_arg = args
+→ Sample 275/400 | True: vul | Pred: unknown | Output: psv = data[1+data[0]*2];
+	jh
+→ Sample 276/400 | True: vul | Pred: unknown | Output: m_ppUpsampler[i] = UpsamplerBase::CreateUpsampler(m_pEnviron...
+[VUL] Sample 290/400 [len=512]
+→ Sample 277/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 278/400 | True: vul | Pred: unknown | Output: (threads);
+	return NULL;
+}
+→ Sample 279/400 | True: vul | Pred: unknown | Output: channels}), &output));
+    } else {
+      OP_REQUIRES_
+→ Sample 280/400 | True: vul | Pred: unknown | Output: mnt_fsype = fstype;
+	mountent.mnt_fs
+→ Sample 281/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 282/400 | True: vul | Pred: unknown | Output: if (sscanf (type, "%d,%d", &hx, &
+→ Sample 283/400 | True: vul | Pred: unknown | Output: frame_size = req->tp_block_size;
+		if (
+→ Sample 284/400 | True: vul | Pred: unknown | Output: >();
+
+    if (use_weights) {
+      const auto weights_
+→ Sample 285/400 | True: vul | Pred: unknown | Output: , sp, nsym(tree), val);
+    break;
+→ Sample 286/400 | True: vul | Pred: unknown | Output: }
+
+  // Helper function to validate the indices.
+  static vo...
+[VUL] Sample 300/400 [len=512]
+→ Sample 287/400 | True: vul | Pred: unknown | Output: box.height, info->src.box.depth,
+                           ...
+→ Sample 288/400 | True: vul | Pred: unknown | Output: all existing users to finish.
+	 */
+	if (!refcount_dec_and_te...
+→ Sample 289/400 | True: vul | Pred: unknown | Output: (tmp, Sprintf("<input_alt hseq=\"%d\" fid=\"%d\" type=\"%s\"...
+→ Sample 290/400 | True: vul | Pred: unknown | Output: {
+            onig_node_free(snode);
+            goto
+→ Sample 291/400 | True: vul | Pred: unknown | Output: 0;
+}
+→ Sample 292/400 | True: vul | Pred: unknown | Output: = ctx->capability;
+    function->await = ctx;
+
+    vm
+→ Sample 293/400 | True: vul | Pred: unknown | Output: CMDOPT_OUTOPT, "O", JAS_OPT_HASARG
+→ Sample 294/400 | True: vul | Pred: unknown | Output: " arguments";
+        input_types.push_back(node_t
+→ Sample 295/400 | True: vul | Pred: unknown | Output: Reason: <=15 words
+Code:
+fname_match(
+    regmatch_T	*rmp,
+ ...
+→ Sample 296/400 | True: vul | Pred: unknown | Output: (ETH_TYPE_IPV6) &&
+                          ipf_is_valid_v6...
+[VUL] Sample 310/400 [len=102]
+→ Sample 297/400 | True: vul | Pred: unknown | Output: */
+		sid = MCBA_SIDL_MASK;
+→ Sample 298/400 | True: vul | Pred: unknown | Output: _user(authkey, optval, optlen)) {
+		ret = -EFAULT;
+		goto ou...
+→ Sample 299/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 300/400 | True: vul | Pred: unknown | Output: (AttrSlice(node->def()), "index", &index));
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: unknown | Output: mbyte && *lenp > 0)
+	    // Correct the length to include al...
+→ Sample 302/400 | True: vul | Pred: unknown | Output: line2 = lastbuf->b_fnum;
+			break;
+→ Sample 303/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 304/400 | True: vul | Pred: unknown | Output: remove_reference<decltype(hash)>::type::value_type));
+    RE...
+→ Sample 305/400 | True: vul | Pred: unknown | Output: filesystem::path fsPath(utils::toNativePath(path));
+    if (...
+→ Sample 306/400 | True: vul | Pred: unknown | Output: dma_buf_attachment *attachment)
+{
+	struct fastrpc_dma_buf_at...
+[VUL] Sample 320/400 [len=512]
+→ Sample 307/400 | True: vul | Pred: unknown | Output: bandwidth_to_guaranteed_bandwidth(
+                         ...
+→ Sample 308/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 309/400 | True: vul | Pred: unknown | Output: );
+		kunmap_atomic(kaddr);
+	}
+→ Sample 310/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 311/400 | True: vul | Pred: unknown | Output: else {
+        SQInteger mmidx;
+        if((mmidx
+→ Sample 312/400 | True: vul | Pred: unknown | Output: through the topic, we have a match */
+        if (iterator->...
+→ Sample 313/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 314/400 | True: vul | Pred: unknown | Output: 5);
+        HANDLE_REVERSE(6);
+        HANDLE_REVERSE(7);
+  ...
+→ Sample 315/400 | True: vul | Pred: unknown | Output: ShapeUtils::IsBroadcasted(indices.shape(), params->shape()))...
+→ Sample 316/400 | True: vul | Pred: unknown | Output: buf, off, (ut8 *)&rel, sizeof (NE_image_
+[VUL] Sample 330/400 [len=106]
+→ Sample 317/400 | True: vul | Pred: unknown | Output: fork\n");
+      fclose(fp);
+      si_unlink(
+→ Sample 318/400 | True: vul | Pred: unknown | Output: ) {
+        debug_print("%s", "malloc failed\n");
+→ Sample 319/400 | True: vul | Pred: unknown | Output: }
+    regs[n] = mrb_nil_value();
+→ Sample 320/400 | True: vul | Pred: unknown | Output: #endif
+			size = (8 * runtime->oss.period_
+→ Sample 321/400 | True: vul | Pred: unknown | Output: type == kTfLiteUInt8) {
+    TF_LITE_ENSURE_OK(
+        conte...
+→ Sample 322/400 | True: vul | Pred: unknown | Output: atype = TIPC_SOCKET_ADDR;
+	}
+→ Sample 323/400 | True: vul | Pred: unknown | Output: epsilon = epsilon_t->scalar<float>()();
+    OP_REQUIRES(
+   ...
+→ Sample 324/400 | True: vul | Pred: unknown | Output: if (c == '\n')
+	    {
+		// We
+→ Sample 325/400 | True: vul | Pred: unknown | Output: CK((*filter->output_function)(w, filter->data));
+→ Sample 326/400 | True: vul | Pred: unknown | Output: ());
+			my_argv[3] = nullptr;
+			return utils::run_program(m...
+[VUL] Sample 340/400 [len=345]
+→ Sample 327/400 | True: vul | Pred: unknown | Output: (int)bi->cmpsize);
+
+	plane_bytes = bi->
+→ Sample 328/400 | True: vul | Pred: unknown | Output: _jit_device_types;
+  if (device->tensorflow_cpu
+→ Sample 329/400 | True: vul | Pred: unknown | Output: ptr, "icecast-auth-message: ", 22) == 0)
+        {
+         ...
+→ Sample 330/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 331/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 332/400 | True: vul | Pred: unknown | Output: // This creates an alias intentionally.
+    // Skip processi...
+→ Sample 333/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 334/400 | True: vul | Pred: nonvul | Output: pr_debug("Unknown event: %x\n", event);
+→ Sample 335/400 | True: vul | Pred: unknown | Output: _.count(conv_node)) {
+    return false;
+  }
+→ Sample 336/400 | True: vul | Pred: unknown | Output: }
+	    x0 = spans[0].x;
+[VUL] Sample 350/400 [len=395]
+→ Sample 337/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 338/400 | True: vul | Pred: unknown | Output: (&avc->s_info, &n_state, sizeof(AV
+→ Sample 339/400 | True: vul | Pred: unknown | Output: mode} is omitted\n"
+	    "then the permissions of the direct...
+→ Sample 340/400 | True: vul | Pred: unknown | Output: pkttype && pkt.tag != pkttype) {
+		break;
+	    } else {
+		di...
+→ Sample 341/400 | True: vul | Pred: unknown | Output: = curwin->w_cursor;
+    while ((trypos = findmatchlimit(NULL...
+→ Sample 342/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 343/400 | True: vul | Pred: unknown | Output: PID file name is derived from the
+	 * configuration name. */...
+→ Sample 344/400 | True: vul | Pred: unknown | Output: safi = ntohs (cap.mpc.safi);
+→ Sample 345/400 | True: vul | Pred: unknown | Output: /* remove the current block */
+      c->ci->proc = mrb
+→ Sample 346/400 | True: vul | Pred: unknown | Output: ] == '\x03'
+		&& buf[len - 2
+[VUL] Sample 360/400 [len=512]
+→ Sample 347/400 | True: vul | Pred: unknown | Output: const protobuf::RepeatedPtrField<OpDef::AttrDef>& a2) {
+  st...
+→ Sample 348/400 | True: vul | Pred: unknown | Output: }
+
+  g_clear_pointer (&data->connection_attempts, g
+→ Sample 349/400 | True: vul | Pred: unknown | Output: ");
+			ZVAL_NULL(&retval);
+			zend_call_
+→ Sample 350/400 | True: vul | Pred: unknown | Output: ga_concat_esc(gap, p, clen);
+	    ga_concat(gap, (char_u *)"...
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: unknown | Output: if (param->key_size != 32) {
+→ Sample 352/400 | True: vul | Pred: unknown | Output: w_cursor.lnum;
+    }
+}
+→ Sample 353/400 | True: vul | Pred: unknown | Output: ;
+    for (int i = 0; i < axis_; ++
+→ Sample 354/400 | True: vul | Pred: unknown | Output: p - *arg);
+    if (len > 0)
+→ Sample 355/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 356/400 | True: vul | Pred: unknown | Output: ");
+	}
+
+	si->slice_type = gf_bs_
+[VUL] Sample 370/400 [len=512]
+→ Sample 357/400 | True: vul | Pred: unknown | Output: ("Could not find resource %s", name);
+			continue;
+→ Sample 358/400 | True: vul | Pred: unknown | Output: 4) ? 4 :
+                       ((palSize > 2) ?
+→ Sample 359/400 | True: vul | Pred: unknown | Output: {
+    byte *ptr_out_temp = dest_strip;
+    int ii;
+
+    /* L...
+→ Sample 360/400 | True: vul | Pred: unknown | Output: request->auth_id);
+	tab[8].value = dec2
+→ Sample 361/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 362/400 | True: vul | Pred: unknown | Output: }
+  return n;
+}
+→ Sample 363/400 | True: vul | Pred: unknown | Output: BicubicFixed(src, angle, bgcolor);
+			break;
+
+		default:
+			...
+→ Sample 364/400 | True: vul | Pred: unknown | Output: GRP_ROOT_XATTR;
+		break;
+	case Opt_
+→ Sample 365/400 | True: vul | Pred: nonvul | Output: else {
+      genop_1(s, OP_HASH,
+→ Sample 366/400 | True: vul | Pred: unknown | Output: - tmpbuf;
+    reslen = integral + 1;
+[VUL] Sample 380/400 [len=248]
+→ Sample 367/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 368/400 | True: vul | Pred: unknown | Output: iles,
+                                      _data->numYTiles...
+→ Sample 369/400 | True: vul | Pred: unknown | Output: outlen);
+	memset(outbuf, 0, outlen);
+→ Sample 370/400 | True: vul | Pred: unknown | Output: (entries);
+				return NULL;
+			}
+			entry->bits
+→ Sample 371/400 | True: vul | Pred: unknown | Output: if (force)
+					return i ? : -EFAULT;
+				return
+→ Sample 372/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 373/400 | True: vul | Pred: unknown | Output: node.name(), " has property ",
+                            p...
+→ Sample 374/400 | True: vul | Pred: unknown | Output: > 1 && buf[len - 1] == NUL))
+→ Sample 375/400 | True: vul | Pred: unknown | Output: , p, 2);
+    q->type = pj_ntohs(q->type);
+    p += 2;
+
+    /...
+→ Sample 376/400 | True: vul | Pred: unknown | Output: _shuffled.CopyFrom(input, pre_shuffle(input), on
+[VUL] Sample 390/400 [len=467]
+→ Sample 377/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 378/400 | True: vul | Pred: unknown | Output: ->page = page;
+	buf->offset = offset;
+	buf->len = bytes;
+
+	p...
+→ Sample 379/400 | True: vul | Pred: unknown | Output: (STRNEQ(xml, data->expect)) {
+        fprintf(stderr, "\n ba...
+→ Sample 380/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 381/400 | True: vul | Pred: unknown | Output: ).
+    OP_REQUIRES(ctx, TensorShapeUtils::IsVector(
+→ Sample 382/400 | True: vul | Pred: unknown | Output: start = (u_char *) &info->path[0];
+    info->file.length = n...
+→ Sample 383/400 | True: vul | Pred: unknown | Output: k.data);
+		cnk.data = NULL;
+	}
+→ Sample 384/400 | True: vul | Pred: unknown | Output: total_output_size = 0;
+  // Use float as default for calcula...
+→ Sample 385/400 | True: vul | Pred: unknown | Output: lestring_init_str(target);
+      }
+      if(target->len + ad...
+→ Sample 386/400 | True: vul | Pred: unknown | Output: _annotate_changed(mailbox, key, keylen, mboxname,
+[VUL] Sample 400/400 [len=307]
+→ Sample 387/400 | True: vul | Pred: vul | Output: ++ function vulnerable?
+Answer with exactly two lines:
+Answe...
+→ Sample 388/400 | True: vul | Pred: unknown | Output: submap_to (bd) < r_io_submap_to
+→ Sample 389/400 | True: vul | Pred: unknown | Output: Log, "%s%s", logFileName, suffix) == -1)) {
+                ...
+→ Sample 390/400 | True: vul | Pred: unknown | Output: + size;
+    r_set_size(op1, count + (!forward ? (size - 1) :...
+→ Sample 391/400 | True: vul | Pred: unknown | Output: that == '\\')
+			    ++that;
+		    }
+→ Sample 392/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 393/400 | True: vul | Pred: unknown | Output: return false;
+  }
+  if (n->IsIdentity()) {
+→ Sample 394/400 | True: vul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 395/400 | True: vul | Pred: unknown | Output: = bin_symbol_from_symbol (element, sym);
+			if (s) {
+				r_l...
+→ Sample 396/400 | True: vul | Pred: unknown | Output: w_buffer))
+	    *(p + len++) = ' ';
+→ Sample 397/400 | True: vul | Pred: unknown | Output: 00;
+		bs->bits = R_SYS_BITS_16;
+		bs->is_data = se->flags & ...
+→ Sample 398/400 | True: vul | Pred: unknown | Output: format)
+	    return;
+	// format the line
+	if
+→ Sample 399/400 | True: vul | Pred: unknown | Output: const T* input2_data_ptr = input2_data
+→ Sample 400/400 | True: vul | Pred: vul | Output: throw runtime_error("Tried to listen twice on the same path"...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=109]
+[NONVUL] Sample 10/400 [len=187]
+→ Sample 1/400 | True: nonvul | Pred: unknown | Output: _suspend = GF_FALSE;
+	/*parse all tags*/
+	while (e == GF_OK)...
+→ Sample 2/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 3/400 | True: nonvul | Pred: unknown | Output: Do not provide write only bits */
+    retval &= ~(s->regs_wo...
+→ Sample 4/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 5/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 6/400 | True: nonvul | Pred: unknown | Output: ic->output(i))
+            << ", output_shape: " <<
+[NONVUL] Sample 20/400 [len=512]
+→ Sample 7/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 8/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 9/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 10/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 11/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 12/400 | True: nonvul | Pred: unknown | Output: m[i].old_saddr, &m[j].old_saddr,
+				    sizeof(m[i].old_sad...
+→ Sample 13/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 14/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 15/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 16/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 30/400 [len=163]
+→ Sample 17/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 18/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 19/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 20/400 | True: nonvul | Pred: unknown | Output: _int(bs, 1);
+		ptr->refs[i].
+→ Sample 21/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 22/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 23/400 | True: nonvul | Pred: unknown | Output: _mm_xor_si128(input2, sign_fix);
+    /* Subtract the two */
+...
+→ Sample 24/400 | True: nonvul | Pred: unknown | Output: ;
+
+  pulse_server = g_strdup (g_getenv ("PULSE_SERVER"));
+  ...
+→ Sample 25/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 26/400 | True: nonvul | Pred: unknown | Output: and argv[0][1] == 'l'. */
+  if (
+[NONVUL] Sample 40/400 [len=489]
+→ Sample 27/400 | True: nonvul | Pred: unknown | Output: case NODE_IF:
+    r = setup_call(NODE_BODY
+→ Sample 28/400 | True: nonvul | Pred: unknown | Output: available after freeing buffered HS messages" ) );
+         ...
+→ Sample 29/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 30/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 31/400 | True: nonvul | Pred: unknown | Output: }
+      }
+    }
+
+    if (num_loop_
+→ Sample 32/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 33/400 | True: nonvul | Pred: unknown | Output: );
+		if (!sgl)
+			return -ENOMEM;
+
+		sg_init_table(sgl->sg, ...
+→ Sample 34/400 | True: nonvul | Pred: unknown | Output: ) {
+      funcs_with_grads.push_back(grad.function_name());
+...
+→ Sample 35/400 | True: nonvul | Pred: unknown | Output: }
+	if (!value) {
+		r_list_foreach (cp_list, iter, item) {
+		...
+→ Sample 36/400 | True: nonvul | Pred: unknown | Output: mov_read_dvc1(MOVContext *c, AVIOContext *pb, MOVAtom atom)
+...
+[NONVUL] Sample 50/400 [len=58]
+→ Sample 37/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 38/400 | True: nonvul | Pred: unknown | Output: _shapes.size(); ++i) {
+    ComparisonOpModel model({TensorTy...
+→ Sample 39/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 40/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 41/400 | True: nonvul | Pred: unknown | Output: Attempting to print an invalid RBinJavaCPTypeObj*  Double.\n...
+→ Sample 42/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 43/400 | True: nonvul | Pred: unknown | Output: ;
+  }
+  state->transform(urx, lly,
+→ Sample 44/400 | True: nonvul | Pred: unknown | Output: key users changed */
+			tx->timer1 = jiffies;
+		}
+	}
+
+	c->fl...
+→ Sample 45/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 46/400 | True: nonvul | Pred: unknown | Output: Optimization: the offset will wrap
+        int bytes_copyabl...
+[NONVUL] Sample 60/400 [len=81]
+→ Sample 47/400 | True: nonvul | Pred: unknown | Output: if (!combined_string) {
+                        log_message ...
+→ Sample 48/400 | True: nonvul | Pred: unknown | Output: vector<uint8_t>>& expected_hashes) {
+  X509_PUBKEY* pubkey =...
+→ Sample 49/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 50/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 52/400 | True: nonvul | Pred: unknown | Output: ++) {
+		if (h->h_master_sat[i] == CDF_SECID_FREE)
+			break;
+...
+→ Sample 53/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 54/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 55/400 | True: nonvul | Pred: unknown | Output: _ucsnlen(a->name, a->name_length);
+→ Sample 56/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 70/400 [len=162]
+→ Sample 57/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 58/400 | True: nonvul | Pred: unknown | Output: : "");
+                StringBuffer_append(res->outputbuffer...
+→ Sample 59/400 | True: nonvul | Pred: unknown | Output: (builder).buildPacket();
+
+  EXPECT_EQ(conn.peerConnectionIds...
+→ Sample 60/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 61/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 62/400 | True: nonvul | Pred: unknown | Output: list)
+		if (elem_id_matches(kctl, id))
+			return kctl;
+
+	ret...
+→ Sample 63/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 64/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 65/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 66/400 | True: nonvul | Pred: unknown | Output: 1;
+    longest = scan;
+    len = 0;
+[NONVUL] Sample 80/400 [len=512]
+→ Sample 67/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 68/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 69/400 | True: nonvul | Pred: unknown | Output: iter);
+
+  he = Curl_hash_next_element(&iter);
+  while(he) {
+...
+→ Sample 70/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 71/400 | True: nonvul | Pred: unknown | Output: body_utf8_ptr+= cnv_length;
+  *m_body_utf8_ptr= 0;
+  m_cpp_u...
+→ Sample 72/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 73/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 74/400 | True: nonvul | Pred: unknown | Output: _fails
+	    && !did_wait_return
+	    && cap->oap->op_type ==...
+→ Sample 75/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 76/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 90/400 [len=502]
+→ Sample 77/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 78/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 79/400 | True: nonvul | Pred: unknown | Output: =
+					file->user_info.fd_type =
+					file
+→ Sample 80/400 | True: nonvul | Pred: unknown | Output: _nonannotation; i<smartlist_len(out); ++i)
+→ Sample 81/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 82/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 83/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 84/400 | True: nonvul | Pred: unknown | Output: MAX_FORMATS) {
+	    med->desc.fmt[med
+→ Sample 85/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 86/400 | True: nonvul | Pred: unknown | Output: wddx_add_chunk_static(packet, WDDX_
+[NONVUL] Sample 100/400 [len=216]
+→ Sample 87/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 88/400 | True: nonvul | Pred: unknown | Output: _sockets/tls/ocsp/test_data/unknown_ocsp_resp.der"
+  ocsp_st...
+→ Sample 89/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 90/400 | True: nonvul | Pred: unknown | Output: mgmt_frame(common, skb);
+}
+→ Sample 91/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 92/400 | True: nonvul | Pred: unknown | Output: EQ(indices.size(), 1);
+
+  auto tmp = std::move(qLogger->logs...
+→ Sample 93/400 | True: nonvul | Pred: unknown | Output: ;
+
+	 /* We now copy the message to the session buffer. */
+	p...
+→ Sample 94/400 | True: nonvul | Pred: unknown | Output: ;
+}
+→ Sample 95/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 96/400 | True: nonvul | Pred: unknown | Output: OK;
+}
+[NONVUL] Sample 110/400 [len=103]
+→ Sample 97/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 98/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 99/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 100/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: unknown | Output: ->props.flags & XFRM_STATE_ESN)) {
+		__u32 seqhi;
+		struct x...
+→ Sample 102/400 | True: nonvul | Pred: unknown | Output: if (memcmp(response, vs->challenge, VNC_AUTH
+→ Sample 103/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 104/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 105/400 | True: nonvul | Pred: unknown | Output: }
+        else
+          {
+            /*
+              Unpa...
+→ Sample 106/400 | True: nonvul | Pred: unknown | Output: nr_args != 1)
+			break;
+		ret = io
+[NONVUL] Sample 120/400 [len=85]
+→ Sample 107/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 108/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 109/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 110/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 111/400 | True: nonvul | Pred: unknown | Output: THD *thd, Item **ref)
+{
+  args[0]->under_not(this);
+  if (ar...
+→ Sample 112/400 | True: nonvul | Pred: unknown | Output: _qsSORTING
+// TODO: qsort qs_kv, using qs_strncmp() for the ...
+→ Sample 113/400 | True: nonvul | Pred: unknown | Output: pCurSrc)));
+			a += (unsigned char)(contrib->ContribRow[y].W...
+→ Sample 114/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 115/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 116/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 130/400 [len=339]
+→ Sample 117/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 118/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 119/400 | True: nonvul | Pred: unknown | Output: SP_PARM->_cursrow,
+		   SP_PARM
+→ Sample 120/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 121/400 | True: nonvul | Pred: unknown | Output: _bytes);
+
+		/* Range is ensured to be empty */
+		if (!ret)
+	...
+→ Sample 122/400 | True: nonvul | Pred: unknown | Output: // with a space, we are done.  Otherwise, we need to
+→ Sample 123/400 | True: nonvul | Pred: unknown | Output: if (starting == CUR_SCREEN)
+	    starting = NO
+→ Sample 124/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 125/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 126/400 | True: nonvul | Pred: unknown | Output: _lock = 0;
+	    if (from->vval.
+[NONVUL] Sample 140/400 [len=330]
+→ Sample 127/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 128/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 129/400 | True: nonvul | Pred: unknown | Output: =tab->index;
+  tab->read_record.record=table->record[0];
+  i...
+→ Sample 130/400 | True: nonvul | Pred: unknown | Output: ,
+			      dnode, tsk_own_node(tsk), peer_port,
+			      tsk...
+→ Sample 131/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 132/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 133/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 134/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 135/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 136/400 | True: nonvul | Pred: unknown | Output: never need a label on the block.
+  auto start = expressionSt...
+[NONVUL] Sample 150/400 [len=108]
+→ Sample 137/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 138/400 | True: nonvul | Pred: unknown | Output: _options);
+}
+→ Sample 139/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 140/400 | True: nonvul | Pred: unknown | Output: atusb_in: can't allocate skb\n");
+			return -ENOMEM;
+		}
+		s...
+→ Sample 141/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 142/400 | True: nonvul | Pred: unknown | Output: ] = 0;
+  maskColor[1] = 0;
+→ Sample 143/400 | True: nonvul | Pred: nonvul | Output: io_async_wake(struct io_kiocb *req, struct io_poll_iocb *pol...
+→ Sample 144/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 145/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 146/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 160/400 [len=93]
+→ Sample 147/400 | True: nonvul | Pred: unknown | Output: a0a) {
+            id = AV_CODEC_ID_PNG;
+        } else {
+  ...
+→ Sample 148/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 149/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 150/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: unknown | Output: 0;
+    }
+
+    if (ok)
+        ret->
+→ Sample 152/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 153/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 154/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 155/400 | True: nonvul | Pred: unknown | Output: }
+→ Sample 156/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 170/400 [len=256]
+→ Sample 157/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 158/400 | True: nonvul | Pred: unknown | Output: a->addr = raddr->node.addr;
+		a->addrlen = raddr->node.addrl...
+→ Sample 159/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 160/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 161/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 162/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 163/400 | True: nonvul | Pred: unknown | Output: datetime_s_iso8601(int argc, VALUE *argv, VALUE klass)
+{
+   ...
+→ Sample 164/400 | True: nonvul | Pred: unknown | Output: _anal_function_get_refs (fcn);
+		r_cons_printf ("agn %s\n", ...
+→ Sample 165/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 166/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 180/400 [len=397]
+→ Sample 167/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 168/400 | True: nonvul | Pred: unknown | Output: rc = avc_has_perm(&selinux_state,
+→ Sample 169/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 170/400 | True: nonvul | Pred: unknown | Output: {
+		// XXX. no need for a list, the ht is iterable too
+		c->...
+→ Sample 171/400 | True: nonvul | Pred: unknown | Output: append(',');
+    args[i]->print(str, query_type);
+    str->a...
+→ Sample 172/400 | True: nonvul | Pred: unknown | Output: list from standard-input",
+	" -a       if capability is give...
+→ Sample 173/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 174/400 | True: nonvul | Pred: unknown | Output: Names[0] << val));
+
+    // _id is a multi-field document con...
+→ Sample 175/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 176/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 190/400 [len=397]
+→ Sample 177/400 | True: nonvul | Pred: unknown | Output: 0, SLJIT_IMM, 0);
+  }
+
+if (
+→ Sample 178/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 179/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 180/400 | True: nonvul | Pred: unknown | Output: break;
+      case 2:  op = OP_EXACTMB2N2; break;
+      case ...
+→ Sample 181/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 182/400 | True: nonvul | Pred: unknown | Output: Green(p), gdTrueColorGetBlue(p), 
+													 gd
+→ Sample 183/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 184/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 185/400 | True: nonvul | Pred: unknown | Output: vnc_height(vd));
+        vnc_update_throttle_offset(vs);
+   ...
+→ Sample 186/400 | True: nonvul | Pred: unknown | Output: )) {
+		cifs_server_dbg(VFS, "Transform message is broken\n")...
+[NONVUL] Sample 200/400 [len=512]
+→ Sample 187/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 188/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 189/400 | True: nonvul | Pred: unknown | Output: (nbytes > 256);
+
+	while (nbytes) {
+		if (large_request && ne...
+→ Sample 190/400 | True: nonvul | Pred: unknown | Output: ->msg_enable_wakeup.pattern_mask = 0x00000002;
+
+		err = hw_a...
+→ Sample 191/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 192/400 | True: nonvul | Pred: unknown | Output: PROTO_TLS1_1 || MBEDTLS_SSL_PROTO_TLS
+→ Sample 193/400 | True: nonvul | Pred: unknown | Output: _list->db, table_list->table_name,
+                   FALSE)...
+→ Sample 194/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 195/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 196/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 210/400 [len=70]
+→ Sample 197/400 | True: nonvul | Pred: unknown | Output: static bool io_cancel_cb(struct io_wq_work *work, void *data...
+→ Sample 198/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 199/400 | True: nonvul | Pred: unknown | Output: (failing_client_ctx_yaml, server_ctx_yaml, false, GetParam()...
+→ Sample 200/400 | True: nonvul | Pred: unknown | Output: KEY_PART_INFO *) thd->alloc(sizeof(KEY_PART
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: unknown | Output: (link_info);
+      if (method != NULL) {
+→ Sample 202/400 | True: nonvul | Pred: unknown | Output: 0 : O_DIRECTORY;
+
+	return lookup_flags;
+}
+→ Sample 203/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 204/400 | True: nonvul | Pred: unknown | Output: >= table_start) {
+			ERROR("read_filesystem_tables:
+→ Sample 205/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 206/400 | True: nonvul | Pred: unknown | Output: );
+		em = lookup_extent_mapping(map_tree, next
+[NONVUL] Sample 220/400 [len=107]
+→ Sample 207/400 | True: nonvul | Pred: unknown | Output: string_write(spaces_buffer, count,
+                         ...
+→ Sample 208/400 | True: nonvul | Pred: unknown | Output: is not used in this
+			 * function.
+			 */
+			if
+→ Sample 209/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 210/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 211/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 212/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 213/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 214/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 215/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 216/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 230/400 [len=107]
+→ Sample 217/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 218/400 | True: nonvul | Pred: unknown | Output: :%#04x",
+			USB_ID_VENDOR(chip->usb_id),
+			USB_ID_PRODUCT(c...
+→ Sample 219/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 220/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 221/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 222/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 223/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 224/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 225/400 | True: nonvul | Pred: unknown | Output: 5 words
+Code:
+callbacks_change_layer_color_clicked  (GtkButt...
+→ Sample 226/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 240/400 [len=101]
+→ Sample 227/400 | True: nonvul | Pred: nonvul | Output: : vul or nonvul
+Reason: <=15 words
+Code:
+inbound_uaway (serv...
+→ Sample 228/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 229/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 230/400 | True: nonvul | Pred: vul | Output: ?
+Answer with exactly two lines:
+Answer: vul or nonvul
+Reaso...
+→ Sample 231/400 | True: nonvul | Pred: unknown | Output: original,
+				ContextSpecificSequence);
+	if (rv == NULL)
+		c...
+→ Sample 232/400 | True: nonvul | Pred: unknown | Output: for
+  // the method in the default methods table.
+  return i...
+→ Sample 233/400 | True: nonvul | Pred: unknown | Output: iovec.iov_len);
+		} else {
+			iov_
+→ Sample 234/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 235/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 236/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 250/400 [len=512]
+→ Sample 237/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 238/400 | True: nonvul | Pred: unknown | Output: cu_read_unlock();
+
+	if (!sid)
+		return 0;
+
+	error = security...
+→ Sample 239/400 | True: nonvul | Pred: unknown | Output: (&cs);
+#endif
+
+	wipe_buffer(buf, TRUE);
+
+#if defined(FEAT_EV...
+→ Sample 240/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 241/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 242/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 243/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 244/400 | True: nonvul | Pred: unknown | Output: if (line <= 1) break;
+		if (fulltext[start] == '\n') line--;...
+→ Sample 245/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 246/400 | True: nonvul | Pred: unknown | Output: + 1;
+  length= namelen + pluginlen + 2;
+  varname= (char*) m...
+[NONVUL] Sample 260/400 [len=486]
+→ Sample 247/400 | True: nonvul | Pred: unknown | Output: _SIZE(ptr, 4)
+			subseg->ranges[j
+→ Sample 248/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 249/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 250/400 | True: nonvul | Pred: unknown | Output: , &tsctl);
+      if (zl->record_priority)
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 252/400 | True: nonvul | Pred: unknown | Output: Validate the m= line. */
+	for (j=0; j
+→ Sample 253/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 254/400 | True: nonvul | Pred: unknown | Output: flag & O_EXCL)) {
+			error = -EACCES
+→ Sample 255/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 256/400 | True: nonvul | Pred: unknown | Output: pix_format.pixelformat;
+	} else {
+		/* fill in a dummy forma...
+[NONVUL] Sample 270/400 [len=256]
+→ Sample 257/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 258/400 | True: nonvul | Pred: unknown | Output: return CMD_WARNING;
+        }
+    }
+
+  if (name)
+    {
+     ...
+→ Sample 259/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 260/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 261/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 262/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 263/400 | True: nonvul | Pred: unknown | Output: ;
+    vs->tight->tight.offset = bytes;
+
+    bytes = tight_co...
+→ Sample 264/400 | True: nonvul | Pred: unknown | Output: 2LEB(wasm->dylinkSection->neededDynlibs.size());
+    for (au...
+→ Sample 265/400 | True: nonvul | Pred: unknown | Output: int options)
+{
+    xmlParserCtxtPtr ctxt;
+    xmlParserInput...
+→ Sample 266/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 280/400 [len=125]
+→ Sample 267/400 | True: nonvul | Pred: unknown | Output: #endif
+#else
+	/*
+	 * The utimes()-
+→ Sample 268/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 269/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 270/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 271/400 | True: nonvul | Pred: unknown | Output: StringData();
+        }
+    }
+    MONGO_UNREACHABLE;
+}
+→ Sample 272/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 273/400 | True: nonvul | Pred: vul | Output: vulnerable?
+Answer with exactly two lines:
+Answer: vul or no...
+→ Sample 274/400 | True: nonvul | Pred: unknown | Output: slow_path(ret != NJS_OK)) {
+        return ret
+→ Sample 275/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 276/400 | True: nonvul | Pred: unknown | Output: 1_HANDSHARK_SIZE) {
+        //need more data!
+        return...
+[NONVUL] Sample 290/400 [len=157]
+→ Sample 277/400 | True: nonvul | Pred: unknown | Output: _pages_per_mr   = ib_dev->attrs.max_mr_size;
+	do_div(max_pag...
+→ Sample 278/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 279/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 280/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 281/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 282/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 283/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 284/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 285/400 | True: nonvul | Pred: unknown | Output: }
+#endif
+}
+→ Sample 286/400 | True: nonvul | Pred: unknown | Output: (bin->g_sections, R_BIN_WASM_SECTION_CUSTOM))) {
+		return r_...
+[NONVUL] Sample 300/400 [len=447]
+→ Sample 287/400 | True: nonvul | Pred: unknown | Output: ) {
+                fitPoints[i*3] = 0.0
+→ Sample 288/400 | True: nonvul | Pred: vul | Output: this C/C++ function vulnerable?
+Answer with exactly two line...
+→ Sample 289/400 | True: nonvul | Pred: unknown | Output: ->arch.rtas_tokens, list) {
+		if (d->token == token)
+			retu...
+→ Sample 290/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 291/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 292/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 293/400 | True: nonvul | Pred: unknown | Output: ACT_UNSPEC;
+	}
+	goto reclassify;
+→ Sample 294/400 | True: nonvul | Pred: unknown | Output: _tree_sortable_get_sort_column_id (GTK_TREE_SORTABLE (model)...
+→ Sample 295/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 296/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 310/400 [len=97]
+→ Sample 297/400 | True: nonvul | Pred: unknown | Output: break;
+			case GF_ISOM_SUBTYPE_3GP
+→ Sample 298/400 | True: nonvul | Pred: unknown | Output: cell = vte_terminal_find_charcell(terminal, column, screen->...
+→ Sample 299/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 300/400 | True: nonvul | Pred: unknown | Output: _reg->u32_max_value = U32_MAX;
+	} else {
+		dst_reg->u32_min_...
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 302/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 303/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 304/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 306/400 | True: nonvul | Pred: unknown | Output: && KeyTyped && oap->op_type == OP_NOP)
+	    foldOpenCursor()...
+[NONVUL] Sample 320/400 [len=135]
+→ Sample 307/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 308/400 | True: nonvul | Pred: unknown | Output: im->green[i], im->blue[i], r, g, b);
+      if (first || (dis...
+→ Sample 309/400 | True: nonvul | Pred: unknown | Output: cmd4);
+    if (cmd5 != NUL)
+	AppendCharToRedobuff(cmd5);
+}
+→ Sample 310/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 311/400 | True: nonvul | Pred: unknown | Output: *s = scanner->curptr;
+    int chr;
+
+    if (s >= scanner->en...
+→ Sample 312/400 | True: nonvul | Pred: unknown | Output: clear_vty (vty, NULL, AFI_IP, SAFI_UNICAST, clear_peer,
+			B...
+→ Sample 313/400 | True: nonvul | Pred: unknown | Output: BYTES(curve->num_n_bits), _private);
+            uECC_vli_na...
+→ Sample 314/400 | True: nonvul | Pred: unknown | Output: Count);
+	if (!ptr->padbits) return GF_OUT_OF_MEM;
+
+	for (i=0...
+→ Sample 315/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 316/400 | True: nonvul | Pred: unknown | Output: =
+        input_tensor_shape.dims_size() + 1
+[NONVUL] Sample 330/400 [len=512]
+→ Sample 317/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 318/400 | True: nonvul | Pred: unknown | Output: output_size, dilation_rate, output_size));
+      break;
+→ Sample 319/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 320/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 321/400 | True: nonvul | Pred: unknown | Output: sc->peer_pkeys[idx].x509);
+→ Sample 322/400 | True: nonvul | Pred: unknown | Output: _u8(bs, ptr->session_groups[i].nb_groups);
+		for (k=0; k<ptr...
+→ Sample 323/400 | True: nonvul | Pred: unknown | Output: scm_c_define ("O_SYNC", scm_from_int
+→ Sample 324/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 325/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 326/400 | True: nonvul | Pred: unknown | Output: statusbar.diststr,
+				_("Click and drag to zoom. Right
+[NONVUL] Sample 340/400 [len=98]
+→ Sample 327/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 328/400 | True: nonvul | Pred: unknown | Output: count = 0;
+	i = 0;
+	while ((payt = (GF_PAYTBox*)gf_list_enum...
+→ Sample 329/400 | True: nonvul | Pred: unknown | Output: _method_type.descriptor_index);
+		if (consumed >= size - 1) ...
+→ Sample 330/400 | True: nonvul | Pred: unknown | Output: size+3));
+			gf_bs_read_data(bs,
+→ Sample 331/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 332/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 333/400 | True: nonvul | Pred: unknown | Output: _file = NULL;
+  }
+#endif
+
+  // Deallocate
+→ Sample 334/400 | True: nonvul | Pred: unknown | Output: in_optimizer::fix_left() in Item_in_optimizer.cpp
+→ Sample 335/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 336/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 350/400 [len=512]
+→ Sample 337/400 | True: nonvul | Pred: unknown | Output: words
+Code:
+static inline int decode_coded_sub_block_flag(th...
+→ Sample 338/400 | True: nonvul | Pred: unknown | Output: _dir,old_dentry,new_dir,new_dentry);
+	if (!error)
+		fsnotify...
+→ Sample 339/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 340/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 341/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 342/400 | True: nonvul | Pred: unknown | Output: if (brand_del) {
+		gf_free(brand_del
+→ Sample 343/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 344/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 345/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 346/400 | True: nonvul | Pred: nonvul | Output: R_BIN_WASM_NAMETYPE_None;
+		goto beach
+[NONVUL] Sample 360/400 [len=67]
+→ Sample 347/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 348/400 | True: nonvul | Pred: unknown | Output: Ptr sheetp;
+	int ret, uri_len;
+	char *uri;
+	xsl_object *inte...
+→ Sample 349/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 350/400 | True: nonvul | Pred: unknown | Output: _BUMP();
+		lastpop = 0;
+		break;
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: unknown | Output: int j;
+
+        /* kernel send buffers are full -> refresh l...
+→ Sample 352/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 353/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 354/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 355/400 | True: nonvul | Pred: unknown | Output: index);
+        return NJS_ERROR;
+    }
+
+    if
+→ Sample 356/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 370/400 [len=374]
+→ Sample 357/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 358/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 359/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 360/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 361/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 362/400 | True: nonvul | Pred: unknown | Output: curr_tab->aggr;
+            curr_tab->aggr=
+→ Sample 363/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 364/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 365/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 366/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 380/400 [len=116]
+→ Sample 367/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 368/400 | True: nonvul | Pred: unknown | Output: return 0;
+}
+→ Sample 369/400 | True: nonvul | Pred: unknown | Output: break;
+	    case FMT_00_000:
+→ Sample 370/400 | True: nonvul | Pred: unknown | Output: : permission denied: no match for "
+			"%s found in %s\n", p...
+→ Sample 371/400 | True: nonvul | Pred: unknown | Output: [3].v_type = VAR_INT;
+    args[3
+→ Sample 372/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 373/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 374/400 | True: nonvul | Pred: unknown | Output: ] Invalid number of entries %d in stco\n", ptr->nb_entries))...
+→ Sample 375/400 | True: nonvul | Pred: unknown | Output: (is_bg)
+		    {
+			if (is_4
+→ Sample 376/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 390/400 [len=101]
+→ Sample 377/400 | True: nonvul | Pred: nonvul | Output: or nonvul
+Reason: <=15 words
+Code:
+static int selinux_task_p...
+→ Sample 378/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 379/400 | True: nonvul | Pred: unknown | Output: "Static routes\n")
+{
+  int type;
+
+  type = bgp_str2route_typ...
+→ Sample 380/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 381/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 382/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 383/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 384/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 385/400 | True: nonvul | Pred: unknown | Output: // This is not correct for all encodings, but it's a
+→ Sample 386/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Sample 400/400 [len=93]
+→ Sample 387/400 | True: nonvul | Pred: unknown | Output: *bl;
+	struct io_buffer *buf;
+
+	if (likely(!(req->flags & REQ...
+→ Sample 388/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 389/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 390/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 391/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 392/400 | True: nonvul | Pred: unknown | Output: *2+1] = (struct st_table_entry*)value;
+            return 0;...
+→ Sample 393/400 | True: nonvul | Pred: unknown | Output: Pipeline::SourceContainer& sources,
+                        ...
+→ Sample 394/400 | True: nonvul | Pred: unknown | Output: );
+        iterStart = 1;
+    }
+    if (size > iterStart) {
+...
+→ Sample 395/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 396/400 | True: nonvul | Pred: unknown | Output: sq_flags,
+			   ctx->rings->sq_flags & ~IORING_SQ_CQ_OVERFLO...
+→ Sample 397/400 | True: nonvul | Pred: unknown | Output: * necessary to fix this mismatch.
+	 */
+	if (__BITS_PER_LONG ...
+→ Sample 398/400 | True: nonvul | Pred: unknown | Output: ivec, g_ivec_length, hashbuf);
+        SHA256(data, sizeof(d...
+→ Sample 399/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+→ Sample 400/400 | True: nonvul | Pred: vul | Output: Is this C/C++ function vulnerable?
+Answer with exactly two l...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 311
+Unknown predictions: 489 (61.1%)
+  - Unknown among VUL: 328
+  - Unknown among NONVUL: 161
+
+Confusion Matrix:
+True Positive (TP): 68
+False Positive (FP): 235
+True Negative (TN): 4
+False Negative (FN): 4
+
+Metrics (on non-unknown):
+Accuracy: 0.2315
+Precision: 0.2244
+Recall: 0.9444
+F1 score: 0.3627
+Overall accuracy (incl. unknown): 0.0900
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251015_203431/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251015_203431/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251015_203431/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251015_203431/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251015_203431/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs

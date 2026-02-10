@@ -1,0 +1,10 @@
+log/20251128_005508/all_predictions_with_components.json
+log/20251128_091203/all_predictions_with_components.json
+
+# 常见无需提交的文件类型（可根据需要调整）
+*.pyc
+__pycache__/
+.DS_Store
+*.log
+*.out
+*.err

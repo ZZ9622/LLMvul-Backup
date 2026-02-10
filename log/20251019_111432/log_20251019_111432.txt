@@ -1,0 +1,2596 @@
+[INFO] Loading tokenizer...
+[INFO] Tokenizer loaded.
+[INFO] Loading ReplacementModel...
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:   4%|3         | 1/26 [00:00<00:09,  2.63it/s]Fetching 26 files:   8%|7         | 2/26 [00:05<01:10,  2.96s/it]Fetching 26 files: 100%|##########| 26/26 [00:05<00:00,  5.06it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|###3      | 1/3 [00:07<00:14,  7.31s/it]Loading checkpoint shards:  67%|######6   | 2/3 [00:18<00:09,  9.81s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:19<00:00,  5.78s/it]Loading checkpoint shards: 100%|##########| 3/3 [00:19<00:00,  6.62s/it]
+Loaded pretrained model /home/chun7871/gemma into HookedTransformer
+[INFO] ReplacementModel loaded.
+[INFO] Model set to eval mode.
+[START] Begin analysis...
+[INFO] Processing 400 VUL samples (optimized GPU utilization)
+[VUL] Sample 1/400 [len=133]
+→ Sample 1/400 | True: vul | Pred: vul | Output: _device = ctx.HostCPU();
+  string devi
+
+Task: Determine if this code is vulnerab...
+[VUL] Sample 10/400 [len=131]
+→ Sample 2/400 | True: vul | Pred: vul | Output: data) {
+  // Note: see 
+
+Task: Determine if this code is vulnerable or safe.
+Out...
+→ Sample 3/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+*/
+→ Sample 4/400 | True: vul | Pred: vul | Output: unsigned hash_size,
+                            uECC_word_t
+
+Task: Determine if ...
+→ Sample 5/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 6/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1....
+[VUL] Sample 20/400 [len=124]
+→ Sample 7/400 | True: vul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 8/400 | True: vul | Pred: vul | Output: :
+	1. If the code is vulnerable, the output format is "The code is vulnerable."
+...
+→ Sample 9/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1....
+→ Sample 10/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+→ Sample 11/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If ...
+→ Sample 12/400 | True: vul | Pred: vul | Output: Field *new_fi
+
+Task: Determine if this code is vulnerable or safe.
+Output format...
+→ Sample 13/400 | True: vul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 14/400 | True: vul | Pred: vul | Output: ,
+                                  GBytes             *extra_gpg_data,
+        ...
+→ Sample 15/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vuln...
+→ Sample 16/400 | True: vul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+  1. If the c...
+[VUL] Sample 30/400 [len=114]
+→ Sample 17/400 | True: vul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 18/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+→ Sample 19/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 20/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment:
+    1. If the code is vulnerable, the code is vulne...
+→ Sample 21/400 | True: vul | Pred: vul | Output: TensorSlice, string>> details;
+  cons
+
+Task: Determine if this code is vulnerabl...
+→ Sample 22/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerab...
+→ Sample 23/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 24/400 | True: vul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 25/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The main_fd p...
+→ Sample 26/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+[VUL] Sample 40/400 [len=118]
+→ Sample 27/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe....
+→ Sample 28/400 | True: vul | Pred: vul | Output: :
+1. The code is vulnerable.
+2. The code is safe.
+→ Sample 29/400 | True: vul | Pred: vul | Output: :
+    1. The code is vulnerable if the following conditions are met:
+        1.1...
+→ Sample 30/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+    1. If the code is vulnerable, the output fo...
+→ Sample 31/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 32/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 33/400 | True: vul | Pred: vul | Output: ." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is sa...
+→ Sample 34/400 | True: vul | Pred: vul | Output: ." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is sa...
+→ Sample 35/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+	a. The code is v...
+→ Sample 36/400 | True: vul | Pred: vul | Output: ."
+Judgment: "The code is vulnerable."
+Explanation:
+1. The code is vulnerable.
+2...
+[VUL] Sample 50/400 [len=120]
+→ Sample 37/400 | True: vul | Pred: unknown | Output: const ModelWeights& weights,
+                            const int num_sparse_fe...
+→ Sample 38/400 | True: vul | Pred: vul | Output: Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 39/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "T...
+→ Sample 40/400 | True: vul | Pred: vul | Output: code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 41/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+→ Sample 42/400 | True: vul | Pred: unknown | Output: OpKernel::DoneCallback done = nullptr) {
+  // Note that setting this empty lambd...
+→ Sample 43/400 | True: vul | Pred: vul | Output: (ctx,
+       
+
+Task: Determine if this code is vulnerable or safe.
+Output format...
+→ Sample 44/400 | True: vul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 45/400 | True: vul | Pred: vul | Output: call_run_cert, OSSL_NELEM(name_fns));
+    return 1;
+}
+
+Task: Determine if this c...
+→ Sample 46/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+[VUL] Sample 60/400 [len=123]
+→ Sample 47/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is v...
+→ Sample 48/400 | True: vul | Pred: vul | Output: for why this is need
+
+Task: Determine if this code is vulnerable or safe.
+Output...
+→ Sample 49/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the code is ...
+→ Sample 50/400 | True: vul | Pred: vul | Output: :
+1. The code is vulnerable if the following conditions are met:
+1.1. The code i...
+[VUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment:
+  1. If the code is vulnerable, the output format ...
+→ Sample 52/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable if it...
+→ Sample 53/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 54/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+	a. The code cont...
+→ Sample 55/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is vulnerable, ...
+→ Sample 56/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+[VUL] Sample 70/400 [len=127]
+→ Sample 57/400 | True: vul | Pred: vul | Output: is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If ...
+→ Sample 58/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 59/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment:
+	1. If the code is vulnerable, the code is vulnera...
+→ Sample 60/400 | True: vul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is safe.
+4...
+→ Sample 61/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is vulnerabl...
+→ Sample 62/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 63/400 | True: vul | Pred: vul | Output: is safe."
+Judgment:
+1. If the code is vulnerable, the output format is "The code...
+→ Sample 64/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+→ Sample 65/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is...
+→ Sample 66/400 | True: vul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+[VUL] Sample 80/400 [len=82]
+→ Sample 67/400 | True: vul | Pred: vul | Output: _on_device,
+    
+
+Task: Determine if this code is vulnerable or safe.
+Output for...
+→ Sample 68/400 | True: vul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: ...
+→ Sample 69/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+	1. If the code is vulnerable, the code is vuln...
+→ Sample 70/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 71/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 72/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 73/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is v...
+→ Sample 74/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The ...
+→ Sample 75/400 | True: vul | Pred: vul | Output: Judgment:
+The code is vulnerable.
+Explanation:
+The code is vulnerable because th...
+→ Sample 76/400 | True: vul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+[VUL] Sample 90/400 [len=94]
+→ Sample 77/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 78/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment:
+	1. If the code is vulnerable, the code is vulnerab...
+→ Sample 79/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+    2. If the code is safe...
+→ Sample 80/400 | True: vul | Pred: vul | Output: shard, bool restore_slice, int restore_inde
+
+Task: Determine if this code is vul...
+→ Sample 81/400 | True: vul | Pred: vul | Output: safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is ...
+→ Sample 82/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+  1. If the code is vulnerable,...
+→ Sample 83/400 | True: vul | Pred: vul | Output: ."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is safe...
+→ Sample 84/400 | True: vul | Pred: vul | Output: pu
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code...
+→ Sample 85/400 | True: vul | Pred: vul | Output: Judgment:
+1. The code is vulnerable if it contains any of the following:
+	- A fu...
+→ Sample 86/400 | True: vul | Pred: vul | Output: List<Item> *equalities,
+                                            Pushdown_che...
+[VUL] Sample 100/400 [len=102]
+→ Sample 87/400 | True: vul | Pred: vul | Output: "The code is vulnerable."
+Explanation:
+1. The code is vulnerable to buffer overf...
+→ Sample 88/400 | True: vul | Pred: vul | Output: Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If the code i...
+→ Sample 89/400 | True: vul | Pred: vul | Output: entryPath = zei->
+
+Task: Determine if this code is vulnerable or safe.
+Output fo...
+→ Sample 90/400 | True: vul | Pred: vul | Output: kTfLiteUInt8 || input1-
+
+Task: Determine if this code is vulnerable or safe.
+Out...
+→ Sample 91/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 92/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, output "The code is vulnerable."
+    2. If the cod...
+→ Sample 93/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 94/400 | True: vul | Pred: vul | Output: arg_attrs,
+                            bool ints_on_device,
+    
+
+Task: Determin...
+→ Sample 95/400 | True: vul | Pred: vul | Output: type) {
+    case kTfLiteF
+
+Task: Determine if this code is vulnerable or safe.
+O...
+→ Sample 96/400 | True: vul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+[VUL] Sample 110/400 [len=114]
+→ Sample 97/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "T...
+→ Sample 98/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulner...
+→ Sample 99/400 | True: vul | Pred: vul | Output: Judgment:
+    1. If the code is vulnerable, the code is vulnerable.
+    2. If th...
+→ Sample 100/400 | True: vul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+[VUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 102/400 | True: vul | Pred: vul | Output: ." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vu...
+→ Sample 103/400 | True: vul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 104/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the ...
+→ Sample 105/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 106/400 | True: vul | Pred: vul | Output: NAME
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The co...
+[VUL] Sample 120/400 [len=130]
+→ Sample 107/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 108/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1....
+→ Sample 109/400 | True: vul | Pred: vul | Output: The code is vulnerable.
+Explanation:
+The code is vulnerable because the function...
+→ Sample 110/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 111/400 | True: vul | Pred: vul | Output: input_shape.dims();
+
+   
+
+Task: Determine if this code is vulnerable or safe.
+Ou...
+→ Sample 112/400 | True: vul | Pred: nonvul | Output: is safe."
+Judgment: The code is safe.
+
+The code is safe.
+
+The code is safe.
+
+The...
+→ Sample 113/400 | True: vul | Pred: vul | Output: UINT32 x, UINT32 y, UINT32 width, UINT32 height)
+
+Task: Determine if this code i...
+→ Sample 114/400 | True: vul | Pred: unknown | Output: const Tensor &input_indices_in,
+                         const Tensor &input_sha...
+→ Sample 115/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 116/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+[VUL] Sample 130/400 [len=120]
+→ Sample 117/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 118/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 119/400 | True: vul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 120/400 | True: vul | Pred: vul | Output: safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If the...
+→ Sample 121/400 | True: vul | Pred: vul | Output: Judgment:
+The code is vulnerable.
+Explanation:
+The code is vulnerable.
+The code ...
+→ Sample 122/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 123/400 | True: vul | Pred: vul | Output: Judgment:
+  1. If the code is vulnerable, the code is vulnerable.
+  2. If the co...
+→ Sample 124/400 | True: vul | Pred: vul | Output: ."
+Judgment:
+The code is vulnerable.
+Explanation:
+The code is vulnerable because...
+→ Sample 125/400 | True: vul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is ...
+→ Sample 126/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, please explain the vulnerability.
+	2. If the code ...
+[VUL] Sample 140/400 [len=96]
+→ Sample 127/400 | True: vul | Pred: vul | Output: :
+1. The code is vulnerable if the following conditions are met:
+1.1. The code c...
+→ Sample 128/400 | True: vul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 129/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+1.1. The code use...
+→ Sample 130/400 | True: vul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: The ...
+→ Sample 131/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 132/400 | True: vul | Pred: vul | Output: ]
+    c
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The...
+→ Sample 133/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 134/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is vulnerable, ...
+→ Sample 135/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 136/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vul...
+[VUL] Sample 150/400 [len=122]
+→ Sample 137/400 | True: vul | Pred: vul | Output: BIDDEN, "You do not have sufficient privileges to access this pag
+
+Task: Determi...
+→ Sample 138/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1....
+→ Sample 139/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+	a. The code cont...
+→ Sample 140/400 | True: vul | Pred: vul | Output: indices->shape())) {
+    retu
+
+Task: Determine if this code is vulnerable or saf...
+→ Sample 141/400 | True: vul | Pred: vul | Output: is safe."
+Judgment:
+    1. If the code is vulnerable, the code is vulnerable.
+  ...
+→ Sample 142/400 | True: vul | Pred: vul | Output: o
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code ...
+→ Sample 143/400 | True: vul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+...
+→ Sample 144/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 145/400 | True: vul | Pred: vul | Output: is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+Hint:
+1. U...
+→ Sample 146/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." ...
+[VUL] Sample 160/400 [len=131]
+→ Sample 147/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 148/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 149/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable."
+
+Explanation:
+The code i...
+→ Sample 150/400 | True: vul | Pred: vul | Output: :
+The code is vulnerable.
+Explanation:
+The code is vulnerable because it does no...
+[VUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 152/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 153/400 | True: vul | Pred: vul | Output: format theoretically allows encoding runs of 63
+                        
+
+Task: ...
+→ Sample 154/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+→ Sample 155/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 156/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+[VUL] Sample 170/400 [len=76]
+→ Sample 157/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if it is vulnerable to buffer overflow, SQL injection,...
+→ Sample 158/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 159/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 160/400 | True: vul | Pred: vul | Output: :
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is vulnerable.
+4. ...
+→ Sample 161/400 | True: vul | Pred: vul | Output: Judgment:
+    1. If the code is vulnerable, the output format is "The code is vu...
+→ Sample 162/400 | True: vul | Pred: nonvul | Output: Judgment: "The code is safe."
+
+The code is safe.
+
+The code is safe.
+
+The code is...
+→ Sample 163/400 | True: vul | Pred: nonvul | Output: ."
+Judgment: The code is safe.
+
+The code is safe.
+
+The code is safe.
+
+The code i...
+→ Sample 164/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+T...
+→ Sample 165/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable....
+→ Sample 166/400 | True: vul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+[VUL] Sample 180/400 [len=105]
+→ Sample 167/400 | True: vul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+...
+→ Sample 168/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+    1.1. The code...
+→ Sample 169/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerab...
+→ Sample 170/400 | True: vul | Pred: vul | Output: ::vector<NodeDef>* outputs,
+                                            bool* re...
+→ Sample 171/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerab...
+→ Sample 172/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 173/400 | True: vul | Pred: vul | Output: safe."
+Judgment:
+The code is vulnerable.
+Explanation:
+The code is vulnerable bec...
+→ Sample 174/400 | True: vul | Pred: vul | Output: Judgment: "The code is vulnerable."
+Explanation:
+1. The code is vulnerable.
+2. T...
+→ Sample 175/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the buffer is not properly protected.
+2. The code i...
+→ Sample 176/400 | True: vul | Pred: vul | Output: ."
+Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If the cod...
+[VUL] Sample 190/400 [len=137]
+→ Sample 177/400 | True: vul | Pred: vul | Output: ,
+                                       const uint8_t ucQueueT
+
+Task: Determin...
+→ Sample 178/400 | True: vul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+  1....
+→ Sample 179/400 | True: vul | Pred: vul | Output: _fuse_inode(inode)->state);
+}
+
+Task: Determine if this code is vulnerable or saf...
+→ Sample 180/400 | True: vul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    ...
+→ Sample 181/400 | True: vul | Pred: vul | Output: Analysis& analysis,
+                                        ValueRange shapes, L...
+→ Sample 182/400 | True: vul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 183/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is safe.
+4. The code...
+→ Sample 184/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 185/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is ...
+→ Sample 186/400 | True: vul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+[VUL] Sample 200/400 [len=118]
+→ Sample 187/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable if it co...
+→ Sample 188/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is...
+→ Sample 189/400 | True: vul | Pred: vul | Output: is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code ...
+→ Sample 190/400 | True: vul | Pred: vul | Output: The code is vulnerable.
+Explanation:
+The code is vulnerable because the function...
+→ Sample 191/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 192/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+...
+→ Sample 193/400 | True: vul | Pred: vul | Output: ." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vu...
+→ Sample 194/400 | True: vul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is ...
+→ Sample 195/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The function ...
+→ Sample 196/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable....
+[VUL] Sample 210/400 [len=125]
+→ Sample 197/400 | True: vul | Pred: vul | Output: Int(groupValue);
+
+
+Task: Determine if this code is vulnerable or safe.
+Output fo...
+→ Sample 198/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1....
+→ Sample 199/400 | True: vul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code i...
+→ Sample 200/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code ...
+[VUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the ...
+→ Sample 202/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 203/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+	1. If the code is vulnerable, the code is vuln...
+→ Sample 204/400 | True: vul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is safe.
+4...
+→ Sample 205/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the code is vu...
+→ Sample 206/400 | True: vul | Pred: vul | Output: code is safe."
+Judgment:
+    1. If the code is vulnerable, the code is vulnerabl...
+[VUL] Sample 220/400 [len=108]
+→ Sample 207/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The stack_pos...
+→ Sample 208/400 | True: vul | Pred: vul | Output: Judgment: "The code is vulnerable." OR "The code is safe."
+
+The code is vulnerab...
+→ Sample 209/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 210/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is vuln...
+→ Sample 211/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If ...
+→ Sample 212/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 213/400 | True: vul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 214/400 | True: vul | Pred: vul | Output: ("rt_nested_splits",
+       
+
+Task: Determine if this code is vulnerable or safe...
+→ Sample 215/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 216/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, please explain the reason.
+2. If the code is safe,...
+[VUL] Sample 230/400 [len=113]
+→ Sample 217/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the ...
+→ Sample 218/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+...
+→ Sample 219/400 | True: vul | Pred: vul | Output: Judgment: "The code is vulnerable."
+Explanation:
+1. The code is vulnerable.
+2. T...
+→ Sample 220/400 | True: vul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    ...
+→ Sample 221/400 | True: vul | Pred: vul | Output: Judgment:
+    1. If the code is vulnerable, the output format is "The code is vu...
+→ Sample 222/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 223/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerabl...
+→ Sample 224/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+1.1. The code con...
+→ Sample 225/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 226/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+[VUL] Sample 240/400 [len=123]
+→ Sample 227/400 | True: vul | Pred: vul | Output: is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code ...
+→ Sample 228/400 | True: vul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is vulnera...
+→ Sample 229/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 230/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. Th...
+→ Sample 231/400 | True: vul | Pred: vul | Output: setSecur
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "Th...
+→ Sample 232/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 233/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." ...
+→ Sample 234/400 | True: vul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 235/400 | True: vul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is ...
+→ Sample 236/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment:
+    1. If the code is vulnerable, the code is vuln...
+[VUL] Sample 250/400 [len=126]
+→ Sample 237/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, output "The code is vulnerable."
+    2. If the cod...
+→ Sample 238/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment: "The code is safe."
+
+T...
+→ Sample 239/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable....
+→ Sample 240/400 | True: vul | Pred: vul | Output: safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+→ Sample 241/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable."
+
+The ...
+→ Sample 242/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+ ...
+→ Sample 243/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 244/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the code is vu...
+→ Sample 245/400 | True: vul | Pred: vul | Output: // condition that early data attempt is accepted.
+  auto handshak
+
+Task: Determi...
+→ Sample 246/400 | True: vul | Pred: vul | Output: }
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code ...
+[VUL] Sample 260/400 [len=118]
+→ Sample 247/400 | True: vul | Pred: vul | Output: ParseEquation(const string& equation,
+                              OperandLabel...
+→ Sample 248/400 | True: vul | Pred: vul | Output: )) &&
+      node.input_size() 
+
+Task: Determine if this code is vulnerable or sa...
+→ Sample 249/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+  1. If the code is vulnerable, then the code i...
+→ Sample 250/400 | True: vul | Pred: vul | Output: :
+The code is vulnerable.
+The code is safe.
+[VUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe....
+→ Sample 252/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 253/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. T...
+→ Sample 254/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." ...
+→ Sample 255/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 256/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+[VUL] Sample 270/400 [len=118]
+→ Sample 257/400 | True: vul | Pred: vul | Output: Judgment:
+1. The code is vulnerable if it contains any of the following vulnerab...
+→ Sample 258/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 259/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 260/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "T...
+→ Sample 261/400 | True: vul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+...
+→ Sample 262/400 | True: vul | Pred: vul | Output: :
+    1. The code is vulnerable if it contains any of the following:
+        a. ...
+→ Sample 263/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 264/400 | True: vul | Pred: vul | Output: "The code is vulnerable."
+→ Sample 265/400 | True: vul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 266/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if it contains any of the following:
+        a. The co...
+[VUL] Sample 280/400 [len=120]
+→ Sample 267/400 | True: vul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 268/400 | True: vul | Pred: vul | Output: is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+The code i...
+→ Sample 269/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vuln...
+→ Sample 270/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is vulnerable, ...
+→ Sample 271/400 | True: vul | Pred: vul | Output: code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 272/400 | True: vul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 273/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is ...
+→ Sample 274/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+→ Sample 275/400 | True: vul | Pred: vul | Output: is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+
+The code is...
+→ Sample 276/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+[VUL] Sample 290/400 [len=128]
+→ Sample 277/400 | True: vul | Pred: vul | Output: static void *seq_buf_alloc(unsigned long size)
+{
+	return kvmalloc(size, GFP_KERN...
+→ Sample 278/400 | True: vul | Pred: vul | Output: ."
+Judgment:
+The code is vulnerable.
+Explanation:
+The code is vulnerable because...
+→ Sample 279/400 | True: vul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 280/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vuln...
+→ Sample 281/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+		1.1. The code c...
+→ Sample 282/400 | True: vul | Pred: vul | Output: /* work
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The...
+→ Sample 283/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 284/400 | True: vul | Pred: vul | Output: ->input(1);
+    const Tensor& shape = context->input(2);
+    const Te
+
+Task: Det...
+→ Sample 285/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 286/400 | True: vul | Pred: vul | Output: _OK(context, context->input_list("params_nested_splits",
+       
+
+Task: Determin...
+[VUL] Sample 300/400 [len=98]
+→ Sample 287/400 | True: vul | Pred: vul | Output: const struct pipe_blit_info *info)
+{
+   struct vrend_res
+
+Task: Determine if thi...
+→ Sample 288/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 289/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." ...
+→ Sample 290/400 | True: vul | Pred: vul | Output: ."
+Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If the cod...
+→ Sample 291/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerab...
+→ Sample 292/400 | True: vul | Pred: vul | Output: safe."
+Judgment:
+    1. If the code is vulnerable, the code is vulnerable.
+    2...
+→ Sample 293/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 294/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 295/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment:
+    1. If the code is vulnerable, then the code is...
+→ Sample 296/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+[VUL] Sample 310/400 [len=108]
+→ Sample 297/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. ...
+→ Sample 298/400 | True: vul | Pred: vul | Output: is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If ...
+→ Sample 299/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+    1.1. The scan...
+→ Sample 300/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+[VUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: vul | Pred: vul | Output: ."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 302/400 | True: vul | Pred: vul | Output: code is safe."
+Judgment:
+    1. If the code is vulnerable, the code is vulnerabl...
+→ Sample 303/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe....
+→ Sample 304/400 | True: vul | Pred: vul | Output: MD_SIZE],
+                              
+
+Task: Determine if this code is vulner...
+→ Sample 305/400 | True: vul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    ...
+→ Sample 306/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+The code is vulnerable.
+Explana...
+[VUL] Sample 320/400 [len=118]
+→ Sample 307/400 | True: vul | Pred: vul | Output: its,
+                     
+
+Task: Determine if this code is vulnerable or safe.
+...
+→ Sample 308/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+→ Sample 309/400 | True: vul | Pred: vul | Output: Judgment:
+1. The code is vulnerable if the following conditions are met:
+	a. The...
+→ Sample 310/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 311/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is ...
+→ Sample 312/400 | True: vul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 313/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerabl...
+→ Sample 314/400 | True: vul | Pred: vul | Output: c
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code ...
+→ Sample 315/400 | True: vul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: ...
+→ Sample 316/400 | True: vul | Pred: vul | Output: safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is ...
+[VUL] Sample 330/400 [len=102]
+→ Sample 317/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment:
+  1. If the code is vulnerable, the code is vulner...
+→ Sample 318/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is vulnerabl...
+→ Sample 319/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The code cont...
+→ Sample 320/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: "The code is safe."
+
+The c...
+→ Sample 321/400 | True: vul | Pred: vul | Output: c
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code ...
+→ Sample 322/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vul...
+→ Sample 323/400 | True: vul | Pred: vul | Output: If one already exists, it unrefs the new one.
+  
+
+Task: Determine if this code i...
+→ Sample 324/400 | True: vul | Pred: vul | Output: :
+    1. If the code is vulnerable, you need to find the vulnerability.
+    2. I...
+→ Sample 325/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 326/400 | True: vul | Pred: vul | Output: v
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code ...
+[VUL] Sample 340/400 [len=118]
+→ Sample 327/400 | True: vul | Pred: nonvul | Output: Judgment: "The code is safe."
+");
+
+	pixmap_version = de_read_i64(c, f, pos);
+	pa...
+→ Sample 328/400 | True: vul | Pred: vul | Output: LibraryRuntime* flr,
+                                const XlaPlatformInfo& plat...
+→ Sample 329/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. ...
+→ Sample 330/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerab...
+→ Sample 331/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 332/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 333/400 | True: vul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 334/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is safe.
+4. The code...
+→ Sample 335/400 | True: vul | Pred: vul | Output: //
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code...
+→ Sample 336/400 | True: vul | Pred: vul | Output: safe."
+Judgment:
+    1. If the code is vulnerable, the code is vulnerable.
+    2...
+[VUL] Sample 350/400 [len=135]
+→ Sample 337/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 338/400 | True: vul | Pred: vul | Output: "The code is vulnerable."
+Explanation:
+The code is vulnerable because it does no...
+→ Sample 339/400 | True: vul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 340/400 | True: vul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 341/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. The code is vu...
+→ Sample 342/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 343/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+	1. If the code is vulnerable, the code is vuln...
+→ Sample 344/400 | True: vul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerabl...
+→ Sample 345/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerab...
+→ Sample 346/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+...
+[VUL] Sample 360/400 [len=103]
+→ Sample 347/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 348/400 | True: vul | Pred: vul | Output: AsyncConnectData *da
+
+Task: Determine if this code is vulnerable or safe.
+Output...
+→ Sample 349/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerabl...
+→ Sample 350/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the output is "The code is vulnerable."
+    2. If ...
+[VUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: vul | Pred: vul | Output: KE
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code...
+→ Sample 352/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 353/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 354/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is vulnerabl...
+→ Sample 355/400 | True: vul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+  1. If the c...
+→ Sample 356/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, please explain the reason.
+2. If the code is safe,...
+[VUL] Sample 370/400 [len=130]
+→ Sample 357/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 358/400 | True: vul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 359/400 | True: vul | Pred: vul | Output: byte *ptr_
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "...
+→ Sample 360/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 361/400 | True: vul | Pred: vul | Output: is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If ...
+→ Sample 362/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 363/400 | True: vul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+...
+→ Sample 364/400 | True: vul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerab...
+→ Sample 365/400 | True: vul | Pred: vul | Output: Judgment:
+1. The code is vulnerable if the following conditions are met:
+  1.1. ...
+→ Sample 366/400 | True: vul | Pred: vul | Output: char 
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The c...
+[VUL] Sample 380/400 [len=89]
+→ Sample 367/400 | True: vul | Pred: vul | Output: code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 368/400 | True: vul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 369/400 | True: vul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+...
+→ Sample 370/400 | True: vul | Pred: vul | Output: "The code is vulnerable."
+→ Sample 371/400 | True: vul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 372/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 373/400 | True: vul | Pred: vul | Output: not 
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The co...
+→ Sample 374/400 | True: vul | Pred: vul | Output: ."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+#include <stdio.h...
+→ Sample 375/400 | True: vul | Pred: vul | Output: OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe....
+→ Sample 376/400 | True: vul | Pred: vul | Output: , int col_dilation, const Padding& 
+
+Task: Determine if this code is vulnerable ...
+[VUL] Sample 390/400 [len=124]
+→ Sample 377/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 378/400 | True: vul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vul...
+→ Sample 379/400 | True: vul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 380/400 | True: vul | Pred: vul | Output: )
+{
+    virMediatedDeviceType
+
+Task: Determine if this code is vulnerable or saf...
+→ Sample 381/400 | True: vul | Pred: vul | Output: it as the output.
+  
+
+Task: Determine if this code is vulnerable or safe.
+Output...
+→ Sample 382/400 | True: vul | Pred: vul | Output: :
+    1. If the code is vulnerable, the code is vulnerable.
+    2. If the code i...
+→ Sample 383/400 | True: vul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: ...
+→ Sample 384/400 | True: vul | Pred: vul | Output: Use float
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "T...
+→ Sample 385/400 | True: vul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 386/400 | True: vul | Pred: unknown | Output: mailbox,
+                       unsigned int uid,
+                       const c...
+[VUL] Sample 400/400 [len=98]
+→ Sample 387/400 | True: vul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 388/400 | True: vul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The bankid is...
+→ Sample 389/400 | True: vul | Pred: vul | Output: allocate spa
+
+Task: Determine if this code is vulnerable or safe.
+Output format:...
+→ Sample 390/400 | True: vul | Pred: vul | Output: The code is safe."
+Judgment:
+    1. The code is vulnerable.
+    2. The code is s...
+→ Sample 391/400 | True: vul | Pred: vul | Output: safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+    vi_lisp =...
+→ Sample 392/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+	1. If the code is vulnerable, the...
+→ Sample 393/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 394/400 | True: vul | Pred: vul | Output: Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If the code i...
+→ Sample 395/400 | True: vul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. T...
+→ Sample 396/400 | True: vul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 397/400 | True: vul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 398/400 | True: vul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 399/400 | True: vul | Pred: unknown | Output: ArithmeticParams& unswitched_params,
+                                    const R...
+→ Sample 400/400 | True: vul | Pred: vul | Output: find(pipePath)
+
+Task: Determine if this code is vulnerable or safe.
+Output forma...
+[VUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Processing 400 NONVUL samples (optimized GPU utilization)
+[NONVUL] Sample 1/400 [len=115]
+→ Sample 1/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+	a. The code cont...
+[NONVUL] Sample 10/400 [len=123]
+→ Sample 2/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 3/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 4/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If ...
+→ Sample 5/400 | True: nonvul | Pred: vul | Output: ."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 6/400 | True: nonvul | Pred: vul | Output: auto& attr = node.attr();
+    if (attr.co
+
+Task: Determine if this code is vulne...
+[NONVUL] Sample 20/400 [len=136]
+→ Sample 7/400 | True: nonvul | Pred: vul | Output: Judge this code for security vulnerabilities:
+
+virtual bool wifi_available() con...
+→ Sample 8/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 9/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 10/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the ...
+→ Sample 11/400 | True: nonvul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 12/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the code is vul...
+→ Sample 13/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 14/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment:
+1. The code is vulnerable if the following conditions are me...
+→ Sample 15/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 16/400 | True: nonvul | Pred: vul | Output: copyID);
+
+    return abort;
+}
+
+Task: Determine if this code is vulnerable or saf...
+[NONVUL] Sample 30/400 [len=139]
+→ Sample 17/400 | True: nonvul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 18/400 | True: nonvul | Pred: unknown | Output: encode(ArgumentEncoder* encoder, CFDateRef date)
+{
+    encoder->encodeDouble(CFD...
+→ Sample 19/400 | True: nonvul | Pred: vul | Output: context->GetAttr(kNumFeaturesName, 
+
+Task: Determine if this code is vulnerable ...
+→ Sample 20/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 21/400 | True: nonvul | Pred: vul | Output: m_type == DYN_COL_UINT || m_type == DYN_COL_INT;
+  }
+
+Task: Determine if this co...
+→ Sample 22/400 | True: nonvul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 23/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The ...
+→ Sample 24/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 25/400 | True: nonvul | Pred: vul | Output: sizeof(Spice
+
+Task: Determine if this code is vulnerable or safe.
+Output format:...
+→ Sample 26/400 | True: nonvul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+[NONVUL] Sample 40/400 [len=84]
+→ Sample 27/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The...
+→ Sample 28/400 | True: nonvul | Pred: vul | Output: ssl->handshake;
+    MBEDT
+
+Task: Determine if this code is vulnerable or safe.
+O...
+→ Sample 29/400 | True: nonvul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. T...
+→ Sample 30/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The code cont...
+→ Sample 31/400 | True: nonvul | Pred: vul | Output: handles,
+    int num_lo
+
+Task: Determine if this code is vulnerable or safe.
+Out...
+→ Sample 32/400 | True: nonvul | Pred: vul | Output: is_reset;
+    use_init = is_init;
+}
+
+Task: Determine if this code is vulnerable ...
+→ Sample 33/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The ...
+→ Sample 34/400 | True: nonvul | Pred: vul | Output: the duration of the function co
+
+Task: Determine if this code is vulnerable or s...
+→ Sample 35/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If...
+→ Sample 36/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment: "The code is vulnerable."
+Explanation:
+1. The code is v...
+[NONVUL] Sample 50/400 [len=64]
+→ Sample 37/400 | True: nonvul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vuln...
+→ Sample 38/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable."
+Explanation:
+The code is vulnerable because the code i...
+→ Sample 39/400 | True: nonvul | Pred: vul | Output: :
+1. The code is vulnerable.
+2. The code is safe.
+→ Sample 40/400 | True: nonvul | Pred: vul | Output: uint8_t * pucQueueStorage,
+  
+
+Task: Determine if this code is vulnerable or sa...
+→ Sample 41/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 42/400 | True: nonvul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe....
+→ Sample 43/400 | True: nonvul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 44/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+→ Sample 45/400 | True: nonvul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 46/400 | True: nonvul | Pred: vul | Output: inflat
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The ...
+[NONVUL] Sample 60/400 [len=87]
+→ Sample 47/400 | True: nonvul | Pred: vul | Output: not compiled
+         * into
+
+Task: Determine if this code is vulnerable or safe...
+→ Sample 48/400 | True: nonvul | Pred: vul | Output: ." OR "The code is safe."
+Judgment:
+  1. If the code is vulnerable, the code is ...
+→ Sample 49/400 | True: nonvul | Pred: vul | Output: this 
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The c...
+→ Sample 50/400 | True: nonvul | Pred: vul | Output: Judge this code for security vulnerabilities:
+
+const DataTypeVector& Node::outpu...
+[NONVUL] Progress: 50/400 completed, 50 with L0 data (100.0% success)
+→ Sample 51/400 | True: nonvul | Pred: vul | Output: onEvent(Network::ConnectionEvent::RemoteClose))
+        .WillO
+
+Task: Determine ...
+→ Sample 52/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if there is a security vulnerability in the code.
+2. T...
+→ Sample 53/400 | True: nonvul | Pred: vul | Output: rb->waitq);
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output format...
+→ Sample 54/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 55/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerabl...
+→ Sample 56/400 | True: nonvul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+[NONVUL] Sample 70/400 [len=122]
+→ Sample 57/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 58/400 | True: nonvul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 59/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 60/400 | True: nonvul | Pred: vul | Output: LEB();
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "Th...
+→ Sample 61/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 62/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+→ Sample 63/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. T...
+→ Sample 64/400 | True: nonvul | Pred: vul | Output: Document out = mak
+
+Task: Determine if this code is vulnerable or safe.
+Output f...
+→ Sample 65/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 66/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+    a. The code i...
+[NONVUL] Sample 80/400 [len=105]
+→ Sample 67/400 | True: nonvul | Pred: vul | Output: SP_NAME(mcprint) (CURRENT_SCREEN, data, len);
+}
+
+Task: Determine if this code is...
+→ Sample 68/400 | True: nonvul | Pred: vul | Output: Judge this code for security vulnerabilities:
+
+static void audio_capture_destroy...
+→ Sample 69/400 | True: nonvul | Pred: vul | Output: void *param,
+                            int (*func)(struct Curl_ea
+
+Task: Deter...
+→ Sample 70/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 71/400 | True: nonvul | Pred: vul | Output: CHARSET_INFO *cs,
+        
+
+Task: Determine if this code is vulnerable or safe.
+...
+→ Sample 72/400 | True: nonvul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code i...
+→ Sample 73/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 74/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 75/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 76/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+[NONVUL] Sample 90/400 [len=127]
+→ Sample 77/400 | True: nonvul | Pred: vul | Output: 1. If the scanner->curptr is greater than the scanner->end, the code is vulnerab...
+→ Sample 78/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment:
+	1. If the code is vulnerable, the code is vulnerable.
+...
+→ Sample 79/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+→ Sample 80/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerabl...
+→ Sample 81/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable."
+
+The code is vulnerable.
+...
+→ Sample 82/400 | True: nonvul | Pred: vul | Output: ASSERT(fixed == 1);
+  return cmp.compare();
+}
+
+Task: Determine if this code is v...
+→ Sample 83/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment:
+The code is vulnerable.
+Explanation:
+The code is vulner...
+→ Sample 84/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is...
+→ Sample 85/400 | True: nonvul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 86/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if it contains any of the following vulnerabilities:
+	...
+[NONVUL] Sample 100/400 [len=111]
+→ Sample 87/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment: "The code is vulnerable."
+
+The code is vulnerable.
+
+The code...
+→ Sample 88/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 89/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If...
+→ Sample 90/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+", common->rf_id, common->rf_ma...
+→ Sample 91/400 | True: nonvul | Pred: vul | Output: security vulnerabilities:
+
+int Socket::getPeerSourcePort() {
+    return ntohs(pe...
+→ Sample 92/400 | True: nonvul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 93/400 | True: nonvul | Pred: vul | Output: ."
+Judgment:
+1. If the code is vulnerable, the code is vulnerable.
+2. If the cod...
+→ Sample 94/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerab...
+→ Sample 95/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+→ Sample 96/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+[NONVUL] Sample 110/400 [len=105]
+→ Sample 97/400 | True: nonvul | Pred: vul | Output: : "The code is safe."
+
+The code is vulnerable.
+
+The code is vulnerable.
+
+The cod...
+→ Sample 98/400 | True: nonvul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+...
+→ Sample 99/400 | True: nonvul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, t...
+→ Sample 100/400 | True: nonvul | Pred: vul | Output: Judgment:
+	1. If the code is vulnerable, the code is vulnerable.
+	2. If the code...
+[NONVUL] Progress: 100/400 completed, 100 with L0 data (100.0% success)
+→ Sample 101/400 | True: nonvul | Pred: vul | Output: Judgment: "The code is vulnerable." OR "The code is safe."
+*/
+	struct ip_esp_hdr...
+→ Sample 102/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The code is v...
+→ Sample 103/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is safe.
+4...
+→ Sample 104/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerab...
+→ Sample 105/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+  1. If the code is vu...
+→ Sample 106/400 | True: nonvul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the co...
+[NONVUL] Sample 120/400 [len=91]
+→ Sample 107/400 | True: nonvul | Pred: unknown | Output: object,
+                                            const char* path,
+          ...
+→ Sample 108/400 | True: nonvul | Pred: vul | Output: Judgment: "The code is vulnerable." OR "The code is safe."
+
+The code is vulnerab...
+→ Sample 109/400 | True: nonvul | Pred: vul | Output: retur
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The c...
+→ Sample 110/400 | True: nonvul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 111/400 | True: nonvul | Pred: vul | Output: Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 112/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if it contains any of the following vulnerabilities:
+ ...
+→ Sample 113/400 | True: nonvul | Pred: vul | Output: )
+{
+	unsigned int
+
+Task: Determine if this code is vulnerable or safe.
+Output fo...
+→ Sample 114/400 | True: nonvul | Pred: vul | Output: READONLY) || sb_rdonly(mnt->mnt_sb);
+}
+
+Task: Determine if this code is vulnerab...
+→ Sample 115/400 | True: nonvul | Pred: vul | Output: HintEntryBox *)s;
+	gf_free(tsro);
+
+Task: Determine if this code is vulnerable or...
+→ Sample 116/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+[NONVUL] Sample 130/400 [len=125]
+→ Sample 117/400 | True: nonvul | Pred: vul | Output: OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe....
+→ Sample 118/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+→ Sample 119/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 120/400 | True: nonvul | Pred: vul | Output: list(thd, group_list, item, asc);
+}
+
+Task: Determine if this code is vulnerable ...
+→ Sample 121/400 | True: nonvul | Pred: vul | Output: ."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+→ Sample 122/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+T...
+→ Sample 123/400 | True: nonvul | Pred: vul | Output: changed signa
+
+Task: Determine if this code is vulnerable or safe.
+Output format...
+→ Sample 124/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable."
+"));
+    }
+    return result;
+}
+
+The code is vulnerabl...
+→ Sample 125/400 | True: nonvul | Pred: vul | Output: *thd)
+   :Item_cache_temporal(thd, &type_handler_datetime2) { }
+
+Task: Determine...
+→ Sample 126/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+    2. If the code is safe...
+[NONVUL] Sample 140/400 [len=119]
+→ Sample 127/400 | True: nonvul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+...
+→ Sample 128/400 | True: nonvul | Pred: vul | Output: off ? -1 : 0;
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output form...
+→ Sample 129/400 | True: nonvul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 130/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vul...
+→ Sample 131/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The ...
+→ Sample 132/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+1.1. The code con...
+→ Sample 133/400 | True: nonvul | Pred: vul | Output: 2_read_rsp *)buf;
+
+	return rsp->DataOffset;
+}
+
+Task: Determine if this code is v...
+→ Sample 134/400 | True: nonvul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 135/400 | True: nonvul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 136/400 | True: nonvul | Pred: vul | Output: T
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code ...
+[NONVUL] Sample 150/400 [len=111]
+→ Sample 137/400 | True: nonvul | Pred: vul | Output: return compare_e_json_str_basic(*a, *b);
+}
+
+Task: Determine if this code is vuln...
+→ Sample 138/400 | True: nonvul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 139/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the output format is "The code is vulnerable."
+  2...
+→ Sample 140/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 141/400 | True: nonvul | Pred: vul | Output: ,
+                                   bool& is_accessible,
+                      ...
+→ Sample 142/400 | True: nonvul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 143/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vuln...
+→ Sample 144/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 145/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+"T...
+→ Sample 146/400 | True: nonvul | Pred: vul | Output: }
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code ...
+[NONVUL] Sample 160/400 [len=99]
+→ Sample 147/400 | True: nonvul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is ...
+→ Sample 148/400 | True: nonvul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. T...
+→ Sample 149/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 150/400 | True: nonvul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: ...
+[NONVUL] Progress: 150/400 completed, 150 with L0 data (100.0% success)
+→ Sample 151/400 | True: nonvul | Pred: vul | Output: if 
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The cod...
+→ Sample 152/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 153/400 | True: nonvul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "T...
+→ Sample 154/400 | True: nonvul | Pred: vul | Output: The code is vulnerable.
+Explanation:
+The code is vulnerable because it does not ...
+→ Sample 155/400 | True: nonvul | Pred: vul | Output: Judgment:
+The code is vulnerable.
+→ Sample 156/400 | True: nonvul | Pred: vul | Output: _basic_const_item(thd); }
+
+Task: Determine if this code is vulnerable or safe.
+O...
+[NONVUL] Sample 170/400 [len=121]
+→ Sample 157/400 | True: nonvul | Pred: vul | Output: _url(void)
+{
+  return calloc(sizeof(struct Curl_URL), 1);
+}
+
+Task: Determine if ...
+→ Sample 158/400 | True: nonvul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is ...
+→ Sample 159/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment:
+1. The code is vulnerable if the following conditions are me...
+→ Sample 160/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 161/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The...
+→ Sample 162/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+	a. The code cont...
+→ Sample 163/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is vuln...
+→ Sample 164/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment:
+	1. If the code is vulnerable, then the code is vul...
+→ Sample 165/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerab...
+→ Sample 166/400 | True: nonvul | Pred: vul | Output: uint32_t *desc)
+{
+    return desc[1] & DESC_1_LENGTH;
+}
+
+Task: Determine if this...
+[NONVUL] Sample 180/400 [len=121]
+→ Sample 167/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The ...
+→ Sample 168/400 | True: nonvul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 169/400 | True: nonvul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 170/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable if the following conditions are met:
+1.1. Th...
+→ Sample 171/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment:
+  1. If the code is vulnerable, the code is vulnera...
+→ Sample 172/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 173/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, please explain the reason.
+    2. If the code is s...
+→ Sample 174/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 175/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable if it co...
+→ Sample 176/400 | True: nonvul | Pred: vul | Output: OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe....
+[NONVUL] Sample 190/400 [len=124]
+→ Sample 177/400 | True: nonvul | Pred: vul | Output: [MAX_CLAS
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "T...
+→ Sample 178/400 | True: nonvul | Pred: vul | Output: screen.win.layerT
+
+Task: Determine if this code is vulnerable or safe.
+Output fo...
+→ Sample 179/400 | True: nonvul | Pred: vul | Output: klass != NULL) {
+    if (InstanceKlass::
+
+Task: Determine if this code is vulner...
+→ Sample 180/400 | True: nonvul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+...
+→ Sample 181/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is vulnera...
+→ Sample 182/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+→ Sample 183/400 | True: nonvul | Pred: vul | Output: Community list numbe
+
+Task: Determine if this code is vulnerable or safe.
+Output...
+→ Sample 184/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 185/400 | True: nonvul | Pred: vul | Output: "Display output is not active.";
+    stat
+
+Task: Determine if this code is vulne...
+→ Sample 186/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If ...
+[NONVUL] Sample 200/400 [len=109]
+→ Sample 187/400 | True: nonvul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "T...
+→ Sample 188/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+→ Sample 189/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is safe.
+4...
+→ Sample 190/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment: The code is vulnerable.
+→ Sample 191/400 | True: nonvul | Pred: vul | Output: ctrl_t *ctrl, char *arg)
+{
+	list(ctrl, arg, 2);
+}
+
+Task: Determine if this code ...
+→ Sample 192/400 | True: nonvul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 193/400 | True: nonvul | Pred: vul | Output: ."
+Judgment:
+  1. If the code is vulnerable, the code is vulnerable.
+  2. If the...
+→ Sample 194/400 | True: nonvul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 195/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+  1. I...
+→ Sample 196/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+[NONVUL] Sample 210/400 [len=76]
+→ Sample 197/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+→ Sample 198/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 199/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerab...
+→ Sample 200/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment:
+  1. If the code is vulnerable, the code is vulnerable....
+[NONVUL] Progress: 200/400 completed, 200 with L0 data (100.0% success)
+→ Sample 201/400 | True: nonvul | Pred: vul | Output: info.reso
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "T...
+→ Sample 202/400 | True: nonvul | Pred: vul | Output: Judgment: "The code is vulnerable."
+
+The code is vulnerable.
+
+The code is vulner...
+→ Sample 203/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 204/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the code is vulnera...
+→ Sample 205/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 206/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+The c...
+[NONVUL] Sample 220/400 [len=113]
+→ Sample 207/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." ...
+→ Sample 208/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+→ Sample 209/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the code is vulnera...
+→ Sample 210/400 | True: nonvul | Pred: vul | Output: basic(*b, *a);
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output for...
+→ Sample 211/400 | True: nonvul | Pred: vul | Output: return reglevel(fs, fs->nactvar);
+}
+
+Task: Determine if this code is vulnerable ...
+→ Sample 212/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." ...
+→ Sample 213/400 | True: nonvul | Pred: vul | Output: int v
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The c...
+→ Sample 214/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+  2. If the code is safe, ...
+→ Sample 215/400 | True: nonvul | Pred: vul | Output: AIT;
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The ...
+→ Sample 216/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+  2. If the code is safe, ...
+[NONVUL] Sample 230/400 [len=113]
+→ Sample 217/400 | True: nonvul | Pred: vul | Output: :
+
+shell_resized(void)
+{
+    set_shellsize(0, 0, FALSE);
+}
+
+Task: Determine if t...
+→ Sample 218/400 | True: nonvul | Pred: vul | Output: is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "T...
+→ Sample 219/400 | True: nonvul | Pred: vul | Output: flags & IO_REQ_CLEAN_FLAGS;
+}
+
+Task: Determine if this code is vulnerable or saf...
+→ Sample 220/400 | True: nonvul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+1. The code is vulnerable if there is a buffer ...
+→ Sample 221/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 222/400 | True: nonvul | Pred: vul | Output: bool skipping_overpass,
+                           bool skipping_static,
+    
+
+T...
+→ Sample 223/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable." OR "The code is safe."
+→ Sample 224/400 | True: nonvul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: ...
+→ Sample 225/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. ...
+→ Sample 226/400 | True: nonvul | Pred: vul | Output: area_no_task(unsigned long addr)
+{
+	return 0;
+}
+
+Task: Determine if this code is...
+[NONVUL] Sample 240/400 [len=93]
+→ Sample 227/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, please explain the reason.
+2. If the code is safe,...
+→ Sample 228/400 | True: nonvul | Pred: vul | Output: isRepeating();
+		
+	return repeat;
+}
+
+Task: Determine if this code is vulnerable ...
+→ Sample 229/400 | True: nonvul | Pred: nonvul | Output: safe."
+Judgment:
+→ Sample 230/400 | True: nonvul | Pred: vul | Output: safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+
+The code is vu...
+→ Sample 231/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 232/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The...
+→ Sample 233/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, please explain the reason.
+2. If the code is safe,...
+→ Sample 234/400 | True: nonvul | Pred: vul | Output: );
+	return GF_OK;
+
+Task: Determine if this code is vulnerable or safe.
+Output fo...
+→ Sample 235/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 236/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable if it contains any of the following vulnerab...
+[NONVUL] Sample 250/400 [len=107]
+→ Sample 237/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, please explain the reason.
+2. If the code is safe,...
+→ Sample 238/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The ...
+→ Sample 239/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 240/400 | True: nonvul | Pred: vul | Output: plen, is_
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "T...
+→ Sample 241/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The ...
+→ Sample 242/400 | True: nonvul | Pred: vul | Output: :
+1. The code is vulnerable if the following conditions are met:
+    a. The code...
+→ Sample 243/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code ...
+→ Sample 244/400 | True: nonvul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 245/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 246/400 | True: nonvul | Pred: vul | Output: ;
+  char *varnam
+
+Task: Determine if this code is vulnerable or safe.
+Output for...
+[NONVUL] Sample 260/400 [len=116]
+→ Sample 247/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 248/400 | True: nonvul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 249/400 | True: nonvul | Pred: vul | Output: Judge this code for security vulnerabilities:
+
+void TfLiteFloatArrayFree(TfLiteF...
+→ Sample 250/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+  1. If the code is vu...
+[NONVUL] Progress: 250/400 completed, 250 with L0 data (100.0% success)
+→ Sample 251/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+
+The code i...
+→ Sample 252/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+→ Sample 253/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 254/400 | True: nonvul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the code is ...
+→ Sample 255/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 256/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is safe.
+4. The code...
+[NONVUL] Sample 270/400 [len=121]
+→ Sample 257/400 | True: nonvul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 258/400 | True: nonvul | Pred: vul | Output: Judgment:
+The code is vulnerable.
+Explanation:
+The code is vulnerable because it...
+→ Sample 259/400 | True: nonvul | Pred: vul | Output: ."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is vuln...
+→ Sample 260/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 261/400 | True: nonvul | Pred: vul | Output: Judge this code for security vulnerabilities:
+
+sys_var_pluginvar *cast_pluginvar...
+→ Sample 262/400 | True: nonvul | Pred: vul | Output: PackedValuesNotEqual(T a, T b) {
+  return a != b;
+}
+
+Task: Determine if this cod...
+→ Sample 263/400 | True: nonvul | Pred: vul | Output: ."
+Judgment:
+1. The code is vulnerable if the following conditions are met:
+1.1....
+→ Sample 264/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment: "The code is vulnerable."
+Explanation:
+The code is ...
+→ Sample 265/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The...
+→ Sample 266/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+[NONVUL] Sample 280/400 [len=110]
+→ Sample 267/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the ...
+→ Sample 268/400 | True: nonvul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+E...
+→ Sample 269/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable if the following conditions are met:
+1.1. Th...
+→ Sample 270/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if it contains any of the following vulnerabilities:
+ ...
+→ Sample 271/400 | True: nonvul | Pred: vul | Output: std::vector<const IndexD
+
+Task: Determine if this code is vulnerable or safe.
+Ou...
+→ Sample 272/400 | True: nonvul | Pred: vul | Output: ." OR "The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is sa...
+→ Sample 273/400 | True: nonvul | Pred: vul | Output: annotate_
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "T...
+→ Sample 274/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment:
+    1. If the code is vulnerable, the output format is ...
+→ Sample 275/400 | True: nonvul | Pred: vul | Output: ." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vu...
+→ Sample 276/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+    1. If the code is ...
+[NONVUL] Sample 290/400 [len=125]
+→ Sample 277/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, please explain the reason.
+	2. If the code is safe...
+→ Sample 278/400 | True: nonvul | Pred: vul | Output: "The code is safe."
+Judgment:
+	1. If the code is vulnerable, the code is vulnera...
+→ Sample 279/400 | True: nonvul | Pred: vul | Output: : Determine if this code is vulnerable or safe.
+Output format: "The code is vuln...
+→ Sample 280/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The...
+→ Sample 281/400 | True: nonvul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 282/400 | True: nonvul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 283/400 | True: nonvul | Pred: vul | Output: return false;
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output form...
+→ Sample 284/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+  1. I...
+→ Sample 285/400 | True: nonvul | Pred: vul | Output: sp
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code...
+→ Sample 286/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment:
+1. The code is vulnerable if it contains any of the followin...
+[NONVUL] Sample 300/400 [len=136]
+→ Sample 287/400 | True: nonvul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 288/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The code is v...
+→ Sample 289/400 | True: nonvul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 290/400 | True: nonvul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulne...
+→ Sample 291/400 | True: nonvul | Pred: vul | Output: safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+
+The code is vu...
+→ Sample 292/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+→ Sample 293/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 294/400 | True: nonvul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 295/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 296/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+[NONVUL] Sample 310/400 [len=103]
+→ Sample 297/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." ...
+→ Sample 298/400 | True: nonvul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 299/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The...
+→ Sample 300/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+[NONVUL] Progress: 300/400 completed, 300 with L0 data (100.0% success)
+→ Sample 301/400 | True: nonvul | Pred: vul | Output: for security vulnerabilities:
+
+vim_isalpha(int c)
+{
+    return vim_islower(c) ||...
+→ Sample 302/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 303/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. T...
+→ Sample 304/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment:
+The code is vulnerable.
+The code is safe.
+→ Sample 305/400 | True: nonvul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: ...
+→ Sample 306/400 | True: nonvul | Pred: vul | Output: "The code is vulnerable."
+[NONVUL] Sample 320/400 [len=99]
+→ Sample 307/400 | True: nonvul | Pred: vul | Output: code is vulnerable." OR "The code is safe."
+Judgment: The code is safe.
+
+The cod...
+→ Sample 308/400 | True: nonvul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 309/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment:
+    1. If the code is vulnerable, the code is vulne...
+→ Sample 310/400 | True: nonvul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 311/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 312/400 | True: nonvul | Pred: vul | Output: ." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vu...
+→ Sample 313/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 314/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The code is v...
+→ Sample 315/400 | True: nonvul | Pred: vul | Output: , unsigned int count)
+{
+	return sizeof(struct user_element) + size * count;
+}
+
+T...
+→ Sample 316/400 | True: nonvul | Pred: unknown | Output: SimplifyReduction(GraphDef* optimized_graph,
+                                   ...
+[NONVUL] Sample 330/400 [len=137]
+→ Sample 317/400 | True: nonvul | Pred: vul | Output: if this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR ...
+→ Sample 318/400 | True: nonvul | Pred: vul | Output: _size, int64_t dilatio
+
+Task: Determine if this code is vulnerable or safe.
+Outp...
+→ Sample 319/400 | True: nonvul | Pred: vul | Output: :
+1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, ...
+→ Sample 320/400 | True: nonvul | Pred: vul | Output: _REQUIRES_OK(c
+
+Task: Determine if this code is vulnerable or safe.
+Output forma...
+→ Sample 321/400 | True: nonvul | Pred: vul | Output: OR "The code is safe."
+Judgment:
+1. The code is vulnerable if it is vulnerable t...
+→ Sample 322/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+→ Sample 323/400 | True: nonvul | Pred: vul | Output: :
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is vulnerable.
+4. ...
+→ Sample 324/400 | True: nonvul | Pred: vul | Output: ());
+  for (size_t i 
+
+Task: Determine if this code is vulnerable or safe.
+Outpu...
+→ Sample 325/400 | True: nonvul | Pred: unknown | Output: code for security vulnerabilities:
+
+const GF_FilterRegister *mpgviddmx_register(...
+→ Sample 326/400 | True: nonvul | Pred: vul | Output: updat
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The c...
+[NONVUL] Sample 340/400 [len=104]
+→ Sample 327/400 | True: nonvul | Pred: vul | Output: _id", _idExpres
+
+Task: Determine if this code is vulnerable or safe.
+Output form...
+→ Sample 328/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, please explain the reason.
+2. If the code is safe,...
+→ Sample 329/400 | True: nonvul | Pred: vul | Output: pri
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The cod...
+→ Sample 330/400 | True: nonvul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+	1. If the co...
+→ Sample 331/400 | True: nonvul | Pred: vul | Output: _add_simple_string("login.fail_command", &login
+
+Task: Determine if this code is...
+→ Sample 332/400 | True: nonvul | Pred: vul | Output: FontTableBox, GF_ISOM_BOX_TYPE_FTAB);
+	return (GF_Box *) tmp;
+}
+
+Task: Determine...
+→ Sample 333/400 | True: nonvul | Pred: unknown | Output: C_heap_structures() {
+  // Can't release the constant pool here because the cons...
+→ Sample 334/400 | True: nonvul | Pred: vul | Output: main storage of left expression.
+    For usual IN (ALL/ANY) it
+
+Task: Determine ...
+→ Sample 335/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 336/400 | True: nonvul | Pred: vul | Output: EMLINK;
+	return 0;
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output...
+[NONVUL] Sample 350/400 [len=123]
+→ Sample 337/400 | True: nonvul | Pred: vul | Output: * tctx,
+                                              int cIdx,
+                ...
+→ Sample 338/400 | True: nonvul | Pred: vul | Output: safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: ...
+→ Sample 339/400 | True: nonvul | Pred: vul | Output: the optimize might reset them (in
+    SELECT_LEX::update
+
+Task: Determine if thi...
+→ Sample 340/400 | True: nonvul | Pred: vul | Output: id);
+    }
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "...
+→ Sample 341/400 | True: nonvul | Pred: vul | Output: begin(), clients.end
+
+Task: Determine if this code is vulnerable or safe.
+Output...
+→ Sample 342/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+	a. The code cont...
+→ Sample 343/400 | True: nonvul | Pred: vul | Output: is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is ...
+→ Sample 344/400 | True: nonvul | Pred: vul | Output: Judge this code for security vulnerabilities:
+
+g_socket_client_get_family (GSock...
+→ Sample 345/400 | True: nonvul | Pred: vul | Output: The code is vulnerable." OR "The code is safe."
+Judgment:
+1. The code is vulnera...
+→ Sample 346/400 | True: nonvul | Pred: vul | Output: "The code is safe."
+Judgment:
+1. If the code is vulnerable, the code is vulnerab...
+[NONVUL] Sample 360/400 [len=73]
+→ Sample 347/400 | True: nonvul | Pred: vul | Output: _nc_prescreen._outchars;
+}
+
+Task: Determine if this code is vulnerable or safe.
+...
+→ Sample 348/400 | True: nonvul | Pred: vul | Output: Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 349/400 | True: nonvul | Pred: unknown | Output: Judge this code for security vulnerabilities:
+
+const std::string& Node::type_str...
+→ Sample 350/400 | True: nonvul | Pred: vul | Output: ."
+Judgment:
+1. The code is vulnerable if the following conditions are met:
+    ...
+[NONVUL] Progress: 350/400 completed, 350 with L0 data (100.0% success)
+→ Sample 351/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+    1.1. The code...
+→ Sample 352/400 | True: nonvul | Pred: vul | Output: n
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The code ...
+→ Sample 353/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment:
+1. If the code is vulnerable, the ...
+→ Sample 354/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 355/400 | True: nonvul | Pred: vul | Output: ."
+Judgment:
+    1. If the code is vulnerable, the output format is "The code is...
+→ Sample 356/400 | True: nonvul | Pred: vul | Output: safe."
+Judgment:
+	The code is vulnerable.
+	The code is safe.
+[NONVUL] Sample 370/400 [len=111]
+→ Sample 357/400 | True: nonvul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment: The code is v...
+→ Sample 358/400 | True: nonvul | Pred: vul | Output: code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "The cod...
+→ Sample 359/400 | True: nonvul | Pred: vul | Output: OR "The code is safe."
+Judgment: "The code is vulnerable."
+
+The code is vulnerab...
+→ Sample 360/400 | True: nonvul | Pred: vul | Output: _t *ctrl, char *arg)
+{
+	list(ctrl, arg, 1);
+}
+
+Task: Determine if this code is v...
+→ Sample 361/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 362/400 | True: nonvul | Pred: vul | Output: ."
+Judgment: "The code is vulnerable." OR "The code is safe."
+*/
+    if (origina...
+→ Sample 363/400 | True: nonvul | Pred: vul | Output: "The code is safe."
+Judgment: "The code is vulnerable." OR "The code is safe."
+→ Sample 364/400 | True: nonvul | Pred: vul | Output: item_row::make_same()
+{
+  return new cmp_item_row();
+}
+
+Task: Determine if this ...
+→ Sample 365/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+    2. If the code is safe...
+→ Sample 366/400 | True: nonvul | Pred: vul | Output: Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+3. The code is vulnera...
+[NONVUL] Sample 380/400 [len=120]
+→ Sample 367/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+	a. The function ...
+→ Sample 368/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 369/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+    ...
+→ Sample 370/400 | True: nonvul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 371/400 | True: nonvul | Pred: vul | Output: will be
+
+Task: Determine if this code is vulnerable or safe.
+Output format: "The...
+→ Sample 372/400 | True: nonvul | Pred: unknown | Output: Judge this code for security vulnerabilities:
+
+List<Item>* st_select_lex_node::g...
+→ Sample 373/400 | True: nonvul | Pred: unknown | Output: *reds,
+                                int fd, int event_mask,
+                 ...
+→ Sample 374/400 | True: nonvul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+→ Sample 375/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable if the following conditions are met:
+(1) The code cont...
+→ Sample 376/400 | True: nonvul | Pred: vul | Output: {
+	return ((KSSL_CTX *) kssl_calloc(1, sizeof(KSSL_CTX)));
+        }
+
+Task: Dete...
+[NONVUL] Sample 390/400 [len=103]
+→ Sample 377/400 | True: nonvul | Pred: vul | Output: safe."
+Judgment: "The code is vulnerable."
+Explanation:
+The code is vulnerable.
+...
+→ Sample 378/400 | True: nonvul | Pred: vul | Output: this code is vulnerable or safe.
+Output format: "The code is vulnerable." OR "Th...
+→ Sample 379/400 | True: nonvul | Pred: vul | Output: format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. If the cod...
+→ Sample 380/400 | True: nonvul | Pred: nonvul | Output: The code is safe.
+→ Sample 381/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 382/400 | True: nonvul | Pred: vul | Output: code is safe."
+Judgment:
+The code is vulnerable.
+Explanation:
+The code is vulner...
+→ Sample 383/400 | True: nonvul | Pred: vul | Output: The code is safe."
+Judgment:
+1. The code is vulnerable.
+2. The code is safe.
+
+Th...
+→ Sample 384/400 | True: nonvul | Pred: vul | Output: Determine if this code is vulnerable or safe.
+Output format: "The code is vulner...
+→ Sample 385/400 | True: nonvul | Pred: vul | Output: is safe."
+Judgment:
+    1. If the code is vulnerable, the code is vulnerable.
+  ...
+→ Sample 386/400 | True: nonvul | Pred: vul | Output: 1. The code is vulnerable.
+2. The code is safe.
+3. The code is not vulnerable.
+4...
+[NONVUL] Sample 400/400 [len=99]
+→ Sample 387/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 388/400 | True: nonvul | Pred: unknown | Output: Judge this code for security vulnerabilities:
+
+bool expectNoCertChain() const { ...
+→ Sample 389/400 | True: nonvul | Pred: vul | Output: return false;
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output form...
+→ Sample 390/400 | True: nonvul | Pred: vul | Output: Task: Determine if this code is vulnerable or safe.
+Output format: "The code is ...
+→ Sample 391/400 | True: nonvul | Pred: vul | Output: : "The code is vulnerable." OR "The code is safe."
+Judgment: "The code is vulner...
+→ Sample 392/400 | True: nonvul | Pred: vul | Output: Output format: "The code is vulnerable." OR "The code is safe."
+Judgment: "The c...
+→ Sample 393/400 | True: nonvul | Pred: vul | Output: PipelineD::buildInnerQueryExecutorGeoNear(const CollectionPtr& collection,
+     ...
+→ Sample 394/400 | True: nonvul | Pred: vul | Output: or safe.
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgmen...
+→ Sample 395/400 | True: nonvul | Pred: vul | Output: vulnerable." OR "The code is safe."
+Judgment: "The code is vulnerable." OR "The ...
+→ Sample 396/400 | True: nonvul | Pred: vul | Output: vulnerable or safe.
+Output format: "The code is vulnerable." OR "The code is saf...
+→ Sample 397/400 | True: nonvul | Pred: vul | Output: .
+Output format: "The code is vulnerable." OR "The code is safe."
+Judgment:
+1. I...
+→ Sample 398/400 | True: nonvul | Pred: vul | Output: _t ivec_length)
+{
+    unsi
+
+Task: Determine if this code is vulnerable or safe.
+...
+→ Sample 399/400 | True: nonvul | Pred: vul | Output: 1. If the code is vulnerable, the code is vulnerable.
+2. If the code is safe, th...
+→ Sample 400/400 | True: nonvul | Pred: vul | Output: return FALSE;
+}
+
+Task: Determine if this code is vulnerable or safe.
+Output form...
+[NONVUL] Progress: 400/400 completed, 400 with L0 data (100.0% success)
+[INFO] Calculating classification metrics...
+
+=== Classification Summary ===
+Total samples: 800
+Classified (non-unknown): 786
+Unknown predictions: 14 (1.8%)
+  - Unknown among VUL: 5
+  - Unknown among NONVUL: 9
+
+Confusion Matrix:
+True Positive (TP): 391
+False Positive (FP): 389
+True Negative (TN): 2
+False Negative (FN): 4
+
+Metrics (on non-unknown):
+Accuracy: 0.5000
+Precision: 0.5013
+Recall: 0.9899
+F1 score: 0.6655
+Overall accuracy (incl. unknown): 0.4913
+[SAVED] Plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_111432/l0_comparison.png
+[SAVED] All samples L0 trends plot saved: /home/chun7871/lu2025-17-14/chun7871/plots/20251019_111432/l0_all_samples_trends.png
+
+[DONE] Results saved: /home/chun7871/lu2025-17-14/chun7871/log/20251019_111432/out.json
+[INFO] Saving all model prediction outputs...
+[SAVED] All predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_111432/all_predictions.json
+[SAVED] Human-readable predictions saved to: /home/chun7871/lu2025-17-14/chun7871/log/20251019_111432/all_predictions.txt
+
+[COMPLETE] Generated 800 prediction outputs
